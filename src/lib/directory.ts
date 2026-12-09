@@ -4,8 +4,6 @@ export const DIRECTORY_CATEGORIES = [
   { slug: "interior-designers", label: "Interior Designers" },
   { slug: "product-manufacturers", label: "Product manufacturers" },
   { slug: "designers", label: "Designers" },
-  { slug: "tools", label: "Tools" },
-  { slug: "marketing-agency", label: "Marketing Agency" },
 ] as const;
 
 export type DirectorySlug = (typeof DIRECTORY_CATEGORIES)[number]["slug"];

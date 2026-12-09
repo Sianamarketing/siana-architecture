@@ -28,6 +28,12 @@ const DirectoryCategory = lazy(() => import("./pages/DirectoryCategory.tsx"));
 const ArchitectProfile = lazy(() => import("./pages/ArchitectProfile.tsx"));
 const ArchitectPlace = lazy(() => import("./pages/ArchitectPlace.tsx"));
 const Resources = lazy(() => import("./pages/Resources.tsx"));
+const ForArchitects = lazy(() => import("./pages/ForArchitects.tsx"));
+const ForArchitectsTools = lazy(() => import("./pages/ForArchitectsTools.tsx"));
+const ForArchitectsSkills = lazy(() => import("./pages/ForArchitectsSkills.tsx"));
+const ForArchitectsGuide = lazy(() => import("./pages/ForArchitectsGuide.tsx"));
+const ForArchitectsResources = lazy(() => import("./pages/ForArchitectsResources.tsx"));
+const ForArchitectsService = lazy(() => import("./pages/ForArchitectsService.tsx"));
 const NotFound = lazy(() => import("./pages/NotFound.tsx"));
 
 // Atlas carries Mapbox (~1.7 MB). It is its own destination, so it loads
@@ -47,6 +53,7 @@ const AdminAbout = lazy(() => import("./pages/admin/AdminAbout.tsx"));
 const AdminHome = lazy(() => import("./pages/admin/AdminHome.tsx"));
 const AdminTaxonomies = lazy(() => import("./pages/admin/AdminTaxonomies.tsx"));
 const AdminDashboard = lazy(() => import("./pages/admin/AdminDashboard.tsx"));
+const AdminForArchitects = lazy(() => import("./pages/admin/AdminForArchitects.tsx"));
 
 const queryClient = new QueryClient();
 
@@ -66,9 +73,11 @@ function AdminPracticeRedirect() {
 function DirectoryLegacyRedirect() {
   const [params] = useSearchParams();
   const category = params.get("category");
-  const known = ["architects", "interior-designers", "product-manufacturers", "designers", "tools", "marketing-agency"];
+  const known = ["architects", "interior-designers", "product-manufacturers", "designers"];
   const q = params.get("q");
   const search = q ? `?q=${encodeURIComponent(q)}` : "";
+  if (category === "tools") return <Navigate to="/for-architects/tools" replace />;
+  if (category === "marketing-agency") return <Navigate to="/for-architects/get-your-work-seen" replace />;
   const to = category && known.includes(category) ? `/d/${category}${search}` : `/d/${search}`;
   return <Navigate to={to} replace />;
 }
@@ -103,7 +112,15 @@ const App = () => (
             <Route path="/d/" element={<Directory />} />
             <Route path="/d/architects/springfield-missouri" element={<ArchitectPlace />} />
             <Route path="/d/architects/:profileSlug" element={<ArchitectProfile />} />
+            <Route path="/d/tools" element={<Navigate to="/for-architects/tools" replace />} />
+            <Route path="/d/marketing-agency" element={<Navigate to="/for-architects/get-your-work-seen" replace />} />
             <Route path="/d/:slug" element={<DirectoryCategory />} />
+            <Route path="/for-architects" element={<ForArchitects />} />
+            <Route path="/for-architects/tools" element={<ForArchitectsTools />} />
+            <Route path="/for-architects/skills" element={<ForArchitectsSkills />} />
+            <Route path="/for-architects/skills/:slug" element={<ForArchitectsGuide />} />
+            <Route path="/for-architects/resources" element={<ForArchitectsResources />} />
+            <Route path="/for-architects/get-your-work-seen" element={<ForArchitectsService />} />
             <Route path="/directory" element={<DirectoryLegacyRedirect />} />
             <Route path="/directory/" element={<DirectoryLegacyRedirect />} />
             <Route path="/cities/:slug" element={<CityDetail />} />
@@ -139,6 +156,7 @@ const App = () => (
             <Route path="/admin/about" element={<AdminAbout />} />
             <Route path="/admin/home" element={<AdminHome />} />
             <Route path="/admin/taxonomies" element={<AdminTaxonomies />} />
+            <Route path="/admin/for-architects" element={<AdminForArchitects />} />
 
             {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
             <Route path="*" element={<NotFound />} />

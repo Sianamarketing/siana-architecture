@@ -62,14 +62,50 @@
     <priority>0.4</priority>
   </url>
   <url>
-    <loc>https://sianaarchitecture.com/d/tools</loc>
-    <lastmod>2026-11-08</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.4</priority>
+    <loc>https://sianaarchitecture.com/for-architects</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://sianaarchitecture.com/d/marketing-agency</loc>
-    <lastmod>2026-11-08</lastmod>
+    <loc>https://sianaarchitecture.com/for-architects/tools</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://sianaarchitecture.com/for-architects/skills</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://sianaarchitecture.com/for-architects/skills/project-descriptions</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://sianaarchitecture.com/for-architects/skills/preparing-for-publication</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://sianaarchitecture.com/for-architects/skills/image-rights</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://sianaarchitecture.com/for-architects/resources</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://sianaarchitecture.com/for-architects/get-your-work-seen</loc>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
   </url>

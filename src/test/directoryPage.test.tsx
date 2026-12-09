@@ -10,9 +10,11 @@ import ArchitectPlace from "@/pages/ArchitectPlace";
 function DirectoryLegacyRedirect() {
   const [params] = useSearchParams();
   const category = params.get("category");
-  const known = ["architects", "interior-designers", "product-manufacturers", "designers", "tools", "marketing-agency"];
+  const known = ["architects", "interior-designers", "product-manufacturers", "designers"];
   const q = params.get("q");
   const search = q ? `?q=${encodeURIComponent(q)}` : "";
+  if (category === "tools") return <Navigate to="/for-architects/tools" replace />;
+  if (category === "marketing-agency") return <Navigate to="/for-architects/get-your-work-seen" replace />;
   const to = category && known.includes(category) ? `/d/${category}${search}` : `/d/${search}`;
   return <Navigate to={to} replace />;
 }
@@ -66,12 +68,12 @@ function renderAt(path: string) {
   );
 }
 
-const CATEGORIES = ["Architects", "Interior Designers", "Product manufacturers", "Designers", "Tools", "Marketing Agency"];
+const CATEGORIES = ["Architects", "Interior Designers", "Product manufacturers", "Designers"];
 
 describe("directory page", () => {
   it("filters from the search form and keeps the query in the page", async () => {
     renderAt("/d/");
-    expect(await screen.findByRole("heading", { name: "Find the people and tools behind architecture." })).toBeInTheDocument();
+    expect(await screen.findByRole("heading", { name: "Find the people behind the buildings." })).toBeInTheDocument();
     expect(screen.queryByText("Le Corbusier")).not.toBeInTheDocument();
     expect(screen.queryByText("Architect credits")).not.toBeInTheDocument();
     expect(screen.queryByRole("button", { name: "All" })).not.toBeInTheDocument();
@@ -103,8 +105,8 @@ describe("directory page", () => {
   });
 
   it("shows an empty category without inventing listings", async () => {
-    renderAt("/d/tools");
-    expect(await screen.findByRole("heading", { name: "Tools" })).toBeInTheDocument();
+    renderAt("/d/interior-designers");
+    expect(await screen.findByRole("heading", { name: "Interior Designers" })).toBeInTheDocument();
     expect(screen.getByText("No listings yet.")).toBeInTheDocument();
     expect(screen.queryByRole("heading", { name: "Credits on published buildings" })).not.toBeInTheDocument();
     expect(screen.queryByText("Le Corbusier")).not.toBeInTheDocument();

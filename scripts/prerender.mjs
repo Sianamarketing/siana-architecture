@@ -24,6 +24,7 @@ import { dirname, resolve, join } from "node:path";
 import { buildingContentHtml } from "./buildingPrerender.mjs";
 import { ARCHITECT_SALARY_REPORT, architectSalaryJsonLd, bodyHasSalaryReport } from "../src/lib/architectSalaryReport.mjs";
 import { expandReportShortcodes } from "../src/lib/reportEmbed.mjs";
+import { forArchitectsPages, loadForArchitectsDefaults, mergeForArchitectsContent } from "./forArchitectsPrerender.mjs";
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const DIST = resolve(ROOT, "dist");
@@ -168,9 +169,21 @@ async function main() {
     return;
   }
   const template = readFileSync(join(DIST, "index.html"), "utf8");
+
+  async function writeShelf(override) {
+    const data = mergeForArchitectsContent(loadForArchitectsDefaults(), override);
+    let count = 0;
+    for (const page of forArchitectsPages(data)) {
+      write(page.path, renderPage(template, { ...page, image: OG_DEFAULT }));
+      count++;
+    }
+    return count;
+  }
+
   if (!SUPABASE_URL || !SUPABASE_KEY) {
     writePracticePage(template, ARCHITECT_SALARY_REPORT);
-    console.warn("[prerender] Missing Supabase env. Wrote the code-backed salary report only.");
+    const shelf = await writeShelf(null);
+    console.warn(`[prerender] Missing Supabase env. Wrote the salary report and ${shelf} For Architects pages.`);
     return;
   }
   const byNewest = (a, b) => (b.published_at ?? "").localeCompare(a.published_at ?? "");
@@ -247,7 +260,7 @@ async function main() {
         : "") +
 
       `<h2>The directory</h2>` +
-      `<p>Find architects credited on published buildings. Interior designers, product manufacturers, designers, tools, and marketing agencies will be listed when there are records to show.</p>` +
+      `<p>Find architects credited on published buildings. Interior designers, product manufacturers, and designers will be listed when there are records to show. <a href="/for-architects">Tools and guides are in For Architects</a>.</p>` +
       (architects.size
         ? `<ul>` + [...architects.entries()].slice(0, 24).map(([name, slug]) => li(`/projects/${slug}`, name, "Architect")).join("") + `</ul>`
         : `<p>Nothing listed here yet.</p>`) +
@@ -276,8 +289,6 @@ async function main() {
     ["interior-designers", "Interior Designers"],
     ["product-manufacturers", "Product manufacturers"],
     ["designers", "Designers"],
-    ["tools", "Tools"],
-    ["marketing-agency", "Marketing Agency"],
   ];
   write("/d", renderPage(template, {
     path: "/d/",
@@ -285,12 +296,12 @@ async function main() {
     description: "Architects credited on published buildings.",
     image: OG_DEFAULT,
     content:
-      `<h1>Find the people and tools behind architecture.</h1>` +
+      `<h1>Find the people behind the buildings.</h1>` +
       `<p>Architect credits are taken from published buildings. A credit can name more than one person, and it stays as one line. These are not verified business profiles. Search the directory, or choose a category.</p>` +
       `<h2>Browse by category</h2><ul>` +
       directoryCategories.map(([slug, label]) => `<li><a href="/d/${slug}">${label}</a></li>`).join("") +
       `</ul>` +
-      `<p>Interior designers, product manufacturers, designers, tools, and marketing agencies: no listings yet.</p>` +
+      `<p>Interior designers, product manufacturers, and designers: no listings yet. <a href="/for-architects">For Architects</a> holds tools, guides, and resources.</p>` +
       `<h2>Where the research is</h2>` +
       `<p>Published buildings with a recorded location.</p>` +
       researchCityList(projects, cities) +
@@ -508,6 +519,15 @@ async function main() {
     writePracticePage(template, p);
     if (p.slug !== ARCHITECT_SALARY_REPORT.slug) n++;
   }
+
+  let shelfOverride = null;
+  try {
+    const shelfRows = await fetchRows("site_pages?key=eq.for_architects&select=content");
+    shelfOverride = shelfRows?.[0]?.content || null;
+  } catch {
+    shelfOverride = null;
+  }
+  n += await writeShelf(shelfOverride);
 
   console.log(`[prerender] Wrote ${n} static pages (${cities.length} cities, ${projects.length} projects, ${journal.length} journal, ${resources.length} resources).`);
 }

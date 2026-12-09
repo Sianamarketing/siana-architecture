@@ -71,6 +71,10 @@ Siana documents notable architecture across global cities and writes about it wi
 - [Practice](https://sianaarchitecture.com/practice): Essays, criticism, interviews and practical notes.
 - [About](https://sianaarchitecture.com/about): What Siana is and why it exists.
 - [Directory](https://sianaarchitecture.com/d/): Architects credited on published buildings.
+- [For Architects](https://sianaarchitecture.com/for-architects): Tools, guides, and resources for architects.
+- [Tools](https://sianaarchitecture.com/for-architects/tools): Software and plugins, with a price from the publisher.
+- [Skills](https://sianaarchitecture.com/for-architects/skills): Guides for descriptions, publication, and image rights.
+- [Resources](https://sianaarchitecture.com/for-architects/resources): Competitions, grants, and a project template.
 - [Architects](https://sianaarchitecture.com/d/architects): Credits on published buildings.
 - [Herzog & de Meuron](https://sianaarchitecture.com/d/architects/herzog-de-meuron): Practice profile.
 - [Springfield, Missouri](https://sianaarchitecture.com/d/architects/springfield-missouri): Practices with a Springfield office.

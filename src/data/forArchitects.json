@@ -1,0 +1,255 @@
+{
+  "checked": "2026-12-09",
+  "tools": [
+    {
+      "slug": "revit",
+      "name": "Autodesk Revit",
+      "category": "BIM",
+      "summary": "The model most offices still coordinate around. Drawings, schedules, and the building stay in one file, which is why consultants ask for it. It takes a long time to learn, and the licence is priced for someone who uses it all year, not for a week of drawings.",
+      "pricing": "US$380 a month, US$3,005 a year, or US$9,020 for three years paid annually. Per named user.",
+      "url": "https://www.autodesk.com/products/revit/overview",
+      "sourceUrl": "https://www.autodesk.com/products/revit/compare",
+      "checked": "2026-12-09",
+      "badge": ""
+    },
+    {
+      "slug": "archicad",
+      "name": "Graphisoft Archicad",
+      "category": "BIM",
+      "summary": "A full building model with a reputation for the drawings that come out of it. Studio is the entry plan. A team that works across offices needs a higher one. Graphisoft says the United States prices below are a guide, and the amount on the invoice follows the billing country.",
+      "pricing": "Archicad Studio: US$2,414 plus tax per seat for one year, or US$345 plus tax a month.",
+      "url": "https://www.graphisoft.com/en-us/plans-and-products/archicad-studio/",
+      "sourceUrl": "https://www.graphisoft.com/en-us/pricing/",
+      "checked": "2026-12-09",
+      "badge": ""
+    },
+    {
+      "slug": "vectorworks-architect",
+      "name": "Vectorworks Architect",
+      "category": "BIM",
+      "summary": "Modeling and construction drawings in one program, used by practices that do not want their whole office in Revit. It covers the building and the sheet set. It is a subscription, so an old perpetual licence does not stay current on its own.",
+      "pricing": "US$1,530 a year, shown as US$127.50 a month on the yearly plan.",
+      "url": "https://www.vectorworks.net/en-US",
+      "sourceUrl": "https://customers.vectorworks.net/subscriptions",
+      "checked": "2026-12-09",
+      "badge": ""
+    },
+    {
+      "slug": "autocad",
+      "name": "Autodesk AutoCAD",
+      "category": "Drafting",
+      "summary": "Still the file clients send when the project is not a building model. The subscription includes AutoCAD for Windows and Mac, the web app, and the industry toolsets, including Architecture. It will not keep a model, a schedule, and a sheet set coordinated the way a BIM program does.",
+      "pricing": "US$260 a month, US$2,095 a year, or US$6,285 for three years paid annually.",
+      "url": "https://www.autodesk.com/products/autocad/overview",
+      "sourceUrl": "https://www.autodesk.com/products/autocad/compare",
+      "checked": "2026-12-09",
+      "badge": ""
+    },
+    {
+      "slug": "rhino",
+      "name": "Rhino",
+      "category": "Modeling",
+      "summary": "Freeform modeling, with Grasshopper included, which is why daylight and energy plugins still sit next to it. You pay once. It does not produce a coordinated building-information set on its own, and a future version is a separate upgrade.",
+      "pricing": "US$995 for a new single-user Rhino 9 licence in the United States. The licence does not expire. Taxes are extra, and prices in other countries differ.",
+      "url": "https://www.rhino3d.com/",
+      "sourceUrl": "https://www.rhino3d.com/en/sales/north-america/United_States/",
+      "checked": "2026-12-09",
+      "badge": ""
+    },
+    {
+      "slug": "sketchup-pro",
+      "name": "SketchUp Pro",
+      "category": "Modeling",
+      "summary": "Fast massing, and LayOut when that massing has to become a 2D sheet. Useful early, and for a diagram that has to be clear. It is not a documentation BIM tool. The cheaper Go plan is web and iPad only. Studio, which adds a Revit importer and V-Ray, costs more, and those extras are Windows only.",
+      "pricing": "US$399 a year, listed as US$33.25 per user per month, billed annually. Tax is extra.",
+      "url": "https://sketchup.trimble.com/en/products/sketchup-pro/buy",
+      "sourceUrl": "https://sketchup.trimble.com/en/plans-and-pricing",
+      "checked": "2026-12-09",
+      "badge": ""
+    },
+    {
+      "slug": "enscape",
+      "name": "Enscape",
+      "category": "Visualization",
+      "summary": "A real-time view inside the model, for Revit, SketchUp, Rhino, Archicad, and Vectorworks. It is there so a meeting can look at the building without exporting a scene. It is not a documentation tool. The cheapest plan is billed for the year, and its AI allowance is the small one.",
+      "pricing": "Enscape Solo: US$47.90 a month, billed annually at US$574.80. Tax is extra.",
+      "url": "https://www.chaos.com/enscape",
+      "sourceUrl": "https://www.chaos.com/enscape/buy-online",
+      "checked": "2026-12-09",
+      "badge": ""
+    },
+    {
+      "slug": "v-ray",
+      "name": "V-Ray",
+      "category": "Visualization",
+      "summary": "The renderer people open when the image has to hold up in print. It plugs into Revit, Rhino, and SketchUp, among other programs. A picture takes longer to set up than it does in Enscape, and the Solo plan is billed for the year.",
+      "pricing": "V-Ray Solo: US$45 a month, billed annually at US$540.",
+      "url": "https://www.chaos.com/vray",
+      "sourceUrl": "https://www.chaos.com/vray/buy-online",
+      "checked": "2026-12-09",
+      "badge": ""
+    },
+    {
+      "slug": "lumion",
+      "name": "Lumion Pro",
+      "category": "Visualization",
+      "summary": "A separate scene for context, plants, people, and light, once the building exists in another program. The named-user plan is paid for the year up front. It wants a strong graphics card. The model still has to be built somewhere else.",
+      "pricing": "US$1,149 for one year, billed up front, for a named user in the United States. The same plan is also shown as US$96 a month.",
+      "url": "https://lumion.com/product/lumion-pro",
+      "sourceUrl": "https://lumion.com/product/buy",
+      "checked": "2026-12-09",
+      "badge": ""
+    },
+    {
+      "slug": "twinmotion",
+      "name": "Twinmotion",
+      "category": "Visualization",
+      "summary": "Real-time scenes and stills, in the same family of tools as Lumion, published by Epic Games. The free licence is the full program if the practice is under the revenue line. Twinmotion Cloud, which is how you share a scene in a browser, is only on a paid seat.",
+      "pricing": "Free if gross revenue for the past 12 months is under US$1 million, and free for students and educators. Otherwise US$445 per seat per year. Cloud requires a paid seat.",
+      "url": "https://www.twinmotion.com/",
+      "sourceUrl": "https://www.twinmotion.com/license",
+      "checked": "2026-12-09",
+      "badge": ""
+    },
+    {
+      "slug": "bluebeam",
+      "name": "Bluebeam Revu",
+      "category": "Drawing review",
+      "summary": "Marked-up PDFs, measurements, and Studio sessions where a team reviews one set. Core is the plan that can host a session and measure more than length and area. Basics is cheaper and cannot host. It is for reviewing drawings, not for making the model. Revu on the desktop is Windows.",
+      "pricing": "Core is US$330 per user, billed annually. Basics is US$260 per user, billed annually.",
+      "url": "https://www.bluebeam.com/",
+      "sourceUrl": "https://www.bluebeam.com/pricing/",
+      "checked": "2026-12-09",
+      "badge": ""
+    },
+    {
+      "slug": "photoshop",
+      "name": "Adobe Photoshop",
+      "category": "Images",
+      "summary": "Boards, retouching, and diagrams. The single-app plan covers desktop, web, and mobile. It is not a drawing tool, and the generative tools on that plan draw from 25 credits a month. A practice that also needs InDesign or Illustrator is looking at a larger Creative Cloud plan.",
+      "pricing": "US$22.99 a month for Photoshop, on an annual plan billed monthly.",
+      "url": "https://www.adobe.com/products/photoshop.html",
+      "sourceUrl": "https://www.adobe.com/products/photoshop/plans.html",
+      "checked": "2026-12-09",
+      "badge": ""
+    },
+    {
+      "slug": "speckle",
+      "name": "Speckle",
+      "category": "Collaboration",
+      "summary": "Sends models between Revit, Rhino, and the other connectors Speckle ships, instead of emailing a file and hoping the version is the latest. The free Explore plan is enough to try it on a few projects. Paid capacity is quoted for the office. It does not replace the program that authored the model.",
+      "pricing": "Explore is free for up to 10 users and 5 projects. Paid plans: See pricing.",
+      "url": "https://speckle.systems/",
+      "sourceUrl": "https://speckle.systems/pricing/",
+      "checked": "2026-12-09",
+      "badge": ""
+    },
+    {
+      "slug": "ladybug-tools",
+      "name": "Ladybug Tools",
+      "category": "Environment",
+      "summary": "Daylight, energy, and comfort studies, usually from Grasshopper in Rhino or from Dynamo in Revit. The plugins are free. The program they sit inside usually is not. A result is a study, not a sign-off from a code consultant. The same people also sell training and consulting through Ladybug Tools LLC.",
+      "pricing": "Free. The code is under GPL-3.0. Rhino or Revit, if you use those interfaces, are paid separately.",
+      "url": "https://www.ladybug.tools/",
+      "sourceUrl": "https://www.ladybug.tools/about.html",
+      "checked": "2026-12-09",
+      "badge": ""
+    }
+  ],
+  "resources": [
+    {
+      "slug": "europan",
+      "name": "Europan",
+      "kind": "competition",
+      "summary": "A recurring European competition for architects, planners, and landscape designers under 40. National organisations launch it together, on real sites, around housing and the city. The fee, the rules, and the prizes belong to the session that is open. Read that session before you register.",
+      "url": "https://www.europan-europe.eu/en/",
+      "sourceUrl": "https://www.europan-europe.eu/en/session/europan-18/rules/"
+    },
+    {
+      "slug": "graham-foundation",
+      "name": "Graham Foundation grants",
+      "kind": "grant",
+      "summary": "Project grants for individuals and organisations working on architecture and related fields. Production and Presentation grants do not exceed US$20,000. Research and Development grants do not exceed US$10,000. The foundation says awards are often lower than those caps, and a Production grant needs a committed producer at the inquiry stage.",
+      "url": "https://www.grahamfoundation.org/grant_programs",
+      "sourceUrl": "https://www.grahamfoundation.org/grant_programs"
+    },
+    {
+      "slug": "wheelwright-prize",
+      "name": "Wheelwright Prize",
+      "kind": "grant",
+      "summary": "A US$100,000 research fellowship from the Harvard Graduate School of Design for one early-career architect. The proposal has to include research outside the applicant's home country. Teams are not eligible. The application for the current cycle is open until 7 February 2027.",
+      "url": "https://www.gsd.harvard.edu/architecture/fellowships-prizes-and-travel-programs/wheelwright-prize/",
+      "sourceUrl": "https://www.gsd.harvard.edu/architecture/fellowships-prizes-and-travel-programs/wheelwright-prize/"
+    },
+    {
+      "slug": "eumies-awards",
+      "name": "European Union Prize for Contemporary Architecture",
+      "kind": "award",
+      "summary": "The EUmies Awards, for built work in Europe, organised by the European Commission with the Fundació Mies van der Rohe. The Commission describes the prize as biennial, with a main prize of €60,000 and an Emerging Architect Prize of €30,000. The Fundació publishes each cycle.",
+      "url": "https://miesbcn.com/prize/",
+      "sourceUrl": "https://culture.ec.europa.eu/cultural-and-creative-sectors/architecture/eumies-awards"
+    },
+    {
+      "slug": "som-foundation-european-research-prize",
+      "name": "SOM Foundation European Research Prize",
+      "kind": "grant",
+      "summary": "An annual prize from the SOM Foundation for a faculty-led team based in Europe. The 2026 prize is €20,000, for research developed in a studio or seminar. Applications close on 21 December 2026 at 5:00 p.m. Central Time. The foundation's other awards are listed on its awards page.",
+      "url": "https://somfoundation.com/awards/",
+      "sourceUrl": "https://somfoundation.com/awards/european-research-prize/apply/"
+    },
+    {
+      "slug": "architizer-a-awards",
+      "name": "Architizer A+Awards",
+      "kind": "award",
+      "summary": "An annual awards program for architecture and interiors. A jury names finalists, and a public vote runs beside that. For the 15th cycle, the organisers list a final entry deadline of 22 January 2027 and an extended deadline of 19 February 2027.",
+      "url": "https://awards.architizer.com/",
+      "sourceUrl": "https://awards.architizer.com/a/page/about/about-aplus-awards"
+    },
+    {
+      "slug": "riba-plan-of-work",
+      "name": "RIBA Plan of Work",
+      "kind": "template",
+      "summary": "The Royal Institute of British Architects' model for the life of a building project, in eight stages from briefing to use. RIBA offers the Plan of Work 2020 overview, a template, and a design responsibility matrix as free downloads.",
+      "url": "https://www.riba.org/work/insights-and-resources/riba-plan-of-work/",
+      "sourceUrl": "https://www.riba.org/work/insights-and-resources/riba-plan-of-work/"
+    }
+  ],
+  "guides": [
+    {
+      "slug": "project-descriptions",
+      "title": "How to write a strong project description",
+      "description": "What to put in the first paragraph, and what to leave out, when an editor asks for the project in your own words.",
+      "paragraphs": [
+        "A project description is the paragraph an editor can print, and a reader can use, without having stood in the building. It is not a slogan, and it is not the caption on the photograph.",
+        "Open with the facts you want repeated: the name of the project, the place, the year it was completed, and the architect credit as it should be printed. If several people share the credit, keep them on one line. Do not split a collaboration into a list of invented roles.",
+        "Then say what was asked for, what was built, and one decision that explains the rest. A material, a room, or a way through the site is enough. A reader should be able to picture the building in its street or landscape, not only the idea of it.",
+        "Leave out rankings, fees, and sentences that would fit any other project. If you call the building sustainable, name the strategy or the figure you are willing to stand behind. If you mention a prize, name who gave it and the year.",
+        "Write the long version first, about a page, then cut it to the length you were asked for. A caption is two sentences taken from that page, not a new text. Read it aloud. If a line could be swapped onto another building, it is not doing any work."
+      ]
+    },
+    {
+      "slug": "preparing-for-publication",
+      "title": "How to prepare work for publication or press",
+      "description": "The credit line, the fact sheet, and the images an editor needs before a project can be published.",
+      "paragraphs": [
+        "A publication needs the same small set of things every time: a credit line, a short description, a fact sheet, and images that can be printed with the photographer named beside them. Send those together. A link to a portfolio page is not a substitute, because the facts on that page can change after the editor has written the piece.",
+        "The fact sheet is plain. Project name, city, year of completion, the architect credit as it should be printed, the collaborators you want named, and the photographer. Add the size, the client, or the budget only if you are willing to see that number in print. If a figure is approximate, say so in the sheet.",
+        "Choose images for a reader who does not know the project. One view that shows the building in its street or landscape, one that shows the room or the detail the project is actually about, and a plan if the plan is the idea. Name the files with the project and the view. Final is not a name an editor can use six months later.",
+        "Put the caption in the message, not only in the corner of a board. Say what the picture shows, who made it, and whether you have written permission to publish it, or which licence applies. A magazine will crop. Send the original file, and say if a crop would cut off something that has to stay.",
+        "Name one person who can confirm a fact on a weekday. Send the same sheet to everyone who asks. If a number is still being checked, leave it out. A wrong year is harder to undo than a short caption."
+      ]
+    },
+    {
+      "slug": "image-rights",
+      "title": "How to brief a photographer and handle image rights",
+      "description": "What to agree before the shoot, and the written permission and credit a photograph needs before it is published.",
+      "paragraphs": [
+        "Agree the brief in writing before the shoot. Say which spaces, which time of day, whether people may be in the frame, and what the pictures are for: a website, a magazine, an award entry, or a lecture. A fee for the day is the fee for the day. It is not, by itself, permission to publish the photographs wherever you later want them.",
+        "Unless the contract says otherwise, the photographer owns the photographs. Ask for written permission that names the use. An email that says yes, and says where, is enough to keep. Permission for one article is not permission for the practice website, and it is not permission for the next competition. If you do not have that permission, do not publish the image.",
+        "When you do publish it, put the credit next to the picture: the photographer's name, and the licence if there is one. A credit in a folder, or on a download, does not replace the line a reader can see. On Siana, a photograph without an author or a licence is not used as a public image. The line sits with the picture, including on the cover.",
+        "A Creative Commons licence still needs the credit, and the link, that the licence asks for. It does not clear a logo, a portrait, or a drawing that happens to be inside the frame, if those have their own owners. A picture that is already on a website, in a magazine, or in a search result is public. Public is not permission.",
+        "A firm's logo, shown small so a reader can recognise the practice, is an identifying mark. It is not a photograph you are free to reuse, and it does not mean the practice endorses the page. If you cannot get written permission for a photograph, run the text without it."
+      ]
+    }
+  ]
+}

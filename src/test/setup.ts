@@ -34,6 +34,12 @@ if (typeof Range !== "undefined") {
   }
 }
 
+// ProseMirror asks the document which element is under a point. jsdom does not
+// implement elementFromPoint, and the editor view throws while mounting.
+if (typeof document.elementFromPoint !== "function") {
+  document.elementFromPoint = () => null;
+}
+
 Object.defineProperty(window, "matchMedia", {
   writable: true,
   value: (query: string) => ({

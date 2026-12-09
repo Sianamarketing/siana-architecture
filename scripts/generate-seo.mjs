@@ -18,6 +18,7 @@
 import { writeFileSync, readFileSync, existsSync, mkdirSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { dirname, resolve } from "node:path";
+import { ARCHITECT_SALARY_REPORT } from "../src/lib/architectSalaryReport.mjs";
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const PUBLIC = resolve(ROOT, "public");
@@ -184,8 +185,19 @@ async function main() {
     fetchRows("projects?status=eq.published&select=slug,name,architect,year_completed,updated_at,city:cities(name)&order=name"),
     fetchRows("posts?status=eq.published&select=slug,kind,title,excerpt,category,updated_at,published_at"),
   ]);
-  const journal = posts.filter((p) => p.kind === "journal").sort(byNewest);
-  const resources = posts.filter((p) => p.kind === "resource").sort(byNewest);
+  const withReport = posts.some((p) => p.slug === ARCHITECT_SALARY_REPORT.slug)
+    ? posts
+    : [...posts, {
+        slug: ARCHITECT_SALARY_REPORT.slug,
+        kind: ARCHITECT_SALARY_REPORT.kind,
+        title: ARCHITECT_SALARY_REPORT.title,
+        excerpt: ARCHITECT_SALARY_REPORT.excerpt,
+        category: ARCHITECT_SALARY_REPORT.category,
+        updated_at: ARCHITECT_SALARY_REPORT.published_at,
+        published_at: ARCHITECT_SALARY_REPORT.published_at,
+      }];
+  const journal = withReport.filter((p) => p.kind === "journal").sort(byNewest);
+  const resources = withReport.filter((p) => p.kind === "resource").sort(byNewest);
 
   const data = { cities, projects, journal, resources };
 

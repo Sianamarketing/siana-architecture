@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { Link, useLocation, useParams } from "react-router-dom";
 import { detectKindFromPath, kindConfig } from "@/lib/postKind";
+import { localReportPost, reportJsonLd } from "@/lib/localReports";
 
 import { supabase } from "@/integrations/supabase/client";
 import SiteLayout from "@/components/site/SiteLayout";
@@ -77,8 +78,9 @@ export default function JournalArticle() {
   const location = useLocation();
   const kind = detectKindFromPath(location.pathname);
   const cfg = kindConfig(kind);
-  const [post, setPost] = useState<Post | null>(null);
-  const [loading, setLoading] = useState(true);
+  const local = localReportPost(slug);
+  const [post, setPost] = useState<Post | null>(local);
+  const [loading, setLoading] = useState(!local);
   const [notFound, setNotFound] = useState(false);
   const [linkedProjects, setLinkedProjects] = useState<{ slug: string; name: string }[]>([]);
   const [linkedCities, setLinkedCities] = useState<{ slug: string; name: string }[]>([]);
@@ -87,11 +89,31 @@ export default function JournalArticle() {
 
   useEffect(() => {
     if (!slug) return;
+    let cancelled = false;
+    const fallback = localReportPost(slug);
+    setPost(fallback);
+    setLoading(!fallback);
+    setNotFound(false);
+    setLinkedProjects([]);
+    setLinkedCities([]);
+    setRelated([]);
     (async () => {
-      const { data } = await supabase
-        .from("posts").select("*")
-        .eq("slug", slug).eq("status", "published").maybeSingle();
-      if (!data) { setNotFound(true); setLoading(false); return; }
+      let data = null;
+      try {
+        const result = await supabase
+          .from("posts").select("*")
+          .eq("slug", slug).eq("status", "published").maybeSingle();
+        data = result.data;
+      } catch {
+        data = null;
+      }
+      if (cancelled) return;
+      if (!data) {
+        if (!fallback) setNotFound(true);
+        setLoading(false);
+        if (fallback) window.scrollTo(0, 0);
+        return;
+      }
       setPost(data as any);
       setLoading(false);
       window.scrollTo(0, 0);
@@ -108,6 +130,7 @@ export default function JournalArticle() {
           ? supabase.from("cities").select("slug,name").in("id", cityIds).eq("status", "published")
           : Promise.resolve({ data: [] as any[] }),
       ]);
+      if (cancelled) return;
       setLinkedProjects(((projRes.data as any[]) || []).map((r) => ({ slug: r.slug, name: r.name })));
       setLinkedCities(((cityRes.data as any[]) || []).map((r) => ({ slug: r.slug, name: r.name })));
 
@@ -121,8 +144,9 @@ export default function JournalArticle() {
         .neq("id", (data as any).id)
         .order("published_at", { ascending: false, nullsFirst: false })
         .limit(3);
-      setRelated((rel as any[]) || []);
+      if (!cancelled) setRelated((rel as any[]) || []);
     })();
+    return () => { cancelled = true; };
   }, [slug]);
 
   const split = useMemo(() => splitHtmlMidpoint(post?.body || ""), [post?.body]);
@@ -156,6 +180,12 @@ export default function JournalArticle() {
         image={post.og_image_url || post.hero_image_url}
         type="article"
       />
+      {reportJsonLd(post.body) && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(reportJsonLd(post.body)) }}
+        />
+      )}
 
       <article>
         {/* Header */}
@@ -191,7 +221,7 @@ export default function JournalArticle() {
         {/* Body — centered editorial column. When the piece is long enough AND
             there are related posts, split it in half and drop a "Keep reading"
             block in the middle; otherwise render it whole. */}
-        {post.body && (related.length > 0 && split.second ? (
+        {post.body && (related.length > 0 && split.second && !reportJsonLd(post.body) ? (
           <>
             <div className="mx-auto max-w-[960px] px-6 lg:px-10 pb-12 md:pb-16">
               <RichHtml html={split.first} className={BODY_PROSE} />

@@ -1,0 +1,488 @@
+{
+  "soc": "17-1011",
+  "occupation": "Architects, Except Landscape and Naval",
+  "vintage": "May 2025",
+  "source": "U.S. Bureau of Labor Statistics, Occupational Employment and Wage Statistics",
+  "sourceUrl": "https://www.bls.gov/oes/current/oes171011.htm",
+  "profileUrl": "https://data.bls.gov/oesprofile/?occupation=171011&year=2025",
+  "notes": "State and national figures are the May 2025 annual OEWS estimates from the BLS Public Data API (period A01, year 2025). State series IDs are OEUS{fips}00000000000171011{datatype}, datatypes 01 employment, 12 annual 25th percentile, 13 annual median, 14 annual 75th percentile. National series use the OEUN0000000000000171011 prefix.",
+  "national": {
+    "employment": 106770,
+    "mean": 106260,
+    "p10": 62300,
+    "p25": 77960,
+    "median": 99280,
+    "p75": 126550,
+    "p90": 161420
+  },
+  "localGovernmentExcludingSchools": {
+    "naics": "999300",
+    "label": "Local Government, excluding Schools and Hospitals (OEWS Designation)",
+    "median": 124940,
+    "mean": 125040,
+    "employment": 1120,
+    "seriesMedian": "OEUN000000099930017101113",
+    "scope": "National industry estimate. Not a District of Columbia or Washington-metro wage."
+  },
+  "states": [
+    {
+      "fips": "56",
+      "abbr": "WY",
+      "name": "Wyoming",
+      "median": 120580,
+      "p25": 78910,
+      "p75": 123500,
+      "employment": 130
+    },
+    {
+      "fips": "25",
+      "abbr": "MA",
+      "name": "Massachusetts",
+      "median": 117330,
+      "p25": 87050,
+      "p75": 127780,
+      "employment": 4590
+    },
+    {
+      "fips": "24",
+      "abbr": "MD",
+      "name": "Maryland",
+      "median": 114550,
+      "p25": 81280,
+      "p75": 148700,
+      "employment": 1800
+    },
+    {
+      "fips": "02",
+      "abbr": "AK",
+      "name": "Alaska",
+      "median": 108730,
+      "p25": 79330,
+      "p75": 129990,
+      "employment": 210
+    },
+    {
+      "fips": "06",
+      "abbr": "CA",
+      "name": "California",
+      "median": 108540,
+      "p25": 85990,
+      "p75": 152430,
+      "employment": 13270
+    },
+    {
+      "fips": "44",
+      "abbr": "RI",
+      "name": "Rhode Island",
+      "median": 105160,
+      "p25": 79810,
+      "p75": 126030,
+      "employment": 550
+    },
+    {
+      "fips": "09",
+      "abbr": "CT",
+      "name": "Connecticut",
+      "median": 103540,
+      "p25": 78510,
+      "p75": 124150,
+      "employment": 1200
+    },
+    {
+      "fips": "46",
+      "abbr": "SD",
+      "name": "South Dakota",
+      "median": 102500,
+      "p25": 76890,
+      "p75": 128200,
+      "employment": 180
+    },
+    {
+      "fips": "08",
+      "abbr": "CO",
+      "name": "Colorado",
+      "median": 102400,
+      "p25": 80660,
+      "p75": 128950,
+      "employment": 3290
+    },
+    {
+      "fips": "15",
+      "abbr": "HI",
+      "name": "Hawaii",
+      "median": 102340,
+      "p25": 73690,
+      "p75": 107370,
+      "employment": 600
+    },
+    {
+      "fips": "11",
+      "abbr": "DC",
+      "name": "District of Columbia",
+      "median": 102040,
+      "p25": 78110,
+      "p75": 130200,
+      "employment": 1700
+    },
+    {
+      "fips": "04",
+      "abbr": "AZ",
+      "name": "Arizona",
+      "median": 102000,
+      "p25": 84080,
+      "p75": 124390,
+      "employment": 1550
+    },
+    {
+      "fips": "32",
+      "abbr": "NV",
+      "name": "Nevada",
+      "median": 101570,
+      "p25": 79470,
+      "p75": 129230,
+      "employment": 530
+    },
+    {
+      "fips": "45",
+      "abbr": "SC",
+      "name": "South Carolina",
+      "median": 101550,
+      "p25": 75140,
+      "p75": 130570,
+      "employment": 1030
+    },
+    {
+      "fips": "33",
+      "abbr": "NH",
+      "name": "New Hampshire",
+      "median": 101100,
+      "p25": 75850,
+      "p75": 108020,
+      "employment": 250
+    },
+    {
+      "fips": "13",
+      "abbr": "GA",
+      "name": "Georgia",
+      "median": 100420,
+      "p25": 83210,
+      "p75": 130810,
+      "employment": 2440
+    },
+    {
+      "fips": "40",
+      "abbr": "OK",
+      "name": "Oklahoma",
+      "median": 100350,
+      "p25": 75630,
+      "p75": 121050,
+      "employment": 910
+    },
+    {
+      "fips": "53",
+      "abbr": "WA",
+      "name": "Washington",
+      "median": 100190,
+      "p25": 80960,
+      "p75": 114430,
+      "employment": 3720
+    },
+    {
+      "fips": "27",
+      "abbr": "MN",
+      "name": "Minnesota",
+      "median": 99940,
+      "p25": 79030,
+      "p75": 122290,
+      "employment": 2340
+    },
+    {
+      "fips": "34",
+      "abbr": "NJ",
+      "name": "New Jersey",
+      "median": 99800,
+      "p25": 84400,
+      "p75": 132670,
+      "employment": 2390
+    },
+    {
+      "fips": "36",
+      "abbr": "NY",
+      "name": "New York",
+      "median": 99280,
+      "p25": 76950,
+      "p75": 128690,
+      "employment": 10360
+    },
+    {
+      "fips": "41",
+      "abbr": "OR",
+      "name": "Oregon",
+      "median": 98800,
+      "p25": 80100,
+      "p75": 117290,
+      "employment": 2050
+    },
+    {
+      "fips": "55",
+      "abbr": "WI",
+      "name": "Wisconsin",
+      "median": 98510,
+      "p25": 79920,
+      "p75": 120520,
+      "employment": 1230
+    },
+    {
+      "fips": "29",
+      "abbr": "MO",
+      "name": "Missouri",
+      "median": 98490,
+      "p25": 77530,
+      "p75": 128380,
+      "employment": 2150
+    },
+    {
+      "fips": "21",
+      "abbr": "KY",
+      "name": "Kentucky",
+      "median": 97680,
+      "p25": 75420,
+      "p75": 116460,
+      "employment": 630
+    },
+    {
+      "fips": "51",
+      "abbr": "VA",
+      "name": "Virginia",
+      "median": 97680,
+      "p25": 78300,
+      "p75": 125750,
+      "employment": 2130
+    },
+    {
+      "fips": "30",
+      "abbr": "MT",
+      "name": "Montana",
+      "median": 97290,
+      "p25": 74700,
+      "p75": 127900,
+      "employment": 550
+    },
+    {
+      "fips": "38",
+      "abbr": "ND",
+      "name": "North Dakota",
+      "median": 97110,
+      "p25": 79110,
+      "p75": 123210,
+      "employment": 290
+    },
+    {
+      "fips": "10",
+      "abbr": "DE",
+      "name": "Delaware",
+      "median": 97030,
+      "p25": 91700,
+      "p75": 118530,
+      "employment": 120
+    },
+    {
+      "fips": "42",
+      "abbr": "PA",
+      "name": "Pennsylvania",
+      "median": 97030,
+      "p25": 73550,
+      "p75": 121530,
+      "employment": 3760
+    },
+    {
+      "fips": "19",
+      "abbr": "IA",
+      "name": "Iowa",
+      "median": 96810,
+      "p25": 67830,
+      "p75": 122050,
+      "employment": 650
+    },
+    {
+      "fips": "54",
+      "abbr": "WV",
+      "name": "West Virginia",
+      "median": 96470,
+      "p25": 79240,
+      "p75": 105520,
+      "employment": 80
+    },
+    {
+      "fips": "12",
+      "abbr": "FL",
+      "name": "Florida",
+      "median": 96240,
+      "p25": 76550,
+      "p75": 122940,
+      "employment": 5580
+    },
+    {
+      "fips": "18",
+      "abbr": "IN",
+      "name": "Indiana",
+      "median": 96060,
+      "p25": 63040,
+      "p75": 127440,
+      "employment": 1430
+    },
+    {
+      "fips": "01",
+      "abbr": "AL",
+      "name": "Alabama",
+      "median": 95990,
+      "p25": 76340,
+      "p75": 133150,
+      "employment": 990
+    },
+    {
+      "fips": "37",
+      "abbr": "NC",
+      "name": "North Carolina",
+      "median": 95700,
+      "p25": 79010,
+      "p75": 122960,
+      "employment": 2980
+    },
+    {
+      "fips": "49",
+      "abbr": "UT",
+      "name": "Utah",
+      "median": 95590,
+      "p25": 77630,
+      "p75": 124660,
+      "employment": 1520
+    },
+    {
+      "fips": "39",
+      "abbr": "OH",
+      "name": "Ohio",
+      "median": 94960,
+      "p25": 64450,
+      "p75": 122590,
+      "employment": 3480
+    },
+    {
+      "fips": "48",
+      "abbr": "TX",
+      "name": "Texas",
+      "median": 94490,
+      "p25": 76730,
+      "p75": 121670,
+      "employment": 7820
+    },
+    {
+      "fips": "47",
+      "abbr": "TN",
+      "name": "Tennessee",
+      "median": 94030,
+      "p25": 76070,
+      "p75": 118090,
+      "employment": 2570
+    },
+    {
+      "fips": "16",
+      "abbr": "ID",
+      "name": "Idaho",
+      "median": 93710,
+      "p25": 68860,
+      "p75": 107990,
+      "employment": 850
+    },
+    {
+      "fips": "31",
+      "abbr": "NE",
+      "name": "Nebraska",
+      "median": 91530,
+      "p25": 60460,
+      "p75": 113530,
+      "employment": 620
+    },
+    {
+      "fips": "26",
+      "abbr": "MI",
+      "name": "Michigan",
+      "median": 88430,
+      "p25": 67360,
+      "p75": 108300,
+      "employment": 2630
+    },
+    {
+      "fips": "20",
+      "abbr": "KS",
+      "name": "Kansas",
+      "median": 85490,
+      "p25": 73320,
+      "p75": 103490,
+      "employment": 840
+    },
+    {
+      "fips": "50",
+      "abbr": "VT",
+      "name": "Vermont",
+      "median": 82400,
+      "p25": 63400,
+      "p75": 99990,
+      "employment": 320
+    },
+    {
+      "fips": "17",
+      "abbr": "IL",
+      "name": "Illinois",
+      "median": 81780,
+      "p25": 65110,
+      "p75": 105090,
+      "employment": 5130
+    },
+    {
+      "fips": "28",
+      "abbr": "MS",
+      "name": "Mississippi",
+      "median": 80870,
+      "p25": 67410,
+      "p75": 114170,
+      "employment": 330
+    },
+    {
+      "fips": "22",
+      "abbr": "LA",
+      "name": "Louisiana",
+      "median": 79580,
+      "p25": 61110,
+      "p75": 110950,
+      "employment": 1200
+    },
+    {
+      "fips": "23",
+      "abbr": "ME",
+      "name": "Maine",
+      "median": 78600,
+      "p25": 65460,
+      "p75": 101150,
+      "employment": 500
+    },
+    {
+      "fips": "05",
+      "abbr": "AR",
+      "name": "Arkansas",
+      "median": 78190,
+      "p25": 64170,
+      "p75": 100490,
+      "employment": 720
+    },
+    {
+      "fips": "35",
+      "abbr": "NM",
+      "name": "New Mexico",
+      "median": 77720,
+      "p25": 61040,
+      "p75": 97870,
+      "employment": 600
+    }
+  ]
+}

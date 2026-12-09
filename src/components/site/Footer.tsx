@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
 import { DIRECTORY_CATEGORIES } from "@/lib/directory";
+import { FOR_ARCHITECTS_SECTIONS, SIANA_SERVICE } from "@/lib/forArchitects";
 
 const PRIMARY = [
   { to: "/", label: "Home" },
@@ -14,7 +15,7 @@ export default function Footer() {
       <div className="mx-auto max-w-[1400px] px-6 lg:px-10">
         <Link to="/" className="font-logo text-ink" style={{ fontSize: "1.6rem" }}>siana</Link>
 
-        <nav aria-label="Footer" className="mt-8 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-8">
+        <nav aria-label="Footer" className="mt-8 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-8">
           {PRIMARY.slice(0, 3).map((item) => (
             <Link key={item.to} to={item.to} className="font-mono uppercase text-ink hover:text-accent-terra focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[hsl(var(--accent))]" style={{ fontSize: 13, letterSpacing: "0.14em" }}>
               {item.label}
@@ -32,6 +33,26 @@ export default function Footer() {
                   </Link>
                 </li>
               ))}
+            </ul>
+          </div>
+          <div>
+            <Link to="/for-architects" className="font-mono uppercase text-ink hover:text-accent-terra focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[hsl(var(--accent))]" style={{ fontSize: 13, letterSpacing: "0.14em" }}>
+              For Architects
+            </Link>
+            <ul className="mt-3 space-y-2">
+              {FOR_ARCHITECTS_SECTIONS.map((section) => (
+                <li key={section.to}>
+                  <Link to={section.to} className="font-body text-ink-soft text-[14px] hover:text-ink">
+                    {section.label}
+                  </Link>
+                </li>
+              ))}
+              <li>
+                <Link to={SIANA_SERVICE.href} className="font-body text-ink-soft text-[14px] hover:text-ink">
+                  {SIANA_SERVICE.title}
+                </Link>
+                <span className="mt-1 block font-body text-warm-gray text-[12px]">{SIANA_SERVICE.label}</span>
+              </li>
             </ul>
           </div>
           <Link to="/about" className="font-mono uppercase text-ink hover:text-accent-terra focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[hsl(var(--accent))]" style={{ fontSize: 13, letterSpacing: "0.14em" }}>

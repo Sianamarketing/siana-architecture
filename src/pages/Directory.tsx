@@ -48,7 +48,7 @@ export default function Directory() {
     <SiteLayout>
       <SEO
         title="Directory - Siana Architecture"
-        description="Search architect credits on published buildings. Interior designers, product manufacturers, designers, tools, and marketing agencies have no listings yet."
+        description="Search architect credits on published buildings. Interior designers, product manufacturers, and designers have no listings yet."
         canonical="https://sianaarchitecture.com/d/"
       />
       <div className="vogue-titles home-paper pb-8" style={{ paddingTop: 76 }}>
@@ -57,7 +57,7 @@ export default function Directory() {
           <div className="min-w-0">
             <h1 className="text-ink" style={{ fontWeight: 400, fontSize: "clamp(2rem, 3.4vw, 3.15rem)", lineHeight: 1.08 }}>
               <span className="block">Find the people</span>
-              <span className="block">and tools behind architecture.</span>
+              <span className="block">behind the buildings.</span>
             </h1>
             <p className="mt-4 max-w-md font-body text-ink-soft text-[16px] leading-relaxed">
               Architect credits from published buildings. A credit shared by several people stays one line.
@@ -245,13 +245,6 @@ function CategoryIcon({ slug }: { slug: DirectorySlug }) {
       <svg {...props}>
         <path d="M4 20l8-14 3 3-8 14H4v-3z" />
         <path d="M13 8l3 3" />
-      </svg>
-    );
-  }
-  if (slug === "tools") {
-    return (
-      <svg {...props}>
-        <path d="M14 6a3 3 0 0 0-4 4L4 16l4 4 6-6a3 3 0 0 0 4-4l-3 3-2-2 3-3z" />
       </svg>
     );
   }

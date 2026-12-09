@@ -315,7 +315,7 @@ export default function DirectoryCategory() {
                   <Faq question="How are the credits stored?">Each line is the architect field on a published building. A shared credit stays one line. The place is the city of the building.</Faq>
                   <Faq question="What does a credit line cover?">A credit can name a practice, one person, or several people together. It stays one line. One of those lines, Herzog & de Meuron, also has a practice page.</Faq>
                   <Faq question="What do the places refer to?">The city recorded on the published building.</Faq>
-                  <Faq question="What about the other categories?">Interior designers, product manufacturers, designers, tools, and marketing agencies have no listings yet.</Faq>
+                  <Faq question="What about the other categories?">Interior designers, product manufacturers, and designers have no listings yet. Tools and guides are in For Architects.</Faq>
                 </div>
               </section>
             </>

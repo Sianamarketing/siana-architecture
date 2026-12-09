@@ -69,11 +69,12 @@ export default function HomeDirectory() {
           <div>
             <h2 id="directory-heading" className="text-ink" style={{ fontWeight: 400, fontSize: "clamp(2.4rem, 4.6vw, 4.2rem)", lineHeight: 1.05 }}>
               Find your people
-              <span className="block">and tools.</span>
+              <span className="block">behind the buildings.</span>
             </h2>
           </div>
           <p className="font-body text-ink-soft text-[16px] md:text-[17px] leading-relaxed max-w-xl lg:justify-self-end">
-            Architects, interior designers, product makers, design studios, tools, and marketing agencies working across architecture and design.
+            Architect credits from published buildings. Interior designers, product manufacturers, and designers will be listed when there are records to show.{" "}
+            <Link to="/for-architects" className="text-ink border-b border-ink/30 hover:border-ink">Tools and guides are in For Architects.</Link>
           </p>
         </div>
 

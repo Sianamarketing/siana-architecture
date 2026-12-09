@@ -10,6 +10,7 @@ import {
   Home as HomeIcon,
   Settings as SettingsIcon,
   Tags,
+  Wrench,
   ChevronLeft,
   ChevronRight,
   ChevronDown,
@@ -45,6 +46,7 @@ const navItems = [
   { to: "/admin/cities", label: "Cities", icon: MapPin },
   { to: "/admin/practice", label: "Practice", icon: BookOpen },
   { to: "/admin/about", label: "About", icon: Info },
+  { to: "/admin/for-architects", label: "For Architects", icon: Wrench },
   { to: "/admin/taxonomies", label: "Categories", icon: Tags },
 ];
 

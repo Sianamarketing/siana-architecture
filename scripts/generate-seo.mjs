@@ -80,8 +80,14 @@ function buildSitemap({ cities, projects, journal, resources }) {
     urlEntry("/d/interior-designers", TODAY, "monthly", "0.4"),
     urlEntry("/d/product-manufacturers", TODAY, "monthly", "0.4"),
     urlEntry("/d/designers", TODAY, "monthly", "0.4"),
-    urlEntry("/d/tools", TODAY, "monthly", "0.4"),
-    urlEntry("/d/marketing-agency", TODAY, "monthly", "0.4"),
+    urlEntry("/for-architects", TODAY, "weekly", "0.7"),
+    urlEntry("/for-architects/tools", TODAY, "weekly", "0.7"),
+    urlEntry("/for-architects/skills", TODAY, "monthly", "0.6"),
+    urlEntry("/for-architects/skills/project-descriptions", TODAY, "monthly", "0.6"),
+    urlEntry("/for-architects/skills/preparing-for-publication", TODAY, "monthly", "0.6"),
+    urlEntry("/for-architects/skills/image-rights", TODAY, "monthly", "0.6"),
+    urlEntry("/for-architects/resources", TODAY, "weekly", "0.6"),
+    urlEntry("/for-architects/get-your-work-seen", TODAY, "monthly", "0.4"),
     urlEntry("/d/architects/herzog-de-meuron", TODAY, "monthly", "0.5"),
     urlEntry("/d/architects/springfield-missouri", TODAY, "monthly", "0.5"),
     ...[
@@ -153,6 +159,10 @@ function buildLlms({ cities, projects, journal, resources }) {
     `- [Practice](${SITE_URL}/practice): Essays, criticism, interviews and practical notes.\n` +
     `- [About](${SITE_URL}/about): What Siana is and why it exists.\n` +
     `- [Directory](${SITE_URL}/d/): Architects credited on published buildings.\n` +
+    `- [For Architects](${SITE_URL}/for-architects): Tools, guides, and resources for architects.\n` +
+    `- [Tools](${SITE_URL}/for-architects/tools): Software and plugins, with a price from the publisher.\n` +
+    `- [Skills](${SITE_URL}/for-architects/skills): Guides for descriptions, publication, and image rights.\n` +
+    `- [Resources](${SITE_URL}/for-architects/resources): Competitions, grants, and a project template.\n` +
     `- [Architects](${SITE_URL}/d/architects): Credits on published buildings.\n` +
     `- [Herzog & de Meuron](${SITE_URL}/d/architects/herzog-de-meuron): Practice profile.\n` +
     `- [Springfield, Missouri](${SITE_URL}/d/architects/springfield-missouri): Practices with a Springfield office.\n` +

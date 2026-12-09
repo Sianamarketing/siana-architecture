@@ -6,6 +6,7 @@ const navLinks = [
   { to: "/atlas", label: "Map" },
   { to: "/cities", label: "Cities" },
   { to: "/d/", label: "Directory" },
+  { to: "/for-architects", label: "For Architects" },
   { to: "/about", label: "About" },
 ];
 
@@ -16,6 +17,7 @@ export default function Navbar() {
   const isActive = (to: string) => {
     if (to.startsWith("/#") || to === "/") return location.pathname === "/";
     if (to === "/d/") return location.pathname === "/d" || location.pathname.startsWith("/d/");
+    if (to === "/for-architects") return location.pathname === "/for-architects" || location.pathname.startsWith("/for-architects/");
     return location.pathname.startsWith(to);
   };
 

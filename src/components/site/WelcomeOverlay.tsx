@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { X } from "lucide-react";
+import BrandMark from "@/components/site/BrandMark";
 
 const KEY = "siana_visited";
 const CITIES = ["Munich", "London", "Berlin", "Vienna", "Paris"];
@@ -40,9 +41,7 @@ export default function WelcomeOverlay() {
         <X className="w-4 h-4" />
       </button>
       <div className="text-center px-6">
-        <h1 className="font-logo text-ink leading-none" style={{ fontSize: 52 }}>
-          siana
-        </h1>
+        <BrandMark as="heading" className="font-logo text-ink leading-none" style={{ fontSize: 52 }} />
         <p
           className="mt-5 font-mono"
           style={{ fontSize: 15, color: "hsl(var(--ink-soft))", letterSpacing: "0.04em", lineHeight: 1.6 }}

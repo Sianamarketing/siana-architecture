@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { cn } from "@/lib/utils";
+import BrandMark from "@/components/site/BrandMark";
 
 const navLinks = [
   { to: "/atlas", label: "Map" },
@@ -27,13 +28,10 @@ export default function Navbar() {
     <>
       <header className="fixed top-0 left-0 right-0 z-40 nav-frost">
         <div className="mx-auto max-w-[1400px] px-6 lg:px-10 h-[76px] flex items-center justify-between">
-          <Link
-            to="/"
+          <BrandMark
             className="font-logo text-ink hover:opacity-80 transition-opacity leading-none"
             style={{ fontSize: "2rem" }}
-          >
-            siana
-          </Link>
+          />
 
           <nav className="hidden md:flex items-center gap-1">
             {navLinks.map((link) => {
@@ -75,9 +73,7 @@ export default function Navbar() {
       {mobileOpen && (
         <div className="fixed inset-0 z-50 bg-paper flex flex-col fade-in">
           <div className="flex items-center justify-between h-[76px] px-6">
-            <Link to="/" className="font-logo text-ink leading-none" style={{ fontSize: "2rem" }}>
-              siana
-            </Link>
+            <BrandMark className="font-logo text-ink leading-none" style={{ fontSize: "2rem" }} />
             <button
               className="p-2 -mr-2 text-ink press"
               onClick={() => setMobileOpen(false)}

@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
 import { DIRECTORY_CATEGORIES } from "@/lib/directory";
+import BrandMark from "@/components/site/BrandMark";
 
 const PRIMARY = [
   { to: "/", label: "Home" },
@@ -12,7 +13,7 @@ export default function Footer() {
   return (
     <footer className="bg-paper border-t border-ink/10" style={{ paddingTop: "3rem", paddingBottom: "2rem" }}>
       <div className="mx-auto max-w-[1400px] px-6 lg:px-10">
-        <Link to="/" className="font-logo text-ink" style={{ fontSize: "1.6rem" }}>siana</Link>
+        <BrandMark className="font-logo text-ink" style={{ fontSize: "1.6rem" }} />
 
         <nav aria-label="Footer" className="mt-8 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-8">
           {PRIMARY.slice(0, 3).map((item) => (

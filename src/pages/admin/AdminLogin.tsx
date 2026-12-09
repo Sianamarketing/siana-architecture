@@ -3,6 +3,7 @@ import { useNavigate } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
 import { supabase } from "@/integrations/supabase/client";
 import { useAdmin } from "@/hooks/useAdmin";
+import BrandMark from "@/components/site/BrandMark";
 
 export default function AdminLogin() {
   const [email, setEmail] = useState("");
@@ -54,9 +55,11 @@ export default function AdminLogin() {
       </Helmet>
       <div className="min-h-screen flex items-center justify-center bg-paper-warm px-6">
         <div className="w-full max-w-[380px] bg-paper p-10" style={{ border: "1px solid hsl(var(--paper-mid))" }}>
-          <h1 className="font-logo text-ink text-center leading-none" style={{ fontSize: "1.8rem" }}>
-            siana
-          </h1>
+          <BrandMark
+            as="heading"
+            className="font-logo text-ink text-center leading-none"
+            style={{ fontSize: "1.8rem" }}
+          />
           <p
             className="mt-2 text-center font-mono uppercase text-ink-soft font-semibold"
             style={{ fontSize: 10, letterSpacing: "0.28em" }}

@@ -19,6 +19,7 @@ import {
 } from "lucide-react";
 import { supabase } from "@/integrations/supabase/client";
 import { useAdmin } from "@/hooks/useAdmin";
+import BrandMark from "@/components/site/BrandMark";
 import { useIsMobile } from "@/hooks/use-mobile";
 import {
   DropdownMenu,
@@ -151,9 +152,7 @@ export default function AdminLayout({ children }: { children: ReactNode }) {
             >
               <Menu className="w-4 h-4" />
             </button>
-            <Link to="/admin/projects" className="font-logo text-ink leading-none" style={{ fontSize: "1.2rem" }}>
-              siana
-            </Link>
+            <BrandMark to="/admin/projects" className="font-logo text-ink leading-none" style={{ fontSize: "1.2rem" }} />
             <span style={{ width: 24 }} />
           </div>
         )}

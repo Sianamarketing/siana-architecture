@@ -49,7 +49,7 @@ export default function ArchitectureAISection() {
             this intersection - through criticism, reporting, and original research.
           </p>
           <Link
-            to="/practice?category=architecture-ai"
+            to="/practice"
             className="inline-block mt-7 font-mono uppercase text-accent-terra hover:opacity-70 transition-opacity"
             style={{ fontWeight: 600, fontSize: 13, letterSpacing: "0.16em", borderBottom: "1px solid currentColor", paddingBottom: 3 }}
           >

@@ -6,4 +6,5 @@ import { lazy, type ComponentType, type LazyExoticComponent } from "react";
  */
 export const REPORT_COMPONENTS: Record<string, LazyExoticComponent<ComponentType>> = {
   "architect-salary-by-state": lazy(() => import("@/components/site/reports/ArchitectSalaryMap")),
+  "are-pass-rates-by-school": lazy(() => import("@/components/site/reports/ArePassRatesTable")),
 };

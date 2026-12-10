@@ -79,10 +79,10 @@ describe("architect salary article", () => {
     expect(articleBody).toContain("wealthvieu.com");
   });
 
-  it("uses the requested title, a short description, and Practice Management", () => {
+  it("uses the requested title, a short description, and the News category", () => {
     expect(META_TITLE).toBe("Architect Salary by State: 2026 Report");
     expect(META_DESCRIPTION.length).toBeLessThanOrEqual(160);
-    expect(REPORT_CATEGORY).toBe("Practice Management");
+    expect(REPORT_CATEGORY).toBe("News");
   });
 
   it("expands the map shortcode into a placeholder the chart can mount", () => {
@@ -95,7 +95,10 @@ describe("architect salary article", () => {
   it("is included in prerender as an article with dataset structured data", () => {
     const prerender = readFileSync(resolve(process.cwd(), "scripts/prerender.mjs"), "utf8");
     expect(prerender).toContain("writePracticePage");
-    expect(prerender).toContain("architectSalaryJsonLd");
-    expect(prerender).toContain("ARCHITECT_SALARY_REPORT");
+    expect(prerender).toContain("CODE_REPORTS");
+    expect(prerender).toContain("jsonLdForPracticePost");
+    const reports = readFileSync(resolve(process.cwd(), "src/lib/codeReports.mjs"), "utf8");
+    expect(reports).toContain("architectSalaryJsonLd");
+    expect(reports).toContain("ARCHITECT_SALARY_REPORT");
   });
 });

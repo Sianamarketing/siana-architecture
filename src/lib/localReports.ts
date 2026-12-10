@@ -1,34 +1,38 @@
-import {
-  ARCHITECT_SALARY_REPORT,
-  architectSalaryJsonLd,
-  bodyHasSalaryReport,
-} from "@/lib/architectSalaryReport.mjs";
+import { CODE_REPORTS, jsonLdForBody } from "@/lib/codeReports.mjs";
 
 const SITE_URL = "https://sianaarchitecture.com";
 
-/** Code-backed Practice entries. A published database row with the same slug wins. */
-export function localReportPost(slug: string | undefined) {
-  if (slug !== ARCHITECT_SALARY_REPORT.slug) return null;
+function toPost(report: (typeof CODE_REPORTS)[number]) {
   return {
-    id: `local-${ARCHITECT_SALARY_REPORT.slug}`,
-    slug: ARCHITECT_SALARY_REPORT.slug,
-    title: ARCHITECT_SALARY_REPORT.title,
-    excerpt: ARCHITECT_SALARY_REPORT.excerpt,
-    body: ARCHITECT_SALARY_REPORT.body,
-    category: ARCHITECT_SALARY_REPORT.category,
-    author: ARCHITECT_SALARY_REPORT.author,
+    id: `local-${report.slug}`,
+    slug: report.slug,
+    title: report.title,
+    excerpt: report.excerpt,
+    body: report.body,
+    category: report.category,
+    author: report.author,
     hero_image_url: null as string | null,
-    published_at: ARCHITECT_SALARY_REPORT.published_at,
-    meta_title: ARCHITECT_SALARY_REPORT.meta_title,
-    meta_description: ARCHITECT_SALARY_REPORT.meta_description,
+    published_at: report.published_at,
+    meta_title: report.meta_title,
+    meta_description: report.meta_description,
     og_image_url: null as string | null,
     city_tags: [] as string[],
     linked_project_ids: [] as string[],
-    kind: ARCHITECT_SALARY_REPORT.kind,
+    kind: report.kind,
   };
 }
 
+/** Code-backed Practice entries. A published database row with the same slug wins. */
+export function localReportPost(slug: string | undefined) {
+  const report = CODE_REPORTS.find((item) => item.slug === slug);
+  return report ? toPost(report) : null;
+}
+
+export function localReportPosts() {
+  return CODE_REPORTS.map(toPost);
+}
+
 export function reportJsonLd(body: string | null | undefined) {
-  if (!bodyHasSalaryReport(body || "")) return null;
-  return architectSalaryJsonLd(SITE_URL);
+  if (!body) return null;
+  return jsonLdForBody(SITE_URL, body);
 }

@@ -732,7 +732,8 @@
 
 /* Data-report charts. The fallback sentence stays in the prerendered HTML
    and hides once the chart has mounted. */
-[data-report]:has(.report-map) > .report-embed-fallback {
+[data-report]:has(.report-map) > .report-embed-fallback,
+[data-report]:has(.report-school-table) > .report-embed-fallback {
   display: none;
 }
 .report-map path {
@@ -753,8 +754,87 @@
   margin-left: 0;
   margin-right: 0;
 }
+/* Long source URLs must wrap inside the column. A single unbreakable
+   link otherwise widens the whole page on a phone. */
+.practice-article a {
+  overflow-wrap: anywhere;
+}
 .practice-article.has-toc .report-map,
+.practice-article.has-toc .report-school-table,
 .practice-article.has-toc .rt-table,
 .practice-article.has-toc img {
   max-width: 100%;
+}
+
+/* Searchable school table. The plain HTML table stays in the page for
+   crawlers and hides once this block has mounted. */
+.report-school-table {
+  margin: 0.5rem 0 1.5rem;
+  max-width: 100%;
+}
+.report-school-tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.report-school-search-label,
+.report-school-sort {
+  flex: 1 1 12rem;
+  min-width: 0;
+}
+.report-school-search,
+.report-school-reverse {
+  width: 100%;
+  border: 1px solid hsl(var(--ink) / 0.2);
+  background: hsl(var(--background));
+  color: hsl(var(--ink));
+  font-family: Montserrat, "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 13px;
+  letter-spacing: 0.04em;
+  padding: 0.7rem 0.8rem;
+  border-radius: 0;
+}
+.report-school-reverse {
+  flex: 1 1 8rem;
+  cursor: pointer;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 11px;
+  font-weight: 600;
+}
+.report-school-count {
+  font-family: Montserrat, "Helvetica Neue", Helvetica, Arial, sans-serif !important;
+  font-size: 11px !important;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  text-align: left !important;
+  color: hsl(var(--ink-soft));
+  margin: 0.75rem 0 !important;
+}
+.report-school-scroll {
+  overflow-x: auto;
+  max-width: 100%;
+  -webkit-overflow-scrolling: touch;
+}
+.report-school-scroll table {
+  min-width: 40rem;
+  width: 100%;
+}
+.report-school-table th button {
+  font: inherit;
+  letter-spacing: inherit;
+  text-transform: inherit;
+  color: inherit;
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+  text-align: left;
+}
+.report-school-table th:first-child,
+.report-school-table td:first-child {
+  position: sticky;
+  left: 0;
+  background: hsl(var(--background));
+  z-index: 1;
 }

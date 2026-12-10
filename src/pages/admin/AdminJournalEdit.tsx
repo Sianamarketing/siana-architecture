@@ -348,10 +348,10 @@ export default function AdminJournalEdit() {
                   onChange={(e) => set("category", e.target.value)}
                 >
                   <option value="">- Select -</option>
-                  {(form.category && !tax.categories.includes(form.category)
-                    ? [form.category, ...tax.categories]
-                    : tax.categories
-                  ).map((c) => (
+                  {(() => {
+                    const options = tax.categories.includes("News") ? tax.categories : ["News", ...tax.categories];
+                    return (form.category && !options.includes(form.category) ? [form.category, ...options] : options);
+                  })().map((c) => (
                     <option key={c} value={c}>{c}</option>
                   ))}
                 </select>

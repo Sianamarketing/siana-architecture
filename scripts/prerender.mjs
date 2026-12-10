@@ -22,7 +22,7 @@ import { writeFileSync, readFileSync, existsSync, mkdirSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { dirname, resolve, join } from "node:path";
 import { buildingContentHtml } from "./buildingPrerender.mjs";
-import { ARCHITECT_SALARY_REPORT, architectSalaryJsonLd, bodyHasSalaryReport } from "../src/lib/architectSalaryReport.mjs";
+import { CODE_REPORTS, jsonLdForPracticePost } from "../src/lib/codeReports.mjs";
 import { expandReportShortcodes } from "../src/lib/reportEmbed.mjs";
 import { prepareArticleHeadings } from "../src/lib/articleToc.mjs";
 import { forArchitectsPages, loadForArchitectsDefaults, mergeForArchitectsContent } from "./forArchitectsPrerender.mjs";
@@ -131,18 +131,11 @@ function write(path, html) {
 
 function writePracticePage(template, p) {
   const body = prepareArticleHeadings(expandReportShortcodes(p.body || "")).html;
-  const isReport = bodyHasSalaryReport(body);
   const title = p.meta_title || `${p.title} | Siana Architecture`;
   const description = p.meta_description || p.excerpt || stripHtml(body).slice(0, 200);
-  const jsonld = isReport
-    ? architectSalaryJsonLd(SITE_URL, {
-        slug: p.slug,
-        title: p.meta_title || p.title,
-        meta_description: description,
-        published_at: (p.published_at || "").slice(0, 10) || ARCHITECT_SALARY_REPORT.published_at,
-        category: p.category || ARCHITECT_SALARY_REPORT.category,
-      })
-    : {
+  const reportJson = jsonLdForPracticePost(SITE_URL, p, body, description);
+  const jsonld = reportJson
+    || {
         "@context": "https://schema.org", "@type": "BlogPosting",
         headline: p.title, description: p.excerpt || undefined, image: p.hero_image_url || undefined,
         datePublished: p.published_at || undefined,
@@ -182,32 +175,22 @@ async function main() {
   }
 
   if (!SUPABASE_URL || !SUPABASE_KEY) {
-    writePracticePage(template, ARCHITECT_SALARY_REPORT);
+    for (const report of CODE_REPORTS) writePracticePage(template, report);
     const shelf = await writeShelf(null);
-    console.warn(`[prerender] Missing Supabase env. Wrote the salary report and ${shelf} For Architects pages.`);
+    console.warn(`[prerender] Missing Supabase env. Wrote ${CODE_REPORTS.length} reports and ${shelf} For Architects pages.`);
     return;
   }
   const byNewest = (a, b) => (b.published_at ?? "").localeCompare(a.published_at ?? "");
+  const codeSlugs = new Set(CODE_REPORTS.map((report) => report.slug));
 
   // Code-backed reports render even when the Practice row is not in the database yet.
-  writePracticePage(template, {
-    slug: ARCHITECT_SALARY_REPORT.slug,
-    title: ARCHITECT_SALARY_REPORT.title,
-    excerpt: ARCHITECT_SALARY_REPORT.excerpt,
-    body: ARCHITECT_SALARY_REPORT.body,
-    author: ARCHITECT_SALARY_REPORT.author,
-    category: ARCHITECT_SALARY_REPORT.category,
-    hero_image_url: null,
-    published_at: ARCHITECT_SALARY_REPORT.published_at,
-    meta_title: ARCHITECT_SALARY_REPORT.meta_title,
-    meta_description: ARCHITECT_SALARY_REPORT.meta_description,
-  });
-  let n = 1;
+  for (const report of CODE_REPORTS) writePracticePage(template, report);
+  let n = CODE_REPORTS.length;
 
   const [cities, projects, posts, , projectImages, projectLinks, projectGraphics] = await Promise.all([
     fetchRows("cities?status=eq.published&select=slug,name,country,tagline,hero_image_url&order=name"),
     fetchRows("projects?status=eq.published&select=id,slug,name,tagline,architect,year_completed,featured,category,style,description,analysis,tldr,siana_pick,curious_facts,why_section,stats,condition,heritage_status,year_listed,meta_title,meta_description,og_image_url,hero_image_url,cover_image_url,address,latitude,longitude,city:cities(name)&order=name"),
-    fetchRows("posts?status=eq.published&select=slug,kind,title,excerpt,body,author,category,hero_image_url,published_at&order=published_at.desc"),
+    fetchRows("posts?status=eq.published&select=slug,kind,title,excerpt,body,author,category,hero_image_url,og_image_url,meta_title,meta_description,published_at&order=published_at.desc"),
     fetchRows("site_pages?key=eq.home&select=content").catch(() => []),
     fetchRows("project_images?select=project_id,alt,caption,author,license,source_url,position&order=position").catch(() => []),
     fetchRows("project_links?select=project_id,category,title,url,position&order=position").catch(() => []),
@@ -518,7 +501,7 @@ async function main() {
   // A code-backed report with the same slug is replaced by the published row.
   for (const p of posts) {
     writePracticePage(template, p);
-    if (p.slug !== ARCHITECT_SALARY_REPORT.slug) n++;
+    if (!codeSlugs.has(p.slug)) n++;
   }
 
   let shelfOverride = null;

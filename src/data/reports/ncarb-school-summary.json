@@ -1,0 +1,3977 @@
+{
+ "Auburn University": {
+  "state": "Alabama",
+  "n25": 6,
+  "q25": true,
+  "avg25": 62.666666666666664,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 60.9,
+  "ext5": 0,
+  "yavg": {
+   "2021": 58,
+   "2022": 64,
+   "2023": 61.5,
+   "2024": 58.333333333333336,
+   "2025": 62.666666666666664
+  },
+  "divs25": {
+   "Construction & Evaluation": 72,
+   "Practice Management": 53,
+   "Programming & Analysis": 72,
+   "Project Development & Documentation": 61,
+   "Project Management": 66,
+   "Project Planning & Design": 52
+  }
+ },
+ "Tuskegee University": {
+  "state": "Alabama",
+  "n25": 6,
+  "q25": true,
+  "avg25": 20.5,
+  "ext25": 1,
+  "cells": 30,
+  "avg5": 19.633333333333333,
+  "ext5": 3,
+  "yavg": {
+   "2021": 25.166666666666668,
+   "2022": 14.833333333333334,
+   "2023": 26.666666666666668,
+   "2024": 11,
+   "2025": 20.5
+  },
+  "divs25": {
+   "Construction & Evaluation": 17,
+   "Practice Management": 28,
+   "Programming & Analysis": 33,
+   "Project Development & Documentation": 14,
+   "Project Management": 31,
+   "Project Planning & Design": 0
+  }
+ },
+ "University of Calgary": {
+  "state": "Alberta",
+  "n25": 4,
+  "q25": false,
+  "avg25": null,
+  "ext25": 0,
+  "cells": 21,
+  "avg5": null,
+  "ext5": 12,
+  "yavg": {
+   "2021": null,
+   "2022": null,
+   "2023": 61.833333333333336,
+   "2024": 96.66666666666667,
+   "2025": null
+  },
+  "divs25": {
+   "Construction & Evaluation": 50,
+   "Practice Management": 33,
+   "Programming & Analysis": 50,
+   "Project Development & Documentation": null,
+   "Project Management": 67,
+   "Project Planning & Design": null
+  }
+ },
+ "Arizona State University": {
+  "state": "Arizona",
+  "n25": 6,
+  "q25": true,
+  "avg25": 49.666666666666664,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 52.86666666666667,
+  "ext5": 0,
+  "yavg": {
+   "2021": 51.5,
+   "2022": 54,
+   "2023": 57.833333333333336,
+   "2024": 51.333333333333336,
+   "2025": 49.666666666666664
+  },
+  "divs25": {
+   "Construction & Evaluation": 51,
+   "Practice Management": 53,
+   "Programming & Analysis": 56,
+   "Project Development & Documentation": 33,
+   "Project Management": 63,
+   "Project Planning & Design": 42
+  }
+ },
+ "Frank Lloyd Wright School of Architecture": {
+  "state": "Arizona",
+  "n25": 6,
+  "q25": true,
+  "avg25": 5.5,
+  "ext25": 5,
+  "cells": 28,
+  "avg5": 39.464285714285715,
+  "ext5": 14,
+  "yavg": {
+   "2021": 58.5,
+   "2022": 42.5,
+   "2023": null,
+   "2024": null,
+   "2025": 5.5
+  },
+  "divs25": {
+   "Construction & Evaluation": 0,
+   "Practice Management": 0,
+   "Programming & Analysis": 0,
+   "Project Development & Documentation": 33,
+   "Project Management": 0,
+   "Project Planning & Design": 0
+  }
+ },
+ "The School of Architecture": {
+  "state": "Arizona",
+  "n25": 1,
+  "q25": false,
+  "avg25": null,
+  "ext25": 0,
+  "cells": 10,
+  "avg5": null,
+  "ext5": 9,
+  "yavg": {
+   "2021": null,
+   "2022": null,
+   "2023": 100,
+   "2024": null,
+   "2025": null
+  },
+  "divs25": {
+   "Construction & Evaluation": null,
+   "Practice Management": 50,
+   "Programming & Analysis": null,
+   "Project Development & Documentation": null,
+   "Project Management": null,
+   "Project Planning & Design": null
+  }
+ },
+ "University of Arizona": {
+  "state": "Arizona",
+  "n25": 6,
+  "q25": true,
+  "avg25": 48.666666666666664,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 51.8,
+  "ext5": 0,
+  "yavg": {
+   "2021": 49.5,
+   "2022": 50.5,
+   "2023": 57.333333333333336,
+   "2024": 53,
+   "2025": 48.666666666666664
+  },
+  "divs25": {
+   "Construction & Evaluation": 46,
+   "Practice Management": 49,
+   "Programming & Analysis": 49,
+   "Project Development & Documentation": 44,
+   "Project Management": 54,
+   "Project Planning & Design": 50
+  }
+ },
+ "University of Arkansas": {
+  "state": "Arkansas",
+  "n25": 6,
+  "q25": true,
+  "avg25": 63.666666666666664,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 61,
+  "ext5": 0,
+  "yavg": {
+   "2021": 58.333333333333336,
+   "2022": 58.833333333333336,
+   "2023": 64.83333333333333,
+   "2024": 59.333333333333336,
+   "2025": 63.666666666666664
+  },
+  "divs25": {
+   "Construction & Evaluation": 65,
+   "Practice Management": 51,
+   "Programming & Analysis": 80,
+   "Project Development & Documentation": 62,
+   "Project Management": 73,
+   "Project Planning & Design": 51
+  }
+ },
+ "University of British Columbia": {
+  "state": "British Columbia",
+  "n25": 6,
+  "q25": true,
+  "avg25": 58.666666666666664,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 73.03333333333333,
+  "ext5": 7,
+  "yavg": {
+   "2021": 58,
+   "2022": 79.5,
+   "2023": 92.66666666666667,
+   "2024": 76.33333333333333,
+   "2025": 58.666666666666664
+  },
+  "divs25": {
+   "Construction & Evaluation": 60,
+   "Practice Management": 50,
+   "Programming & Analysis": 75,
+   "Project Development & Documentation": 63,
+   "Project Management": 75,
+   "Project Planning & Design": 29
+  }
+ },
+ "Academy of Art University": {
+  "state": "California",
+  "n25": 6,
+  "q25": true,
+  "avg25": 44.666666666666664,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 41,
+  "ext5": 0,
+  "yavg": {
+   "2021": 42,
+   "2022": 35.666666666666664,
+   "2023": 37.333333333333336,
+   "2024": 45.333333333333336,
+   "2025": 44.666666666666664
+  },
+  "divs25": {
+   "Construction & Evaluation": 50,
+   "Practice Management": 32,
+   "Programming & Analysis": 55,
+   "Project Development & Documentation": 42,
+   "Project Management": 44,
+   "Project Planning & Design": 45
+  }
+ },
+ "California Baptist University": {
+  "state": "California",
+  "n25": 6,
+  "q25": true,
+  "avg25": 23.666666666666668,
+  "ext25": 2,
+  "cells": 30,
+  "avg5": 50.8,
+  "ext5": 8,
+  "yavg": {
+   "2021": 46.333333333333336,
+   "2022": 77.83333333333333,
+   "2023": 62.666666666666664,
+   "2024": 43.5,
+   "2025": 23.666666666666668
+  },
+  "divs25": {
+   "Construction & Evaluation": 44,
+   "Practice Management": 15,
+   "Programming & Analysis": 33,
+   "Project Development & Documentation": 0,
+   "Project Management": 50,
+   "Project Planning & Design": 0
+  }
+ },
+ "California College of the Arts": {
+  "state": "California",
+  "n25": 6,
+  "q25": true,
+  "avg25": 44.833333333333336,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 47.93333333333333,
+  "ext5": 0,
+  "yavg": {
+   "2021": 59.333333333333336,
+   "2022": 48.5,
+   "2023": 40.666666666666664,
+   "2024": 46.333333333333336,
+   "2025": 44.833333333333336
+  },
+  "divs25": {
+   "Construction & Evaluation": 53,
+   "Practice Management": 29,
+   "Programming & Analysis": 35,
+   "Project Development & Documentation": 55,
+   "Project Management": 52,
+   "Project Planning & Design": 45
+  }
+ },
+ "California Polytechnic State University, San Luis Obispo": {
+  "state": "California",
+  "n25": 6,
+  "q25": true,
+  "avg25": 66.33333333333333,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 65.93333333333334,
+  "ext5": 0,
+  "yavg": {
+   "2021": 64.33333333333333,
+   "2022": 65.33333333333333,
+   "2023": 66.66666666666667,
+   "2024": 67,
+   "2025": 66.33333333333333
+  },
+  "divs25": {
+   "Construction & Evaluation": 65,
+   "Practice Management": 61,
+   "Programming & Analysis": 71,
+   "Project Development & Documentation": 58,
+   "Project Management": 81,
+   "Project Planning & Design": 62
+  }
+ },
+ "California State Polytechnic Univ (Pomona)": {
+  "state": "California",
+  "n25": 6,
+  "q25": true,
+  "avg25": 45.833333333333336,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 47.9,
+  "ext5": 0,
+  "yavg": {
+   "2021": 51.333333333333336,
+   "2022": 45.666666666666664,
+   "2023": 49.666666666666664,
+   "2024": 47,
+   "2025": 45.833333333333336
+  },
+  "divs25": {
+   "Construction & Evaluation": 52,
+   "Practice Management": 43,
+   "Programming & Analysis": 47,
+   "Project Development & Documentation": 39,
+   "Project Management": 54,
+   "Project Planning & Design": 40
+  }
+ },
+ "NewSchool of Architecture and Design": {
+  "state": "California",
+  "n25": 6,
+  "q25": true,
+  "avg25": 39.333333333333336,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 41.06666666666667,
+  "ext5": 0,
+  "yavg": {
+   "2021": 38.333333333333336,
+   "2022": 42.666666666666664,
+   "2023": 40.5,
+   "2024": 44.5,
+   "2025": 39.333333333333336
+  },
+  "divs25": {
+   "Construction & Evaluation": 48,
+   "Practice Management": 37,
+   "Programming & Analysis": 39,
+   "Project Development & Documentation": 35,
+   "Project Management": 46,
+   "Project Planning & Design": 31
+  }
+ },
+ "Southern California Institute of Architecture": {
+  "state": "California",
+  "n25": 6,
+  "q25": true,
+  "avg25": 49.666666666666664,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 48.6,
+  "ext5": 0,
+  "yavg": {
+   "2021": 41,
+   "2022": 49.5,
+   "2023": 54,
+   "2024": 48.833333333333336,
+   "2025": 49.666666666666664
+  },
+  "divs25": {
+   "Construction & Evaluation": 50,
+   "Practice Management": 44,
+   "Programming & Analysis": 49,
+   "Project Development & Documentation": 57,
+   "Project Management": 53,
+   "Project Planning & Design": 45
+  }
+ },
+ "University of California, Berkeley": {
+  "state": "California",
+  "n25": 6,
+  "q25": true,
+  "avg25": 63.5,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 70.73333333333333,
+  "ext5": 0,
+  "yavg": {
+   "2021": 68.5,
+   "2022": 71.16666666666667,
+   "2023": 75.5,
+   "2024": 75,
+   "2025": 63.5
+  },
+  "divs25": {
+   "Construction & Evaluation": 77,
+   "Practice Management": 60,
+   "Programming & Analysis": 64,
+   "Project Development & Documentation": 61,
+   "Project Management": 69,
+   "Project Planning & Design": 50
+  }
+ },
+ "University of California, Los Angeles": {
+  "state": "California",
+  "n25": 6,
+  "q25": true,
+  "avg25": 65.5,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 60.86666666666667,
+  "ext5": 0,
+  "yavg": {
+   "2021": 62.166666666666664,
+   "2022": 54,
+   "2023": 59.333333333333336,
+   "2024": 63.333333333333336,
+   "2025": 65.5
+  },
+  "divs25": {
+   "Construction & Evaluation": 74,
+   "Practice Management": 52,
+   "Programming & Analysis": 75,
+   "Project Development & Documentation": 57,
+   "Project Management": 74,
+   "Project Planning & Design": 61
+  }
+ },
+ "University of Southern California": {
+  "state": "California",
+  "n25": 6,
+  "q25": true,
+  "avg25": 57.166666666666664,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 55.9,
+  "ext5": 0,
+  "yavg": {
+   "2021": 51.333333333333336,
+   "2022": 57,
+   "2023": 60.5,
+   "2024": 53.5,
+   "2025": 57.166666666666664
+  },
+  "divs25": {
+   "Construction & Evaluation": 63,
+   "Practice Management": 55,
+   "Programming & Analysis": 52,
+   "Project Development & Documentation": 58,
+   "Project Management": 58,
+   "Project Planning & Design": 57
+  }
+ },
+ "Woodbury University": {
+  "state": "California",
+  "n25": 6,
+  "q25": true,
+  "avg25": 33.5,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 37.1,
+  "ext5": 0,
+  "yavg": {
+   "2021": 35.333333333333336,
+   "2022": 40.666666666666664,
+   "2023": 41.166666666666664,
+   "2024": 34.833333333333336,
+   "2025": 33.5
+  },
+  "divs25": {
+   "Construction & Evaluation": 32,
+   "Practice Management": 32,
+   "Programming & Analysis": 33,
+   "Project Development & Documentation": 24,
+   "Project Management": 44,
+   "Project Planning & Design": 36
+  }
+ },
+ "University of Colorado": {
+  "state": "Colorado",
+  "n25": 6,
+  "q25": true,
+  "avg25": 70.83333333333333,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 61.96666666666667,
+  "ext5": 1,
+  "yavg": {
+   "2021": 55.666666666666664,
+   "2022": 54.833333333333336,
+   "2023": 59.166666666666664,
+   "2024": 69.33333333333333,
+   "2025": 70.83333333333333
+  },
+  "divs25": {
+   "Construction & Evaluation": 67,
+   "Practice Management": 75,
+   "Programming & Analysis": 80,
+   "Project Development & Documentation": 78,
+   "Project Management": 75,
+   "Project Planning & Design": 50
+  }
+ },
+ "University of Colorado, Denver": {
+  "state": "Colorado",
+  "n25": 6,
+  "q25": true,
+  "avg25": 62.666666666666664,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 62.766666666666666,
+  "ext5": 0,
+  "yavg": {
+   "2021": 66,
+   "2022": 58.833333333333336,
+   "2023": 64.5,
+   "2024": 61.833333333333336,
+   "2025": 62.666666666666664
+  },
+  "divs25": {
+   "Construction & Evaluation": 57,
+   "Practice Management": 64,
+   "Programming & Analysis": 73,
+   "Project Development & Documentation": 64,
+   "Project Management": 67,
+   "Project Planning & Design": 51
+  }
+ },
+ "University of Hartford": {
+  "state": "Connecticut",
+  "n25": 6,
+  "q25": true,
+  "avg25": 62,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 55.06666666666667,
+  "ext5": 4,
+  "yavg": {
+   "2021": 66.33333333333333,
+   "2022": 32.5,
+   "2023": 56.333333333333336,
+   "2024": 58.166666666666664,
+   "2025": 62
+  },
+  "divs25": {
+   "Construction & Evaluation": 70,
+   "Practice Management": 67,
+   "Programming & Analysis": 63,
+   "Project Development & Documentation": 73,
+   "Project Management": 57,
+   "Project Planning & Design": 42
+  }
+ },
+ "Yale University": {
+  "state": "Connecticut",
+  "n25": 6,
+  "q25": true,
+  "avg25": 71.33333333333333,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 73.43333333333334,
+  "ext5": 0,
+  "yavg": {
+   "2021": 72.5,
+   "2022": 77.83333333333333,
+   "2023": 77.83333333333333,
+   "2024": 67.66666666666667,
+   "2025": 71.33333333333333
+  },
+  "divs25": {
+   "Construction & Evaluation": 70,
+   "Practice Management": 67,
+   "Programming & Analysis": 87,
+   "Project Development & Documentation": 63,
+   "Project Management": 73,
+   "Project Planning & Design": 68
+  }
+ },
+ "Catholic University of America": {
+  "state": "District of Columbia",
+  "n25": 6,
+  "q25": true,
+  "avg25": 49,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 53.4,
+  "ext5": 0,
+  "yavg": {
+   "2021": 52.666666666666664,
+   "2022": 57.666666666666664,
+   "2023": 58.833333333333336,
+   "2024": 48.833333333333336,
+   "2025": 49
+  },
+  "divs25": {
+   "Construction & Evaluation": 55,
+   "Practice Management": 50,
+   "Programming & Analysis": 43,
+   "Project Development & Documentation": 35,
+   "Project Management": 61,
+   "Project Planning & Design": 50
+  }
+ },
+ "Howard University": {
+  "state": "District of Columbia",
+  "n25": 6,
+  "q25": true,
+  "avg25": 31.666666666666668,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 34.4,
+  "ext5": 0,
+  "yavg": {
+   "2021": 31.666666666666668,
+   "2022": 35.166666666666664,
+   "2023": 42.166666666666664,
+   "2024": 31.333333333333332,
+   "2025": 31.666666666666668
+  },
+  "divs25": {
+   "Construction & Evaluation": 38,
+   "Practice Management": 26,
+   "Programming & Analysis": 43,
+   "Project Development & Documentation": 27,
+   "Project Management": 50,
+   "Project Planning & Design": 6
+  }
+ },
+ "University of the District of Columbia": {
+  "state": "District of Columbia",
+  "n25": 6,
+  "q25": true,
+  "avg25": 37.5,
+  "ext25": 3,
+  "cells": 24,
+  "avg5": 37.666666666666664,
+  "ext5": 9,
+  "yavg": {
+   "2021": null,
+   "2022": null,
+   "2023": 47.833333333333336,
+   "2024": 33.166666666666664,
+   "2025": 37.5
+  },
+  "divs25": {
+   "Construction & Evaluation": 25,
+   "Practice Management": 40,
+   "Programming & Analysis": 100,
+   "Project Development & Documentation": 0,
+   "Project Management": 60,
+   "Project Planning & Design": 0
+  }
+ },
+ "Florida Agricultural and Mechanical University": {
+  "state": "Florida",
+  "n25": 6,
+  "q25": true,
+  "avg25": 38,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 33.03333333333333,
+  "ext5": 0,
+  "yavg": {
+   "2021": 29.5,
+   "2022": 33.333333333333336,
+   "2023": 34.166666666666664,
+   "2024": 30.166666666666668,
+   "2025": 38
+  },
+  "divs25": {
+   "Construction & Evaluation": 24,
+   "Practice Management": 26,
+   "Programming & Analysis": 39,
+   "Project Development & Documentation": 47,
+   "Project Management": 52,
+   "Project Planning & Design": 40
+  }
+ },
+ "Florida Atlantic University": {
+  "state": "Florida",
+  "n25": 6,
+  "q25": true,
+  "avg25": 36.666666666666664,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 39,
+  "ext5": 0,
+  "yavg": {
+   "2021": 35.833333333333336,
+   "2022": 36.833333333333336,
+   "2023": 45.333333333333336,
+   "2024": 40.333333333333336,
+   "2025": 36.666666666666664
+  },
+  "divs25": {
+   "Construction & Evaluation": 42,
+   "Practice Management": 31,
+   "Programming & Analysis": 37,
+   "Project Development & Documentation": 39,
+   "Project Management": 48,
+   "Project Planning & Design": 23
+  }
+ },
+ "Florida International University": {
+  "state": "Florida",
+  "n25": 6,
+  "q25": true,
+  "avg25": 43.666666666666664,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 40.5,
+  "ext5": 0,
+  "yavg": {
+   "2021": 33.5,
+   "2022": 43.333333333333336,
+   "2023": 42,
+   "2024": 40,
+   "2025": 43.666666666666664
+  },
+  "divs25": {
+   "Construction & Evaluation": 52,
+   "Practice Management": 36,
+   "Programming & Analysis": 46,
+   "Project Development & Documentation": 40,
+   "Project Management": 49,
+   "Project Planning & Design": 39
+  }
+ },
+ "University of Florida": {
+  "state": "Florida",
+  "n25": 6,
+  "q25": true,
+  "avg25": 51,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 48.56666666666667,
+  "ext5": 0,
+  "yavg": {
+   "2021": 44.833333333333336,
+   "2022": 44,
+   "2023": 56.5,
+   "2024": 46.5,
+   "2025": 51
+  },
+  "divs25": {
+   "Construction & Evaluation": 59,
+   "Practice Management": 52,
+   "Programming & Analysis": 47,
+   "Project Development & Documentation": 40,
+   "Project Management": 68,
+   "Project Planning & Design": 40
+  }
+ },
+ "University of Miami": {
+  "state": "Florida",
+  "n25": 6,
+  "q25": true,
+  "avg25": 55.166666666666664,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 50,
+  "ext5": 0,
+  "yavg": {
+   "2021": 53,
+   "2022": 45.833333333333336,
+   "2023": 50.5,
+   "2024": 45.5,
+   "2025": 55.166666666666664
+  },
+  "divs25": {
+   "Construction & Evaluation": 66,
+   "Practice Management": 53,
+   "Programming & Analysis": 59,
+   "Project Development & Documentation": 49,
+   "Project Management": 61,
+   "Project Planning & Design": 43
+  }
+ },
+ "University of South Florida": {
+  "state": "Florida",
+  "n25": 6,
+  "q25": true,
+  "avg25": 50.166666666666664,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 49.6,
+  "ext5": 0,
+  "yavg": {
+   "2021": 47.5,
+   "2022": 48.833333333333336,
+   "2023": 57.333333333333336,
+   "2024": 44.166666666666664,
+   "2025": 50.166666666666664
+  },
+  "divs25": {
+   "Construction & Evaluation": 54,
+   "Practice Management": 59,
+   "Programming & Analysis": 50,
+   "Project Development & Documentation": 37,
+   "Project Management": 74,
+   "Project Planning & Design": 27
+  }
+ },
+ "Georgia Institute of Technology": {
+  "state": "Georgia",
+  "n25": 6,
+  "q25": true,
+  "avg25": 60.666666666666664,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 60.266666666666666,
+  "ext5": 0,
+  "yavg": {
+   "2021": 59,
+   "2022": 64.66666666666667,
+   "2023": 63.833333333333336,
+   "2024": 53.166666666666664,
+   "2025": 60.666666666666664
+  },
+  "divs25": {
+   "Construction & Evaluation": 70,
+   "Practice Management": 60,
+   "Programming & Analysis": 60,
+   "Project Development & Documentation": 60,
+   "Project Management": 71,
+   "Project Planning & Design": 43
+  }
+ },
+ "Kennesaw State University": {
+  "state": "Georgia",
+  "n25": 6,
+  "q25": true,
+  "avg25": 48,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 47.86666666666667,
+  "ext5": 0,
+  "yavg": {
+   "2021": 50.333333333333336,
+   "2022": 51,
+   "2023": 53.166666666666664,
+   "2024": 36.833333333333336,
+   "2025": 48
+  },
+  "divs25": {
+   "Construction & Evaluation": 71,
+   "Practice Management": 42,
+   "Programming & Analysis": 38,
+   "Project Development & Documentation": 44,
+   "Project Management": 51,
+   "Project Planning & Design": 42
+  }
+ },
+ "Savannah College of Art and Design": {
+  "state": "Georgia",
+  "n25": 6,
+  "q25": true,
+  "avg25": 53,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 46.166666666666664,
+  "ext5": 0,
+  "yavg": {
+   "2021": 39.333333333333336,
+   "2022": 49.5,
+   "2023": 47.333333333333336,
+   "2024": 41.666666666666664,
+   "2025": 53
+  },
+  "divs25": {
+   "Construction & Evaluation": 50,
+   "Practice Management": 45,
+   "Programming & Analysis": 67,
+   "Project Development & Documentation": 57,
+   "Project Management": 56,
+   "Project Planning & Design": 43
+  }
+ },
+ "Southern Polytechnic State University": {
+  "state": "Georgia",
+  "n25": 6,
+  "q25": true,
+  "avg25": 39.166666666666664,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 49.233333333333334,
+  "ext5": 1,
+  "yavg": {
+   "2021": 45.833333333333336,
+   "2022": 54,
+   "2023": 60.5,
+   "2024": 46.666666666666664,
+   "2025": 39.166666666666664
+  },
+  "divs25": {
+   "Construction & Evaluation": 60,
+   "Practice Management": 44,
+   "Programming & Analysis": 18,
+   "Project Development & Documentation": 33,
+   "Project Management": 55,
+   "Project Planning & Design": 25
+  }
+ },
+ "University of Hawaii at Manoa": {
+  "state": "Hawaii",
+  "n25": 6,
+  "q25": true,
+  "avg25": 41,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 44.766666666666666,
+  "ext5": 0,
+  "yavg": {
+   "2021": 38.333333333333336,
+   "2022": 46.5,
+   "2023": 53.166666666666664,
+   "2024": 44.833333333333336,
+   "2025": 41
+  },
+  "divs25": {
+   "Construction & Evaluation": 38,
+   "Practice Management": 48,
+   "Programming & Analysis": 25,
+   "Project Development & Documentation": 43,
+   "Project Management": 52,
+   "Project Planning & Design": 40
+  }
+ },
+ "University of Idaho": {
+  "state": "Idaho",
+  "n25": 6,
+  "q25": true,
+  "avg25": 58.5,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 60.46666666666667,
+  "ext5": 0,
+  "yavg": {
+   "2021": 63,
+   "2022": 63.333333333333336,
+   "2023": 65.33333333333333,
+   "2024": 52.166666666666664,
+   "2025": 58.5
+  },
+  "divs25": {
+   "Construction & Evaluation": 77,
+   "Practice Management": 51,
+   "Programming & Analysis": 59,
+   "Project Development & Documentation": 60,
+   "Project Management": 46,
+   "Project Planning & Design": 58
+  }
+ },
+ "Illinois Institute of Technology": {
+  "state": "Illinois",
+  "n25": 6,
+  "q25": true,
+  "avg25": 52.5,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 51.8,
+  "ext5": 0,
+  "yavg": {
+   "2021": 48.166666666666664,
+   "2022": 51,
+   "2023": 52,
+   "2024": 55.333333333333336,
+   "2025": 52.5
+  },
+  "divs25": {
+   "Construction & Evaluation": 51,
+   "Practice Management": 44,
+   "Programming & Analysis": 58,
+   "Project Development & Documentation": 54,
+   "Project Management": 69,
+   "Project Planning & Design": 39
+  }
+ },
+ "Judson University": {
+  "state": "Illinois",
+  "n25": 6,
+  "q25": true,
+  "avg25": 62.5,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 68.46666666666667,
+  "ext5": 1,
+  "yavg": {
+   "2021": 71,
+   "2022": 72.66666666666667,
+   "2023": 63.5,
+   "2024": 72.66666666666667,
+   "2025": 62.5
+  },
+  "divs25": {
+   "Construction & Evaluation": 50,
+   "Practice Management": 62,
+   "Programming & Analysis": 67,
+   "Project Development & Documentation": 67,
+   "Project Management": 71,
+   "Project Planning & Design": 58
+  }
+ },
+ "School of the Art Institute of Chicago": {
+  "state": "Illinois",
+  "n25": 6,
+  "q25": true,
+  "avg25": 55.833333333333336,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 50.43333333333333,
+  "ext5": 0,
+  "yavg": {
+   "2021": 52,
+   "2022": 55.666666666666664,
+   "2023": 44.166666666666664,
+   "2024": 44.5,
+   "2025": 55.833333333333336
+  },
+  "divs25": {
+   "Construction & Evaluation": 55,
+   "Practice Management": 33,
+   "Programming & Analysis": 71,
+   "Project Development & Documentation": 71,
+   "Project Management": 55,
+   "Project Planning & Design": 50
+  }
+ },
+ "Southern Illinois University Carbondale": {
+  "state": "Illinois",
+  "n25": 6,
+  "q25": true,
+  "avg25": 61.833333333333336,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 59.7,
+  "ext5": 0,
+  "yavg": {
+   "2021": 66,
+   "2022": 54.5,
+   "2023": 56.166666666666664,
+   "2024": 60,
+   "2025": 61.833333333333336
+  },
+  "divs25": {
+   "Construction & Evaluation": 73,
+   "Practice Management": 57,
+   "Programming & Analysis": 52,
+   "Project Development & Documentation": 59,
+   "Project Management": 74,
+   "Project Planning & Design": 56
+  }
+ },
+ "The School of the Art Institute of Chicago": {
+  "state": "Illinois",
+  "n25": 6,
+  "q25": true,
+  "avg25": 18,
+  "ext25": 3,
+  "cells": 29,
+  "avg5": 45.827586206896555,
+  "ext5": 7,
+  "yavg": {
+   "2021": 64,
+   "2022": 56.166666666666664,
+   "2023": 51.166666666666664,
+   "2024": null,
+   "2025": 18
+  },
+  "divs25": {
+   "Construction & Evaluation": 50,
+   "Practice Management": 25,
+   "Programming & Analysis": 0,
+   "Project Development & Documentation": 0,
+   "Project Management": 33,
+   "Project Planning & Design": 0
+  }
+ },
+ "University of Illinois at Chicago": {
+  "state": "Illinois",
+  "n25": 6,
+  "q25": true,
+  "avg25": 59.666666666666664,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 59.3,
+  "ext5": 0,
+  "yavg": {
+   "2021": 54.333333333333336,
+   "2022": 55.333333333333336,
+   "2023": 64.33333333333333,
+   "2024": 62.833333333333336,
+   "2025": 59.666666666666664
+  },
+  "divs25": {
+   "Construction & Evaluation": 64,
+   "Practice Management": 69,
+   "Programming & Analysis": 48,
+   "Project Development & Documentation": 77,
+   "Project Management": 50,
+   "Project Planning & Design": 50
+  }
+ },
+ "University of Illinois, Urbana-Champaign": {
+  "state": "Illinois",
+  "n25": 6,
+  "q25": true,
+  "avg25": 56,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 60.1,
+  "ext5": 0,
+  "yavg": {
+   "2021": 60.333333333333336,
+   "2022": 61.5,
+   "2023": 65.83333333333333,
+   "2024": 56.833333333333336,
+   "2025": 56
+  },
+  "divs25": {
+   "Construction & Evaluation": 59,
+   "Practice Management": 56,
+   "Programming & Analysis": 56,
+   "Project Development & Documentation": 52,
+   "Project Management": 60,
+   "Project Planning & Design": 53
+  }
+ },
+ "Ball State University": {
+  "state": "Indiana",
+  "n25": 6,
+  "q25": true,
+  "avg25": 59.666666666666664,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 62.766666666666666,
+  "ext5": 0,
+  "yavg": {
+   "2021": 71.83333333333333,
+   "2022": 57.333333333333336,
+   "2023": 63,
+   "2024": 62,
+   "2025": 59.666666666666664
+  },
+  "divs25": {
+   "Construction & Evaluation": 64,
+   "Practice Management": 61,
+   "Programming & Analysis": 57,
+   "Project Development & Documentation": 55,
+   "Project Management": 66,
+   "Project Planning & Design": 55
+  }
+ },
+ "Indiana University": {
+  "state": "Indiana",
+  "n25": 6,
+  "q25": true,
+  "avg25": 51.833333333333336,
+  "ext25": 0,
+  "cells": 14,
+  "avg5": null,
+  "ext5": 3,
+  "yavg": {
+   "2021": null,
+   "2022": null,
+   "2023": null,
+   "2024": 75,
+   "2025": 51.833333333333336
+  },
+  "divs25": {
+   "Construction & Evaluation": 50,
+   "Practice Management": 30,
+   "Programming & Analysis": 75,
+   "Project Development & Documentation": 33,
+   "Project Management": 56,
+   "Project Planning & Design": 67
+  }
+ },
+ "University of Notre Dame": {
+  "state": "Indiana",
+  "n25": 6,
+  "q25": true,
+  "avg25": 74.83333333333333,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 77.6,
+  "ext5": 0,
+  "yavg": {
+   "2021": 77.33333333333333,
+   "2022": 76.33333333333333,
+   "2023": 82.16666666666667,
+   "2024": 77.33333333333333,
+   "2025": 74.83333333333333
+  },
+  "divs25": {
+   "Construction & Evaluation": 72,
+   "Practice Management": 72,
+   "Programming & Analysis": 80,
+   "Project Development & Documentation": 78,
+   "Project Management": 69,
+   "Project Planning & Design": 78
+  }
+ },
+ "Iowa State University": {
+  "state": "Iowa",
+  "n25": 6,
+  "q25": true,
+  "avg25": 61.666666666666664,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 60.86666666666667,
+  "ext5": 0,
+  "yavg": {
+   "2021": 64.83333333333333,
+   "2022": 57.5,
+   "2023": 61,
+   "2024": 59.333333333333336,
+   "2025": 61.666666666666664
+  },
+  "divs25": {
+   "Construction & Evaluation": 66,
+   "Practice Management": 56,
+   "Programming & Analysis": 65,
+   "Project Development & Documentation": 65,
+   "Project Management": 68,
+   "Project Planning & Design": 50
+  }
+ },
+ "Kansas State University": {
+  "state": "Kansas",
+  "n25": 6,
+  "q25": true,
+  "avg25": 60,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 61.7,
+  "ext5": 0,
+  "yavg": {
+   "2021": 60.166666666666664,
+   "2022": 62.166666666666664,
+   "2023": 64,
+   "2024": 62.166666666666664,
+   "2025": 60
+  },
+  "divs25": {
+   "Construction & Evaluation": 64,
+   "Practice Management": 66,
+   "Programming & Analysis": 57,
+   "Project Development & Documentation": 60,
+   "Project Management": 63,
+   "Project Planning & Design": 50
+  }
+ },
+ "University of Kansas": {
+  "state": "Kansas",
+  "n25": 6,
+  "q25": true,
+  "avg25": 60.666666666666664,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 60.03333333333333,
+  "ext5": 0,
+  "yavg": {
+   "2021": 60,
+   "2022": 58.666666666666664,
+   "2023": 61.833333333333336,
+   "2024": 59,
+   "2025": 60.666666666666664
+  },
+  "divs25": {
+   "Construction & Evaluation": 70,
+   "Practice Management": 50,
+   "Programming & Analysis": 70,
+   "Project Development & Documentation": 54,
+   "Project Management": 65,
+   "Project Planning & Design": 55
+  }
+ },
+ "University of Kentucky": {
+  "state": "Kentucky",
+  "n25": 6,
+  "q25": true,
+  "avg25": 52.833333333333336,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 60.233333333333334,
+  "ext5": 0,
+  "yavg": {
+   "2021": 63.166666666666664,
+   "2022": 69,
+   "2023": 53.333333333333336,
+   "2024": 62.833333333333336,
+   "2025": 52.833333333333336
+  },
+  "divs25": {
+   "Construction & Evaluation": 55,
+   "Practice Management": 48,
+   "Programming & Analysis": 48,
+   "Project Development & Documentation": 74,
+   "Project Management": 46,
+   "Project Planning & Design": 46
+  }
+ },
+ "Louisiana State University": {
+  "state": "Louisiana",
+  "n25": 6,
+  "q25": true,
+  "avg25": 61.333333333333336,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 55.56666666666667,
+  "ext5": 0,
+  "yavg": {
+   "2021": 51.666666666666664,
+   "2022": 56.5,
+   "2023": 55.333333333333336,
+   "2024": 53,
+   "2025": 61.333333333333336
+  },
+  "divs25": {
+   "Construction & Evaluation": 77,
+   "Practice Management": 56,
+   "Programming & Analysis": 70,
+   "Project Development & Documentation": 61,
+   "Project Management": 57,
+   "Project Planning & Design": 47
+  }
+ },
+ "Louisiana Tech University": {
+  "state": "Louisiana",
+  "n25": 6,
+  "q25": true,
+  "avg25": 53.333333333333336,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 53.4,
+  "ext5": 0,
+  "yavg": {
+   "2021": 53,
+   "2022": 55.5,
+   "2023": 49.833333333333336,
+   "2024": 55.333333333333336,
+   "2025": 53.333333333333336
+  },
+  "divs25": {
+   "Construction & Evaluation": 61,
+   "Practice Management": 42,
+   "Programming & Analysis": 58,
+   "Project Development & Documentation": 42,
+   "Project Management": 67,
+   "Project Planning & Design": 50
+  }
+ },
+ "Southern University and A & M College": {
+  "state": "Louisiana",
+  "n25": 3,
+  "q25": false,
+  "avg25": null,
+  "ext25": 2,
+  "cells": 23,
+  "avg5": null,
+  "ext5": 11,
+  "yavg": {
+   "2021": 47.666666666666664,
+   "2022": null,
+   "2023": null,
+   "2024": null,
+   "2025": null
+  },
+  "divs25": {
+   "Construction & Evaluation": null,
+   "Practice Management": 17,
+   "Programming & Analysis": null,
+   "Project Development & Documentation": null,
+   "Project Management": 100,
+   "Project Planning & Design": 0
+  }
+ },
+ "Tulane University": {
+  "state": "Louisiana",
+  "n25": 6,
+  "q25": true,
+  "avg25": 72.16666666666667,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 68.13333333333334,
+  "ext5": 0,
+  "yavg": {
+   "2021": 66.83333333333333,
+   "2022": 62.666666666666664,
+   "2023": 70.33333333333333,
+   "2024": 68.66666666666667,
+   "2025": 72.16666666666667
+  },
+  "divs25": {
+   "Construction & Evaluation": 80,
+   "Practice Management": 75,
+   "Programming & Analysis": 70,
+   "Project Development & Documentation": 70,
+   "Project Management": 77,
+   "Project Planning & Design": 61
+  }
+ },
+ "University of Louisiana at Lafayette": {
+  "state": "Louisiana",
+  "n25": 6,
+  "q25": true,
+  "avg25": 60.5,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 54.3,
+  "ext5": 0,
+  "yavg": {
+   "2021": 61.5,
+   "2022": 55.666666666666664,
+   "2023": 48.333333333333336,
+   "2024": 45.5,
+   "2025": 60.5
+  },
+  "divs25": {
+   "Construction & Evaluation": 65,
+   "Practice Management": 58,
+   "Programming & Analysis": 80,
+   "Project Development & Documentation": 57,
+   "Project Management": 71,
+   "Project Planning & Design": 32
+  }
+ },
+ "University of Maine at Augusta": {
+  "state": "Maine",
+  "n25": 5,
+  "q25": false,
+  "avg25": null,
+  "ext25": 4,
+  "cells": 22,
+  "avg5": null,
+  "ext5": 14,
+  "yavg": {
+   "2021": 95.83333333333333,
+   "2022": null,
+   "2023": 70.66666666666667,
+   "2024": null,
+   "2025": null
+  },
+  "divs25": {
+   "Construction & Evaluation": 100,
+   "Practice Management": 100,
+   "Programming & Analysis": 100,
+   "Project Development & Documentation": 0,
+   "Project Management": 60,
+   "Project Planning & Design": null
+  }
+ },
+ "University of Manitoba": {
+  "state": "Manitoba",
+  "n25": 1,
+  "q25": false,
+  "avg25": null,
+  "ext25": 1,
+  "cells": 11,
+  "avg5": null,
+  "ext5": 10,
+  "yavg": {
+   "2021": null,
+   "2022": null,
+   "2023": null,
+   "2024": null,
+   "2025": null
+  },
+  "divs25": {
+   "Construction & Evaluation": null,
+   "Practice Management": 0,
+   "Programming & Analysis": null,
+   "Project Development & Documentation": null,
+   "Project Management": null,
+   "Project Planning & Design": null
+  }
+ },
+ "Morgan State University": {
+  "state": "Maryland",
+  "n25": 6,
+  "q25": true,
+  "avg25": 28.5,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 39.5,
+  "ext5": 1,
+  "yavg": {
+   "2021": 51.833333333333336,
+   "2022": 40.666666666666664,
+   "2023": 42.166666666666664,
+   "2024": 34.333333333333336,
+   "2025": 28.5
+  },
+  "divs25": {
+   "Construction & Evaluation": 71,
+   "Practice Management": 24,
+   "Programming & Analysis": 22,
+   "Project Development & Documentation": 14,
+   "Project Management": 20,
+   "Project Planning & Design": 20
+  }
+ },
+ "University of Maryland": {
+  "state": "Maryland",
+  "n25": 6,
+  "q25": true,
+  "avg25": 52.833333333333336,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 61.3,
+  "ext5": 0,
+  "yavg": {
+   "2021": 56.166666666666664,
+   "2022": 68.33333333333333,
+   "2023": 67.83333333333333,
+   "2024": 61.333333333333336,
+   "2025": 52.833333333333336
+  },
+  "divs25": {
+   "Construction & Evaluation": 48,
+   "Practice Management": 37,
+   "Programming & Analysis": 55,
+   "Project Development & Documentation": 45,
+   "Project Management": 67,
+   "Project Planning & Design": 65
+  }
+ },
+ "Boston Architectural College": {
+  "state": "Massachusetts",
+  "n25": 6,
+  "q25": true,
+  "avg25": 49.666666666666664,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 51.333333333333336,
+  "ext5": 0,
+  "yavg": {
+   "2021": 55.166666666666664,
+   "2022": 48.833333333333336,
+   "2023": 52.333333333333336,
+   "2024": 50.666666666666664,
+   "2025": 49.666666666666664
+  },
+  "divs25": {
+   "Construction & Evaluation": 49,
+   "Practice Management": 46,
+   "Programming & Analysis": 49,
+   "Project Development & Documentation": 50,
+   "Project Management": 61,
+   "Project Planning & Design": 43
+  }
+ },
+ "Harvard University": {
+  "state": "Massachusetts",
+  "n25": 6,
+  "q25": true,
+  "avg25": 69,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 73.5,
+  "ext5": 0,
+  "yavg": {
+   "2021": 73,
+   "2022": 75.5,
+   "2023": 77.83333333333333,
+   "2024": 72.16666666666667,
+   "2025": 69
+  },
+  "divs25": {
+   "Construction & Evaluation": 65,
+   "Practice Management": 66,
+   "Programming & Analysis": 68,
+   "Project Development & Documentation": 79,
+   "Project Management": 70,
+   "Project Planning & Design": 66
+  }
+ },
+ "Massachusetts College of Art & Design": {
+  "state": "Massachusetts",
+  "n25": 6,
+  "q25": true,
+  "avg25": 70.5,
+  "ext25": 1,
+  "cells": 30,
+  "avg5": 53.166666666666664,
+  "ext5": 7,
+  "yavg": {
+   "2021": 31.166666666666668,
+   "2022": 42.5,
+   "2023": 65.66666666666667,
+   "2024": 56,
+   "2025": 70.5
+  },
+  "divs25": {
+   "Construction & Evaluation": 80,
+   "Practice Management": 55,
+   "Programming & Analysis": 75,
+   "Project Development & Documentation": 50,
+   "Project Management": 100,
+   "Project Planning & Design": 63
+  }
+ },
+ "Massachusetts Institute of Technology": {
+  "state": "Massachusetts",
+  "n25": 6,
+  "q25": true,
+  "avg25": 59.833333333333336,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 74.9,
+  "ext5": 0,
+  "yavg": {
+   "2021": 80.66666666666667,
+   "2022": 75,
+   "2023": 71.83333333333333,
+   "2024": 87.16666666666667,
+   "2025": 59.833333333333336
+  },
+  "divs25": {
+   "Construction & Evaluation": 67,
+   "Practice Management": 55,
+   "Programming & Analysis": 60,
+   "Project Development & Documentation": 60,
+   "Project Management": 50,
+   "Project Planning & Design": 67
+  }
+ },
+ "Northeastern University": {
+  "state": "Massachusetts",
+  "n25": 6,
+  "q25": true,
+  "avg25": 60.833333333333336,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 65.96666666666667,
+  "ext5": 0,
+  "yavg": {
+   "2021": 64.83333333333333,
+   "2022": 71.33333333333333,
+   "2023": 61.5,
+   "2024": 71.33333333333333,
+   "2025": 60.833333333333336
+  },
+  "divs25": {
+   "Construction & Evaluation": 62,
+   "Practice Management": 64,
+   "Programming & Analysis": 83,
+   "Project Development & Documentation": 42,
+   "Project Management": 74,
+   "Project Planning & Design": 40
+  }
+ },
+ "University of Massachusetts Amherst": {
+  "state": "Massachusetts",
+  "n25": 6,
+  "q25": true,
+  "avg25": 62.833333333333336,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 60.266666666666666,
+  "ext5": 0,
+  "yavg": {
+   "2021": 54.333333333333336,
+   "2022": 55.166666666666664,
+   "2023": 65.33333333333333,
+   "2024": 63.666666666666664,
+   "2025": 62.833333333333336
+  },
+  "divs25": {
+   "Construction & Evaluation": 60,
+   "Practice Management": 63,
+   "Programming & Analysis": 80,
+   "Project Development & Documentation": 67,
+   "Project Management": 44,
+   "Project Planning & Design": 63
+  }
+ },
+ "Wentworth Institute of Technology": {
+  "state": "Massachusetts",
+  "n25": 6,
+  "q25": true,
+  "avg25": 57.5,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 58.56666666666667,
+  "ext5": 0,
+  "yavg": {
+   "2021": 56,
+   "2022": 56.833333333333336,
+   "2023": 64,
+   "2024": 58.5,
+   "2025": 57.5
+  },
+  "divs25": {
+   "Construction & Evaluation": 67,
+   "Practice Management": 53,
+   "Programming & Analysis": 63,
+   "Project Development & Documentation": 51,
+   "Project Management": 68,
+   "Project Planning & Design": 43
+  }
+ },
+ "Andrews University": {
+  "state": "Michigan",
+  "n25": 6,
+  "q25": true,
+  "avg25": 48,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 50.2,
+  "ext5": 1,
+  "yavg": {
+   "2021": 69.33333333333333,
+   "2022": 42.5,
+   "2023": 40.833333333333336,
+   "2024": 50.333333333333336,
+   "2025": 48
+  },
+  "divs25": {
+   "Construction & Evaluation": 57,
+   "Practice Management": 45,
+   "Programming & Analysis": 53,
+   "Project Development & Documentation": 27,
+   "Project Management": 56,
+   "Project Planning & Design": 50
+  }
+ },
+ "Kendall College of Art and Design of Ferris State University": {
+  "state": "Michigan",
+  "n25": 6,
+  "q25": true,
+  "avg25": 45.833333333333336,
+  "ext25": 3,
+  "cells": 28,
+  "avg5": 43.32142857142857,
+  "ext5": 10,
+  "yavg": {
+   "2021": 31.666666666666668,
+   "2022": 71.66666666666667,
+   "2023": null,
+   "2024": null,
+   "2025": 45.833333333333336
+  },
+  "divs25": {
+   "Construction & Evaluation": 75,
+   "Practice Management": 100,
+   "Programming & Analysis": 50,
+   "Project Development & Documentation": 0,
+   "Project Management": 50,
+   "Project Planning & Design": 0
+  }
+ },
+ "Lawrence Technological University": {
+  "state": "Michigan",
+  "n25": 6,
+  "q25": true,
+  "avg25": 55.5,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 57.06666666666667,
+  "ext5": 0,
+  "yavg": {
+   "2021": 57.666666666666664,
+   "2022": 55.5,
+   "2023": 58.166666666666664,
+   "2024": 58.5,
+   "2025": 55.5
+  },
+  "divs25": {
+   "Construction & Evaluation": 63,
+   "Practice Management": 60,
+   "Programming & Analysis": 46,
+   "Project Development & Documentation": 59,
+   "Project Management": 61,
+   "Project Planning & Design": 44
+  }
+ },
+ "University of Detroit - Mercy": {
+  "state": "Michigan",
+  "n25": 6,
+  "q25": true,
+  "avg25": 54.666666666666664,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 50.233333333333334,
+  "ext5": 0,
+  "yavg": {
+   "2021": 52,
+   "2022": 50.5,
+   "2023": 46.666666666666664,
+   "2024": 47.333333333333336,
+   "2025": 54.666666666666664
+  },
+  "divs25": {
+   "Construction & Evaluation": 48,
+   "Practice Management": 41,
+   "Programming & Analysis": 38,
+   "Project Development & Documentation": 65,
+   "Project Management": 76,
+   "Project Planning & Design": 60
+  }
+ },
+ "University of Michigan": {
+  "state": "Michigan",
+  "n25": 6,
+  "q25": true,
+  "avg25": 60,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 63.46666666666667,
+  "ext5": 0,
+  "yavg": {
+   "2021": 64.66666666666667,
+   "2022": 66.66666666666667,
+   "2023": 64.5,
+   "2024": 61.5,
+   "2025": 60
+  },
+  "divs25": {
+   "Construction & Evaluation": 63,
+   "Practice Management": 54,
+   "Programming & Analysis": 67,
+   "Project Development & Documentation": 58,
+   "Project Management": 68,
+   "Project Planning & Design": 50
+  }
+ },
+ "Dunwoody College of Technology": {
+  "state": "Minnesota",
+  "n25": 6,
+  "q25": true,
+  "avg25": 49.666666666666664,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 62,
+  "ext5": 6,
+  "yavg": {
+   "2021": 83.33333333333333,
+   "2022": 55.5,
+   "2023": 70.66666666666667,
+   "2024": 50.833333333333336,
+   "2025": 49.666666666666664
+  },
+  "divs25": {
+   "Construction & Evaluation": 43,
+   "Practice Management": 40,
+   "Programming & Analysis": 67,
+   "Project Development & Documentation": 67,
+   "Project Management": 38,
+   "Project Planning & Design": 43
+  }
+ },
+ "University of Minnesota": {
+  "state": "Minnesota",
+  "n25": 6,
+  "q25": true,
+  "avg25": 62.166666666666664,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 62.166666666666664,
+  "ext5": 0,
+  "yavg": {
+   "2021": 56.833333333333336,
+   "2022": 60.333333333333336,
+   "2023": 62.333333333333336,
+   "2024": 69.16666666666667,
+   "2025": 62.166666666666664
+  },
+  "divs25": {
+   "Construction & Evaluation": 63,
+   "Practice Management": 56,
+   "Programming & Analysis": 71,
+   "Project Development & Documentation": 62,
+   "Project Management": 58,
+   "Project Planning & Design": 63
+  }
+ },
+ "Mississippi State University": {
+  "state": "Mississippi",
+  "n25": 6,
+  "q25": true,
+  "avg25": 62,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 59.6,
+  "ext5": 0,
+  "yavg": {
+   "2021": 61.333333333333336,
+   "2022": 61.5,
+   "2023": 58.5,
+   "2024": 54.666666666666664,
+   "2025": 62
+  },
+  "divs25": {
+   "Construction & Evaluation": 75,
+   "Practice Management": 54,
+   "Programming & Analysis": 60,
+   "Project Development & Documentation": 62,
+   "Project Management": 76,
+   "Project Planning & Design": 45
+  }
+ },
+ "Drury University": {
+  "state": "Missouri",
+  "n25": 6,
+  "q25": true,
+  "avg25": 54.666666666666664,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 63.166666666666664,
+  "ext5": 0,
+  "yavg": {
+   "2021": 66.16666666666667,
+   "2022": 67.33333333333333,
+   "2023": 66.16666666666667,
+   "2024": 61.5,
+   "2025": 54.666666666666664
+  },
+  "divs25": {
+   "Construction & Evaluation": 69,
+   "Practice Management": 44,
+   "Programming & Analysis": 70,
+   "Project Development & Documentation": 56,
+   "Project Management": 50,
+   "Project Planning & Design": 39
+  }
+ },
+ "Washington University in St. Louis": {
+  "state": "Missouri",
+  "n25": 6,
+  "q25": true,
+  "avg25": 65.83333333333333,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 63.1,
+  "ext5": 0,
+  "yavg": {
+   "2021": 59.666666666666664,
+   "2022": 60,
+   "2023": 65.16666666666667,
+   "2024": 64.83333333333333,
+   "2025": 65.83333333333333
+  },
+  "divs25": {
+   "Construction & Evaluation": 76,
+   "Practice Management": 63,
+   "Programming & Analysis": 67,
+   "Project Development & Documentation": 53,
+   "Project Management": 77,
+   "Project Planning & Design": 59
+  }
+ },
+ "Montana State University": {
+  "state": "Montana",
+  "n25": 6,
+  "q25": true,
+  "avg25": 81.16666666666667,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 69.86666666666666,
+  "ext5": 0,
+  "yavg": {
+   "2021": 61.333333333333336,
+   "2022": 60.166666666666664,
+   "2023": 68.33333333333333,
+   "2024": 78.33333333333333,
+   "2025": 81.16666666666667
+  },
+  "divs25": {
+   "Construction & Evaluation": 82,
+   "Practice Management": 70,
+   "Programming & Analysis": 93,
+   "Project Development & Documentation": 79,
+   "Project Management": 77,
+   "Project Planning & Design": 86
+  }
+ },
+ "University of Nebraska-Lincoln": {
+  "state": "Nebraska",
+  "n25": 6,
+  "q25": true,
+  "avg25": 61.833333333333336,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 66.1,
+  "ext5": 0,
+  "yavg": {
+   "2021": 63,
+   "2022": 65.16666666666667,
+   "2023": 69.33333333333333,
+   "2024": 71.16666666666667,
+   "2025": 61.833333333333336
+  },
+  "divs25": {
+   "Construction & Evaluation": 67,
+   "Practice Management": 62,
+   "Programming & Analysis": 52,
+   "Project Development & Documentation": 68,
+   "Project Management": 74,
+   "Project Planning & Design": 48
+  }
+ },
+ "University of Nevada, Las Vegas": {
+  "state": "Nevada",
+  "n25": 6,
+  "q25": true,
+  "avg25": 45,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 43.266666666666666,
+  "ext5": 0,
+  "yavg": {
+   "2021": 54.333333333333336,
+   "2022": 32.166666666666664,
+   "2023": 40.5,
+   "2024": 44.333333333333336,
+   "2025": 45
+  },
+  "divs25": {
+   "Construction & Evaluation": 56,
+   "Practice Management": 42,
+   "Programming & Analysis": 50,
+   "Project Development & Documentation": 53,
+   "Project Management": 40,
+   "Project Planning & Design": 29
+  }
+ },
+ "Kean University": {
+  "state": "New Jersey",
+  "n25": 5,
+  "q25": false,
+  "avg25": null,
+  "ext25": 4,
+  "cells": 6,
+  "avg5": null,
+  "ext5": 5,
+  "yavg": {
+   "2021": null,
+   "2022": null,
+   "2023": null,
+   "2024": null,
+   "2025": null
+  },
+  "divs25": {
+   "Construction & Evaluation": 100,
+   "Practice Management": 25,
+   "Programming & Analysis": 0,
+   "Project Development & Documentation": null,
+   "Project Management": 100,
+   "Project Planning & Design": 0
+  }
+ },
+ "New Jersey Institute of Technology": {
+  "state": "New Jersey",
+  "n25": 6,
+  "q25": true,
+  "avg25": 55,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 50.666666666666664,
+  "ext5": 0,
+  "yavg": {
+   "2021": 46.5,
+   "2022": 50.833333333333336,
+   "2023": 51.333333333333336,
+   "2024": 49.666666666666664,
+   "2025": 55
+  },
+  "divs25": {
+   "Construction & Evaluation": 62,
+   "Practice Management": 47,
+   "Programming & Analysis": 51,
+   "Project Development & Documentation": 56,
+   "Project Management": 66,
+   "Project Planning & Design": 48
+  }
+ },
+ "Princeton University": {
+  "state": "New Jersey",
+  "n25": 6,
+  "q25": true,
+  "avg25": 84.33333333333333,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 79.6,
+  "ext5": 0,
+  "yavg": {
+   "2021": 75.83333333333333,
+   "2022": 82.83333333333333,
+   "2023": 79,
+   "2024": 76,
+   "2025": 84.33333333333333
+  },
+  "divs25": {
+   "Construction & Evaluation": 94,
+   "Practice Management": 78,
+   "Programming & Analysis": 95,
+   "Project Development & Documentation": 72,
+   "Project Management": 88,
+   "Project Planning & Design": 79
+  }
+ },
+ "University of New Mexico": {
+  "state": "New Mexico",
+  "n25": 6,
+  "q25": true,
+  "avg25": 55.333333333333336,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 51.733333333333334,
+  "ext5": 0,
+  "yavg": {
+   "2021": 49.666666666666664,
+   "2022": 52.333333333333336,
+   "2023": 56.833333333333336,
+   "2024": 44.5,
+   "2025": 55.333333333333336
+  },
+  "divs25": {
+   "Construction & Evaluation": 58,
+   "Practice Management": 30,
+   "Programming & Analysis": 75,
+   "Project Development & Documentation": 56,
+   "Project Management": 82,
+   "Project Planning & Design": 31
+  }
+ },
+ "Alfred State SUNY College of Technology": {
+  "state": "New York",
+  "n25": 6,
+  "q25": true,
+  "avg25": 70,
+  "ext25": 1,
+  "cells": 30,
+  "avg5": 67.3,
+  "ext5": 4,
+  "yavg": {
+   "2021": 57.5,
+   "2022": 68.83333333333333,
+   "2023": 72.33333333333333,
+   "2024": 67.83333333333333,
+   "2025": 70
+  },
+  "divs25": {
+   "Construction & Evaluation": 75,
+   "Practice Management": 57,
+   "Programming & Analysis": 100,
+   "Project Development & Documentation": 63,
+   "Project Management": 75,
+   "Project Planning & Design": 50
+  }
+ },
+ "Columbia University": {
+  "state": "New York",
+  "n25": 6,
+  "q25": true,
+  "avg25": 61.166666666666664,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 64.16666666666667,
+  "ext5": 0,
+  "yavg": {
+   "2021": 61.666666666666664,
+   "2022": 67.83333333333333,
+   "2023": 66,
+   "2024": 64.16666666666667,
+   "2025": 61.166666666666664
+  },
+  "divs25": {
+   "Construction & Evaluation": 65,
+   "Practice Management": 65,
+   "Programming & Analysis": 66,
+   "Project Development & Documentation": 50,
+   "Project Management": 76,
+   "Project Planning & Design": 45
+  }
+ },
+ "Cooper Union": {
+  "state": "New York",
+  "n25": 6,
+  "q25": true,
+  "avg25": 61,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 57.233333333333334,
+  "ext5": 0,
+  "yavg": {
+   "2021": 59.166666666666664,
+   "2022": 44,
+   "2023": 65,
+   "2024": 57,
+   "2025": 61
+  },
+  "divs25": {
+   "Construction & Evaluation": 62,
+   "Practice Management": 75,
+   "Programming & Analysis": 44,
+   "Project Development & Documentation": 75,
+   "Project Management": 64,
+   "Project Planning & Design": 46
+  }
+ },
+ "Cornell University": {
+  "state": "New York",
+  "n25": 6,
+  "q25": true,
+  "avg25": 64,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 66.13333333333334,
+  "ext5": 0,
+  "yavg": {
+   "2021": 65.66666666666667,
+   "2022": 68.83333333333333,
+   "2023": 69.66666666666667,
+   "2024": 62.5,
+   "2025": 64
+  },
+  "divs25": {
+   "Construction & Evaluation": 57,
+   "Practice Management": 70,
+   "Programming & Analysis": 76,
+   "Project Development & Documentation": 60,
+   "Project Management": 71,
+   "Project Planning & Design": 50
+  }
+ },
+ "New York City College of Technology": {
+  "state": "New York",
+  "n25": 6,
+  "q25": true,
+  "avg25": 58.333333333333336,
+  "ext25": 1,
+  "cells": 9,
+  "avg5": null,
+  "ext5": 3,
+  "yavg": {
+   "2021": null,
+   "2022": null,
+   "2023": null,
+   "2024": null,
+   "2025": 58.333333333333336
+  },
+  "divs25": {
+   "Construction & Evaluation": 67,
+   "Practice Management": 67,
+   "Programming & Analysis": 33,
+   "Project Development & Documentation": 100,
+   "Project Management": 50,
+   "Project Planning & Design": 33
+  }
+ },
+ "New York Institute of Technology": {
+  "state": "New York",
+  "n25": 6,
+  "q25": true,
+  "avg25": 38.833333333333336,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 39.56666666666667,
+  "ext5": 0,
+  "yavg": {
+   "2021": 38.333333333333336,
+   "2022": 40.833333333333336,
+   "2023": 40.5,
+   "2024": 39.333333333333336,
+   "2025": 38.833333333333336
+  },
+  "divs25": {
+   "Construction & Evaluation": 28,
+   "Practice Management": 27,
+   "Programming & Analysis": 43,
+   "Project Development & Documentation": 41,
+   "Project Management": 54,
+   "Project Planning & Design": 40
+  }
+ },
+ "New York Institute of Technology - Manhattan": {
+  "state": "New York",
+  "n25": 4,
+  "q25": false,
+  "avg25": null,
+  "ext25": 1,
+  "cells": 5,
+  "avg5": null,
+  "ext5": 2,
+  "yavg": {
+   "2021": null,
+   "2022": null,
+   "2023": null,
+   "2024": null,
+   "2025": null
+  },
+  "divs25": {
+   "Construction & Evaluation": 50,
+   "Practice Management": 67,
+   "Programming & Analysis": 0,
+   "Project Development & Documentation": null,
+   "Project Management": 67,
+   "Project Planning & Design": null
+  }
+ },
+ "Pratt Institute": {
+  "state": "New York",
+  "n25": 6,
+  "q25": true,
+  "avg25": 51.666666666666664,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 50.96666666666667,
+  "ext5": 0,
+  "yavg": {
+   "2021": 50.833333333333336,
+   "2022": 50.833333333333336,
+   "2023": 50.833333333333336,
+   "2024": 50.666666666666664,
+   "2025": 51.666666666666664
+  },
+  "divs25": {
+   "Construction & Evaluation": 54,
+   "Practice Management": 48,
+   "Programming & Analysis": 52,
+   "Project Development & Documentation": 48,
+   "Project Management": 62,
+   "Project Planning & Design": 46
+  }
+ },
+ "Rensselaer Polytechnic Institute": {
+  "state": "New York",
+  "n25": 6,
+  "q25": true,
+  "avg25": 67.16666666666667,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 65.86666666666666,
+  "ext5": 0,
+  "yavg": {
+   "2021": 61.5,
+   "2022": 71.33333333333333,
+   "2023": 66.83333333333333,
+   "2024": 62.5,
+   "2025": 67.16666666666667
+  },
+  "divs25": {
+   "Construction & Evaluation": 75,
+   "Practice Management": 69,
+   "Programming & Analysis": 75,
+   "Project Development & Documentation": 63,
+   "Project Management": 69,
+   "Project Planning & Design": 52
+  }
+ },
+ "Rochester Institute of Technology": {
+  "state": "New York",
+  "n25": 6,
+  "q25": true,
+  "avg25": 69.66666666666667,
+  "ext25": 1,
+  "cells": 29,
+  "avg5": 66.89655172413794,
+  "ext5": 9,
+  "yavg": {
+   "2021": 79.5,
+   "2022": null,
+   "2023": 67.16666666666667,
+   "2024": 70.66666666666667,
+   "2025": 69.66666666666667
+  },
+  "divs25": {
+   "Construction & Evaluation": 83,
+   "Practice Management": 50,
+   "Programming & Analysis": 100,
+   "Project Development & Documentation": 60,
+   "Project Management": 75,
+   "Project Planning & Design": 50
+  }
+ },
+ "Syracuse University": {
+  "state": "New York",
+  "n25": 6,
+  "q25": true,
+  "avg25": 61.5,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 59.4,
+  "ext5": 0,
+  "yavg": {
+   "2021": 51.666666666666664,
+   "2022": 60.333333333333336,
+   "2023": 66.33333333333333,
+   "2024": 57.166666666666664,
+   "2025": 61.5
+  },
+  "divs25": {
+   "Construction & Evaluation": 69,
+   "Practice Management": 54,
+   "Programming & Analysis": 61,
+   "Project Development & Documentation": 58,
+   "Project Management": 73,
+   "Project Planning & Design": 54
+  }
+ },
+ "The City College of New York": {
+  "state": "New York",
+  "n25": 6,
+  "q25": true,
+  "avg25": 42,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 42.8,
+  "ext5": 0,
+  "yavg": {
+   "2021": 41.333333333333336,
+   "2022": 43.166666666666664,
+   "2023": 47,
+   "2024": 40.5,
+   "2025": 42
+  },
+  "divs25": {
+   "Construction & Evaluation": 44,
+   "Practice Management": 38,
+   "Programming & Analysis": 45,
+   "Project Development & Documentation": 42,
+   "Project Management": 57,
+   "Project Planning & Design": 26
+  }
+ },
+ "The New School": {
+  "state": "New York",
+  "n25": 6,
+  "q25": true,
+  "avg25": 53.833333333333336,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 59.333333333333336,
+  "ext5": 1,
+  "yavg": {
+   "2021": 64.83333333333333,
+   "2022": 65.5,
+   "2023": 67.16666666666667,
+   "2024": 45.333333333333336,
+   "2025": 53.833333333333336
+  },
+  "divs25": {
+   "Construction & Evaluation": 50,
+   "Practice Management": 70,
+   "Programming & Analysis": 57,
+   "Project Development & Documentation": 40,
+   "Project Management": 73,
+   "Project Planning & Design": 33
+  }
+ },
+ "University at Buffalo, The State University of New York": {
+  "state": "New York",
+  "n25": 6,
+  "q25": true,
+  "avg25": 52.166666666666664,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 56.5,
+  "ext5": 0,
+  "yavg": {
+   "2021": 54.666666666666664,
+   "2022": 56.166666666666664,
+   "2023": 60.666666666666664,
+   "2024": 58.833333333333336,
+   "2025": 52.166666666666664
+  },
+  "divs25": {
+   "Construction & Evaluation": 64,
+   "Practice Management": 44,
+   "Programming & Analysis": 49,
+   "Project Development & Documentation": 60,
+   "Project Management": 58,
+   "Project Planning & Design": 38
+  }
+ },
+ "North Carolina State University": {
+  "state": "North Carolina",
+  "n25": 6,
+  "q25": true,
+  "avg25": 56.166666666666664,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 62.36666666666667,
+  "ext5": 0,
+  "yavg": {
+   "2021": 61,
+   "2022": 63.666666666666664,
+   "2023": 68.66666666666667,
+   "2024": 62.333333333333336,
+   "2025": 56.166666666666664
+  },
+  "divs25": {
+   "Construction & Evaluation": 61,
+   "Practice Management": 61,
+   "Programming & Analysis": 58,
+   "Project Development & Documentation": 57,
+   "Project Management": 63,
+   "Project Planning & Design": 37
+  }
+ },
+ "University of North Carolina at Charlotte": {
+  "state": "North Carolina",
+  "n25": 6,
+  "q25": true,
+  "avg25": 52.666666666666664,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 60.233333333333334,
+  "ext5": 0,
+  "yavg": {
+   "2021": 62.5,
+   "2022": 59.333333333333336,
+   "2023": 61.833333333333336,
+   "2024": 64.83333333333333,
+   "2025": 52.666666666666664
+  },
+  "divs25": {
+   "Construction & Evaluation": 64,
+   "Practice Management": 37,
+   "Programming & Analysis": 60,
+   "Project Development & Documentation": 44,
+   "Project Management": 60,
+   "Project Planning & Design": 51
+  }
+ },
+ "North Dakota State University": {
+  "state": "North Dakota",
+  "n25": 6,
+  "q25": true,
+  "avg25": 67,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 66.5,
+  "ext5": 0,
+  "yavg": {
+   "2021": 68.16666666666667,
+   "2022": 62,
+   "2023": 70,
+   "2024": 65.33333333333333,
+   "2025": 67
+  },
+  "divs25": {
+   "Construction & Evaluation": 68,
+   "Practice Management": 62,
+   "Programming & Analysis": 84,
+   "Project Development & Documentation": 72,
+   "Project Management": 61,
+   "Project Planning & Design": 55
+  }
+ },
+ "Dalhousie University": {
+  "state": "Nova Scotia",
+  "n25": 6,
+  "q25": true,
+  "avg25": 66.83333333333333,
+  "ext25": 1,
+  "cells": 26,
+  "avg5": 70.96153846153847,
+  "ext5": 14,
+  "yavg": {
+   "2021": null,
+   "2022": null,
+   "2023": 92.83333333333333,
+   "2024": 82.5,
+   "2025": 66.83333333333333
+  },
+  "divs25": {
+   "Construction & Evaluation": 71,
+   "Practice Management": 50,
+   "Programming & Analysis": 100,
+   "Project Development & Documentation": 50,
+   "Project Management": 80,
+   "Project Planning & Design": 50
+  }
+ },
+ "American University in Dubai": {
+  "state": "Non-US (no state listed)",
+  "n25": 2,
+  "q25": false,
+  "avg25": null,
+  "ext25": 1,
+  "cells": 4,
+  "avg5": null,
+  "ext5": 3,
+  "yavg": {
+   "2021": null,
+   "2022": null,
+   "2023": null,
+   "2024": null,
+   "2025": null
+  },
+  "divs25": {
+   "Construction & Evaluation": null,
+   "Practice Management": 50,
+   "Programming & Analysis": null,
+   "Project Development & Documentation": null,
+   "Project Management": 0,
+   "Project Planning & Design": null
+  }
+ },
+ "American University of Sharjah": {
+  "state": "Non-US (no state listed)",
+  "n25": 6,
+  "q25": true,
+  "avg25": 31.5,
+  "ext25": 1,
+  "cells": 30,
+  "avg5": 42.233333333333334,
+  "ext5": 8,
+  "yavg": {
+   "2021": 28.666666666666668,
+   "2022": 49.166666666666664,
+   "2023": 47.833333333333336,
+   "2024": 54,
+   "2025": 31.5
+  },
+  "divs25": {
+   "Construction & Evaluation": 0,
+   "Practice Management": 33,
+   "Programming & Analysis": 50,
+   "Project Development & Documentation": 13,
+   "Project Management": 50,
+   "Project Planning & Design": 43
+  }
+ },
+ "Lebanese American University": {
+  "state": "Non-US (no state listed)",
+  "n25": 5,
+  "q25": false,
+  "avg25": null,
+  "ext25": 3,
+  "cells": 17,
+  "avg5": null,
+  "ext5": 12,
+  "yavg": {
+   "2021": null,
+   "2022": null,
+   "2023": null,
+   "2024": 66.66666666666667,
+   "2025": null
+  },
+  "divs25": {
+   "Construction & Evaluation": 0,
+   "Practice Management": 20,
+   "Programming & Analysis": 0,
+   "Project Development & Documentation": null,
+   "Project Management": 67,
+   "Project Planning & Design": 100
+  }
+ },
+ "Bowling Green State University": {
+  "state": "Ohio",
+  "n25": 6,
+  "q25": true,
+  "avg25": 68.33333333333333,
+  "ext25": 1,
+  "cells": 29,
+  "avg5": 63.58620689655172,
+  "ext5": 9,
+  "yavg": {
+   "2021": 65.66666666666667,
+   "2022": 73.66666666666667,
+   "2023": null,
+   "2024": 49.5,
+   "2025": 68.33333333333333
+  },
+  "divs25": {
+   "Construction & Evaluation": 67,
+   "Practice Management": 71,
+   "Programming & Analysis": 100,
+   "Project Development & Documentation": 80,
+   "Project Management": 63,
+   "Project Planning & Design": 29
+  }
+ },
+ "Kent State University": {
+  "state": "Ohio",
+  "n25": 6,
+  "q25": true,
+  "avg25": 65.5,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 68.23333333333333,
+  "ext5": 0,
+  "yavg": {
+   "2021": 67.66666666666667,
+   "2022": 72.16666666666667,
+   "2023": 69.33333333333333,
+   "2024": 66.5,
+   "2025": 65.5
+  },
+  "divs25": {
+   "Construction & Evaluation": 69,
+   "Practice Management": 59,
+   "Programming & Analysis": 70,
+   "Project Development & Documentation": 60,
+   "Project Management": 73,
+   "Project Planning & Design": 62
+  }
+ },
+ "Miami University": {
+  "state": "Ohio",
+  "n25": 6,
+  "q25": true,
+  "avg25": 42.333333333333336,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 57.53333333333333,
+  "ext5": 1,
+  "yavg": {
+   "2021": 61.166666666666664,
+   "2022": 60.666666666666664,
+   "2023": 68.33333333333333,
+   "2024": 55.166666666666664,
+   "2025": 42.333333333333336
+  },
+  "divs25": {
+   "Construction & Evaluation": 50,
+   "Practice Management": 33,
+   "Programming & Analysis": 30,
+   "Project Development & Documentation": 58,
+   "Project Management": 50,
+   "Project Planning & Design": 33
+  }
+ },
+ "Ohio State University": {
+  "state": "Ohio",
+  "n25": 6,
+  "q25": true,
+  "avg25": 68.16666666666667,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 72.13333333333334,
+  "ext5": 1,
+  "yavg": {
+   "2021": 78.5,
+   "2022": 69.83333333333333,
+   "2023": 71.16666666666667,
+   "2024": 73,
+   "2025": 68.16666666666667
+  },
+  "divs25": {
+   "Construction & Evaluation": 63,
+   "Practice Management": 75,
+   "Programming & Analysis": 67,
+   "Project Development & Documentation": 50,
+   "Project Management": 86,
+   "Project Planning & Design": 68
+  }
+ },
+ "University of Cincinnati": {
+  "state": "Ohio",
+  "n25": 6,
+  "q25": true,
+  "avg25": 72.16666666666667,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 65.43333333333334,
+  "ext5": 0,
+  "yavg": {
+   "2021": 66.16666666666667,
+   "2022": 56.333333333333336,
+   "2023": 60.333333333333336,
+   "2024": 72.16666666666667,
+   "2025": 72.16666666666667
+  },
+  "divs25": {
+   "Construction & Evaluation": 69,
+   "Practice Management": 65,
+   "Programming & Analysis": 77,
+   "Project Development & Documentation": 80,
+   "Project Management": 67,
+   "Project Planning & Design": 75
+  }
+ },
+ "Oklahoma State University": {
+  "state": "Oklahoma",
+  "n25": 6,
+  "q25": true,
+  "avg25": 55.166666666666664,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 59.7,
+  "ext5": 0,
+  "yavg": {
+   "2021": 62.5,
+   "2022": 63.333333333333336,
+   "2023": 62.666666666666664,
+   "2024": 54.833333333333336,
+   "2025": 55.166666666666664
+  },
+  "divs25": {
+   "Construction & Evaluation": 71,
+   "Practice Management": 50,
+   "Programming & Analysis": 47,
+   "Project Development & Documentation": 47,
+   "Project Management": 76,
+   "Project Planning & Design": 40
+  }
+ },
+ "University of Oklahoma": {
+  "state": "Oklahoma",
+  "n25": 6,
+  "q25": true,
+  "avg25": 55.666666666666664,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 55.96666666666667,
+  "ext5": 0,
+  "yavg": {
+   "2021": 53.666666666666664,
+   "2022": 57,
+   "2023": 54.666666666666664,
+   "2024": 58.833333333333336,
+   "2025": 55.666666666666664
+  },
+  "divs25": {
+   "Construction & Evaluation": 69,
+   "Practice Management": 44,
+   "Programming & Analysis": 62,
+   "Project Development & Documentation": 49,
+   "Project Management": 62,
+   "Project Planning & Design": 48
+  }
+ },
+ "Carleton University": {
+  "state": "Ontario",
+  "n25": 6,
+  "q25": true,
+  "avg25": 75.33333333333333,
+  "ext25": 2,
+  "cells": 30,
+  "avg5": 64.7,
+  "ext5": 11,
+  "yavg": {
+   "2021": 52.333333333333336,
+   "2022": 47.666666666666664,
+   "2023": 69,
+   "2024": 79.16666666666667,
+   "2025": 75.33333333333333
+  },
+  "divs25": {
+   "Construction & Evaluation": 67,
+   "Practice Management": 60,
+   "Programming & Analysis": 75,
+   "Project Development & Documentation": 100,
+   "Project Management": 100,
+   "Project Planning & Design": 50
+  }
+ },
+ "Ryerson University": {
+  "state": "Ontario",
+  "n25": 3,
+  "q25": false,
+  "avg25": null,
+  "ext25": 3,
+  "cells": 20,
+  "avg5": null,
+  "ext5": 15,
+  "yavg": {
+   "2021": null,
+   "2022": null,
+   "2023": null,
+   "2024": 79.16666666666667,
+   "2025": null
+  },
+  "divs25": {
+   "Construction & Evaluation": 100,
+   "Practice Management": null,
+   "Programming & Analysis": 0,
+   "Project Development & Documentation": null,
+   "Project Management": null,
+   "Project Planning & Design": 0
+  }
+ },
+ "University of Toronto": {
+  "state": "Ontario",
+  "n25": 6,
+  "q25": true,
+  "avg25": 51.333333333333336,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 63.733333333333334,
+  "ext5": 3,
+  "yavg": {
+   "2021": 69,
+   "2022": 64.66666666666667,
+   "2023": 66.16666666666667,
+   "2024": 67.5,
+   "2025": 51.333333333333336
+  },
+  "divs25": {
+   "Construction & Evaluation": 50,
+   "Practice Management": 43,
+   "Programming & Analysis": 54,
+   "Project Development & Documentation": 60,
+   "Project Management": 38,
+   "Project Planning & Design": 63
+  }
+ },
+ "University of Waterloo": {
+  "state": "Ontario",
+  "n25": 6,
+  "q25": true,
+  "avg25": 91.66666666666667,
+  "ext25": 5,
+  "cells": 29,
+  "avg5": 85.65517241379311,
+  "ext5": 20,
+  "yavg": {
+   "2021": 79.16666666666667,
+   "2022": 90.33333333333333,
+   "2023": 83.33333333333333,
+   "2024": null,
+   "2025": 91.66666666666667
+  },
+  "divs25": {
+   "Construction & Evaluation": 100,
+   "Practice Management": 50,
+   "Programming & Analysis": 100,
+   "Project Development & Documentation": 100,
+   "Project Management": 100,
+   "Project Planning & Design": 100
+  }
+ },
+ "Portland State University": {
+  "state": "Oregon",
+  "n25": 6,
+  "q25": true,
+  "avg25": 60.166666666666664,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 65.13333333333334,
+  "ext5": 1,
+  "yavg": {
+   "2021": 67.16666666666667,
+   "2022": 53.666666666666664,
+   "2023": 76.16666666666667,
+   "2024": 68.5,
+   "2025": 60.166666666666664
+  },
+  "divs25": {
+   "Construction & Evaluation": 67,
+   "Practice Management": 46,
+   "Programming & Analysis": 83,
+   "Project Development & Documentation": 62,
+   "Project Management": 67,
+   "Project Planning & Design": 36
+  }
+ },
+ "University of Oregon": {
+  "state": "Oregon",
+  "n25": 6,
+  "q25": true,
+  "avg25": 65.16666666666667,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 68.83333333333333,
+  "ext5": 0,
+  "yavg": {
+   "2021": 71,
+   "2022": 69,
+   "2023": 70.16666666666667,
+   "2024": 68.83333333333333,
+   "2025": 65.16666666666667
+  },
+  "divs25": {
+   "Construction & Evaluation": 61,
+   "Practice Management": 63,
+   "Programming & Analysis": 78,
+   "Project Development & Documentation": 64,
+   "Project Management": 65,
+   "Project Planning & Design": 60
+  }
+ },
+ "Carnegie Mellon University": {
+  "state": "Pennsylvania",
+  "n25": 6,
+  "q25": true,
+  "avg25": 79,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 73.46666666666667,
+  "ext5": 0,
+  "yavg": {
+   "2021": 67,
+   "2022": 78,
+   "2023": 72.5,
+   "2024": 70.83333333333333,
+   "2025": 79
+  },
+  "divs25": {
+   "Construction & Evaluation": 81,
+   "Practice Management": 78,
+   "Programming & Analysis": 78,
+   "Project Development & Documentation": 85,
+   "Project Management": 84,
+   "Project Planning & Design": 68
+  }
+ },
+ "Drexel University": {
+  "state": "Pennsylvania",
+  "n25": 6,
+  "q25": true,
+  "avg25": 52.166666666666664,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 61.266666666666666,
+  "ext5": 0,
+  "yavg": {
+   "2021": 57.166666666666664,
+   "2022": 65.5,
+   "2023": 66.66666666666667,
+   "2024": 64.83333333333333,
+   "2025": 52.166666666666664
+  },
+  "divs25": {
+   "Construction & Evaluation": 56,
+   "Practice Management": 42,
+   "Programming & Analysis": 67,
+   "Project Development & Documentation": 48,
+   "Project Management": 60,
+   "Project Planning & Design": 40
+  }
+ },
+ "Marywood University": {
+  "state": "Pennsylvania",
+  "n25": 6,
+  "q25": true,
+  "avg25": 60.666666666666664,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 57.666666666666664,
+  "ext5": 0,
+  "yavg": {
+   "2021": 52,
+   "2022": 64.16666666666667,
+   "2023": 58.666666666666664,
+   "2024": 52.833333333333336,
+   "2025": 60.666666666666664
+  },
+  "divs25": {
+   "Construction & Evaluation": 53,
+   "Practice Management": 62,
+   "Programming & Analysis": 88,
+   "Project Development & Documentation": 59,
+   "Project Management": 63,
+   "Project Planning & Design": 39
+  }
+ },
+ "Pennsylvania State University": {
+  "state": "Pennsylvania",
+  "n25": 6,
+  "q25": true,
+  "avg25": 72.83333333333333,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 68.23333333333333,
+  "ext5": 0,
+  "yavg": {
+   "2021": 68.5,
+   "2022": 65.5,
+   "2023": 65.33333333333333,
+   "2024": 69,
+   "2025": 72.83333333333333
+  },
+  "divs25": {
+   "Construction & Evaluation": 83,
+   "Practice Management": 81,
+   "Programming & Analysis": 72,
+   "Project Development & Documentation": 57,
+   "Project Management": 78,
+   "Project Planning & Design": 66
+  }
+ },
+ "Philadelphia University": {
+  "state": "Pennsylvania",
+  "n25": 6,
+  "q25": true,
+  "avg25": 69.5,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 64.5,
+  "ext5": 0,
+  "yavg": {
+   "2021": 62,
+   "2022": 54,
+   "2023": 65.83333333333333,
+   "2024": 71.16666666666667,
+   "2025": 69.5
+  },
+  "divs25": {
+   "Construction & Evaluation": 84,
+   "Practice Management": 68,
+   "Programming & Analysis": 78,
+   "Project Development & Documentation": 57,
+   "Project Management": 73,
+   "Project Planning & Design": 57
+  }
+ },
+ "Temple University": {
+  "state": "Pennsylvania",
+  "n25": 6,
+  "q25": true,
+  "avg25": 58.5,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 58.63333333333333,
+  "ext5": 0,
+  "yavg": {
+   "2021": 53.166666666666664,
+   "2022": 61.166666666666664,
+   "2023": 56,
+   "2024": 64.33333333333333,
+   "2025": 58.5
+  },
+  "divs25": {
+   "Construction & Evaluation": 80,
+   "Practice Management": 52,
+   "Programming & Analysis": 63,
+   "Project Development & Documentation": 53,
+   "Project Management": 58,
+   "Project Planning & Design": 45
+  }
+ },
+ "Thomas Jefferson University": {
+  "state": "Pennsylvania",
+  "n25": 6,
+  "q25": true,
+  "avg25": 61.333333333333336,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 57.1,
+  "ext5": 4,
+  "yavg": {
+   "2021": 21.666666666666668,
+   "2022": 68.66666666666667,
+   "2023": 64.33333333333333,
+   "2024": 69.5,
+   "2025": 61.333333333333336
+  },
+  "divs25": {
+   "Construction & Evaluation": 70,
+   "Practice Management": 61,
+   "Programming & Analysis": 61,
+   "Project Development & Documentation": 64,
+   "Project Management": 77,
+   "Project Planning & Design": 35
+  }
+ },
+ "University of Pennsylvania": {
+  "state": "Pennsylvania",
+  "n25": 6,
+  "q25": true,
+  "avg25": 69.33333333333333,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 61.8,
+  "ext5": 0,
+  "yavg": {
+   "2021": 55,
+   "2022": 60.5,
+   "2023": 64.33333333333333,
+   "2024": 59.833333333333336,
+   "2025": 69.33333333333333
+  },
+  "divs25": {
+   "Construction & Evaluation": 76,
+   "Practice Management": 75,
+   "Programming & Analysis": 71,
+   "Project Development & Documentation": 60,
+   "Project Management": 79,
+   "Project Planning & Design": 55
+  }
+ },
+ "Polytechnic University of Puerto Rico": {
+  "state": "Puerto Rico",
+  "n25": 6,
+  "q25": true,
+  "avg25": 26.5,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 32.7,
+  "ext5": 0,
+  "yavg": {
+   "2021": 39,
+   "2022": 32.666666666666664,
+   "2023": 35.666666666666664,
+   "2024": 29.666666666666668,
+   "2025": 26.5
+  },
+  "divs25": {
+   "Construction & Evaluation": 30,
+   "Practice Management": 23,
+   "Programming & Analysis": 28,
+   "Project Development & Documentation": 19,
+   "Project Management": 44,
+   "Project Planning & Design": 15
+  }
+ },
+ "Pontifical Catholic University of Puerto Rico": {
+  "state": "Puerto Rico",
+  "n25": 6,
+  "q25": true,
+  "avg25": 26.333333333333332,
+  "ext25": 2,
+  "cells": 30,
+  "avg5": 35.96666666666667,
+  "ext5": 2,
+  "yavg": {
+   "2021": 42,
+   "2022": 41.333333333333336,
+   "2023": 37.333333333333336,
+   "2024": 32.833333333333336,
+   "2025": 26.333333333333332
+  },
+  "divs25": {
+   "Construction & Evaluation": 33,
+   "Practice Management": 25,
+   "Programming & Analysis": 57,
+   "Project Development & Documentation": 0,
+   "Project Management": 43,
+   "Project Planning & Design": 0
+  }
+ },
+ "Universidad Ana G. M\u00e9ndez": {
+  "state": "Puerto Rico",
+  "n25": 1,
+  "q25": false,
+  "avg25": null,
+  "ext25": 1,
+  "cells": 7,
+  "avg5": null,
+  "ext5": 7,
+  "yavg": {
+   "2021": null,
+   "2022": null,
+   "2023": null,
+   "2024": null,
+   "2025": null
+  },
+  "divs25": {
+   "Construction & Evaluation": 0,
+   "Practice Management": null,
+   "Programming & Analysis": null,
+   "Project Development & Documentation": null,
+   "Project Management": null,
+   "Project Planning & Design": null
+  }
+ },
+ "University of Puerto Rico": {
+  "state": "Puerto Rico",
+  "n25": 6,
+  "q25": true,
+  "avg25": 34,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 38.86666666666667,
+  "ext5": 0,
+  "yavg": {
+   "2021": 42.166666666666664,
+   "2022": 40.833333333333336,
+   "2023": 40.666666666666664,
+   "2024": 36.666666666666664,
+   "2025": 34
+  },
+  "divs25": {
+   "Construction & Evaluation": 37,
+   "Practice Management": 28,
+   "Programming & Analysis": 28,
+   "Project Development & Documentation": 35,
+   "Project Management": 38,
+   "Project Planning & Design": 38
+  }
+ },
+ "McGill University": {
+  "state": "Quebec",
+  "n25": 6,
+  "q25": true,
+  "avg25": 83.33333333333333,
+  "ext25": 4,
+  "cells": 29,
+  "avg5": 80.72413793103448,
+  "ext5": 12,
+  "yavg": {
+   "2021": 83,
+   "2022": 73.5,
+   "2023": null,
+   "2024": 86.16666666666667,
+   "2025": 83.33333333333333
+  },
+  "divs25": {
+   "Construction & Evaluation": 100,
+   "Practice Management": 50,
+   "Programming & Analysis": 100,
+   "Project Development & Documentation": 100,
+   "Project Management": 50,
+   "Project Planning & Design": 100
+  }
+ },
+ "Universite Laval": {
+  "state": "Quebec",
+  "n25": 1,
+  "q25": false,
+  "avg25": null,
+  "ext25": 0,
+  "cells": 17,
+  "avg5": null,
+  "ext5": 14,
+  "yavg": {
+   "2021": null,
+   "2022": null,
+   "2023": 90.33333333333333,
+   "2024": null,
+   "2025": null
+  },
+  "divs25": {
+   "Construction & Evaluation": null,
+   "Practice Management": null,
+   "Programming & Analysis": 50,
+   "Project Development & Documentation": null,
+   "Project Management": null,
+   "Project Planning & Design": null
+  }
+ },
+ "University of Montreal": {
+  "state": "Quebec",
+  "n25": 2,
+  "q25": false,
+  "avg25": null,
+  "ext25": 2,
+  "cells": 14,
+  "avg5": null,
+  "ext5": 8,
+  "yavg": {
+   "2021": null,
+   "2022": null,
+   "2023": null,
+   "2024": 58.333333333333336,
+   "2025": null
+  },
+  "divs25": {
+   "Construction & Evaluation": null,
+   "Practice Management": 100,
+   "Programming & Analysis": null,
+   "Project Development & Documentation": null,
+   "Project Management": 100,
+   "Project Planning & Design": null
+  }
+ },
+ "Rhode Island School of Design": {
+  "state": "Rhode Island",
+  "n25": 6,
+  "q25": true,
+  "avg25": 68.33333333333333,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 60.46666666666667,
+  "ext5": 0,
+  "yavg": {
+   "2021": 57.5,
+   "2022": 62,
+   "2023": 61.666666666666664,
+   "2024": 52.833333333333336,
+   "2025": 68.33333333333333
+  },
+  "divs25": {
+   "Construction & Evaluation": 66,
+   "Practice Management": 58,
+   "Programming & Analysis": 65,
+   "Project Development & Documentation": 74,
+   "Project Management": 80,
+   "Project Planning & Design": 67
+  }
+ },
+ "Roger Williams University": {
+  "state": "Rhode Island",
+  "n25": 6,
+  "q25": true,
+  "avg25": 58.333333333333336,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 60.166666666666664,
+  "ext5": 0,
+  "yavg": {
+   "2021": 58,
+   "2022": 62.5,
+   "2023": 62,
+   "2024": 60,
+   "2025": 58.333333333333336
+  },
+  "divs25": {
+   "Construction & Evaluation": 70,
+   "Practice Management": 53,
+   "Programming & Analysis": 66,
+   "Project Development & Documentation": 56,
+   "Project Management": 67,
+   "Project Planning & Design": 38
+  }
+ },
+ "Clemson University": {
+  "state": "South Carolina",
+  "n25": 6,
+  "q25": true,
+  "avg25": 63.5,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 63.8,
+  "ext5": 0,
+  "yavg": {
+   "2021": 59.833333333333336,
+   "2022": 70.66666666666667,
+   "2023": 69.33333333333333,
+   "2024": 55.666666666666664,
+   "2025": 63.5
+  },
+  "divs25": {
+   "Construction & Evaluation": 63,
+   "Practice Management": 70,
+   "Programming & Analysis": 69,
+   "Project Development & Documentation": 52,
+   "Project Management": 75,
+   "Project Planning & Design": 52
+  }
+ },
+ "South Dakota State University": {
+  "state": "South Dakota",
+  "n25": 6,
+  "q25": true,
+  "avg25": 49.166666666666664,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 60.43333333333333,
+  "ext5": 1,
+  "yavg": {
+   "2021": 80.83333333333333,
+   "2022": 59,
+   "2023": 66.66666666666667,
+   "2024": 46.5,
+   "2025": 49.166666666666664
+  },
+  "divs25": {
+   "Construction & Evaluation": 69,
+   "Practice Management": 41,
+   "Programming & Analysis": 55,
+   "Project Development & Documentation": 36,
+   "Project Management": 44,
+   "Project Planning & Design": 50
+  }
+ },
+ "University of Memphis": {
+  "state": "Tennessee",
+  "n25": 6,
+  "q25": true,
+  "avg25": 43.833333333333336,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 59.166666666666664,
+  "ext5": 5,
+  "yavg": {
+   "2021": 87.5,
+   "2022": 64.66666666666667,
+   "2023": 54,
+   "2024": 45.833333333333336,
+   "2025": 43.833333333333336
+  },
+  "divs25": {
+   "Construction & Evaluation": 63,
+   "Practice Management": 50,
+   "Programming & Analysis": 30,
+   "Project Development & Documentation": 50,
+   "Project Management": 50,
+   "Project Planning & Design": 20
+  }
+ },
+ "University of Tennessee": {
+  "state": "Tennessee",
+  "n25": 6,
+  "q25": true,
+  "avg25": 63.166666666666664,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 62.2,
+  "ext5": 0,
+  "yavg": {
+   "2021": 64.5,
+   "2022": 61.333333333333336,
+   "2023": 61.833333333333336,
+   "2024": 60.166666666666664,
+   "2025": 63.166666666666664
+  },
+  "divs25": {
+   "Construction & Evaluation": 71,
+   "Practice Management": 61,
+   "Programming & Analysis": 67,
+   "Project Development & Documentation": 55,
+   "Project Management": 67,
+   "Project Planning & Design": 58
+  }
+ },
+ "Prairie View A&M University": {
+  "state": "Texas",
+  "n25": 6,
+  "q25": true,
+  "avg25": 27.333333333333332,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 25.7,
+  "ext5": 0,
+  "yavg": {
+   "2021": 27,
+   "2022": 26,
+   "2023": 24.833333333333332,
+   "2024": 23.333333333333332,
+   "2025": 27.333333333333332
+  },
+  "divs25": {
+   "Construction & Evaluation": 32,
+   "Practice Management": 29,
+   "Programming & Analysis": 9,
+   "Project Development & Documentation": 23,
+   "Project Management": 53,
+   "Project Planning & Design": 18
+  }
+ },
+ "Rice University": {
+  "state": "Texas",
+  "n25": 6,
+  "q25": true,
+  "avg25": 78.83333333333333,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 76.13333333333334,
+  "ext5": 0,
+  "yavg": {
+   "2021": 70.33333333333333,
+   "2022": 74.33333333333333,
+   "2023": 81.83333333333333,
+   "2024": 75.33333333333333,
+   "2025": 78.83333333333333
+  },
+  "divs25": {
+   "Construction & Evaluation": 77,
+   "Practice Management": 83,
+   "Programming & Analysis": 86,
+   "Project Development & Documentation": 64,
+   "Project Management": 90,
+   "Project Planning & Design": 73
+  }
+ },
+ "Texas A & M University": {
+  "state": "Texas",
+  "n25": 6,
+  "q25": true,
+  "avg25": 54.833333333333336,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 54.03333333333333,
+  "ext5": 0,
+  "yavg": {
+   "2021": 56,
+   "2022": 52.833333333333336,
+   "2023": 50.5,
+   "2024": 56,
+   "2025": 54.833333333333336
+  },
+  "divs25": {
+   "Construction & Evaluation": 53,
+   "Practice Management": 62,
+   "Programming & Analysis": 70,
+   "Project Development & Documentation": 40,
+   "Project Management": 62,
+   "Project Planning & Design": 42
+  }
+ },
+ "Texas Tech University": {
+  "state": "Texas",
+  "n25": 6,
+  "q25": true,
+  "avg25": 46.5,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 50.166666666666664,
+  "ext5": 0,
+  "yavg": {
+   "2021": 54,
+   "2022": 45.666666666666664,
+   "2023": 54.666666666666664,
+   "2024": 50,
+   "2025": 46.5
+  },
+  "divs25": {
+   "Construction & Evaluation": 61,
+   "Practice Management": 43,
+   "Programming & Analysis": 53,
+   "Project Development & Documentation": 32,
+   "Project Management": 50,
+   "Project Planning & Design": 40
+  }
+ },
+ "University of Houston": {
+  "state": "Texas",
+  "n25": 6,
+  "q25": true,
+  "avg25": 45,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 46.8,
+  "ext5": 0,
+  "yavg": {
+   "2021": 46.166666666666664,
+   "2022": 45.5,
+   "2023": 54,
+   "2024": 43.333333333333336,
+   "2025": 45
+  },
+  "divs25": {
+   "Construction & Evaluation": 54,
+   "Practice Management": 37,
+   "Programming & Analysis": 49,
+   "Project Development & Documentation": 44,
+   "Project Management": 44,
+   "Project Planning & Design": 42
+  }
+ },
+ "University of Texas at Arlington": {
+  "state": "Texas",
+  "n25": 6,
+  "q25": true,
+  "avg25": 47.5,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 47.06666666666667,
+  "ext5": 0,
+  "yavg": {
+   "2021": 43,
+   "2022": 43.833333333333336,
+   "2023": 52.833333333333336,
+   "2024": 48.166666666666664,
+   "2025": 47.5
+  },
+  "divs25": {
+   "Construction & Evaluation": 65,
+   "Practice Management": 43,
+   "Programming & Analysis": 53,
+   "Project Development & Documentation": 41,
+   "Project Management": 50,
+   "Project Planning & Design": 33
+  }
+ },
+ "University of Texas at Austin": {
+  "state": "Texas",
+  "n25": 6,
+  "q25": true,
+  "avg25": 72.16666666666667,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 71.36666666666666,
+  "ext5": 0,
+  "yavg": {
+   "2021": 70.33333333333333,
+   "2022": 72,
+   "2023": 70.33333333333333,
+   "2024": 72,
+   "2025": 72.16666666666667
+  },
+  "divs25": {
+   "Construction & Evaluation": 78,
+   "Practice Management": 78,
+   "Programming & Analysis": 76,
+   "Project Development & Documentation": 65,
+   "Project Management": 75,
+   "Project Planning & Design": 61
+  }
+ },
+ "University of Texas at San Antonio": {
+  "state": "Texas",
+  "n25": 6,
+  "q25": true,
+  "avg25": 56.5,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 47.53333333333333,
+  "ext5": 0,
+  "yavg": {
+   "2021": 37.166666666666664,
+   "2022": 42.666666666666664,
+   "2023": 54.333333333333336,
+   "2024": 47,
+   "2025": 56.5
+  },
+  "divs25": {
+   "Construction & Evaluation": 66,
+   "Practice Management": 55,
+   "Programming & Analysis": 52,
+   "Project Development & Documentation": 58,
+   "Project Management": 61,
+   "Project Planning & Design": 47
+  }
+ },
+ "University of Utah": {
+  "state": "Utah",
+  "n25": 6,
+  "q25": true,
+  "avg25": 50.666666666666664,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 53.166666666666664,
+  "ext5": 0,
+  "yavg": {
+   "2021": 52.333333333333336,
+   "2022": 50.5,
+   "2023": 63.333333333333336,
+   "2024": 49,
+   "2025": 50.666666666666664
+  },
+  "divs25": {
+   "Construction & Evaluation": 59,
+   "Practice Management": 57,
+   "Programming & Analysis": 50,
+   "Project Development & Documentation": 31,
+   "Project Management": 66,
+   "Project Planning & Design": 41
+  }
+ },
+ "Utah Valley University": {
+  "state": "Utah",
+  "n25": 6,
+  "q25": true,
+  "avg25": 69.5,
+  "ext25": 2,
+  "cells": 12,
+  "avg5": null,
+  "ext5": 2,
+  "yavg": {
+   "2021": null,
+   "2022": null,
+   "2023": null,
+   "2024": 63.166666666666664,
+   "2025": 69.5
+  },
+  "divs25": {
+   "Construction & Evaluation": 50,
+   "Practice Management": 50,
+   "Programming & Analysis": 67,
+   "Project Development & Documentation": 100,
+   "Project Management": 50,
+   "Project Planning & Design": 100
+  }
+ },
+ "Norwich University": {
+  "state": "Vermont",
+  "n25": 6,
+  "q25": true,
+  "avg25": 64.16666666666667,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 59.36666666666667,
+  "ext5": 0,
+  "yavg": {
+   "2021": 61.666666666666664,
+   "2022": 53.833333333333336,
+   "2023": 62.666666666666664,
+   "2024": 54.5,
+   "2025": 64.16666666666667
+  },
+  "divs25": {
+   "Construction & Evaluation": 50,
+   "Practice Management": 71,
+   "Programming & Analysis": 58,
+   "Project Development & Documentation": 73,
+   "Project Management": 75,
+   "Project Planning & Design": 58
+  }
+ },
+ "Hampton University": {
+  "state": "Virginia",
+  "n25": 6,
+  "q25": true,
+  "avg25": 32,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 33.1,
+  "ext5": 0,
+  "yavg": {
+   "2021": 41.166666666666664,
+   "2022": 29.666666666666668,
+   "2023": 32.666666666666664,
+   "2024": 30,
+   "2025": 32
+  },
+  "divs25": {
+   "Construction & Evaluation": 43,
+   "Practice Management": 15,
+   "Programming & Analysis": 43,
+   "Project Development & Documentation": 20,
+   "Project Management": 43,
+   "Project Planning & Design": 28
+  }
+ },
+ "University of Virginia": {
+  "state": "Virginia",
+  "n25": 6,
+  "q25": true,
+  "avg25": 68.33333333333333,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 73.26666666666667,
+  "ext5": 0,
+  "yavg": {
+   "2021": 75.66666666666667,
+   "2022": 67.83333333333333,
+   "2023": 83.5,
+   "2024": 71,
+   "2025": 68.33333333333333
+  },
+  "divs25": {
+   "Construction & Evaluation": 68,
+   "Practice Management": 72,
+   "Programming & Analysis": 71,
+   "Project Development & Documentation": 81,
+   "Project Management": 59,
+   "Project Planning & Design": 59
+  }
+ },
+ "Virginia Polytechnic Institute and State University": {
+  "state": "Virginia",
+  "n25": 6,
+  "q25": true,
+  "avg25": 66.83333333333333,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 68.5,
+  "ext5": 0,
+  "yavg": {
+   "2021": 68.83333333333333,
+   "2022": 70.16666666666667,
+   "2023": 70.5,
+   "2024": 66.16666666666667,
+   "2025": 66.83333333333333
+  },
+  "divs25": {
+   "Construction & Evaluation": 66,
+   "Practice Management": 62,
+   "Programming & Analysis": 79,
+   "Project Development & Documentation": 65,
+   "Project Management": 75,
+   "Project Planning & Design": 54
+  }
+ },
+ "University of Washington": {
+  "state": "Washington",
+  "n25": 6,
+  "q25": true,
+  "avg25": 72.33333333333333,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 67.9,
+  "ext5": 0,
+  "yavg": {
+   "2021": 65.66666666666667,
+   "2022": 73.16666666666667,
+   "2023": 66.33333333333333,
+   "2024": 62,
+   "2025": 72.33333333333333
+  },
+  "divs25": {
+   "Construction & Evaluation": 76,
+   "Practice Management": 65,
+   "Programming & Analysis": 83,
+   "Project Development & Documentation": 66,
+   "Project Management": 83,
+   "Project Planning & Design": 61
+  }
+ },
+ "Washington State University": {
+  "state": "Washington",
+  "n25": 6,
+  "q25": true,
+  "avg25": 59.666666666666664,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 60.63333333333333,
+  "ext5": 0,
+  "yavg": {
+   "2021": 57.666666666666664,
+   "2022": 63.666666666666664,
+   "2023": 64.66666666666667,
+   "2024": 57.5,
+   "2025": 59.666666666666664
+  },
+  "divs25": {
+   "Construction & Evaluation": 73,
+   "Practice Management": 55,
+   "Programming & Analysis": 58,
+   "Project Development & Documentation": 56,
+   "Project Management": 59,
+   "Project Planning & Design": 57
+  }
+ },
+ "Fairmont State University": {
+  "state": "West Virginia",
+  "n25": 6,
+  "q25": true,
+  "avg25": 56.833333333333336,
+  "ext25": 0,
+  "cells": 15,
+  "avg5": null,
+  "ext5": 6,
+  "yavg": {
+   "2021": null,
+   "2022": null,
+   "2023": null,
+   "2024": 79.16666666666667,
+   "2025": 56.833333333333336
+  },
+  "divs25": {
+   "Construction & Evaluation": 50,
+   "Practice Management": 43,
+   "Programming & Analysis": 75,
+   "Project Development & Documentation": 60,
+   "Project Management": 80,
+   "Project Planning & Design": 33
+  }
+ },
+ "University of Wisconsin-Milwaukee": {
+  "state": "Wisconsin",
+  "n25": 6,
+  "q25": true,
+  "avg25": 65.16666666666667,
+  "ext25": 0,
+  "cells": 30,
+  "avg5": 62.96666666666667,
+  "ext5": 0,
+  "yavg": {
+   "2021": 62.833333333333336,
+   "2022": 61.666666666666664,
+   "2023": 62.166666666666664,
+   "2024": 63,
+   "2025": 65.16666666666667
+  },
+  "divs25": {
+   "Construction & Evaluation": 81,
+   "Practice Management": 62,
+   "Programming & Analysis": 71,
+   "Project Development & Documentation": 63,
+   "Project Management": 64,
+   "Project Planning & Design": 50
+  }
+ }
+}

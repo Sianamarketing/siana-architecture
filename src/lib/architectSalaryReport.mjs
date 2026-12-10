@@ -18,7 +18,7 @@ export const META_TITLE = "Architect Salary by State: 2026 Report";
 export const META_DESCRIPTION =
   "May 2025 median architect pay by state, from BLS OEWS. National median $99,280, with percentiles and employment for all 50 states and D.C.";
 
-export const REPORT_CATEGORY = "Practice Management";
+export const REPORT_CATEGORY = "News";
 
 /** Census Bureau South region, state and D.C. FIPS. */
 const CENSUS_SOUTH = new Set([

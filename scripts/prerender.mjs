@@ -24,6 +24,7 @@ import { dirname, resolve, join } from "node:path";
 import { buildingContentHtml } from "./buildingPrerender.mjs";
 import { ARCHITECT_SALARY_REPORT, architectSalaryJsonLd, bodyHasSalaryReport } from "../src/lib/architectSalaryReport.mjs";
 import { expandReportShortcodes } from "../src/lib/reportEmbed.mjs";
+import { prepareArticleHeadings } from "../src/lib/articleToc.mjs";
 import { forArchitectsPages, loadForArchitectsDefaults, mergeForArchitectsContent } from "./forArchitectsPrerender.mjs";
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
@@ -129,7 +130,7 @@ function write(path, html) {
 }
 
 function writePracticePage(template, p) {
-  const body = expandReportShortcodes(p.body || "");
+  const body = prepareArticleHeadings(expandReportShortcodes(p.body || "")).html;
   const isReport = bodyHasSalaryReport(body);
   const title = p.meta_title || `${p.title} | Siana Architecture`;
   const description = p.meta_description || p.excerpt || stripHtml(body).slice(0, 200);

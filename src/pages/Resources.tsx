@@ -1,9 +1,10 @@
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import { supabase } from "@/integrations/supabase/client";
 import SiteLayout from "@/components/site/SiteLayout";
 import SEO from "@/components/site/SEO";
-import { PRACTICE_CATEGORIES } from "@/lib/postKind";
+import { localReportPosts } from "@/lib/localReports";
+import { NEWS_CATEGORY, practiceCategoryRedirect, practiceNewsActive } from "@/lib/practiceNews";
 
 interface Post {
   id: string;
@@ -16,14 +17,42 @@ interface Post {
   published_at: string | null;
 }
 
-const toSlug = (s: string) =>
-  s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)+/g, "");
+function withLocalReports(remote: Post[]): Post[] {
+  const slugs = new Set(remote.map((post) => post.slug));
+  const extras = localReportPosts()
+    .filter((post) => !slugs.has(post.slug))
+    .map((post) => ({
+      id: post.id,
+      slug: post.slug,
+      title: post.title,
+      excerpt: post.excerpt,
+      category: post.category,
+      author: post.author,
+      hero_image_url: null,
+      published_at: post.published_at,
+    }));
+  return [...remote, ...extras].sort((a, b) => (
+    String(b.published_at || "").localeCompare(String(a.published_at || ""))
+  ));
+}
 
 export default function Resources() {
   const [posts, setPosts] = useState<Post[]>([]);
   const [loading, setLoading] = useState(true);
   const [searchParams, setSearchParams] = useSearchParams();
   const activeSlug = searchParams.get("category");
+  const showingNews = practiceNewsActive(activeSlug);
+
+  useEffect(() => {
+    const redirect = practiceCategoryRedirect(activeSlug);
+    if (!redirect) return;
+    setSearchParams((prev) => {
+      const next = new URLSearchParams(prev);
+      if (redirect === "news") next.set("category", "news");
+      else next.delete("category");
+      return next;
+    }, { replace: true });
+  }, [activeSlug, setSearchParams]);
 
   useEffect(() => {
     (async () => {
@@ -32,44 +61,29 @@ export default function Resources() {
         .select("id, slug, title, excerpt, category, author, hero_image_url, published_at")
         .eq("status", "published")
         .order("published_at", { ascending: false });
-      if (data) setPosts(data);
+      setPosts(withLocalReports(data || []));
       setLoading(false);
     })();
   }, []);
 
-  // Only categories that actually have at least one published post. The
-  // predefined PRACTICE_CATEGORIES list is used purely for ordering;
-  // anything used in a post but missing from it is appended at the end.
-  const categories = useMemo(() => {
-    const used = new Set<string>();
-    posts.forEach((p) => p.category && used.add(p.category));
-    const ordered: string[] = [];
-    PRACTICE_CATEGORIES.forEach((c) => { if (used.has(c)) ordered.push(c); });
-    used.forEach((c) => { if (!PRACTICE_CATEGORIES.includes(c)) ordered.push(c); });
-    return ordered;
-  }, [posts]);
-
-  const activeCategory = activeSlug
-    ? categories.find((c) => toSlug(c) === activeSlug) || null
-    : null;
-
-  const filteredPosts = activeCategory
-    ? posts.filter((p) => p.category === activeCategory)
+  const filteredPosts = showingNews
+    ? posts.filter((post) => post.category === NEWS_CATEGORY)
     : posts;
 
   const featured = filteredPosts[0];
   const rest = filteredPosts.slice(1);
 
-  const setCategory = (cat: string | null) => {
-    if (!cat) searchParams.delete("category");
-    else searchParams.set("category", toSlug(cat));
-    setSearchParams(searchParams);
+  const setCategory = (cat: "news" | null) => {
+    const next = new URLSearchParams(searchParams);
+    if (!cat) next.delete("category");
+    else next.set("category", cat);
+    setSearchParams(next);
   };
 
   return (
     <SiteLayout>
       <SEO
-        title={activeCategory ? `${activeCategory} - Practice - Siana Architecture` : "Practice - Siana Architecture"}
+        title={showingNews ? "News - Practice - Siana Architecture" : "Practice - Siana Architecture"}
         description="Essays, field notes and practical guides for architecture, engineering and construction firms."
       />
 
@@ -84,7 +98,7 @@ export default function Resources() {
             className="font-mono uppercase text-ink-soft mb-4"
             style={{ fontSize: 12, letterSpacing: "0.22em" }}
           >
-            {activeCategory ? "Category" : "Practice"}
+            {showingNews ? "Category" : "Practice"}
           </p>
           <h1
             className="font-garamond text-black"
@@ -95,12 +109,13 @@ export default function Resources() {
               letterSpacing: "-0.01em",
             }}
           >
-            {activeCategory || "All"}
+            {showingNews ? "News" : "All"}
           </h1>
 
           {/* Inline category row — sits below the title as part of the
               editorial header. "All" toggles the active filter off. */}
           <nav
+            aria-label="Practice categories"
             className="mt-10 md:mt-12 flex flex-wrap items-center justify-center gap-x-7 gap-y-3 pt-6"
             style={{ borderTop: "1px solid hsl(var(--paper-mid))" }}
           >
@@ -110,34 +125,28 @@ export default function Resources() {
               style={{
                 fontSize: 12,
                 letterSpacing: "0.22em",
-                fontWeight: !activeCategory ? 700 : 500,
+                fontWeight: !showingNews ? 700 : 500,
                 color: "hsl(var(--ink))",
-                borderBottom: !activeCategory ? "1px solid hsl(var(--ink))" : "1px solid transparent",
+                borderBottom: !showingNews ? "1px solid hsl(var(--ink))" : "1px solid transparent",
                 paddingBottom: 3,
               }}
             >
               All
             </button>
-            {categories.map((cat) => {
-              const on = activeCategory === cat;
-              return (
-                <button
-                  key={cat}
-                  onClick={() => setCategory(on ? null : cat)}
-                  className="font-mono uppercase transition-opacity hover:opacity-70"
-                  style={{
-                    fontSize: 12,
-                    letterSpacing: "0.22em",
-                    fontWeight: on ? 700 : 500,
-                    color: on ? "hsl(var(--ink))" : "hsl(var(--ink-soft))",
-                    borderBottom: on ? "1px solid hsl(var(--ink))" : "1px solid transparent",
-                    paddingBottom: 3,
-                  }}
-                >
-                  {cat}
-                </button>
-              );
-            })}
+            <button
+              onClick={() => setCategory(showingNews ? null : "news")}
+              className="font-mono uppercase transition-opacity hover:opacity-70"
+              style={{
+                fontSize: 12,
+                letterSpacing: "0.22em",
+                fontWeight: showingNews ? 700 : 500,
+                color: showingNews ? "hsl(var(--ink))" : "hsl(var(--ink-soft))",
+                borderBottom: showingNews ? "1px solid hsl(var(--ink))" : "1px solid transparent",
+                paddingBottom: 3,
+              }}
+            >
+              News
+            </button>
           </nav>
         </div>
 
@@ -155,9 +164,9 @@ export default function Resources() {
             {featured && (
               <Link
                 to={`/practice/${featured.slug}`}
-                className="grid grid-cols-1 md:grid-cols-2 mb-20 md:mb-28 group"
+                className={`${featured.hero_image_url ? "grid grid-cols-1 md:grid-cols-2" : "block"} mb-20 md:mb-28 group`}
               >
-                {featured.hero_image_url ? (
+                {featured.hero_image_url && (
                   <div className="aspect-[4/5] md:aspect-auto overflow-hidden bg-stone">
                     <img
                       src={featured.hero_image_url}
@@ -166,8 +175,6 @@ export default function Resources() {
                       loading="lazy"
                     />
                   </div>
-                ) : (
-                  <div className="bg-stone aspect-[4/5] md:aspect-auto" />
                 )}
                 <div
                   className="flex flex-col justify-center px-8 md:px-14 py-12 md:py-20"

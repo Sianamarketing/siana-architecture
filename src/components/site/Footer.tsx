@@ -63,7 +63,7 @@ export default function Footer() {
         <div className="mt-10 pt-6 border-t border-ink/10 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
           <div className="flex gap-6">
             <Link to="/practice" className="font-mono uppercase text-warm-gray hover:text-ink" style={{ fontSize: 12, letterSpacing: "0.14em" }}>Research</Link>
-            <Link to="/practice?category=reportage" className="font-mono uppercase text-warm-gray hover:text-ink" style={{ fontSize: 12, letterSpacing: "0.14em" }}>News</Link>
+            <Link to="/practice?category=news" className="font-mono uppercase text-warm-gray hover:text-ink" style={{ fontSize: 12, letterSpacing: "0.14em" }}>News</Link>
           </div>
           <p className="font-mono uppercase text-warm-gray" style={{ fontSize: 12, letterSpacing: "0.12em" }}>
             © {new Date().getFullYear()} · Architecture, city by city

@@ -6,6 +6,7 @@
 export type PostKind = "journal" | "resource";
 
 export const PRACTICE_CATEGORIES = [
+  "News",
   "Architecture + AI",
   "Criticism",
   "Profile",

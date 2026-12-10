@@ -1,11 +1,11 @@
 import { useEffect, useState } from "react";
+import { pickActiveHeading } from "@/lib/articleToc.mjs";
 
 /**
- * Matches the heading scroll-margin (`scroll-mt-28`, 7rem). A heading that
- * has settled under the 76px site header sits on this line, so it counts as
- * the section in view.
+ * Just below the 76px site header. Headings use `scroll-mt-24` (96px), so a
+ * heading that has settled under the header is already past this line.
  */
-export const ARTICLE_HEADING_OFFSET = 112;
+export const ARTICLE_HEADING_LINE = 112;
 
 function prefersReducedMotion() {
   return typeof window.matchMedia === "function"
@@ -48,19 +48,16 @@ export function useActiveHeading(ids: string[]) {
       .filter((el): el is HTMLElement => Boolean(el));
 
     const pick = () => {
-      const line = ARTICLE_HEADING_OFFSET + 24;
-      let current = list[0];
-      for (const id of list) {
+      const current = pickActiveHeading(list, (id) => {
         const el = document.getElementById(id);
-        if (!el) continue;
-        if (el.getBoundingClientRect().top <= line) current = id;
-      }
+        return el ? el.getBoundingClientRect().top : null;
+      }, ARTICLE_HEADING_LINE);
       setActiveId((prev) => (prev === current ? prev : current));
     };
 
     pick();
     const observer = new IntersectionObserver(pick, {
-      rootMargin: `-${ARTICLE_HEADING_OFFSET}px 0px -50% 0px`,
+      rootMargin: `-${ARTICLE_HEADING_LINE}px 0px -40% 0px`,
       threshold: [0, 1],
     });
     nodes.forEach((node) => observer.observe(node));

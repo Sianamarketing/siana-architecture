@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState } from "react";
 import { Link, useLocation, useParams } from "react-router-dom";
 import { detectKindFromPath, kindConfig } from "@/lib/postKind";
 import { localReportPost, reportJsonLd } from "@/lib/localReports";
-import { ARTICLE_TOC_MIN, prepareArticleHeadings, type ArticleHeading } from "@/lib/articleToc";
+import { ARTICLE_TOC_MIN, prepareArticleHeadings, tocHeadings, type ArticleHeading } from "@/lib/articleToc";
 
 import { supabase } from "@/integrations/supabase/client";
 import SiteLayout from "@/components/site/SiteLayout";
@@ -44,8 +44,8 @@ interface RelatedPost {
 // Journal pieces share the same measure as the City and Project pages.
 const BODY_PROSE =
   "[&_p]:font-serif [&_p]:text-[17px] md:[&_p]:text-[19px] [&_p]:leading-[1.75] [&_p]:text-ink [&_p]:text-justify [&_p]:hyphens-auto [&_p]:mb-6 " +
-  "[&_h2]:font-display [&_h2]:text-ink [&_h2]:text-[clamp(22px,2.4vw,30px)] [&_h2]:mt-10 [&_h2]:mb-4 [&_h2]:scroll-mt-28 " +
-  "[&_h3]:font-display [&_h3]:text-ink [&_h3]:text-[clamp(19px,2vw,24px)] [&_h3]:mt-8 [&_h3]:mb-3 [&_h3]:scroll-mt-28 " +
+  "[&_h2]:font-display [&_h2]:text-ink [&_h2]:text-[clamp(22px,2.4vw,30px)] [&_h2]:mt-10 [&_h2]:mb-4 [&_h2]:scroll-mt-24 " +
+  "[&_h3]:font-display [&_h3]:text-ink [&_h3]:text-[clamp(19px,2vw,24px)] [&_h3]:mt-8 [&_h3]:mb-3 [&_h3]:scroll-mt-24 " +
   "[&_img]:mx-auto [&_img]:my-8 [&_blockquote]:border-l-2 [&_blockquote]:border-ink/30 [&_blockquote]:pl-5 [&_blockquote]:italic [&_blockquote]:text-ink-soft [&_blockquote]:text-[18px] md:[&_blockquote]:text-[20px] [&_blockquote]:my-8 " +
   "[&_ul]:list-disc [&_ul]:pl-6 [&_ol]:list-decimal [&_ol]:pl-6 [&_li]:font-serif [&_li]:text-ink [&_li]:text-[17px] md:[&_li]:text-[19px] [&_li]:leading-[1.7] [&_li]:mb-1.5 [&_a]:underline [&_a]:underline-offset-2 " +
   // Tables: stay inside the article column, render as a block with horizontal
@@ -153,7 +153,10 @@ export default function JournalArticle() {
   }, [slug]);
 
   const prepared = useMemo(() => prepareArticleHeadings(post?.body || ""), [post?.body]);
-  const headings = prepared.headings as ArticleHeading[];
+  const headings = useMemo(
+    () => tocHeadings(prepared.headings) as ArticleHeading[],
+    [prepared],
+  );
   const showToc = headings.length >= ARTICLE_TOC_MIN;
   const headingIds = useMemo(
     () => (showToc ? headings.map((heading) => heading.id) : []),

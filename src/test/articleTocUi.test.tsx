@@ -24,7 +24,7 @@ import JournalArticle from "@/pages/JournalArticle";
 const headings: ArticleHeading[] = [
   { id: "one", text: "First section", level: 2 },
   { id: "two", text: "Second section", level: 2 },
-  { id: "detail", text: "A closer look", level: 3 },
+  { id: "three", text: "Third section", level: 2 },
 ];
 
 describe("article contents", () => {
@@ -36,7 +36,7 @@ describe("article contents", () => {
     expect(nav).toBeInTheDocument();
     expect(screen.getByRole("link", { name: "Second section" })).toHaveAttribute("aria-current", "location");
     expect(screen.getByRole("link", { name: "First section" })).not.toHaveAttribute("aria-current");
-    expect(screen.getByRole("link", { name: "A closer look" })).toHaveAttribute("href", "#detail");
+    expect(screen.getByRole("link", { name: "Third section" })).toHaveAttribute("href", "#three");
   });
 
   it("opens a compact contents block and follows a heading", async () => {
@@ -70,5 +70,8 @@ describe("practice article page", () => {
     expect(document.querySelector("[data-report='architect-salary-by-state']")).toBeTruthy();
     expect(document.getElementById("architect-salary-by-state-2026")).toBeTruthy();
     expect(document.getElementById("architect-salary-table")).toBeTruthy();
+    expect(screen.queryByRole("link", { name: "The architect salary by state, 2026" })).not.toBeInTheDocument();
+    const labels = screen.getAllByRole("link", { name: "Architect salary by state, 2026" });
+    expect(labels.length).toBeGreaterThan(0);
   });
 });

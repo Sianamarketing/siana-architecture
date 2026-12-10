@@ -11,7 +11,7 @@ type Props = {
 
 function TocLinks({ headings, activeId, onSelect }: Props) {
   return (
-    <ol className="border-l border-ink/15">
+    <ol>
       {headings.map((heading) => {
         const current = heading.id === activeId;
         return (
@@ -24,10 +24,7 @@ function TocLinks({ headings, activeId, onSelect }: Props) {
                 onSelect(heading.id);
               }}
               className={cn(
-                "-ml-px block border-l-2 py-1.5 pr-2 leading-snug transition-colors",
-                heading.level === 3
-                  ? "pl-6 font-display text-[14px]"
-                  : "pl-3 font-display text-[15.5px]",
+                "block border-l-2 py-1.5 pl-3 pr-2 font-display text-[15.5px] leading-snug transition-colors",
                 current
                   ? "border-terracotta text-ink"
                   : "border-transparent text-ink-soft hover:text-ink",
@@ -72,7 +69,7 @@ export function ArticleTocRail({ headings, activeId, onSelect }: Props) {
     <nav
       ref={navRef}
       aria-label="Contents"
-      className="sticky top-24 max-h-[calc(100vh-7.5rem)] overflow-y-auto overscroll-contain pr-1"
+      className="sticky top-24 max-h-[calc(100vh-7.5rem)] overflow-y-auto overscroll-contain py-0.5 pl-0.5 pr-1"
     >
       <ContentsLabel />
       <TocLinks headings={headings} activeId={activeId} onSelect={onSelect} />

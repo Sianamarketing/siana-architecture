@@ -76,9 +76,9 @@ function idsOutsideHeadings(html) {
 }
 
 /**
- * Stamp missing h2/h3 ids and list the headings that belong in the contents.
- * An existing id is kept. Empty headings are left out of the list. The
- * contents itself stays hidden until there are at least ARTICLE_TOC_MIN entries.
+ * Stamp missing h2/h3 ids. The returned list includes both levels so H3s keep
+ * deep-link ids. The contents rail uses only the H2s (`tocHeadings`).
+ * An existing id is kept. Empty headings are left out of the list.
  */
 export function prepareArticleHeadings(html) {
   const source = String(html || "");
@@ -107,4 +107,24 @@ export function prepareArticleHeadings(html) {
   });
 
   return { html: next, headings };
+}
+
+/** Contents entries. H3s stay in the HTML for deep links and are not listed. */
+export function tocHeadings(headings) {
+  return (headings || []).filter((heading) => heading.level === 2);
+}
+
+/**
+ * The section in view is the last heading whose top has passed the line just
+ * below the sticky header. Before any heading reaches that line, the first
+ * one is current.
+ */
+export function pickActiveHeading(ids, topFor, line) {
+  let current = ids[0] || "";
+  for (const id of ids) {
+    const top = topFor(id);
+    if (typeof top !== "number") continue;
+    if (top <= line) current = id;
+  }
+  return current;
 }

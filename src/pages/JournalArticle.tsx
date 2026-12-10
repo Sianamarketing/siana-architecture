@@ -2,11 +2,14 @@ import { useEffect, useMemo, useState } from "react";
 import { Link, useLocation, useParams } from "react-router-dom";
 import { detectKindFromPath, kindConfig } from "@/lib/postKind";
 import { localReportPost, reportJsonLd } from "@/lib/localReports";
+import { ARTICLE_TOC_MIN, prepareArticleHeadings, type ArticleHeading } from "@/lib/articleToc";
 
 import { supabase } from "@/integrations/supabase/client";
 import SiteLayout from "@/components/site/SiteLayout";
 import SEO from "@/components/site/SEO";
 import RichHtml from "@/components/site/RichHtml";
+import { ArticleTocDrawer, ArticleTocRail } from "@/components/site/ArticleToc";
+import { scrollToArticleHeading, useActiveHeading } from "@/hooks/useActiveHeading";
 import { MapPin } from "lucide-react";
 
 interface Post {
@@ -41,8 +44,8 @@ interface RelatedPost {
 // Journal pieces share the same measure as the City and Project pages.
 const BODY_PROSE =
   "[&_p]:font-serif [&_p]:text-[17px] md:[&_p]:text-[19px] [&_p]:leading-[1.75] [&_p]:text-ink [&_p]:text-justify [&_p]:hyphens-auto [&_p]:mb-6 " +
-  "[&_h2]:font-display [&_h2]:text-ink [&_h2]:text-[clamp(22px,2.4vw,30px)] [&_h2]:mt-10 [&_h2]:mb-4 " +
-  "[&_h3]:font-display [&_h3]:text-ink [&_h3]:text-[clamp(19px,2vw,24px)] [&_h3]:mt-8 [&_h3]:mb-3 " +
+  "[&_h2]:font-display [&_h2]:text-ink [&_h2]:text-[clamp(22px,2.4vw,30px)] [&_h2]:mt-10 [&_h2]:mb-4 [&_h2]:scroll-mt-28 " +
+  "[&_h3]:font-display [&_h3]:text-ink [&_h3]:text-[clamp(19px,2vw,24px)] [&_h3]:mt-8 [&_h3]:mb-3 [&_h3]:scroll-mt-28 " +
   "[&_img]:mx-auto [&_img]:my-8 [&_blockquote]:border-l-2 [&_blockquote]:border-ink/30 [&_blockquote]:pl-5 [&_blockquote]:italic [&_blockquote]:text-ink-soft [&_blockquote]:text-[18px] md:[&_blockquote]:text-[20px] [&_blockquote]:my-8 " +
   "[&_ul]:list-disc [&_ul]:pl-6 [&_ol]:list-decimal [&_ol]:pl-6 [&_li]:font-serif [&_li]:text-ink [&_li]:text-[17px] md:[&_li]:text-[19px] [&_li]:leading-[1.7] [&_li]:mb-1.5 [&_a]:underline [&_a]:underline-offset-2 " +
   // Tables: stay inside the article column, render as a block with horizontal
@@ -111,12 +114,12 @@ export default function JournalArticle() {
       if (!data) {
         if (!fallback) setNotFound(true);
         setLoading(false);
-        if (fallback) window.scrollTo(0, 0);
+        if (fallback && !window.location.hash) window.scrollTo(0, 0);
         return;
       }
       setPost(data as any);
       setLoading(false);
-      window.scrollTo(0, 0);
+      if (!window.location.hash) window.scrollTo(0, 0);
 
       // Resolve linked projects / tagged cities so the article can point to
       // them on the map. Both columns store UUIDs; only published records show.
@@ -149,7 +152,36 @@ export default function JournalArticle() {
     return () => { cancelled = true; };
   }, [slug]);
 
-  const split = useMemo(() => splitHtmlMidpoint(post?.body || ""), [post?.body]);
+  const prepared = useMemo(() => prepareArticleHeadings(post?.body || ""), [post?.body]);
+  const headings = prepared.headings as ArticleHeading[];
+  const showToc = headings.length >= ARTICLE_TOC_MIN;
+  const headingIds = useMemo(
+    () => (showToc ? headings.map((heading) => heading.id) : []),
+    [headings, showToc],
+  );
+  const [activeId, setActiveId] = useActiveHeading(headingIds);
+  const split = useMemo(() => splitHtmlMidpoint(prepared.html), [prepared.html]);
+
+  useEffect(() => {
+    const alignToHash = () => {
+      const id = decodeURIComponent(window.location.hash.replace(/^#/, ""));
+      if (!id) return;
+      document.getElementById(id)?.scrollIntoView({ behavior: "auto", block: "start" });
+    };
+    const timer = window.setTimeout(alignToHash, 0);
+    window.addEventListener("hashchange", alignToHash);
+    return () => {
+      window.clearTimeout(timer);
+      window.removeEventListener("hashchange", alignToHash);
+    };
+  }, [post?.slug, prepared.html]);
+
+  const selectHeading = (id: string) => {
+    setActiveId(id);
+    scrollToArticleHeading(id);
+    const drawer = document.getElementById("article-contents");
+    if (drawer instanceof HTMLDetailsElement) drawer.open = false;
+  };
 
   if (notFound) {
     return (
@@ -172,6 +204,8 @@ export default function JournalArticle() {
     );
   }
 
+  const splitBody = !showToc && related.length > 0 && Boolean(split.second) && !reportJsonLd(post.body);
+
   return (
     <SiteLayout>
       <SEO
@@ -188,100 +222,119 @@ export default function JournalArticle() {
       )}
 
       <article>
-        {/* Header */}
-        <header className="pt-32 md:pt-40 pb-16 mx-auto max-w-[860px] px-6 lg:px-10 text-center">
-          {post.category && (
-            <p className="text-[13px] font-semibold tracking-[0.18em] uppercase text-ink-soft mb-6">{post.category}</p>
+        {/* Long pieces get a contents rail from xl up. Shorter pieces keep the
+            single centered column. A mid-article "keep reading" split only
+            happens when there is no rail, so the rail can follow every heading. */}
+        <div className={showToc
+          ? "mx-auto w-full max-w-[960px] px-6 lg:px-10 xl:max-w-[1280px] xl:grid xl:grid-cols-[13rem_minmax(0,1fr)] xl:gap-x-14 xl:pt-40"
+          : undefined}
+        >
+          {showToc && (
+            <div className="hidden xl:block">
+              <ArticleTocRail headings={headings} activeId={activeId} onSelect={selectHeading} />
+            </div>
           )}
-          <h1 className="font-display text-[34px] md:text-[54px] leading-[1.08] tracking-editorial text-ink">
-            {post.title}
-          </h1>
-          {post.excerpt && (
-            <p className="font-display italic text-[19px] md:text-[23px] tracking-editorial text-ink-soft mt-7 max-w-2xl mx-auto leading-[1.45]">
-              {post.excerpt}
-            </p>
-          )}
-          <p className="text-[13px] font-medium tracking-[0.16em] uppercase text-ink-soft mt-10">
-            {post.author && <>{post.author} · </>}
-            {post.published_at && new Date(post.published_at).toLocaleDateString("en-GB", {
-              day: "numeric", month: "long", year: "numeric",
-            })}
-          </p>
-        </header>
 
-        {/* Hero image — kept modest so the writing leads. */}
-        {post.hero_image_url && (
-          <div className="mx-auto max-w-[960px] px-6 lg:px-10 mb-14">
-            <div className="aspect-[16/9] bg-stone overflow-hidden">
-              <img src={post.hero_image_url} alt={post.title} className="w-full h-full object-cover" />
-            </div>
-          </div>
-        )}
-
-        {/* Body — centered editorial column. When the piece is long enough AND
-            there are related posts, split it in half and drop a "Keep reading"
-            block in the middle; otherwise render it whole. */}
-        {post.body && (related.length > 0 && split.second && !reportJsonLd(post.body) ? (
-          <>
-            <div className="mx-auto max-w-[960px] px-6 lg:px-10 pb-12 md:pb-16">
-              <RichHtml html={split.first} className={BODY_PROSE} />
-            </div>
-            <RelatedArticles posts={related} cfg={cfg} />
-            <div className="mx-auto max-w-[960px] px-6 lg:px-10 pt-12 md:pt-16 pb-24 md:pb-32">
-              <RichHtml html={split.second} className={BODY_PROSE} />
-            </div>
-          </>
-        ) : (
-          <>
-            <div className="mx-auto max-w-[960px] px-6 lg:px-10 pb-16 md:pb-20">
-              <RichHtml html={post.body} className={BODY_PROSE} />
-            </div>
-            {related.length > 0 && <RelatedArticles posts={related} cfg={cfg} />}
-          </>
-        ))}
-
-        {(linkedProjects.length > 0 || linkedCities.length > 0) && (
-          <div className="mx-auto max-w-[960px] px-6 lg:px-10 pb-12">
-            <div className="border-t hairline pt-10">
-              <p className="font-mono uppercase text-accent-terra font-semibold mb-5" style={{ fontSize: 12, letterSpacing: "0.2em" }}>
-                On the map
+          <div className={showToc ? "min-w-0" : undefined}>
+            <header className={showToc
+              ? "pt-32 pb-12 text-center md:pt-40 md:pb-14 xl:pt-0 xl:pb-10"
+              : "pt-32 md:pt-40 pb-16 mx-auto max-w-[860px] px-6 lg:px-10 text-center"}
+            >
+              {post.category && (
+                <p className="text-[13px] font-semibold tracking-[0.18em] uppercase text-ink-soft mb-6">{post.category}</p>
+              )}
+              <h1 className="font-display text-[34px] md:text-[54px] leading-[1.08] tracking-editorial text-ink">
+                {post.title}
+              </h1>
+              {post.excerpt && (
+                <p className="font-display italic text-[19px] md:text-[23px] tracking-editorial text-ink-soft mt-7 max-w-2xl mx-auto leading-[1.45]">
+                  {post.excerpt}
+                </p>
+              )}
+              <p className="text-[13px] font-medium tracking-[0.16em] uppercase text-ink-soft mt-10">
+                {post.author && <>{post.author} · </>}
+                {post.published_at && new Date(post.published_at).toLocaleDateString("en-GB", {
+                  day: "numeric", month: "long", year: "numeric",
+                })}
               </p>
-              <div className="flex flex-col">
-                {linkedProjects.map((p) => (
-                  <Link
-                    key={"p" + p.slug}
-                    to={`/atlas?project=${p.slug}`}
-                    className="group flex items-center gap-3 py-3.5 border-b hairline text-ink hover:opacity-70 transition-opacity"
-                  >
-                    <MapPin className="w-4 h-4 text-accent-terra shrink-0" />
-                    <span className="font-display flex-1 min-w-0 truncate" style={{ fontSize: 20 }}>{p.name}</span>
-                    <span className="font-mono uppercase text-ink-soft shrink-0" style={{ fontSize: 10, letterSpacing: "0.16em" }}>Project</span>
-                    <span aria-hidden="true" className="shrink-0 transition-transform group-hover:translate-x-1" style={{ fontSize: 14 }}>→</span>
-                  </Link>
-                ))}
-                {linkedCities.map((c) => (
-                  <Link
-                    key={"c" + c.slug}
-                    to={`/atlas?city=${c.slug}`}
-                    className="group flex items-center gap-3 py-3.5 border-b hairline text-ink hover:opacity-70 transition-opacity"
-                  >
-                    <MapPin className="w-4 h-4 text-accent-terra shrink-0" />
-                    <span className="font-display flex-1 min-w-0 truncate" style={{ fontSize: 20 }}>{c.name}</span>
-                    <span className="font-mono uppercase text-ink-soft shrink-0" style={{ fontSize: 10, letterSpacing: "0.16em" }}>City</span>
-                    <span aria-hidden="true" className="shrink-0 transition-transform group-hover:translate-x-1" style={{ fontSize: 14 }}>→</span>
-                  </Link>
-                ))}
+            </header>
+
+            {post.hero_image_url && (
+              <div className={showToc ? "mb-10" : "mx-auto max-w-[960px] px-6 lg:px-10 mb-14"}>
+                <div className="aspect-[16/9] bg-stone overflow-hidden">
+                  <img src={post.hero_image_url} alt={post.title} className="w-full h-full object-cover" />
+                </div>
               </div>
+            )}
+
+            {showToc && (
+              <ArticleTocDrawer headings={headings} activeId={activeId} onSelect={selectHeading} />
+            )}
+
+            {post.body && (splitBody ? (
+              <>
+                <div className="practice-article mx-auto max-w-[960px] px-6 lg:px-10 pb-12 md:pb-16">
+                  <RichHtml html={split.first} className={BODY_PROSE} />
+                </div>
+                <RelatedArticles posts={related} cfg={cfg} />
+                <div className="practice-article mx-auto max-w-[960px] px-6 lg:px-10 pt-12 md:pt-16 pb-24 md:pb-32">
+                  <RichHtml html={split.second} className={BODY_PROSE} />
+                </div>
+              </>
+            ) : post.body ? (
+              <div className={showToc
+                ? "practice-article has-toc min-w-0 pb-16 md:pb-20"
+                : "practice-article mx-auto max-w-[960px] px-6 lg:px-10 pb-16 md:pb-20"}
+              >
+                <RichHtml html={prepared.html} className={BODY_PROSE} />
+              </div>
+            ) : null)}
+
+            {(linkedProjects.length > 0 || linkedCities.length > 0) && (
+              <div className={showToc ? "pb-12" : "mx-auto max-w-[960px] px-6 lg:px-10 pb-12"}>
+                <div className="border-t hairline pt-10">
+                  <p className="font-mono uppercase text-accent-terra font-semibold mb-5" style={{ fontSize: 12, letterSpacing: "0.2em" }}>
+                    On the map
+                  </p>
+                  <div className="flex flex-col">
+                    {linkedProjects.map((p) => (
+                      <Link
+                        key={"p" + p.slug}
+                        to={`/atlas?project=${p.slug}`}
+                        className="group flex items-center gap-3 py-3.5 border-b hairline text-ink hover:opacity-70 transition-opacity"
+                      >
+                        <MapPin className="w-4 h-4 text-accent-terra shrink-0" />
+                        <span className="font-display flex-1 min-w-0 truncate" style={{ fontSize: 20 }}>{p.name}</span>
+                        <span className="font-mono uppercase text-ink-soft shrink-0" style={{ fontSize: 10, letterSpacing: "0.16em" }}>Project</span>
+                        <span aria-hidden="true" className="shrink-0 transition-transform group-hover:translate-x-1" style={{ fontSize: 14 }}>→</span>
+                      </Link>
+                    ))}
+                    {linkedCities.map((c) => (
+                      <Link
+                        key={"c" + c.slug}
+                        to={`/atlas?city=${c.slug}`}
+                        className="group flex items-center gap-3 py-3.5 border-b hairline text-ink hover:opacity-70 transition-opacity"
+                      >
+                        <MapPin className="w-4 h-4 text-accent-terra shrink-0" />
+                        <span className="font-display flex-1 min-w-0 truncate" style={{ fontSize: 20 }}>{c.name}</span>
+                        <span className="font-mono uppercase text-ink-soft shrink-0" style={{ fontSize: 10, letterSpacing: "0.16em" }}>City</span>
+                        <span aria-hidden="true" className="shrink-0 transition-transform group-hover:translate-x-1" style={{ fontSize: 14 }}>→</span>
+                      </Link>
+                    ))}
+                  </div>
+                </div>
+              </div>
+            )}
+
+            <div className={showToc ? "pb-24" : "mx-auto max-w-[960px] px-6 lg:px-10 pb-24"}>
+              <Link to={cfg.publicBase} className="text-[13px] font-semibold tracking-[0.16em] uppercase text-ink hover:opacity-70 border-t hairline pt-8 inline-block w-full">
+                ← Back to {cfg.sectionTitle}
+              </Link>
             </div>
           </div>
-        )}
-
-        <div className="mx-auto max-w-[960px] px-6 lg:px-10 pb-24">
-          <Link to={cfg.publicBase} className="text-[13px] font-semibold tracking-[0.16em] uppercase text-ink hover:opacity-70 border-t hairline pt-8 inline-block w-full">
-            ← Back to {cfg.sectionTitle}
-
-          </Link>
         </div>
+
+        {!splitBody && related.length > 0 && <RelatedArticles posts={related} cfg={cfg} />}
       </article>
     </SiteLayout>
   );

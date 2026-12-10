@@ -742,3 +742,19 @@
   outline: 2px solid #111110;
   outline-offset: 2px;
 }
+
+/* Long Practice articles put a sticky contents rail beside the body. A table
+   that would otherwise break out to the viewport stays in the column, so it
+   does not slide under the rail or past the edge of the screen. The map and
+   other wide blocks do the same. */
+.practice-article.has-toc .rt-table.is-wide {
+  width: 100%;
+  max-width: 100%;
+  margin-left: 0;
+  margin-right: 0;
+}
+.practice-article.has-toc .report-map,
+.practice-article.has-toc .rt-table,
+.practice-article.has-toc img {
+  max-width: 100%;
+}

@@ -22,6 +22,8 @@ import { writeFileSync, readFileSync, existsSync, mkdirSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { dirname, resolve, join } from "node:path";
 import { buildingContentHtml } from "./buildingPrerender.mjs";
+import { ARCHITECT_SALARY_REPORT, architectSalaryJsonLd, bodyHasSalaryReport } from "../src/lib/architectSalaryReport.mjs";
+import { expandReportShortcodes } from "../src/lib/reportEmbed.mjs";
 import { forArchitectsPages, loadForArchitectsDefaults, mergeForArchitectsContent } from "./forArchitectsPrerender.mjs";
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
@@ -126,6 +128,41 @@ function write(path, html) {
   writeFileSync(join(dir, "index.html"), html, "utf8");
 }
 
+function writePracticePage(template, p) {
+  const body = expandReportShortcodes(p.body || "");
+  const isReport = bodyHasSalaryReport(body);
+  const title = p.meta_title || `${p.title} | Siana Architecture`;
+  const description = p.meta_description || p.excerpt || stripHtml(body).slice(0, 200);
+  const jsonld = isReport
+    ? architectSalaryJsonLd(SITE_URL, {
+        slug: p.slug,
+        title: p.meta_title || p.title,
+        meta_description: description,
+        published_at: (p.published_at || "").slice(0, 10) || ARCHITECT_SALARY_REPORT.published_at,
+        category: p.category || ARCHITECT_SALARY_REPORT.category,
+      })
+    : {
+        "@context": "https://schema.org", "@type": "BlogPosting",
+        headline: p.title, description: p.excerpt || undefined, image: p.hero_image_url || undefined,
+        datePublished: p.published_at || undefined,
+        author: p.author ? { "@type": "Person", name: p.author } : ORG,
+        publisher: ORG, mainEntityOfPage: `${SITE_URL}/practice/${p.slug}`,
+        articleSection: p.category || undefined,
+      };
+  write(`/practice/${p.slug}`, renderPage(template, {
+    path: `/practice/${p.slug}`,
+    title,
+    description,
+    image: p.hero_image_url || p.og_image_url || OG_DEFAULT,
+    type: "article",
+    jsonld,
+    content:
+      `<article><h1>${esc(p.title)}</h1>${p.category ? `<p>${esc(p.category)}</p>` : ""}` +
+      `${p.excerpt ? `<p>${esc(p.excerpt)}</p>` : ""}${body ? `<div>${body}</div>` : ""}` +
+      `<p>${p.author ? esc(p.author) + " · " : ""}${p.published_at ? esc(String(p.published_at).slice(0, 10)) : ""}</p></article>`,
+  }));
+}
+
 async function main() {
   if (!existsSync(join(DIST, "index.html"))) {
     console.warn("[prerender] dist/index.html not found - run after `vite build`. Skipping.");
@@ -144,11 +181,27 @@ async function main() {
   }
 
   if (!SUPABASE_URL || !SUPABASE_KEY) {
+    writePracticePage(template, ARCHITECT_SALARY_REPORT);
     const shelf = await writeShelf(null);
-    console.warn(`[prerender] Missing Supabase env. Wrote ${shelf} For Architects pages and left the rest of the SPA build as-is.`);
+    console.warn(`[prerender] Missing Supabase env. Wrote the salary report and ${shelf} For Architects pages.`);
     return;
   }
   const byNewest = (a, b) => (b.published_at ?? "").localeCompare(a.published_at ?? "");
+
+  // Code-backed reports render even when the Practice row is not in the database yet.
+  writePracticePage(template, {
+    slug: ARCHITECT_SALARY_REPORT.slug,
+    title: ARCHITECT_SALARY_REPORT.title,
+    excerpt: ARCHITECT_SALARY_REPORT.excerpt,
+    body: ARCHITECT_SALARY_REPORT.body,
+    author: ARCHITECT_SALARY_REPORT.author,
+    category: ARCHITECT_SALARY_REPORT.category,
+    hero_image_url: null,
+    published_at: ARCHITECT_SALARY_REPORT.published_at,
+    meta_title: ARCHITECT_SALARY_REPORT.meta_title,
+    meta_description: ARCHITECT_SALARY_REPORT.meta_description,
+  });
+  let n = 1;
 
   const [cities, projects, posts, , projectImages, projectLinks, projectGraphics] = await Promise.all([
     fetchRows("cities?status=eq.published&select=slug,name,country,tagline,hero_image_url&order=name"),
@@ -163,7 +216,6 @@ async function main() {
   const heroPreload = "/buildings/unite-d-habitation-berlin/01-slab-on-the-lawn.jpg";
   const journal = posts.filter((p) => p.kind === "journal");
   const resources = posts.filter((p) => p.kind === "resource");
-  let n = 0;
 
   // --- Home ---
   // This block is what a crawler that does not run JavaScript sees, and it is
@@ -462,26 +514,10 @@ async function main() {
   }
 
   // Every published post, journal or resource, lives at /practice/:slug.
+  // A code-backed report with the same slug is replaced by the published row.
   for (const p of posts) {
-    write(`/practice/${p.slug}`, renderPage(template, {
-      path: `/practice/${p.slug}`,
-      title: `${p.title} | Siana Architecture`,
-      description: p.excerpt || stripHtml(p.body).slice(0, 200),
-      image: p.hero_image_url || OG_DEFAULT,
-      type: "article",
-      jsonld: {
-        "@context": "https://schema.org", "@type": "BlogPosting",
-        headline: p.title, description: p.excerpt || undefined, image: p.hero_image_url || undefined,
-        datePublished: p.published_at || undefined,
-        author: p.author ? { "@type": "Person", name: p.author } : ORG,
-        publisher: ORG, mainEntityOfPage: `${SITE_URL}/practice/${p.slug}`,
-        articleSection: p.category || undefined,
-      },
-      content:
-        `<article><h1>${esc(p.title)}</h1>${p.category ? `<p>${esc(p.category)}</p>` : ""}` +
-        `${p.excerpt ? `<p>${esc(p.excerpt)}</p>` : ""}${p.body ? `<div>${p.body}</div>` : ""}` +
-        `<p>${p.author ? esc(p.author) + " · " : ""}${p.published_at ? esc(new Date(p.published_at).toISOString().slice(0, 10)) : ""}</p></article>`,
-    })); n++;
+    writePracticePage(template, p);
+    if (p.slug !== ARCHITECT_SALARY_REPORT.slug) n++;
   }
 
   let shelfOverride = null;

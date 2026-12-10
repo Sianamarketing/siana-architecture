@@ -1,10 +1,12 @@
 import DOMPurify from "dompurify";
-import { useEffect, useRef, useState } from "react";
+import { Suspense, useEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 // Pulled in only when a body actually contains a map block, so Mapbox stays
 // out of the bundle for the many entries that have none.
 import ContentMapEmbed from "@/components/site/ContentMapEmbed";
+import { REPORT_COMPONENTS } from "@/components/site/reports/reportRegistry";
 import { MAP_EMBED_SELECTOR, readMapEmbed, type MapEmbedTarget } from "@/lib/mapEmbed";
+import { REPORT_EMBED_SELECTOR, expandReportShortcodes, readReportSlug } from "@/lib/reportEmbed";
 
 type Props = {
   html: string;
@@ -12,6 +14,7 @@ type Props = {
 };
 
 type MountedEmbed = MapEmbedTarget & { host: HTMLElement };
+type MountedReport = { slug: string; host: HTMLElement };
 
 /**
  * Renders sanitized HTML content from the rich text editor.
@@ -31,11 +34,12 @@ export default function RichHtml({ html, className = "" }: Props) {
   // `data-map-embed` / `data-slug` survive sanitising because DOMPurify keeps
   // data-* attributes by default; they are named here so the intent is explicit.
   const clean = html
-    ? DOMPurify.sanitize(html, {
-        ADD_ATTR: ["target", "rel", "data-map-embed", "data-slug", "data-label"],
+    ? DOMPurify.sanitize(expandReportShortcodes(html), {
+        ADD_ATTR: ["target", "rel", "data-map-embed", "data-slug", "data-label", "data-report"],
       })
     : "";
   const [embeds, setEmbeds] = useState<MountedEmbed[]>([]);
+  const [reports, setReports] = useState<MountedReport[]>([]);
 
   useEffect(() => {
     const root = ref.current;
@@ -89,6 +93,13 @@ export default function RichHtml({ html, className = "" }: Props) {
         if (target) found.push({ ...target, host });
       });
       setEmbeds(found);
+
+      const foundReports: MountedReport[] = [];
+      root.querySelectorAll<HTMLElement>(REPORT_EMBED_SELECTOR).forEach((host) => {
+        const slug = readReportSlug(host);
+        if (slug && REPORT_COMPONENTS[slug]) foundReports.push({ slug, host });
+      });
+      setReports(foundReports);
     };
 
     const raf = requestAnimationFrame(() => {
@@ -99,6 +110,7 @@ export default function RichHtml({ html, className = "" }: Props) {
       cancelAnimationFrame(raf);
       // Unmount the portals before React replaces the innerHTML they live in.
       setEmbeds([]);
+      setReports([]);
     };
   }, [clean]);
 
@@ -117,6 +129,17 @@ export default function RichHtml({ html, className = "" }: Props) {
           `${e.kind}:${e.slug}:${i}`,
         ),
       )}
+      {reports.map((report) => {
+        const Chart = REPORT_COMPONENTS[report.slug];
+        if (!Chart) return null;
+        return createPortal(
+          <Suspense fallback={null}>
+            <Chart />
+          </Suspense>,
+          report.host,
+          `report:${report.slug}`,
+        );
+      })}
     </>
   );
 }

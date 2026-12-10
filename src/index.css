@@ -729,3 +729,16 @@
   stroke: #ffffff;
   stroke-width: 2;
 }
+
+/* Data-report charts. The fallback sentence stays in the prerendered HTML
+   and hides once the chart has mounted. */
+[data-report]:has(.report-map) > .report-embed-fallback {
+  display: none;
+}
+.report-map path {
+  cursor: pointer;
+}
+.report-map path:focus-visible {
+  outline: 2px solid #111110;
+  outline-offset: 2px;
+}

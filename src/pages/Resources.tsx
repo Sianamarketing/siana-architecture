@@ -5,6 +5,7 @@ import SiteLayout from "@/components/site/SiteLayout";
 import SEO from "@/components/site/SEO";
 import { localReportPosts } from "@/lib/localReports";
 import { NEWS_CATEGORY, practiceCategoryRedirect, practiceNewsActive } from "@/lib/practiceNews";
+import { isArePassRatesCover, practiceImageAlt } from "@/lib/practiceCover";
 
 interface Post {
   id: string;
@@ -28,7 +29,7 @@ function withLocalReports(remote: Post[]): Post[] {
       excerpt: post.excerpt,
       category: post.category,
       author: post.author,
-      hero_image_url: null,
+      hero_image_url: post.hero_image_url,
       published_at: post.published_at,
     }));
   return [...remote, ...extras].sort((a, b) => (
@@ -167,14 +168,27 @@ export default function Resources() {
                 className={`${featured.hero_image_url ? "grid grid-cols-1 md:grid-cols-2" : "block"} mb-20 md:mb-28 group`}
               >
                 {featured.hero_image_url && (
-                  <div className="aspect-[4/5] md:aspect-auto overflow-hidden bg-stone">
-                    <img
-                      src={featured.hero_image_url}
-                      alt={featured.title}
-                      className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-[1.02]"
-                      loading="lazy"
-                    />
-                  </div>
+                  isArePassRatesCover(featured.slug) ? (
+                    <div className="flex items-center bg-[#F4F4F4]">
+                      <div className="aspect-[16/9] w-full overflow-hidden">
+                        <img
+                          src={featured.hero_image_url}
+                          alt={practiceImageAlt(featured.slug, featured.title)}
+                          className="w-full h-full object-contain"
+                          loading="lazy"
+                        />
+                      </div>
+                    </div>
+                  ) : (
+                    <div className="aspect-[4/5] md:aspect-auto overflow-hidden bg-stone">
+                      <img
+                        src={featured.hero_image_url}
+                        alt={featured.title}
+                        className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-[1.02]"
+                        loading="lazy"
+                      />
+                    </div>
+                  )
                 )}
                 <div
                   className="flex flex-col justify-center px-8 md:px-14 py-12 md:py-20"
@@ -223,14 +237,25 @@ export default function Resources() {
                 {rest.map((p) => (
                   <Link key={p.id} to={`/practice/${p.slug}`} className="group block">
                     {p.hero_image_url && (
-                      <div className="aspect-[4/3] overflow-hidden bg-stone mb-5">
-                        <img
-                          src={p.hero_image_url}
-                          alt={p.title}
-                          className="photo-thumb w-full h-full object-cover transition-transform duration-700 group-hover:scale-[1.03]"
-                          loading="lazy"
-                        />
-                      </div>
+                      isArePassRatesCover(p.slug) ? (
+                        <div className="aspect-[16/9] overflow-hidden bg-[#F4F4F4] mb-5">
+                          <img
+                            src={p.hero_image_url}
+                            alt={practiceImageAlt(p.slug, p.title)}
+                            className="w-full h-full object-contain"
+                            loading="lazy"
+                          />
+                        </div>
+                      ) : (
+                        <div className="aspect-[4/3] overflow-hidden bg-stone mb-5">
+                          <img
+                            src={p.hero_image_url}
+                            alt={p.title}
+                            className="photo-thumb w-full h-full object-cover transition-transform duration-700 group-hover:scale-[1.03]"
+                            loading="lazy"
+                          />
+                        </div>
+                      )
                     )}
                     {p.category && (
                       <p

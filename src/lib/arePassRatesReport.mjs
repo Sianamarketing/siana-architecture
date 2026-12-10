@@ -10,6 +10,15 @@ import { markdownArticleToHtml } from "./arePassRatesMarkdown.mjs";
 
 export const REPORT_SLUG = "are-pass-rates-by-school";
 
+/** Card and article header. Root-relative so preview deploys serve the file. */
+export const COVER_IMAGE_PATH = "/practice/are-pass-rates-by-school/cover-1600x900.webp";
+
+/** Open Graph, Twitter, and Article JSON-LD. Absolute, 1200x630. */
+export const OG_IMAGE_URL = "https://www.sianaarchitecture.com/practice/are-pass-rates-by-school/og-1200x630.webp";
+
+export const COVER_ALT =
+  "Bar chart of the top 10 architecture schools by 2025 average ARE pass rate, led by Princeton University at 84.3%";
+
 export const META_TITLE = "ARE Pass Rates by School: 2026 Report (NCARB Data)";
 
 export const META_DESCRIPTION =
@@ -30,8 +39,8 @@ export const ARE_PASS_RATES_REPORT = {
   meta_description: META_DESCRIPTION,
   published_at: "2026-12-10",
   kind: "resource",
-  hero_image_url: null,
-  og_image_url: null,
+  hero_image_url: COVER_IMAGE_PATH,
+  og_image_url: OG_IMAGE_URL,
 };
 
 export function arePassRatesJsonLd(siteUrl, report = ARE_PASS_RATES_REPORT) {
@@ -55,6 +64,7 @@ export function arePassRatesJsonLd(siteUrl, report = ARE_PASS_RATES_REPORT) {
         mainEntityOfPage: pageUrl,
         articleSection: report.category,
         url: pageUrl,
+        image: OG_IMAGE_URL,
       },
       {
         "@type": "Dataset",

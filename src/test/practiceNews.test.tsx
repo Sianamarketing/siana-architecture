@@ -3,10 +3,11 @@ import { render, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { HelmetProvider } from "react-helmet-async";
 import { MemoryRouter, Route, Routes } from "react-router-dom";
+import { COVER_ALT, COVER_IMAGE_PATH } from "@/lib/arePassRatesReport.mjs";
 import { practiceCategoryRedirect } from "@/lib/practiceNews";
 
 const posts = [
-  { id: "1", slug: "are-pass-rates-by-school", title: "ARE Pass Rates by School: 2026 Report", excerpt: "Rates.", category: "News", author: "Siana Architecture", hero_image_url: null, published_at: "2026-12-10" },
+  { id: "1", slug: "are-pass-rates-by-school", title: "ARE Pass Rates by School: 2026 Report", excerpt: "Rates.", category: "News", author: "Siana Architecture", hero_image_url: COVER_IMAGE_PATH, published_at: "2026-12-10" },
   { id: "2", slug: "architect-salary-by-state", title: "Architect Salary by State: 2026 Report", excerpt: "Pay.", category: "News", author: "Siana Architecture", hero_image_url: null, published_at: "2026-12-09" },
   { id: "3", slug: "on-the-patience-of-stone", title: "On the Patience of Stone", excerpt: "Stone.", category: "Essay", author: "Siana", hero_image_url: null, published_at: "2026-04-28" },
   { id: "4", slug: "the-slow-return-of-the-courtyard", title: "The Slow Return of the Courtyard", excerpt: "Courtyard.", category: "Reportage", author: "Siana", hero_image_url: null, published_at: "2026-01-30" },
@@ -54,6 +55,12 @@ describe("practice category filter", () => {
     expect(screen.getByRole("link", { name: /Architect Salary by State/ })).toBeInTheDocument();
     expect(screen.getByRole("link", { name: /On the Patience of Stone/ })).toBeInTheDocument();
     expect(screen.getByRole("link", { name: /The Slow Return of the Courtyard/ })).toBeInTheDocument();
+    const cover = screen.getByRole("img", { name: COVER_ALT });
+    expect(cover).toHaveAttribute("src", COVER_IMAGE_PATH);
+    expect(cover.className).toContain("object-contain");
+    expect(cover.parentElement?.className).toContain("aspect-[16/9]");
+    expect(screen.getByRole("link", { name: /The Slow Return of the Courtyard/ }).querySelector("img")).toBeNull();
+    expect(screen.getByRole("link", { name: /Architect Salary by State/ }).querySelector("img")).toBeNull();
 
     await user.click(screen.getByRole("button", { name: "News" }));
     expect(await screen.findByRole("heading", { name: "News" })).toBeInTheDocument();

@@ -129,15 +129,26 @@ function write(path, html) {
   writeFileSync(join(dir, "index.html"), html, "utf8");
 }
 
+function absoluteUrl(url) {
+  if (!url) return "";
+  const value = String(url);
+  if (/^https?:\/\//i.test(value)) return value;
+  if (value.startsWith("/")) return `${SITE_URL}${value}`;
+  return value;
+}
+
 function writePracticePage(template, p) {
   const body = prepareArticleHeadings(expandReportShortcodes(p.body || "")).html;
   const title = p.meta_title || `${p.title} | Siana Architecture`;
   const description = p.meta_description || p.excerpt || stripHtml(body).slice(0, 200);
   const reportJson = jsonLdForPracticePost(SITE_URL, p, body, description);
+  // Social tags prefer the post's Open Graph image. A hero is the fallback
+  // for posts that have no separate share image. Relative paths are made absolute.
+  const shareImage = absoluteUrl(p.og_image_url) || absoluteUrl(p.hero_image_url);
   const jsonld = reportJson
     || {
         "@context": "https://schema.org", "@type": "BlogPosting",
-        headline: p.title, description: p.excerpt || undefined, image: p.hero_image_url || undefined,
+        headline: p.title, description: p.excerpt || undefined, image: shareImage || undefined,
         datePublished: p.published_at || undefined,
         author: p.author ? { "@type": "Person", name: p.author } : ORG,
         publisher: ORG, mainEntityOfPage: `${SITE_URL}/practice/${p.slug}`,
@@ -147,7 +158,7 @@ function writePracticePage(template, p) {
     path: `/practice/${p.slug}`,
     title,
     description,
-    image: p.hero_image_url || p.og_image_url || OG_DEFAULT,
+    image: shareImage || OG_DEFAULT,
     type: "article",
     jsonld,
     content:

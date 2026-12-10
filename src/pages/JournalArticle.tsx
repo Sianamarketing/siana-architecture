@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from "react";
 import { Link, useLocation, useParams } from "react-router-dom";
 import { detectKindFromPath, kindConfig } from "@/lib/postKind";
 import { localReportPost, reportJsonLd } from "@/lib/localReports";
+import { isArePassRatesCover, practiceImageAlt } from "@/lib/practiceCover";
 import { ARTICLE_TOC_MIN, prepareArticleHeadings, tocHeadings, type ArticleHeading } from "@/lib/articleToc";
 
 import { supabase } from "@/integrations/supabase/client";
@@ -220,7 +221,7 @@ export default function JournalArticle() {
       {reportJsonLd(post.body) && (
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(reportJsonLd(post.body)) }}
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(articleJsonLd(post)) }}
         />
       )}
 
@@ -264,8 +265,12 @@ export default function JournalArticle() {
 
             {post.hero_image_url && (
               <div className={showToc ? "mb-10" : "mx-auto max-w-[960px] px-6 lg:px-10 mb-14"}>
-                <div className="aspect-[16/9] bg-stone overflow-hidden">
-                  <img src={post.hero_image_url} alt={post.title} className="w-full h-full object-cover" />
+                <div className={isArePassRatesCover(post.slug) ? "aspect-[16/9] overflow-hidden bg-[#F4F4F4]" : "aspect-[16/9] bg-stone overflow-hidden"}>
+                  <img
+                    src={post.hero_image_url}
+                    alt={practiceImageAlt(post.slug, post.title)}
+                    className={isArePassRatesCover(post.slug) ? "w-full h-full object-contain" : "w-full h-full object-cover"}
+                  />
                 </div>
               </div>
             )}
@@ -347,6 +352,14 @@ export default function JournalArticle() {
    Related reading — a mid-article "keep reading" block. Centered cards
    in the spirit of the home "Field notes" grid.
    ────────────────────────────────────────────────────────────────── */
+function articleJsonLd(post: Post) {
+  const data = reportJsonLd(post.body);
+  const image = post.og_image_url;
+  const graph = data?.["@graph"];
+  if (!data || !image || !Array.isArray(graph) || graph[0]?.["@type"] !== "Article") return data;
+  return { ...data, "@graph": [{ ...graph[0], image }, ...graph.slice(1)] };
+}
+
 function RelatedArticles({ posts, cfg }: { posts: RelatedPost[]; cfg: { publicBase: string; sectionTitle: string } }) {
   return (
     <section
@@ -365,12 +378,12 @@ function RelatedArticles({ posts, cfg }: { posts: RelatedPost[]; cfg: { publicBa
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8 md:gap-10">
           {posts.map((p) => (
             <Link key={p.id} to={`${cfg.publicBase}/${p.slug}`} className="group block text-center">
-              <div className="aspect-[4/3] overflow-hidden bg-paper-mid mb-4">
+              <div className={isArePassRatesCover(p.slug) && p.hero_image_url ? "aspect-[16/9] overflow-hidden bg-[#F4F4F4] mb-4" : "aspect-[4/3] overflow-hidden bg-paper-mid mb-4"}>
                 {p.hero_image_url && (
                   <img
                     src={p.hero_image_url}
-                    alt={p.title}
-                    className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-[1.04]"
+                    alt={practiceImageAlt(p.slug, p.title)}
+                    className={isArePassRatesCover(p.slug) ? "w-full h-full object-contain" : "w-full h-full object-cover transition-transform duration-700 group-hover:scale-[1.04]"}
                     loading="lazy"
                   />
                 )}

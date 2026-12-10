@@ -6,6 +6,7 @@ import {
   META_TITLE,
   REPORT_CATEGORY,
   analyzeSalary,
+  architectSalaryJsonLd,
   articleBody,
   colorForMedian,
 } from "@/lib/architectSalaryReport.mjs";
@@ -83,6 +84,7 @@ describe("architect salary article", () => {
     expect(META_TITLE).toBe("Architect Salary by State: 2026 Report");
     expect(META_DESCRIPTION.length).toBeLessThanOrEqual(160);
     expect(REPORT_CATEGORY).toBe("News");
+    expect(architectSalaryJsonLd("https://sianaarchitecture.com")["@graph"][0].image).toBeUndefined();
   });
 
   it("expands the map shortcode into a placeholder the chart can mount", () => {

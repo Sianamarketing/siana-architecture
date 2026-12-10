@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { supabase } from "@/integrations/supabase/client";
 import { readMinutes } from "@/lib/directory";
+import { isArePassRatesCover, practiceImageAlt } from "@/lib/practiceCover";
 
 interface Story {
   id: string;
@@ -61,7 +62,13 @@ export default function HomeResearch() {
           <>
             <Link to={`/practice/${lead.slug}`} className="grid grid-cols-1 lg:grid-cols-[56%_1fr] gap-8 lg:gap-14 group">
               {lead.hero_image_url ? (
-                <img src={lead.hero_image_url} alt={lead.title} className="w-full h-auto object-cover bg-paper-mid max-h-[560px]" />
+                <img
+                  src={lead.hero_image_url}
+                  alt={practiceImageAlt(lead.slug, lead.title)}
+                  className={isArePassRatesCover(lead.slug)
+                    ? "w-full h-auto object-contain bg-[#F4F4F4]"
+                    : "w-full h-auto object-cover bg-paper-mid max-h-[560px]"}
+                />
               ) : (
                 <div className="bg-paper-mid min-h-[280px]" />
               )}

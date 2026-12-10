@@ -24,7 +24,7 @@ function TocLinks({ headings, activeId, onSelect }: Props) {
                 onSelect(heading.id);
               }}
               className={cn(
-                "block border-l-2 py-1.5 pl-3 pr-2 font-display text-[15.5px] leading-snug transition-colors",
+                "block border-l-2 py-1.5 pl-3 pr-2 font-display text-[15.5px] leading-snug",
                 current
                   ? "border-terracotta text-ink"
                   : "border-transparent text-ink-soft hover:text-ink",

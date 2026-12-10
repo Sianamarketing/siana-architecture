@@ -1,8 +1,8 @@
 import { describe, expect, it, vi } from "vitest";
-import { render, screen } from "@testing-library/react";
+import { render, screen, waitFor } from "@testing-library/react";
 import { HelmetProvider } from "react-helmet-async";
 import { MemoryRouter, Route, Routes } from "react-router-dom";
-import { META_TITLE } from "@/lib/arePassRatesReport.mjs";
+import { COVER_ALT, META_TITLE, OG_IMAGE_URL } from "@/lib/arePassRatesReport.mjs";
 
 vi.mock("@/integrations/supabase/client", () => {
   const query = {
@@ -41,6 +41,15 @@ describe("ARE practice article", () => {
     const jsonld = document.querySelector('script[type="application/ld+json"]');
     expect(jsonld?.textContent).toContain(META_TITLE);
     expect(jsonld?.textContent).toContain("Dataset");
-    expect(document.title).toBe(META_TITLE);
+    expect(jsonld?.textContent).toContain(OG_IMAGE_URL);
+    const cover = screen.getByRole("img", { name: COVER_ALT });
+    expect(cover).toHaveAttribute("src", "/practice/are-pass-rates-by-school/cover-1600x900.webp");
+    expect(cover.className).toContain("object-contain");
+    expect(cover.parentElement?.className).toContain("aspect-[16/9]");
+    await waitFor(() => {
+      expect(document.title).toBe(META_TITLE);
+      expect(document.querySelector('meta[property="og:image"]')?.getAttribute("content")).toBe(OG_IMAGE_URL);
+      expect(document.querySelector('meta[name="twitter:image"]')?.getAttribute("content")).toBe(OG_IMAGE_URL);
+    });
   });
 });

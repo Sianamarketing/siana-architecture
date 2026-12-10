@@ -43,5 +43,11 @@ export function jsonLdForPracticePost(siteUrl, post, body, description) {
     article.url = pageUrl;
     if (dataset) dataset.url = pageUrl;
   }
+  if (post.og_image_url) {
+    const raw = String(post.og_image_url);
+    article.image = /^https?:\/\//i.test(raw)
+      ? raw
+      : `${siteUrl}${raw.startsWith("/") ? raw : `/${raw}`}`;
+  }
   return jsonld;
 }

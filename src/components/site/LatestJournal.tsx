@@ -5,6 +5,7 @@ import Reveal from "@/components/site/Reveal";
 import EditorialButton from "@/components/site/EditorialButton";
 import { useHomeContent } from "@/hooks/useHomeContent";
 import { sanitizeInline } from "@/lib/inlineHtml";
+import { isArePassRatesCover, practiceImageAlt } from "@/lib/practiceCover";
 
 interface Post {
   id: string;
@@ -67,42 +68,68 @@ export default function LatestJournal() {
       >
         {/* Featured — spans both rows on desktop; full-width on mobile */}
         <Reveal className="md:row-span-2">
-        <Link
-          to={`/practice/${featured.slug}`}
-          className="group relative overflow-hidden bg-paper-mid block h-full lift"
-          style={{ borderRadius: 0, minHeight: "460px" }}
-        >
-          <img
-            src={featured.hero_image_url || ""}
-            alt={featured.title}
-            className="photo-thumb w-full h-full object-cover"
-            style={{ minHeight: "460px" }}
-            loading="lazy"
-          />
-          <div
-            className="absolute bottom-0 left-0 right-0"
-            style={{
-              padding: "2.5rem 1.4rem 1.2rem",
-              background: "linear-gradient(transparent, rgba(17,17,16,0.88))",
-              borderRadius: 0,
-            }}
+        {isArePassRatesCover(featured.slug) && featured.hero_image_url ? (
+          <Link
+            to={`/practice/${featured.slug}`}
+            className="group flex h-full flex-col bg-[#F4F4F4]"
           >
-            {featured.category && (
-              <p
-                className="font-mono uppercase mb-1"
-                style={{ fontSize: "12px", letterSpacing: "0.18em", fontWeight: 500, color: "#ffe4dc" }}
-              >
-                {featured.category}
-              </p>
-            )}
-            <h3
-              className="font-display text-white"
-              style={{ fontSize: "1.4rem", letterSpacing: "-0.01em" }}
+            <div className="aspect-[16/9] w-full overflow-hidden">
+              <img
+                src={featured.hero_image_url}
+                alt={practiceImageAlt(featured.slug, featured.title)}
+                className="w-full h-full object-contain"
+                loading="lazy"
+              />
+            </div>
+            <div className="px-6 py-5">
+              {featured.category && (
+                <p className="font-mono uppercase mb-2 text-ink-soft" style={{ fontSize: "12px", letterSpacing: "0.18em" }}>
+                  {featured.category}
+                </p>
+              )}
+              <h3 className="font-display text-ink" style={{ fontSize: "1.4rem", letterSpacing: "-0.01em" }}>
+                {featured.title}
+              </h3>
+            </div>
+          </Link>
+        ) : (
+          <Link
+            to={`/practice/${featured.slug}`}
+            className="group relative overflow-hidden bg-paper-mid block h-full lift"
+            style={{ borderRadius: 0, minHeight: "460px" }}
+          >
+            <img
+              src={featured.hero_image_url || ""}
+              alt={featured.title}
+              className="photo-thumb w-full h-full object-cover"
+              style={{ minHeight: "460px" }}
+              loading="lazy"
+            />
+            <div
+              className="absolute bottom-0 left-0 right-0"
+              style={{
+                padding: "2.5rem 1.4rem 1.2rem",
+                background: "linear-gradient(transparent, rgba(17,17,16,0.88))",
+                borderRadius: 0,
+              }}
             >
-              {featured.title}
-            </h3>
-          </div>
-        </Link>
+              {featured.category && (
+                <p
+                  className="font-mono uppercase mb-1"
+                  style={{ fontSize: "12px", letterSpacing: "0.18em", fontWeight: 500, color: "#ffe4dc" }}
+                >
+                  {featured.category}
+                </p>
+              )}
+              <h3
+                className="font-display text-white"
+                style={{ fontSize: "1.4rem", letterSpacing: "-0.01em" }}
+              >
+                {featured.title}
+              </h3>
+            </div>
+          </Link>
+        )}
         </Reveal>
 
         {/* Smaller items */}

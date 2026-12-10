@@ -6,8 +6,10 @@ import { parseCsv, rankSchools } from "@/lib/arePassRatesData.mjs";
 import { markdownArticleToHtml } from "@/lib/arePassRatesMarkdown.mjs";
 import {
   ARE_PASS_RATES_REPORT,
+  COVER_IMAGE_PATH,
   META_DESCRIPTION,
   META_TITLE,
+  OG_IMAGE_URL,
   REPORT_CATEGORY,
   arePassRatesJsonLd,
   articleBody,
@@ -123,7 +125,8 @@ describe("ARE pass rates article", () => {
     expect(REPORT_CATEGORY).toBe("News");
     expect(ARE_PASS_RATES_REPORT.title).toBe("ARE Pass Rates by School: 2026 Report");
     expect(ARE_PASS_RATES_REPORT.slug).toBe("are-pass-rates-by-school");
-    expect(ARE_PASS_RATES_REPORT.hero_image_url).toBeNull();
+    expect(ARE_PASS_RATES_REPORT.hero_image_url).toBe(COVER_IMAGE_PATH);
+    expect(ARE_PASS_RATES_REPORT.og_image_url).toBe(OG_IMAGE_URL);
     const jsonld = arePassRatesJsonLd("https://sianaarchitecture.com");
     expect(jsonld["@graph"][0]).toMatchObject({
       "@type": "Article",
@@ -132,10 +135,13 @@ describe("ARE pass rates article", () => {
       datePublished: "2026-12-10",
       articleSection: "News",
       url: "https://sianaarchitecture.com/practice/are-pass-rates-by-school",
+      image: OG_IMAGE_URL,
     });
+    expect(jsonld["@graph"][1].image).toBeUndefined();
     expect(jsonld["@graph"][1]["@type"]).toBe("Dataset");
     const prerender = readFileSync(resolve(root, "scripts/prerender.mjs"), "utf8");
     expect(prerender).toContain("CODE_REPORTS");
+    expect(prerender).toContain("absoluteUrl(p.og_image_url) || absoluteUrl(p.hero_image_url)");
     expect(readFileSync(resolve(root, "src/lib/codeReports.mjs"), "utf8")).toContain("arePassRatesJsonLd");
   });
 });

@@ -13,10 +13,16 @@ import {
   arePassRatesJsonLd,
   bodyHasAreReport,
 } from "./arePassRatesReport.mjs";
+import {
+  LANDSCAPE_SALARY_REPORT,
+  landscapeSalaryJsonLd,
+  bodyHasLandscapeReport,
+} from "./landscapeSalaryReport.mjs";
 
-export const CODE_REPORTS = [ARCHITECT_SALARY_REPORT, ARE_PASS_RATES_REPORT];
+export const CODE_REPORTS = [ARCHITECT_SALARY_REPORT, ARE_PASS_RATES_REPORT, LANDSCAPE_SALARY_REPORT];
 
 export function jsonLdForBody(siteUrl, body) {
+  if (bodyHasLandscapeReport(body)) return landscapeSalaryJsonLd(siteUrl);
   if (bodyHasSalaryReport(body)) return architectSalaryJsonLd(siteUrl);
   if (bodyHasAreReport(body)) return arePassRatesJsonLd(siteUrl);
   return null;

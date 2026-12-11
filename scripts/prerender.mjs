@@ -195,6 +195,8 @@ async function main() {
   const codeSlugs = new Set(CODE_REPORTS.map((report) => report.slug));
 
   // Code-backed reports render even when the Practice row is not in the database yet.
+  // Draft metric pieces are not in CODE_REPORTS, and the posts query below is
+  // status = published, so a draft slug is not written here.
   for (const report of CODE_REPORTS) writePracticePage(template, report);
   let n = CODE_REPORTS.length;
 

@@ -195,6 +195,8 @@ async function main() {
     fetchRows("projects?status=eq.published&select=slug,name,architect,year_completed,updated_at,city:cities(name)&order=name"),
     fetchRows("posts?status=eq.published&select=slug,kind,title,excerpt,category,updated_at,published_at"),
   ]);
+  // Published rows only. CODE_REPORTS fills a gap when that published row is
+  // missing. Draft metric pieces are not in CODE_REPORTS, so they stay out.
   const withReport = [
     ...posts,
     ...CODE_REPORTS

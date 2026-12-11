@@ -1,12 +1,22 @@
-import { COVER_ALT, REPORT_SLUG } from "@/lib/arePassRatesReport.mjs";
+import { COVER_ALT as ARE_COVER_ALT, REPORT_SLUG as ARE_SLUG } from "@/lib/arePassRatesReport.mjs";
+import { COVER_ALT as LANDSCAPE_COVER_ALT, REPORT_SLUG as LANDSCAPE_SLUG } from "@/lib/landscapeSalaryReport.mjs";
 
-export const ARE_PASS_RATES_COVER_ALT: string = COVER_ALT;
+export const ARE_PASS_RATES_COVER_ALT: string = ARE_COVER_ALT;
 
-/** The ARE chart is 16:9. Other practice photos keep their existing crop. */
+/**
+ * 16:9 chart covers. object-contain so axis labels and value labels are not cropped.
+ * Other practice photos keep their existing crop.
+ */
+const CHART_COVER_ALT: Record<string, string> = {
+  [ARE_SLUG]: ARE_COVER_ALT,
+  [LANDSCAPE_SLUG]: LANDSCAPE_COVER_ALT,
+};
+
 export function isArePassRatesCover(slug: string | null | undefined) {
-  return slug === REPORT_SLUG;
+  return typeof slug === "string" && Object.prototype.hasOwnProperty.call(CHART_COVER_ALT, slug);
 }
 
 export function practiceImageAlt(slug: string | null | undefined, title: string) {
-  return isArePassRatesCover(slug) ? ARE_PASS_RATES_COVER_ALT : title;
+  if (slug && Object.prototype.hasOwnProperty.call(CHART_COVER_ALT, slug)) return CHART_COVER_ALT[slug];
+  return title;
 }

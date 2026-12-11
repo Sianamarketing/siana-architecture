@@ -52,7 +52,8 @@ describe("practice category filter", () => {
     const tabs = screen.getByRole("navigation", { name: "Practice categories" }).querySelectorAll("button");
     expect([...tabs].map((tab) => tab.textContent)).toEqual(["All", "News"]);
     expect(screen.getByRole("link", { name: /ARE Pass Rates by School/ })).toBeInTheDocument();
-    expect(screen.getByRole("link", { name: /Architect Salary by State/ })).toBeInTheDocument();
+    expect(screen.getByRole("link", { name: /(?<!Landscape )Architect Salary by State/ })).toBeInTheDocument();
+    expect(screen.getByRole("link", { name: /Landscape Architect Salary by State/ })).toBeInTheDocument();
     expect(screen.getByRole("link", { name: /On the Patience of Stone/ })).toBeInTheDocument();
     expect(screen.getByRole("link", { name: /The Slow Return of the Courtyard/ })).toBeInTheDocument();
     const cover = screen.getByRole("img", { name: COVER_ALT });
@@ -60,12 +61,13 @@ describe("practice category filter", () => {
     expect(cover.className).toContain("object-contain");
     expect(cover.parentElement?.className).toContain("aspect-[16/9]");
     expect(screen.getByRole("link", { name: /The Slow Return of the Courtyard/ }).querySelector("img")).toBeNull();
-    expect(screen.getByRole("link", { name: /Architect Salary by State/ }).querySelector("img")).toBeNull();
+    expect(screen.getByRole("link", { name: /(?<!Landscape )Architect Salary by State/ }).querySelector("img")).toBeNull();
 
     await user.click(screen.getByRole("button", { name: "News" }));
     expect(await screen.findByRole("heading", { name: "News" })).toBeInTheDocument();
     expect(screen.getByRole("link", { name: /ARE Pass Rates by School/ })).toBeInTheDocument();
-    expect(screen.getByRole("link", { name: /Architect Salary by State/ })).toBeInTheDocument();
+    expect(screen.getByRole("link", { name: /(?<!Landscape )Architect Salary by State/ })).toBeInTheDocument();
+    expect(screen.getByRole("link", { name: /Landscape Architect Salary by State/ })).toBeInTheDocument();
     expect(screen.queryByRole("link", { name: /On the Patience of Stone/ })).not.toBeInTheDocument();
     expect(screen.queryByRole("link", { name: /The Slow Return of the Courtyard/ })).not.toBeInTheDocument();
   });
@@ -74,7 +76,8 @@ describe("practice category filter", () => {
     renderPractice("/practice?category=reportage");
     expect(await screen.findByRole("heading", { name: "News" })).toBeInTheDocument();
     expect(screen.queryByRole("link", { name: /On the Patience of Stone/ })).not.toBeInTheDocument();
-    expect(screen.getByRole("link", { name: /Architect Salary by State/ })).toBeInTheDocument();
+    expect(screen.getByRole("link", { name: /(?<!Landscape )Architect Salary by State/ })).toBeInTheDocument();
+    expect(screen.getByRole("link", { name: /Landscape Architect Salary by State/ })).toBeInTheDocument();
   });
 
   it("points the footer News link at the news filter", () => {

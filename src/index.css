@@ -811,6 +811,21 @@
   color: hsl(var(--ink-soft));
   margin: 0.75rem 0 !important;
 }
+/* Landscape salary tables have more columns than a phone can show at once.
+   The wrapper scrolls; figures stay on one line so a wage is never cut in half. */
+.rt-table:has(> table.landscape-data-table) {
+  overflow-x: auto;
+  max-width: 100%;
+  -webkit-overflow-scrolling: touch;
+}
+.rt-table > table.landscape-data-table {
+  width: max-content;
+  max-width: none;
+  min-width: 100%;
+}
+.rt-table > table.landscape-data-table td {
+  white-space: nowrap;
+}
 .report-school-scroll {
   overflow-x: auto;
   max-width: 100%;

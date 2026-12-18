@@ -54,6 +54,7 @@ describe("draft weekly metric pieces", () => {
       "architect-salary-by-state",
       "are-pass-rates-by-school",
       "landscape-architect-salary-by-state",
+      "building-permits-by-state",
     ]);
     for (const slug of DRAFT_METRIC_SLUGS) {
       expect(publishedSlugs).not.toContain(slug);

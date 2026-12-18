@@ -1,3 +1,5 @@
+import { parseReviewScores } from "@/lib/buildingEntry";
+
 /** Directory categories the homepage and footer share. Only Architects has records today. */
 export const DIRECTORY_CATEGORIES = [
   { slug: "architects", label: "Architects" },
@@ -19,6 +21,7 @@ export interface DirectorySourceProject {
   updated_at?: string | null;
   image?: string | null;
   imageAlt?: string | null;
+  review_scores?: unknown;
 }
 
 export interface DirectoryBuildingRef {
@@ -75,8 +78,11 @@ export function architectEntries(projects: DirectorySourceProject[]): DirectoryE
   const entries: DirectoryEntry[] = [];
   for (const [name, list] of groups) {
     const ordered = list.slice().sort((a, b) => String(b.updated_at || "").localeCompare(String(a.updated_at || "")));
-    const withImage = ordered.find((project) => usableDirectoryImage(project.image));
-    const lead = withImage || ordered[0];
+    const photographed = ordered.filter((project) => usableDirectoryImage(project.image));
+    const reviewed = photographed
+      .filter((project) => parseReviewScores(project.review_scores))
+      .sort((a, b) => reviewStamp(b).localeCompare(reviewStamp(a)) || a.slug.localeCompare(b.slug));
+    const lead = reviewed[0] || photographed[0] || ordered[0];
     const image = usableDirectoryImage(lead.image);
     const buildingsList = ordered
       .map((project) => ({
@@ -100,6 +106,35 @@ export function architectEntries(projects: DirectorySourceProject[]): DirectoryE
     });
   }
   return entries.sort((a, b) => b.buildings - a.buildings || a.name.localeCompare(b.name));
+}
+
+function reviewStamp(project: DirectorySourceProject): string {
+  return parseReviewScores(project.review_scores)?.reviewedAt || project.updated_at || "";
+}
+
+/**
+ * Homepage directory cards: published buildings with a real photograph.
+ * Reviewed entries come first so daily batches replace placeholder credits
+ * such as a firm that only has a Picsum project.
+ */
+export function selectHomeDirectoryEntries(projects: DirectorySourceProject[]): DirectoryEntry[] {
+  const photographed = projects.filter((project) => usableDirectoryImage(project.image));
+  const reviewByCredit = new Map<string, string>();
+  for (const project of photographed) {
+    const name = project.architect?.trim();
+    if (!name || !parseReviewScores(project.review_scores)) continue;
+    const stamp = reviewStamp(project);
+    const current = reviewByCredit.get(name);
+    if (!current || stamp.localeCompare(current) > 0) reviewByCredit.set(name, stamp);
+  }
+  return architectEntries(photographed).sort((a, b) => {
+    const aStamp = reviewByCredit.get(a.name) || "";
+    const bStamp = reviewByCredit.get(b.name) || "";
+    if (aStamp && bStamp) return bStamp.localeCompare(aStamp) || a.name.localeCompare(b.name);
+    if (aStamp) return -1;
+    if (bStamp) return 1;
+    return b.buildings - a.buildings || a.name.localeCompare(b.name);
+  });
 }
 
 /**

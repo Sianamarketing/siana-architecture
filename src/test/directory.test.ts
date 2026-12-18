@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest";
 import { SPRINGFIELD_PLACE } from "@/data/architectPlaces";
 import { profileBySlug, profileForCredit, profileStructuredData } from "@/data/architectProfiles";
 import { SPRINGFIELD_PROFILES } from "@/data/springfieldProfiles";
-import { architectEntries, filterDirectoryEntries, readMinutes, usableDirectoryImage } from "@/lib/directory";
+import { architectEntries, filterDirectoryEntries, readMinutes, selectHomeDirectoryEntries, usableDirectoryImage } from "@/lib/directory";
 
 describe("directory", () => {
   it("groups architect credits without splitting a shared line", () => {
@@ -19,6 +19,37 @@ describe("directory", () => {
     expect(entries[0].meta).toBe("2 buildings");
     expect(entries[0].image).toBe("/buildings/unite-d-habitation-berlin/01-slab-on-the-lawn.jpg");
     expect(entries[0].href).toBe("/projects/unite-d-habitation-berlin");
+  });
+
+  it("keeps homepage directory credits on photographed buildings and prefers reviews", () => {
+    const scores = {
+      concept: { score: 9, why: "One idea." },
+      materials_and_craft: { score: 8, why: "Sound materials." },
+      light_and_atmosphere: { score: 8, why: "Daylight." },
+      place: { score: 8, why: "The street." },
+      visit_experience: { score: 7, why: "Open hours." },
+      standout: "concept",
+      reviewed_at: "2026-12-14",
+    };
+    const entries = selectHomeDirectoryEntries([
+      { id: "1", slug: "8-house", name: "8 House", architect: "BIG", image: "https://picsum.photos/seed/siana-8-house/1200/1500" },
+      { id: "2", slug: "casa-batllo", name: "Casa Batllo", architect: "Antoni Gaudi", image: "https://picsum.photos/seed/siana-casa-batllo/1200/1500" },
+      { id: "3", slug: "bierpinsel", name: "Bierpinsel", architect: "Ralf Schuler, Ursulina Schuler-Witte", image: "/buildings/bierpinsel/01-schlossstrasse-2009.jpg", updated_at: "2026-10-21" },
+      { id: "4", slug: "icc-berlin", name: "ICC Berlin", architect: "Ralf Schuler, Ursulina Schuler-Witte", image: "/buildings/icc-berlin/01-from-funkturm.jpg", updated_at: "2026-10-21" },
+      { id: "5", slug: "neue-nationalgalerie", name: "Neue Nationalgalerie", architect: "Ludwig Mies van der Rohe", image: "/buildings/neue-nationalgalerie/01-terrace.jpg", review_scores: scores, updated_at: "2026-12-18" },
+      { id: "6", slug: "unite-d-habitation-berlin", name: "Unite", architect: "Le Corbusier", image: "/buildings/unite-d-habitation-berlin/01-slab-on-the-lawn.jpg", updated_at: "2026-10-21" },
+    ]);
+    expect(entries.map((entry) => entry.name)).toEqual([
+      "Ludwig Mies van der Rohe",
+      "Ralf Schuler, Ursulina Schuler-Witte",
+      "Le Corbusier",
+    ]);
+    expect(entries.map((entry) => entry.href)).toEqual([
+      "/projects/neue-nationalgalerie",
+      "/projects/bierpinsel",
+      "/projects/unite-d-habitation-berlin",
+    ]);
+    expect(entries.some((entry) => entry.href.includes("8-house") || entry.name === "BIG")).toBe(false);
   });
 
   it("drops placeholder and removed interior photographs", () => {

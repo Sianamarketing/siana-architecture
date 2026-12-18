@@ -66,6 +66,62 @@ function homeProjects(projects) {
   return [...reviewed, ...rest].slice(0, 5);
 }
 
+const BANNED_DIRECTORY_IMAGE = [
+  "07-car-tunnel",
+  "08-saal-1",
+  "09-entrance-hall",
+  "10-light-sculpture",
+];
+
+function directoryImage(path) {
+  if (!path) return null;
+  const value = String(path);
+  if (value.includes("picsum.photos")) return null;
+  if (BANNED_DIRECTORY_IMAGE.some((part) => value.includes(part))) return null;
+  if (value.startsWith("/buildings/")) return value;
+  if (value.includes("upload.wikimedia.org") || value.includes("commons.wikimedia.org")) return value;
+  return null;
+}
+
+function reviewStamp(project) {
+  return String(project.review_scores?.reviewed_at || project.updated_at || "");
+}
+
+/** Homepage directory: real photographed buildings, reviewed credits first. */
+function homeDirectoryArchitects(projects, projectImages) {
+  const imageByProject = new Map();
+  for (const image of projectImages || []) {
+    const src = directoryImage(image.storage_path);
+    if (!src || !image.project_id) continue;
+    const current = imageByProject.get(image.project_id);
+    if (!current || image.is_hero) imageByProject.set(image.project_id, src);
+  }
+  const photographed = projects.filter((project) => imageByProject.has(project.id) && String(project.architect || "").trim());
+  const groups = new Map();
+  for (const project of photographed) {
+    const name = String(project.architect).trim();
+    const list = groups.get(name) || [];
+    list.push(project);
+    groups.set(name, list);
+  }
+  const entries = [];
+  for (const [name, list] of groups) {
+    const ordered = list.slice().sort((a, b) => String(b.updated_at || "").localeCompare(String(a.updated_at || "")));
+    const reviewed = ordered
+      .filter((project) => project.review_scores && typeof project.review_scores === "object")
+      .sort((a, b) => reviewStamp(b).localeCompare(reviewStamp(a)) || String(a.slug).localeCompare(String(b.slug)));
+    const lead = reviewed[0] || ordered[0];
+    const stamp = reviewed[0] ? reviewStamp(reviewed[0]) : "";
+    entries.push({ name, slug: lead.slug, buildings: list.length, stamp });
+  }
+  return entries.sort((a, b) => {
+    if (a.stamp && b.stamp) return b.stamp.localeCompare(a.stamp) || a.name.localeCompare(b.name);
+    if (a.stamp) return -1;
+    if (b.stamp) return 1;
+    return b.buildings - a.buildings || a.name.localeCompare(b.name);
+  });
+}
+
 function researchCityList(projects, cities) {
   const counts = new Map();
   for (const project of projects) {
@@ -216,12 +272,12 @@ async function main() {
 
   const [cities, projects, posts, , projectImages, projectLinks, projectGraphics] = await Promise.all([
     fetchRows("cities?status=eq.published&select=slug,name,country,tagline,hero_image_url&order=name"),
-    fetchRows("projects?status=eq.published&select=id,slug,name,tagline,architect,year_completed,featured,category,style,description,analysis,tldr,siana_pick,curious_facts,why_section,stats,condition,heritage_status,year_listed,review_scores,meta_title,meta_description,og_image_url,hero_image_url,cover_image_url,address,latitude,longitude,city:cities(name)&order=name").catch(() =>
-      fetchRows("projects?status=eq.published&select=id,slug,name,tagline,architect,year_completed,featured,category,style,description,analysis,tldr,siana_pick,curious_facts,why_section,stats,condition,heritage_status,year_listed,meta_title,meta_description,og_image_url,hero_image_url,cover_image_url,address,latitude,longitude,city:cities(name)&order=name"),
+    fetchRows("projects?status=eq.published&select=id,slug,name,tagline,architect,year_completed,featured,category,style,description,analysis,tldr,siana_pick,curious_facts,why_section,stats,condition,heritage_status,year_listed,review_scores,updated_at,meta_title,meta_description,og_image_url,hero_image_url,cover_image_url,address,latitude,longitude,city:cities(name)&order=name").catch(() =>
+      fetchRows("projects?status=eq.published&select=id,slug,name,tagline,architect,year_completed,featured,category,style,description,analysis,tldr,siana_pick,curious_facts,why_section,stats,condition,heritage_status,year_listed,updated_at,meta_title,meta_description,og_image_url,hero_image_url,cover_image_url,address,latitude,longitude,city:cities(name)&order=name"),
     ),
     fetchRows("posts?status=eq.published&select=slug,kind,title,excerpt,body,author,category,hero_image_url,og_image_url,meta_title,meta_description,published_at&order=published_at.desc"),
     fetchRows("site_pages?key=eq.home&select=content").catch(() => []),
-    fetchRows("project_images?select=project_id,alt,caption,author,license,source_url,position&order=position").catch(() => []),
+    fetchRows("project_images?select=project_id,alt,caption,author,license,source_url,storage_path,is_hero,position&order=position").catch(() => []),
     fetchRows("project_links?select=project_id,category,title,url,position&order=position").catch(() => []),
     fetchRows("project_graphics?select=project_id,slug,kind,alt,caption,downloadable,position&order=position").catch(() => []),
   ]);
@@ -240,12 +296,7 @@ async function main() {
   // carries them once React mounts.
   const li = (href, label, tail) =>
     `<li><a href="${esc(href)}">${esc(label)}</a>${tail ? " - " + esc(clamp(stripHtml(tail), 150)) : ""}</li>`;
-  const architects = new Map();
-  for (const project of projects) {
-    const name = String(project.architect || "").trim();
-    if (!name || architects.has(name)) continue;
-    architects.set(name, project.slug);
-  }
+  const architects = homeDirectoryArchitects(projects, projectImages);
 
   write("/", renderPage(template, {
     path: "/",
@@ -274,8 +325,8 @@ async function main() {
 
       `<h2>The directory</h2>` +
       `<p>Find architects credited on published buildings. Interior designers, product manufacturers, and designers will be listed when there are records to show. <a href="/for-architects">Tools and guides are in For Architects</a>.</p>` +
-      (architects.size
-        ? `<ul>` + [...architects.entries()].slice(0, 24).map(([name, slug]) => li(`/projects/${slug}`, name, "Architect")).join("") + `</ul>`
+      (architects.length
+        ? `<ul>` + architects.slice(0, 24).map((entry) => li(`/projects/${entry.slug}`, entry.name, "Architect")).join("") + `</ul>`
         : `<p>Nothing listed here yet.</p>`) +
       `<p><a href="/d/">Browse the directory</a></p>` +
 

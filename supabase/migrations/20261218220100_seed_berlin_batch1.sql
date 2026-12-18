@@ -2,9 +2,9 @@
 -- Inserts or updates projects by slug. Does not delete existing rows.
 -- Photographs live in the repo at public/buildings/<slug>/ and are served
 -- as site paths, matching the Mäusebunker project_images pattern.
--- Status is draft so these pages stay off the public site until they are
--- published from the admin. Do not apply this seed to production until
--- Daniela has reviewed and merged the pull request.
+-- Status is published so the homepage and building pages can show these
+-- reviews after Daniela approved live publishing. Do not apply this seed
+-- to production until the pull request is merged.
 
 do $seed$
 declare
@@ -21,7 +21,7 @@ begin
   select id into pid from public.projects where slug = 'neue-nationalgalerie' limit 1;
   if pid is null then
     insert into public.projects (name, slug, city_id, status)
-    values ('Neue Nationalgalerie', 'neue-nationalgalerie', berlin, 'draft')
+    values ('Neue Nationalgalerie', 'neue-nationalgalerie', berlin, 'published')
     returning id into pid;
   end if;
 
@@ -36,6 +36,8 @@ begin
     latitude = 52.507,
     longitude = 13.3676,
     city_id = berlin,
+    status = 'published',
+    featured = true,
     condition = 'standing',
     heritage_status = $neuenationalhe$Baudenkmal, Berlin Denkmaldatenbank 09050310$neuenationalhe$,
     siana_pick = $neuenationalpk$The eight steel columns stand outside the glass walls, two per side and away from the corners, so the roof seems to hover.$neuenationalpk$,
@@ -128,7 +130,7 @@ Mies called the hall absolute architecture: one clear, flexible room with no int
   select id into pid from public.projects where slug = 'berliner-philharmonie' limit 1;
   if pid is null then
     insert into public.projects (name, slug, city_id, status)
-    values ('Berliner Philharmonie', 'berliner-philharmonie', berlin, 'draft')
+    values ('Berliner Philharmonie', 'berliner-philharmonie', berlin, 'published')
     returning id into pid;
   end if;
 
@@ -143,6 +145,8 @@ Mies called the hall absolute architecture: one clear, flexible room with no int
     latitude = 52.51,
     longitude = 13.3696,
     city_id = berlin,
+    status = 'published',
+    featured = true,
     condition = 'standing',
     heritage_status = $berlinerphilhe$Baudenkmal, Berlin Denkmaldatenbank 09050203$berlinerphilhe$,
     siana_pick = $berlinerphilpk$The golden aluminium skin and the stepped, tent-like roof. The panels went on in 1978 to 1981, and the walls were first ochre or brown.$berlinerphilpk$,
@@ -228,7 +232,7 @@ Scharoun described the hall as a valley with the orchestra at the bottom, ringed
   select id into pid from public.projects where slug = 'kapelle-der-versoehnung' limit 1;
   if pid is null then
     insert into public.projects (name, slug, city_id, status)
-    values ('Kapelle der Versöhnung', 'kapelle-der-versoehnung', berlin, 'draft')
+    values ('Kapelle der Versöhnung', 'kapelle-der-versoehnung', berlin, 'published')
     returning id into pid;
   end if;
 
@@ -243,6 +247,8 @@ Scharoun described the hall as a valley with the orchestra at the bottom, ringed
     latitude = 52.5358,
     longitude = 13.3919,
     city_id = berlin,
+    status = 'published',
+    featured = true,
     condition = 'standing',
     heritage_status = $kapelledervehe$The chapel is not listed. The old church foundations are a Bodendenkmal, 09020113.$kapelledervehe$,
     siana_pick = $kapelledervepk$The outer shell of untreated vertical timber slats, which lets you see the earth core through it.$kapelledervepk$,
@@ -321,7 +327,7 @@ The congregation refused concrete, the material of the Wall. Rammed earth needed
   select id into pid from public.projects where slug = 'hufeisensiedlung-britz' limit 1;
   if pid is null then
     insert into public.projects (name, slug, city_id, status)
-    values ('Hufeisensiedlung Britz', 'hufeisensiedlung-britz', berlin, 'draft')
+    values ('Hufeisensiedlung Britz', 'hufeisensiedlung-britz', berlin, 'published')
     returning id into pid;
   end if;
 
@@ -336,6 +342,8 @@ The congregation refused concrete, the material of the Wall. Rammed earth needed
     latitude = 52.4475,
     longitude = 13.4486,
     city_id = berlin,
+    status = 'published',
+    featured = true,
     condition = 'standing',
     heritage_status = $hufeisensiedhe$Gesamtanlage, Berlin Denkmaldatenbank 09060056; Berlin Modernism Housing Estates World Heritage Site$hufeisensiedhe$,
     siana_pick = $hufeisensiedpk$The Rote Front along Fritz-Reuter-Allee, two long blocks with dark red walls and stair towers that look like a castle wall.$hufeisensiedpk$,

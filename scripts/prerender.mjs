@@ -52,6 +52,20 @@ const esc = (s) =>
 const stripHtml = (s) => String(s ?? "").replace(/<[^>]*>/g, " ").replace(/\s+/g, " ").trim();
 const clamp = (s, n) => (s.length > n ? s.slice(0, n - 1).trimEnd() + "…" : s);
 
+function homeImage(project) {
+  const src = project.cover_image_url || project.hero_image_url || "";
+  return src && !String(src).includes("picsum.photos") ? src : "";
+}
+
+function homeProjects(projects) {
+  const usable = projects.filter((project) => homeImage(project));
+  const reviewed = usable
+    .filter((project) => project.review_scores && typeof project.review_scores === "object")
+    .sort((a, b) => String(b.review_scores?.reviewed_at || "").localeCompare(String(a.review_scores?.reviewed_at || "")) || String(a.slug).localeCompare(String(b.slug)));
+  const rest = usable.filter((project) => !reviewed.includes(project));
+  return [...reviewed, ...rest].slice(0, 5);
+}
+
 function researchCityList(projects, cities) {
   const counts = new Map();
   for (const project of projects) {
@@ -250,8 +264,8 @@ async function main() {
 
       `<h2>Featured buildings</h2>` +
       `<p>Each entry carries the architect, the year of completion, the materials and the context that makes the building worth the detour.</p>` +
-      (projects.filter((project) => project.featured).length
-        ? `<ul>` + projects.filter((project) => project.featured).slice(0, 12).map((p) => li(
+      (homeProjects(projects).length
+        ? `<ul>` + homeProjects(projects).map((p) => li(
             `/projects/${p.slug}`,
             p.name,
             [p.architect, p.year_completed, p.city?.name, p.tagline].filter(Boolean).join(", "),
@@ -268,7 +282,7 @@ async function main() {
       `<h2>News and research</h2>` +
       `<p>Essays, criticism, interviews and reportage.</p>` +
       (posts.length
-        ? `<ul>` + posts.slice(0, 8).map((p) => li(`/practice/${p.slug}`, p.title, p.category || p.excerpt)).join("") + `</ul>`
+        ? `<ul>` + posts.slice(0, 5).map((p) => li(`/practice/${p.slug}`, p.title, p.category || p.excerpt)).join("") + `</ul>`
         : `<p>Stories will appear here as they are published.</p>`) +
       `<p><a href="/practice">View all stories</a></p>` +
 

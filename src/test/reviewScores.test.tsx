@@ -28,6 +28,8 @@ describe("Berlin Batch 1 seed", () => {
     expect(seedSql.toLowerCase()).not.toContain("plant floor");
     expect(seedSql.toLowerCase()).not.toContain("delete from public.projects");
     expect(seedSql.toLowerCase()).not.toContain("delete from public.project_images");
+    expect(seedSql).toContain("'published'");
+    expect(seedSql).toContain("featured = true");
   });
 });
 

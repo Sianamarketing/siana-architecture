@@ -78,6 +78,48 @@ function sheetBySlug(graphics, sections) {
   return map;
 }
 
+const REVIEW_CATEGORIES = [
+  ["concept", "Concept"],
+  ["materials_and_craft", "Materials and craft"],
+  ["light_and_atmosphere", "Light and atmosphere"],
+  ["place", "Place"],
+  ["visit_experience", "Visit experience"],
+];
+
+const REVIEW_ALIASES = {
+  materials: "materials_and_craft",
+  light: "light_and_atmosphere",
+  visit: "visit_experience",
+};
+
+function reviewCategory(record, key) {
+  const alias = Object.entries(REVIEW_ALIASES).find(([, value]) => value === key)?.[0];
+  const raw = record?.[key] ?? (alias ? record?.[alias] : undefined);
+  if (typeof raw === "number") return { score: raw, why: "" };
+  if (!raw || typeof raw !== "object") return null;
+  const score = Number(raw.score ?? raw.s);
+  if (!Number.isFinite(score)) return null;
+  return { score, why: typeof raw.why === "string" ? raw.why : "" };
+}
+
+function standoutLabel(value) {
+  if (typeof value !== "string" || !value.trim()) return "";
+  const key = REVIEW_ALIASES[value] || value;
+  return REVIEW_CATEGORIES.find(([categoryKey, label]) => categoryKey === key || label.toLowerCase() === value.trim().toLowerCase())?.[1] || "";
+}
+
+function reviewScoresHtml(value) {
+  if (!value || typeof value !== "object" || Array.isArray(value)) return "";
+  const rows = REVIEW_CATEGORIES.map(([key, label]) => {
+    const parsed = reviewCategory(value, key);
+    if (!parsed) return "";
+    return `<li>${esc(label)}: ${esc(parsed.score)} / 10${parsed.why ? `. ${esc(parsed.why)}` : ""}</li>`;
+  }).filter(Boolean);
+  if (rows.length !== REVIEW_CATEGORIES.length) return "";
+  const standout = standoutLabel(value.standout);
+  return `<h2>How it scores</h2>${standout ? `<p>Standout: ${esc(standout)}</p>` : ""}<ul>${rows.join("")}</ul>`;
+}
+
 function overviewFrom(project) {
   const why = project?.why_section && typeof project.why_section === "object" && !Array.isArray(project.why_section)
     ? project.why_section
@@ -135,6 +177,8 @@ export function buildingContentHtml(project, related = {}) {
   const line = [project.architect, project.year_completed, project.city?.name].filter(Boolean).join(" · ");
   if (line) bits.push(`<p>${esc(line)}</p>`);
   if (project.tldr) bits.push(`<h2>In short</h2>${prose(project.tldr)}`);
+  const reviewHtml = reviewScoresHtml(project.review_scores);
+  if (reviewHtml) bits.push(reviewHtml);
   if (project.siana_pick) bits.push(`<h2>Siana Pick</h2><p>${esc(project.siana_pick)}</p>`);
 
   const statRows = STAT_LABELS

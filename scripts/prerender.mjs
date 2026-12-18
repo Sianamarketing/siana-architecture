@@ -202,7 +202,9 @@ async function main() {
 
   const [cities, projects, posts, , projectImages, projectLinks, projectGraphics] = await Promise.all([
     fetchRows("cities?status=eq.published&select=slug,name,country,tagline,hero_image_url&order=name"),
-    fetchRows("projects?status=eq.published&select=id,slug,name,tagline,architect,year_completed,featured,category,style,description,analysis,tldr,siana_pick,curious_facts,why_section,stats,condition,heritage_status,year_listed,meta_title,meta_description,og_image_url,hero_image_url,cover_image_url,address,latitude,longitude,city:cities(name)&order=name"),
+    fetchRows("projects?status=eq.published&select=id,slug,name,tagline,architect,year_completed,featured,category,style,description,analysis,tldr,siana_pick,curious_facts,why_section,stats,condition,heritage_status,year_listed,review_scores,meta_title,meta_description,og_image_url,hero_image_url,cover_image_url,address,latitude,longitude,city:cities(name)&order=name").catch(() =>
+      fetchRows("projects?status=eq.published&select=id,slug,name,tagline,architect,year_completed,featured,category,style,description,analysis,tldr,siana_pick,curious_facts,why_section,stats,condition,heritage_status,year_listed,meta_title,meta_description,og_image_url,hero_image_url,cover_image_url,address,latitude,longitude,city:cities(name)&order=name"),
+    ),
     fetchRows("posts?status=eq.published&select=slug,kind,title,excerpt,body,author,category,hero_image_url,og_image_url,meta_title,meta_description,published_at&order=published_at.desc"),
     fetchRows("site_pages?key=eq.home&select=content").catch(() => []),
     fetchRows("project_images?select=project_id,alt,caption,author,license,source_url,position&order=position").catch(() => []),

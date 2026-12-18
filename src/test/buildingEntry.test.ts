@@ -9,6 +9,7 @@ import {
   groupLinks,
   heroMeta,
   parseFacts,
+  parseReviewScores,
   parseWhy,
   posterGraphic,
   resolveMediaUrl,
@@ -242,6 +243,49 @@ describe("building entry helpers", () => {
       lead: "Levels run through 1.OG and 2.OG.",
       more: ["The technical floors sit between them."],
     });
+  });
+
+  it("parses a five-category review and ignores a missing column", () => {
+    expect(parseReviewScores(null)).toBeNull();
+    expect(parseReviewScores({})).toBeNull();
+    const parsed = parseReviewScores({
+      concept: { score: 10, why: "One clear idea." },
+      materials_and_craft: { score: 9, why: "Steel and granite." },
+      light_and_atmosphere: { score: 8, why: "Daylight in the hall." },
+      place: { score: 8, why: "A terrace of its own." },
+      visit_experience: { score: 9, why: "Open six days a week." },
+      standout: "concept",
+      reviewed_at: "2026-12-14",
+    });
+    expect(parsed?.standoutLabel).toBe("Concept");
+    expect(parsed?.categories.map((category) => category.score)).toEqual([10, 9, 8, 8, 9]);
+    expect(parseReviewScores({
+      concept: { s: 9, why: "Oval core." },
+      materials: { s: 10, why: "Rammed earth." },
+      light: { s: 8, why: "Light shaft." },
+      place: { s: 9, why: "Death strip." },
+      visit: { s: 7, why: "Volunteer hours." },
+      standout: "Materials and craft",
+    })?.standoutLabel).toBe("Materials and craft");
+  });
+
+  it("prerenders review scores when they are present and skips them otherwise", () => {
+    const scored = buildingContentHtml({
+      name: "Neue Nationalgalerie",
+      review_scores: {
+        concept: { score: 10, why: "One clear idea." },
+        materials_and_craft: { score: 9, why: "Steel and granite." },
+        light_and_atmosphere: { score: 8, why: "Daylight in the hall." },
+        place: { score: 8, why: "A terrace of its own." },
+        visit_experience: { score: 9, why: "Open six days a week." },
+        standout: "concept",
+      },
+    });
+    expect(scored).toContain("How it scores");
+    expect(scored).toContain("Standout: Concept");
+    expect(scored).toContain("Concept: 10 / 10");
+    const unscored = buildingContentHtml({ name: "Mäusebunker" });
+    expect(unscored).not.toContain("How it scores");
   });
 
   it("builds the hero line from the construction span", () => {

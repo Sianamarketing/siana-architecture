@@ -683,3 +683,91 @@ export function graphicBySlug(graphics: BuildingGraphic[], slug: string | null):
   if (!slug) return null;
   return graphics.find((graphic) => graphic.slug === slug && graphic.kind !== "poster") ?? null;
 }
+
+export const REVIEW_CATEGORIES = [
+  { key: "concept", label: "Concept" },
+  { key: "materials_and_craft", label: "Materials and craft" },
+  { key: "light_and_atmosphere", label: "Light and atmosphere" },
+  { key: "place", label: "Place" },
+  { key: "visit_experience", label: "Visit experience" },
+] as const;
+
+export type ReviewCategoryKey = (typeof REVIEW_CATEGORIES)[number]["key"];
+
+export interface ReviewCategoryScore {
+  key: ReviewCategoryKey;
+  label: string;
+  score: number;
+  why: string | null;
+}
+
+export interface ReviewScores {
+  categories: ReviewCategoryScore[];
+  standout: ReviewCategoryKey | null;
+  standoutLabel: string | null;
+  reviewedAt: string | null;
+}
+
+const REVIEW_KEY_ALIASES: Record<string, ReviewCategoryKey> = {
+  concept: "concept",
+  materials: "materials_and_craft",
+  materials_and_craft: "materials_and_craft",
+  light: "light_and_atmosphere",
+  light_and_atmosphere: "light_and_atmosphere",
+  place: "place",
+  visit: "visit_experience",
+  visit_experience: "visit_experience",
+};
+
+const REVIEW_LABEL_ALIASES: Record<string, ReviewCategoryKey> = {
+  concept: "concept",
+  "materials and craft": "materials_and_craft",
+  "light and atmosphere": "light_and_atmosphere",
+  place: "place",
+  "visit experience": "visit_experience",
+};
+
+function asScore(value: unknown): number | null {
+  const n = typeof value === "number" ? value : typeof value === "string" ? Number(value) : NaN;
+  if (!Number.isFinite(n)) return null;
+  const score = Math.round(n);
+  if (score < 1 || score > 10) return null;
+  return score;
+}
+
+function categoryScore(raw: unknown): { score: number; why: string | null } | null {
+  if (typeof raw === "number" || typeof raw === "string") {
+    const score = asScore(raw);
+    return score == null ? null : { score, why: null };
+  }
+  if (!raw || typeof raw !== "object" || Array.isArray(raw)) return null;
+  const record = raw as { score?: unknown; s?: unknown; why?: unknown };
+  const score = asScore(record.score ?? record.s);
+  if (score == null) return null;
+  const why = typeof record.why === "string" && record.why.trim() ? record.why.trim() : null;
+  return { score, why };
+}
+
+function standoutKey(value: unknown): ReviewCategoryKey | null {
+  if (typeof value !== "string" || !value.trim()) return null;
+  const trimmed = value.trim();
+  return REVIEW_KEY_ALIASES[trimmed] || REVIEW_LABEL_ALIASES[trimmed.toLowerCase()] || null;
+}
+
+/** Returns null when the column is empty or does not hold a usable five-category review. */
+export function parseReviewScores(value: unknown): ReviewScores | null {
+  if (!value || typeof value !== "object" || Array.isArray(value)) return null;
+  const record = value as Record<string, unknown>;
+  const categories: ReviewCategoryScore[] = [];
+  for (const category of REVIEW_CATEGORIES) {
+    const alias = Object.entries(REVIEW_KEY_ALIASES).find(([, key]) => key === category.key)?.[0];
+    const raw = record[category.key] ?? (alias ? record[alias] : undefined) ?? record[category.label];
+    const parsed = categoryScore(raw);
+    if (!parsed) return null;
+    categories.push({ key: category.key, label: category.label, score: parsed.score, why: parsed.why });
+  }
+  const standout = standoutKey(record.standout) ?? categories.slice().sort((a, b) => b.score - a.score)[0]?.key ?? null;
+  const standoutLabel = REVIEW_CATEGORIES.find((category) => category.key === standout)?.label ?? null;
+  const reviewedAt = typeof record.reviewed_at === "string" && record.reviewed_at.trim() ? record.reviewed_at.trim() : null;
+  return { categories, standout, standoutLabel, reviewedAt };
+}

@@ -47,7 +47,11 @@ function inline(raw) {
     if (text.startsWith("https://", i) || text.startsWith("http://", i)) {
       const match = text.slice(i).match(/^https?:\/\/[^\s<>"]+/);
       if (match) {
-        const url = match[0].replace(/[.,;]+$/, "");
+        let url = match[0].replace(/[.,;]+$/, "");
+        // A bare URL inside parentheses should not swallow the closing paren.
+        while (url.endsWith(")") && (url.match(/\)/g) || []).length > (url.match(/\(/g) || []).length) {
+          url = url.slice(0, -1);
+        }
         out += `<a href="${esc(url)}">${esc(url)}</a>`;
         i += url.length;
         continue;

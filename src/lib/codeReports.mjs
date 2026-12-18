@@ -18,20 +18,32 @@ import {
   landscapeSalaryJsonLd,
   bodyHasLandscapeReport,
 } from "./landscapeSalaryReport.mjs";
+import {
+  BUILDING_PERMITS_REPORT,
+  buildingPermitsJsonLd,
+  bodyHasBuildingPermitsReport,
+} from "./buildingPermitsReport.mjs";
+import { dec18JsonLdForBody } from "./dec18MetricReports.mjs";
 import { metricJsonLdForBody } from "./weeklyMetricReports.mjs";
 
 /**
- * Published fallbacks only. The Dec 12-17 metric pieces stay out of this
- * list while their posts.status is 'draft', so they cannot leak into the
- * sitemap, llms.txt, the Practice index, or prerender.
+ * Published fallbacks only. Draft metric pieces stay out of this list, so
+ * they cannot leak into the sitemap, llms.txt, the Practice index, or
+ * prerender. Day 1 of 18 December 2026 (building permits) is published.
  */
-export const CODE_REPORTS = [ARCHITECT_SALARY_REPORT, ARE_PASS_RATES_REPORT, LANDSCAPE_SALARY_REPORT];
+export const CODE_REPORTS = [
+  ARCHITECT_SALARY_REPORT,
+  ARE_PASS_RATES_REPORT,
+  LANDSCAPE_SALARY_REPORT,
+  BUILDING_PERMITS_REPORT,
+];
 
 export function jsonLdForBody(siteUrl, body) {
+  if (bodyHasBuildingPermitsReport(body)) return buildingPermitsJsonLd(siteUrl);
   if (bodyHasLandscapeReport(body)) return landscapeSalaryJsonLd(siteUrl);
   if (bodyHasSalaryReport(body)) return architectSalaryJsonLd(siteUrl);
   if (bodyHasAreReport(body)) return arePassRatesJsonLd(siteUrl);
-  return metricJsonLdForBody(siteUrl, body);
+  return metricJsonLdForBody(siteUrl, body) || dec18JsonLdForBody(siteUrl, body);
 }
 
 /** Prerender overlay: the published row's title, date, and section win. */

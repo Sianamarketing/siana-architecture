@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import EditorialButton from "@/components/site/EditorialButton";
 import PlanSet from "@/components/site/PlanSet";
 import Reveal from "@/components/site/Reveal";
+import ReviewScores from "@/components/site/ReviewScores";
 import RichHtml from "@/components/site/RichHtml";
 import { buildPlanSheets } from "@/lib/planSet";
 import {
@@ -19,6 +20,7 @@ import {
   overviewFacts,
   paragraphsOf,
   parseFacts,
+  parseReviewScores,
   parseWhy,
   planOverview,
   posterGraphic,
@@ -61,6 +63,7 @@ export interface BuildingProjectData {
   condition?: string | null;
   heritage_status?: string | null;
   year_listed?: number | null;
+  review_scores?: unknown;
   city: { name: string; slug: string } | null;
 }
 
@@ -109,6 +112,7 @@ const SECTION_OFFSET = "scroll-mt-[132px]";
 
 const NAV = [
   { id: "tldr", label: "TL;DR" },
+  { id: "scores", label: "Scores" },
   { id: "stats", label: "Stats" },
   { id: "facts", label: "Facts" },
   { id: "why", label: "Why" },
@@ -578,6 +582,7 @@ export default function BuildingEntry({
     }) satisfies BuildingLink),
   );
   const facts = parseFacts(project.curious_facts);
+  const review = parseReviewScores(project.review_scores);
   const why = parseWhy(project.why_section);
   const writtenOverview = planOverview(project.why_section, project.tldr);
   const planSetOverview = {
@@ -598,6 +603,7 @@ export default function BuildingEntry({
 
   const present = {
     tldr: hasText(project.tldr),
+    scores: Boolean(review),
     stats: stats.length > 0,
     facts: facts.length > 0,
     why: why.sections.length > 0,
@@ -778,6 +784,17 @@ export default function BuildingEntry({
                 </p>
               ))}
             </div>
+          </Reveal>
+        </section>
+      )}
+
+      {review && (
+        <section id="scores" className={`py-14 md:py-20 ${SECTION_OFFSET}`}>
+          <Reveal className="mx-auto max-w-[760px] px-6 lg:px-10">
+            <h2 className="text-ink mb-8 md:mb-10" style={{ fontFamily: serif, fontWeight: 400, fontSize: "clamp(1.8rem, 3.2vw, 2.8rem)", lineHeight: 1.08, letterSpacing: "-0.01em" }}>
+              How it scores
+            </h2>
+            <ReviewScores scores={review} />
           </Reveal>
         </section>
       )}

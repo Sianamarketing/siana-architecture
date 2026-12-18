@@ -207,6 +207,7 @@ export type Database = {
           condition: string | null
           heritage_status: string | null
           year_listed: number | null
+          review_scores: Json | null
         }
         Insert: {
           address?: string | null
@@ -244,6 +245,7 @@ export type Database = {
           condition?: string | null
           heritage_status?: string | null
           year_listed?: number | null
+          review_scores?: Json | null
         }
         Update: {
           address?: string | null
@@ -281,6 +283,7 @@ export type Database = {
           condition?: string | null
           heritage_status?: string | null
           year_listed?: number | null
+          review_scores?: Json | null
         }
         Relationships: [
           {

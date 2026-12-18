@@ -24,7 +24,8 @@ export default function HomeResearch() {
         .from("posts")
         .select("id, slug, title, excerpt, category, hero_image_url, body")
         .eq("status", "published")
-        .order("published_at", { ascending: false });
+        .order("published_at", { ascending: false })
+        .limit(5);
       if (!cancelled) setStories((data || []) as Story[]);
     })();
     return () => {

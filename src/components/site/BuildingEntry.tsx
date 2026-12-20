@@ -1,10 +1,12 @@
 import { useEffect, useRef, useState, type KeyboardEvent as ReactKeyboardEvent, type MouseEvent as ReactMouseEvent, type ReactNode } from "react";
 import { Link } from "react-router-dom";
+import BuildingLocationMap from "@/components/site/BuildingLocationMap";
 import EditorialButton from "@/components/site/EditorialButton";
 import PlanSet from "@/components/site/PlanSet";
 import Reveal from "@/components/site/Reveal";
 import ReviewScores from "@/components/site/ReviewScores";
 import RichHtml from "@/components/site/RichHtml";
+import { hasBuildingCoordinates } from "@/lib/buildingLocation";
 import { buildPlanSheets } from "@/lib/planSet";
 import {
   buildStatRows,
@@ -114,6 +116,7 @@ const NAV = [
   { id: "tldr", label: "TL;DR" },
   { id: "scores", label: "Scores" },
   { id: "stats", label: "Stats" },
+  { id: "location", label: "Map" },
   { id: "facts", label: "Facts" },
   { id: "why", label: "Why" },
   { id: "story", label: "Story" },
@@ -606,6 +609,7 @@ export default function BuildingEntry({
     scores: Boolean(review),
     stats: stats.length > 0,
     facts: facts.length > 0,
+    location: hasBuildingCoordinates(project.latitude, project.longitude),
     why: why.sections.length > 0,
     story: hasText(project.description),
     analysis: hasText(project.analysis),
@@ -856,6 +860,24 @@ export default function BuildingEntry({
                 </ol>
               </div>
             )}
+          </div>
+        </section>
+      )}
+
+      {present.location && (
+        <section id="location" className={`bg-background py-14 md:py-20 ${SECTION_OFFSET}`}>
+          <div className="mx-auto max-w-[1100px] px-6 lg:px-10">
+            <Eyebrow>Location</Eyebrow>
+            <SectionTitle>Where it stands</SectionTitle>
+            <BuildingLocationMap
+              name={project.name}
+              slug={project.slug}
+              latitude={project.latitude}
+              longitude={project.longitude}
+              address={stats.find((row) => row.label === "Address")?.value || project.address}
+              neighborhood={stats.find((row) => row.label === "District")?.value || null}
+              cityName={project.city?.name ?? null}
+            />
           </div>
         </section>
       )}

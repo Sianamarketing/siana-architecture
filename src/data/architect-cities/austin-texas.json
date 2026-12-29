@@ -6,9 +6,9 @@
   "edition": "2026",
   "checked": "29 December 2026",
   "title": "Best architects in Austin, Texas",
-  "summary": "22 practices with a recorded office for Austin, Texas are on this guide. Category pages list firms with a named completed project in that kind of work.",
+  "summary": "26 firms with a recorded office for Austin, Texas are on this guide. Category pages list firms with named completed projects in that kind of work.",
   "placeLine": "Austin, Texas, with houses, workplaces, clinics, schools, and interiors among the recorded work.",
-  "sourcesNote": "Firms were checked on 29 December 2026. A practice is listed only with a street or office address, a named principal or practice lead, and a named completed project on a project page. Registration is marked not verified unless a license record was checked. A category is listed only with a named completed project. License records can be searched at the Texas Board of Architectural Examiners. Project photographs are not shown.",
+  "sourcesNote": "Firms were checked on 29 December 2026. A firm is listed only with a street or office address and named completed projects on project pages. Registration is marked not verified unless a license record was checked. Project photographs are not shown.",
   "licenseSearchUrl": "https://www.tbae.texas.gov/",
   "licenseSearchLabel": "Texas Board of Architectural Examiners",
   "listed": true,
@@ -31,262 +31,10 @@
   },
   "firms": [
     {
-      "slug": "perkins-and-will-austin",
-      "name": "Perkins&Will",
-      "website": "https://perkinswill.com/studio/austin/",
-      "summary": "The Austin office is named on the practice pages. Office recorded at 310 Comal Street, Suite 100, Austin, TX 78702.",
-      "office": "310 Comal Street, Suite 100, Austin, TX 78702",
-      "officeSourceUrl": "https://perkinswill.com/studio/austin/",
-      "locality": "Austin",
-      "postalCode": "78702",
-      "registration": "Architect registration: Not verified.",
-      "registrationStatus": "unverified",
-      "licenseNumber": null,
-      "checked": "29 December 2026"
-    },
-    {
-      "slug": "gensler-austin",
-      "name": "Gensler",
-      "website": "https://www.gensler.com/offices/austin",
-      "summary": "The Austin office is named on the practice pages. Office recorded at 1011 South Congress Avenue, Building 1, Suite 200, Austin, TX 78704.",
-      "office": "1011 South Congress Avenue, Building 1, Suite 200, Austin, TX 78704",
-      "officeSourceUrl": "https://www.gensler.com/offices/austin",
-      "locality": "Austin",
-      "postalCode": "78704",
-      "registration": "Architect registration: Not verified.",
-      "registrationStatus": "unverified",
-      "licenseNumber": null,
-      "checked": "29 December 2026"
-    },
-    {
-      "slug": "hks-austin",
-      "name": "HKS",
-      "website": "https://www.hksinc.com/our-offices/austin/",
-      "summary": "The Austin office is named on the practice pages. Office recorded at 98 San Jacinto Blvd, Suite 500, Austin, TX 78701.",
-      "office": "98 San Jacinto Blvd, Suite 500, Austin, TX 78701",
-      "officeSourceUrl": "https://www.hksinc.com/our-offices/austin/",
-      "locality": "Austin",
-      "postalCode": "78701",
-      "registration": "Architect registration: Not verified.",
-      "registrationStatus": "unverified",
-      "licenseNumber": null,
-      "checked": "29 December 2026"
-    },
-    {
-      "slug": "stantec-austin",
-      "name": "Stantec",
-      "website": "https://www.stantec.com/en/offices/united-states-locations/texas-offices/austin-6th-street-texas-office",
-      "summary": "The Austin office is named on the practice pages. Office recorded at 200 West 6th Street, Suite 1800, Austin, TX 78701.",
-      "office": "200 West 6th Street, Suite 1800, Austin, TX 78701",
-      "officeSourceUrl": "https://www.stantec.com/en/offices/united-states-locations/texas-offices/austin-6th-street-texas-office",
-      "locality": "Austin",
-      "postalCode": "78701",
-      "registration": "Architect registration: Not verified.",
-      "registrationStatus": "unverified",
-      "licenseNumber": null,
-      "checked": "29 December 2026"
-    },
-    {
-      "slug": "kirksey-architecture-austin",
-      "name": "Kirksey Architecture",
-      "website": "https://www.kirksey.com/contact",
-      "summary": "The Austin office is named on the practice pages. Office recorded at 1023 Springdale Road, Building 11A, Austin, TX 78721.",
-      "office": "1023 Springdale Road, Building 11A, Austin, TX 78721",
-      "officeSourceUrl": "https://www.kirksey.com/contact",
-      "locality": "Austin",
-      "postalCode": "78721",
-      "registration": "Architect registration: Not verified.",
-      "registrationStatus": "unverified",
-      "licenseNumber": null,
-      "checked": "29 December 2026"
-    },
-    {
-      "slug": "the-beck-group-austin",
-      "name": "The Beck Group",
-      "website": "https://www.beckgroup.com/locations/austin/",
-      "summary": "Ryan Therrell, Regional Director is named on the practice pages. Office recorded at 1401 East 6th Street, Building 1, Suite 500, Austin, TX 78702.",
-      "office": "1401 East 6th Street, Building 1, Suite 500, Austin, TX 78702",
-      "officeSourceUrl": "https://www.beckgroup.com/contact/",
-      "locality": "Austin",
-      "postalCode": "78702",
-      "registration": "Architect registration: Not verified.",
-      "registrationStatus": "unverified",
-      "licenseNumber": null,
-      "checked": "29 December 2026"
-    },
-    {
-      "slug": "bsa-austin",
-      "name": "BSA",
-      "website": "https://www.bsadesign.com/healthcare-architecture-firm-in-austin-tx/",
-      "summary": "The Austin office is named on the practice pages. Office recorded at 1600 S. 1st Street, Suite 150, Austin, TX 78704.",
-      "office": "1600 S. 1st Street, Suite 150, Austin, TX 78704",
-      "officeSourceUrl": "https://www.bsadesign.com/healthcare-architecture-firm-in-austin-tx/",
-      "locality": "Austin",
-      "postalCode": "78704",
-      "registration": "Architect registration: Not verified.",
-      "registrationStatus": "unverified",
-      "licenseNumber": null,
-      "checked": "29 December 2026"
-    },
-    {
-      "slug": "bgk-architects",
-      "name": "BGK Architects",
-      "website": "https://www.bgkarchitects.com/",
-      "summary": "The Austin office is named on the practice pages. Office recorded at 1224 East 12th Street, Suite 320, Austin, TX 78702.",
-      "office": "1224 East 12th Street, Suite 320, Austin, TX 78702",
-      "officeSourceUrl": "https://www.bgkarchitects.com/contact",
-      "locality": "Austin",
-      "postalCode": "78702",
-      "registration": "Architect registration: Not verified.",
-      "registrationStatus": "unverified",
-      "licenseNumber": null,
-      "checked": "29 December 2026"
-    },
-    {
-      "slug": "oconnell-robertson",
-      "name": "O'Connell Robertson",
-      "website": "https://oconnellrobertson.com/",
-      "summary": "The Austin office is named on the practice pages. Office recorded at 811 Barton Springs Road, Suite 900, Austin, TX 78704.",
-      "office": "811 Barton Springs Road, Suite 900, Austin, TX 78704",
-      "officeSourceUrl": "https://oconnellrobertson.com/contact-us/",
-      "locality": "Austin",
-      "postalCode": "78704",
-      "registration": "Architect registration: Not verified.",
-      "registrationStatus": "unverified",
-      "licenseNumber": null,
-      "checked": "29 December 2026"
-    },
-    {
-      "slug": "lake-flato-austin",
-      "name": "Lake|Flato Architects",
-      "website": "https://www.lakeflato.com/",
-      "summary": "Ted Flato, FAIA and David Lake, FAIA is named on the practice pages. Office recorded at 1224 East 12th Street, Suite 412, Austin, TX 78702.",
-      "office": "1224 East 12th Street, Suite 412, Austin, TX 78702",
-      "officeSourceUrl": "https://www.lakeflato.com/contact/",
-      "locality": "Austin",
-      "postalCode": "78702",
-      "registration": "Architect registration: Not verified.",
-      "registrationStatus": "unverified",
-      "licenseNumber": null,
-      "checked": "29 December 2026"
-    },
-    {
-      "slug": "miro-rivera-architects",
-      "name": "Miró Rivera Architects",
-      "website": "https://www.mirorivera.com/",
-      "summary": "Juan Miró, FAIA and Miguel Rivera, FAIA is named on the practice pages. Office recorded at 505 Powell Street, Austin, TX 78703.",
-      "office": "505 Powell Street, Austin, TX 78703",
-      "officeSourceUrl": "https://www.mirorivera.com/contact",
-      "locality": "Austin",
-      "postalCode": "78703",
-      "registration": "Architect registration: Not verified.",
-      "registrationStatus": "unverified",
-      "licenseNumber": null,
-      "checked": "29 December 2026"
-    },
-    {
-      "slug": "pfluger-architects",
-      "name": "Pfluger Architects",
-      "website": "https://pflugerarchitects.com/",
-      "summary": "Rory Estes (Austin Studio Leader) is named on the practice pages. Office recorded at 3232 E. Cesar Chavez Street, Suite 2-240, Austin, TX 78702.",
-      "office": "3232 E. Cesar Chavez Street, Suite 2-240, Austin, TX 78702",
-      "officeSourceUrl": "https://pflugerarchitects.com/contact/",
-      "locality": "Austin",
-      "postalCode": "78702",
-      "registration": "Architect registration: Not verified.",
-      "registrationStatus": "unverified",
-      "licenseNumber": null,
-      "checked": "29 December 2026"
-    },
-    {
-      "slug": "mckinney-york-architects",
-      "name": "McKinney York Architects",
-      "website": "https://www.mckinneyyork.com/",
-      "summary": "Heather McKinney, FAIA and Michelle Rossomando, AIA is named on the practice pages. Office recorded at 1301 East 7th Street, Austin, TX 78702.",
-      "office": "1301 East 7th Street, Austin, TX 78702",
-      "officeSourceUrl": "https://www.mckinneyyork.com/contact/",
-      "locality": "Austin",
-      "postalCode": "78702",
-      "registration": "Architect registration: Not verified.",
-      "registrationStatus": "unverified",
-      "licenseNumber": null,
-      "checked": "29 December 2026"
-    },
-    {
-      "slug": "clayton-korte",
-      "name": "Clayton Korte",
-      "website": "https://claytonkorte.com/",
-      "summary": "Paul Clayton, AIA and Brian Korte, FAIA is named on the practice pages. Office recorded at 2201 N. Lamar Boulevard, Austin, TX 78705.",
-      "office": "2201 N. Lamar Boulevard, Austin, TX 78705",
-      "officeSourceUrl": "https://claytonkorte.com/contact/",
-      "locality": "Austin",
-      "postalCode": "78705",
-      "registration": "Architect registration: Not verified.",
-      "registrationStatus": "unverified",
-      "licenseNumber": null,
-      "checked": "29 December 2026"
-    },
-    {
-      "slug": "studio8-architects",
-      "name": "Studio8 Architects",
-      "website": "https://studio8architects.com/",
-      "summary": "The Austin office is named on the practice pages. Office recorded at 206 E. 9th Street, Suite 1800, Austin, TX 78701.",
-      "office": "206 E. 9th Street, Suite 1800, Austin, TX 78701",
-      "officeSourceUrl": "https://aiaaustin.org/architects/studio8-architects/",
-      "locality": "Austin",
-      "postalCode": "78701",
-      "registration": "Architect registration: Not verified.",
-      "registrationStatus": "unverified",
-      "licenseNumber": null,
-      "checked": "29 December 2026"
-    },
-    {
-      "slug": "michael-hsu-office-of-architecture",
-      "name": "Michael Hsu Office of Architecture",
-      "website": "https://hsuoffice.com/",
-      "summary": "Michael Hsu, FAIA (Founder) is named on the practice pages. Office recorded at 826 Houston Street, Suite 100, Austin, TX 78756.",
-      "office": "826 Houston Street, Suite 100, Austin, TX 78756",
-      "officeSourceUrl": "https://hsuoffice.com/contact/",
-      "locality": "Austin",
-      "postalCode": "78756",
-      "registration": "Architect registration: Not verified.",
-      "registrationStatus": "unverified",
-      "licenseNumber": null,
-      "checked": "29 December 2026"
-    },
-    {
-      "slug": "rhode-partners",
-      "name": "Rhode Partners",
-      "website": "https://www.rhodepartners.com/",
-      "summary": "Brett Rhode (Founding Principal) is named on the practice pages. Office recorded at 515 Congress Avenue, Suite 1600, Austin, TX 78701.",
-      "office": "515 Congress Avenue, Suite 1600, Austin, TX 78701",
-      "officeSourceUrl": "https://www.rhodepartners.com/contact",
-      "locality": "Austin",
-      "postalCode": "78701",
-      "registration": "Architect registration: Not verified.",
-      "registrationStatus": "unverified",
-      "licenseNumber": null,
-      "checked": "29 December 2026"
-    },
-    {
-      "slug": "dick-clark-associates",
-      "name": "Dick Clark + Associates",
-      "website": "https://dcarch.com/",
-      "summary": "Mark Vornberg, AIA and Kevin DeBriyn, AIA is named on the practice pages. Office recorded at 2422 E. 7th Street, Suite 300, Austin, TX 78702.",
-      "office": "2422 E. 7th Street, Suite 300, Austin, TX 78702",
-      "officeSourceUrl": "https://dcarch.com/contact/",
-      "locality": "Austin",
-      "postalCode": "78702",
-      "registration": "Architect registration: Not verified.",
-      "registrationStatus": "unverified",
-      "licenseNumber": null,
-      "checked": "29 December 2026"
-    },
-    {
       "slug": "alterstudio-architecture",
       "name": "Alterstudio Architecture",
       "website": "https://alterstudio.net/",
-      "summary": "Kevin Alter, Ernesto Cragnolino, and Tim Whitehill is named on the practice pages. Office recorded at 1801 Lavaca Street, Suite 106, Austin, TX 78701.",
+      "summary": "Alterstudio Architecture completed Barton Hills Residence and City Park Residence.",
       "office": "1801 Lavaca Street, Suite 106, Austin, TX 78701",
       "officeSourceUrl": "https://alterstudio.net/contact",
       "locality": "Austin",
@@ -294,41 +42,57 @@
       "registration": "Architect registration: Not verified.",
       "registrationStatus": "unverified",
       "licenseNumber": null,
-      "checked": "29 December 2026"
-    },
-    {
-      "slug": "matt-fajkus-architecture",
-      "name": "Matt Fajkus Architecture",
-      "website": "https://www.mfarchitecture.com/",
-      "summary": "Matt Fajkus, AIA (Principal) is named on the practice pages. Office recorded at 708 Colorado Street, Austin, TX 78701.",
-      "office": "708 Colorado Street, Austin, TX 78701",
-      "officeSourceUrl": "https://www.mfarchitecture.com/contact",
-      "locality": "Austin",
-      "postalCode": "78701",
-      "registration": "Architect registration: Not verified.",
-      "registrationStatus": "unverified",
-      "licenseNumber": null,
-      "checked": "29 December 2026"
-    },
-    {
-      "slug": "webber-studio",
-      "name": "Webber + Studio",
-      "website": "https://webberstudio.com/",
-      "summary": "David Webber, AIA (Principal) is named on the practice pages. Office recorded at 1220 Lavaca Street, Austin, TX 78701.",
-      "office": "1220 Lavaca Street, Austin, TX 78701",
-      "officeSourceUrl": "https://webberstudio.com/contact/",
-      "locality": "Austin",
-      "postalCode": "78701",
-      "registration": "Architect registration: Not verified.",
-      "registrationStatus": "unverified",
-      "licenseNumber": null,
-      "checked": "29 December 2026"
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "Alterstudio Architecture completed Barton Hills Residence and City Park Residence.",
+        "about": "Alterstudio Architecture keeps an office at 1801 Lavaca Street, Suite 106, Austin, TX 78701.",
+        "style": "Alterstudio Architecture completed Barton Hills Residence. The hilltop house faces the greenbelt and uses steel, wood, stone, and board formed concrete.",
+        "services": [
+          "Architecture",
+          "Interior design",
+          "Residential"
+        ],
+        "sourceUrl": "https://alterstudio.net/contact",
+        "homepageScreenshot": {
+          "src": "/directory/austin-texas-alterstudio-architecture.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Barton Hills Residence",
+            "location": "Austin, TX",
+            "year": "Year not stated",
+            "summary": "Alterstudio Architecture completed Barton Hills Residence. The hilltop house faces the greenbelt and uses steel, wood, stone, Corten, and board formed concrete.",
+            "sourceUrl": "https://alterstudio.net/work/barton-hills-residence",
+            "image": null
+          },
+          {
+            "name": "City Park Residence",
+            "location": "Austin, TX",
+            "year": "Year not stated",
+            "summary": "Alterstudio Architecture completed City Park Residence. The house sits on a slope overlooking downtown Austin and the Pennybacker Bridge, with a courtyard plan and a pool terrace.",
+            "sourceUrl": "https://alterstudio.net/work/city-park-residence",
+            "image": null
+          },
+          {
+            "name": "Tarrytown Residence",
+            "location": "Austin, TX",
+            "year": "Year not stated",
+            "summary": "Alterstudio Architecture completed Tarrytown Residence. Two black clad volumes frame a private landscape, with site glazed window walls and a rear courtyard.",
+            "sourceUrl": "https://alterstudio.net/work/tarrytown-residence",
+            "image": null
+          }
+        ]
+      }
     },
     {
       "slug": "a-parallel-architecture",
       "name": "A Parallel Architecture",
       "website": "https://www.aparallel.com/",
-      "summary": "Eric Barth and Ryan Burke is named on the practice pages. Office recorded at 1204 E. Cesar Chavez Street, Suite A, Austin, TX 78702.",
+      "summary": "A Parallel Architecture completed Terrace Mountain Residence and Rollingwood Residence.",
       "office": "1204 E. Cesar Chavez Street, Suite A, Austin, TX 78702",
       "officeSourceUrl": "https://www.aparallel.com/contact",
       "locality": "Austin",
@@ -336,7 +100,2440 @@
       "registration": "Architect registration: Not verified.",
       "registrationStatus": "unverified",
       "licenseNumber": null,
-      "checked": "29 December 2026"
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "A Parallel Architecture completed Terrace Mountain Residence and Rollingwood Residence.",
+        "about": "A Parallel Architecture keeps an office at 1204 E. Cesar Chavez Street, Suite A, Austin, TX 78702. Eric Barth and Ryan Burke are named on the earlier office record.",
+        "style": "A Parallel Architecture completed Terrace Mountain Residence. Two interlocking volumes sit on a limestone bluff in Westlake Hills.",
+        "services": [
+          "Architecture",
+          "Residential",
+          "Commercial"
+        ],
+        "sourceUrl": "https://www.aparallel.com/contact",
+        "homepageScreenshot": {
+          "src": "/directory/austin-texas-a-parallel-architecture.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Terrace Mountain Residence",
+            "location": "Westlake Hills, TX",
+            "year": "Year not stated",
+            "summary": "A Parallel Architecture completed Terrace Mountain Residence. Two interlocking volumes sit on a limestone bluff above the Austin skyline.",
+            "sourceUrl": "https://www.aparallel.com/residential/projects/terrace-mountain-residence",
+            "image": null
+          },
+          {
+            "name": "Rollingwood Residence",
+            "location": "Austin, TX",
+            "year": "Year not stated",
+            "summary": "A Parallel Architecture completed Rollingwood Residence. The house uses a composed street facade, a vaulted kitchen, and sliding doors to a rear garden.",
+            "sourceUrl": "https://www.aparallel.com/residential/projects/rollingwood-residence",
+            "image": null
+          },
+          {
+            "name": "Timberline Residence",
+            "location": "Rollingwood, TX",
+            "year": "Year not stated",
+            "summary": "A Parallel Architecture completed Timberline Residence. The house centers on a courtyard, with limestone walls, cedar siding, and a covered lanai.",
+            "sourceUrl": "https://www.aparallel.com/residential/projects/timberline-residence",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "residential": [
+            {
+              "name": "Terrace Mountain Residence",
+              "location": "Westlake Hills, TX",
+              "year": "Year not stated",
+              "summary": "A Parallel Architecture completed Terrace Mountain Residence. Two interlocking volumes sit on a limestone bluff above the Austin skyline.",
+              "sourceUrl": "https://www.aparallel.com/residential/projects/terrace-mountain-residence",
+              "image": null
+            },
+            {
+              "name": "Rollingwood Residence",
+              "location": "Austin, TX",
+              "year": "Year not stated",
+              "summary": "A Parallel Architecture completed Rollingwood Residence. The house uses a composed street facade, a vaulted kitchen, and sliding doors to a rear garden.",
+              "sourceUrl": "https://www.aparallel.com/residential/projects/rollingwood-residence",
+              "image": null
+            },
+            {
+              "name": "Timberline Residence",
+              "location": "Rollingwood, TX",
+              "year": "Year not stated",
+              "summary": "A Parallel Architecture completed Timberline Residence. The house centers on a courtyard, with limestone walls, cedar siding, and a covered lanai.",
+              "sourceUrl": "https://www.aparallel.com/residential/projects/timberline-residence",
+              "image": null
+            }
+          ],
+          "commercial": [
+            {
+              "name": "Ghostline Kitchens",
+              "location": "Austin, TX",
+              "year": "Year not stated",
+              "summary": "A Parallel Architecture completed Ghostline Kitchens. The South Austin building combines a daylit coworking lobby with production kitchens and warehouse space.",
+              "sourceUrl": "https://www.aparallel.com/commercial/projects/ghostline-kitchens",
+              "image": null
+            },
+            {
+              "name": "East 6th Restaurant",
+              "location": "Austin, TX",
+              "year": "Year not stated",
+              "summary": "A Parallel Architecture completed East 6th Restaurant. The 3,000 square foot restaurant reuses material from the original building and opens to an indoor outdoor courtyard.",
+              "sourceUrl": "https://www.aparallel.com/commercial/projects/east-6th-restaurant",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "matt-fajkus-architecture",
+      "name": "Matt Fajkus Architecture",
+      "website": "https://www.mfarchitecture.com/",
+      "summary": "Matt Fajkus Architecture completed Vaulted House and Switchback House.",
+      "office": "708 Colorado Street, Austin, TX 78701",
+      "officeSourceUrl": "https://www.mfarchitecture.com/contact",
+      "locality": "Austin",
+      "postalCode": "78701",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "Matt Fajkus Architecture completed Vaulted House and Switchback House.",
+        "about": "Matt Fajkus Architecture keeps an office at 708 Colorado Street, Austin, TX 78701. Matt Fajkus is named as principal.",
+        "style": "Matt Fajkus Architecture completed Vaulted House. The Central Austin house uses a compact footprint and a vaulted upper volume.",
+        "services": [
+          "Architecture",
+          "Interior design",
+          "Residential",
+          "Commercial"
+        ],
+        "sourceUrl": "https://www.mfarchitecture.com/contact",
+        "homepageScreenshot": {
+          "src": "/directory/austin-texas-matt-fajkus-architecture.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Vaulted House",
+            "location": "Austin, TX",
+            "year": "2024",
+            "summary": "Matt Fajkus Architecture completed Vaulted House. The Central Austin house uses a compact footprint, a side yard, and a vaulted upper volume with dormers and a skylight.",
+            "sourceUrl": "https://www.mfarchitecture.com/work-vaulted-house",
+            "image": null
+          },
+          {
+            "name": "Switchback House",
+            "location": "Austin, TX",
+            "year": "2024",
+            "summary": "Matt Fajkus Architecture completed Switchback House. The house steps with a steep lot, opens the stair with a skylight, and frames a heritage live oak.",
+            "sourceUrl": "https://www.mfarchitecture.com/work-switchback-house",
+            "image": null
+          },
+          {
+            "name": "Via Media Residence",
+            "location": "Austin, TX",
+            "year": "2018",
+            "summary": "Matt Fajkus Architecture completed Via Media Residence. The remodel updates an Alan Taniguchi house in Westlake Hills and adds a studio and pool house.",
+            "sourceUrl": "https://www.mfarchitecture.com/work-via-media-residence",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "residential": [
+            {
+              "name": "Vaulted House",
+              "location": "Austin, TX",
+              "year": "2024",
+              "summary": "Matt Fajkus Architecture completed Vaulted House. The Central Austin house uses a compact footprint, a side yard, and a vaulted upper volume with dormers and a skylight.",
+              "sourceUrl": "https://www.mfarchitecture.com/work-vaulted-house",
+              "image": null
+            },
+            {
+              "name": "Switchback House",
+              "location": "Austin, TX",
+              "year": "2024",
+              "summary": "Matt Fajkus Architecture completed Switchback House. The house steps with a steep lot, opens the stair with a skylight, and frames a heritage live oak.",
+              "sourceUrl": "https://www.mfarchitecture.com/work-switchback-house",
+              "image": null
+            },
+            {
+              "name": "Via Media Residence",
+              "location": "Austin, TX",
+              "year": "2018",
+              "summary": "Matt Fajkus Architecture completed Via Media Residence. The remodel updates an Alan Taniguchi house in Westlake Hills and adds a studio and pool house.",
+              "sourceUrl": "https://www.mfarchitecture.com/work-via-media-residence",
+              "image": null
+            }
+          ],
+          "commercial": [
+            {
+              "name": "RigUp Office",
+              "location": "Austin, TX",
+              "year": "2019",
+              "summary": "Matt Fajkus Architecture completed RigUp Office. The 24,000 square foot downtown headquarters uses a white oak core, open work areas, and plant walls.",
+              "sourceUrl": "https://www.mfarchitecture.com/work-rigup",
+              "image": null
+            },
+            {
+              "name": "Fluff Meringues and More",
+              "location": "Austin, TX",
+              "year": "2018",
+              "summary": "Matt Fajkus Architecture completed Fluff Meringues and More. The Austin patisserie keeps a compact plan with a commercial kitchen, seating, and a patio.",
+              "sourceUrl": "https://www.mfarchitecture.com/work-fluff",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "webber-studio",
+      "name": "Webber + Studio",
+      "website": "https://webberstudio.com/",
+      "summary": "Webber + Studio completed North Hills Drive Residence and Dripping Springs Residence.",
+      "office": "1220 Lavaca Street, Austin, TX 78701",
+      "officeSourceUrl": "https://webberstudio.com/contact/",
+      "locality": "Austin",
+      "postalCode": "78701",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "Webber + Studio completed North Hills Drive Residence and Dripping Springs Residence.",
+        "about": "Webber + Studio keeps an office at 1220 Lavaca Street, Austin, TX 78701. David Webber is named as principal.",
+        "style": "Webber + Studio completed North Hills Drive Residence. The 2024 remodel adds an upper volume and a shaded terrace.",
+        "services": [
+          "Architecture",
+          "Residential"
+        ],
+        "sourceUrl": "https://webberstudio.com/contact/",
+        "projects": [
+          {
+            "name": "North Hills Drive Residence",
+            "location": "Austin, TX",
+            "year": "2024",
+            "summary": "Webber + Studio completed North Hills Drive Residence. The remodel adds an upper volume, a shaded terrace, and floor to ceiling glass under deep overhangs.",
+            "sourceUrl": "https://webberstudio.com/projects/north-hills-drive-residence/",
+            "image": null
+          },
+          {
+            "name": "Dripping Springs Residence",
+            "location": "Dripping Springs, TX",
+            "year": "2022",
+            "summary": "Webber + Studio completed Dripping Springs Residence. The work finishes an unfinished Hill Country house and adds a shaded pool pavilion.",
+            "sourceUrl": "https://webberstudio.com/projects/dripping-springs-residence/",
+            "image": null
+          },
+          {
+            "name": "Clearview Residence",
+            "location": "Austin, TX",
+            "year": "2019",
+            "summary": "Webber + Studio completed Clearview Residence. The Tarrytown remodel adds an aluminum rainscreen, floor to ceiling glass, and a rear garden.",
+            "sourceUrl": "https://webberstudio.com/projects/clearview-residence/",
+            "image": null
+          }
+        ],
+        "homepageScreenshot": {
+          "src": "/directory/austin-texas-webber-studio.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        }
+      }
+    },
+    {
+      "slug": "chioco-design",
+      "name": "Chioco Design",
+      "website": "https://www.chioco.com/",
+      "summary": "Chioco Design completed Paperboy East Austin and Tancho Sushi.",
+      "office": "1515 E Cesar Chavez, Suite 120, Austin, TX 78702",
+      "officeSourceUrl": "https://www.chioco.com/",
+      "locality": "Austin",
+      "postalCode": "78702",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "Chioco Design completed Paperboy East Austin and Tancho Sushi.",
+        "about": "Chioco Design keeps an office at 1515 E Cesar Chavez, Suite 120, Austin, TX 78702.",
+        "style": "Chioco Design completed Paperboy East Austin. The restaurant uses terracotta breezeblock, a rooftop deck, and a terrazzo counter.",
+        "services": [
+          "Architecture",
+          "Interior design",
+          "Hospitality",
+          "Workplace"
+        ],
+        "sourceUrl": "https://www.chioco.com/",
+        "homepageScreenshot": {
+          "src": "/directory/austin-texas-chioco-design.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Paperboy East Austin",
+            "location": "Austin, TX",
+            "year": "Year not stated",
+            "summary": "Chioco Design completed Paperboy East Austin. The brick and mortar restaurant uses terracotta breezeblock, a rooftop deck, and a terrazzo counter.",
+            "sourceUrl": "https://www.chioco.com/paperboyeastaustin",
+            "image": null
+          },
+          {
+            "name": "Tancho Sushi",
+            "location": "Austin, TX",
+            "year": "Year not stated",
+            "summary": "Chioco Design completed Tancho Sushi. The dining room uses wood paneling, a live edge pecan bar, and Japanese joinery at the host stand.",
+            "sourceUrl": "https://www.chioco.com/tanchosushi",
+            "image": null
+          }
+        ]
+      }
+    },
+    {
+      "slug": "haddon-cowan-architects",
+      "name": "Haddon+Cowan Architects",
+      "website": "https://haddoncowan.com/",
+      "summary": "Haddon+Cowan Architects completed Baylor Scott and White Health Downtown and Baylor Scott and White Health Pflugerville.",
+      "office": "2207 E Cesar Chavez St, Austin, TX 78702",
+      "officeSourceUrl": "https://haddoncowan.com/contact/",
+      "locality": "Austin",
+      "postalCode": "78702",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "Haddon+Cowan Architects completed Baylor Scott and White Health Downtown and Baylor Scott and White Health Pflugerville.",
+        "about": "Haddon+Cowan Architects keeps an office at 2207 E Cesar Chavez St, Austin, TX 78702.",
+        "style": "Haddon+Cowan Architects completed Baylor Scott and White Health Downtown. The clinic organizes exam rooms around a central station.",
+        "services": [
+          "Architecture",
+          "Healthcare"
+        ],
+        "sourceUrl": "https://haddoncowan.com/contact/",
+        "homepageScreenshot": {
+          "src": "/directory/austin-texas-haddon-cowan-architects.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Baylor Scott and White Health Downtown",
+            "location": "Austin, TX",
+            "year": "Year not stated",
+            "summary": "Haddon+Cowan Architects completed Baylor Scott and White Health Downtown. The clinic lobby includes casual seating, a coffee bar, and exam rooms around a central station.",
+            "sourceUrl": "https://haddoncowan.com/portfolio-item/baylor-scott-white-health-downtown/",
+            "image": null
+          },
+          {
+            "name": "Baylor Scott and White Health Pflugerville",
+            "location": "Pflugerville, TX",
+            "year": "Year not stated",
+            "summary": "Haddon+Cowan Architects completed Baylor Scott and White Health Pflugerville. The primary care clinic includes 12 exam rooms, radiology, treatment rooms, and a laboratory.",
+            "sourceUrl": "https://haddoncowan.com/portfolio-item/scott-white/",
+            "image": null
+          },
+          {
+            "name": "Texan Eye Cedar Park",
+            "location": "Cedar Park, TX",
+            "year": "Year not stated",
+            "summary": "Haddon+Cowan Architects completed Texan Eye Cedar Park. The ground up clinic includes exam and procedure rooms and a retail eyewear shop.",
+            "sourceUrl": "https://haddoncowan.com/portfolio-item/texan-eye/",
+            "image": null
+          }
+        ]
+      }
+    },
+    {
+      "slug": "polkinghorn-group-architects",
+      "name": "Polkinghorn Group Architects",
+      "website": "https://polkinghorngrouparchitects.com/",
+      "summary": "Polkinghorn Group Architects completed Central Texas Brain and Spine and Plum Creek ASC.",
+      "office": "925 South Capital of Texas Highway, Building A, Suite 200, Austin, TX 78746",
+      "officeSourceUrl": "https://polkinghorngrouparchitects.com/contact/",
+      "locality": "Austin",
+      "postalCode": "78746",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "Polkinghorn Group Architects completed Central Texas Brain and Spine and Plum Creek ASC.",
+        "about": "Polkinghorn Group Architects keeps an office at 925 South Capital of Texas Highway, Building A, Suite 200, Austin, TX 78746.",
+        "style": "Polkinghorn Group Architects completed Plum Creek ASC. The Kyle surgery center includes two operating rooms and recovery bays.",
+        "services": [
+          "Architecture",
+          "Healthcare"
+        ],
+        "sourceUrl": "https://polkinghorngrouparchitects.com/contact/",
+        "homepageScreenshot": {
+          "src": "/directory/austin-texas-polkinghorn-group-architects.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Central Texas Brain and Spine",
+            "location": "Austin, TX",
+            "year": "2020",
+            "summary": "Polkinghorn Group Architects completed Central Texas Brain and Spine. The 13,300 square foot finish out of Park Bend Medical Office Building includes a waiting room aquarium and curved walls.",
+            "sourceUrl": "https://polkinghorngrouparchitects.com/project/central-texas-brain-and-spine/",
+            "image": null
+          },
+          {
+            "name": "Plum Creek ASC",
+            "location": "Kyle, TX",
+            "year": "2022",
+            "summary": "Polkinghorn Group Architects completed Plum Creek ASC. The 7,000 square foot surgery center includes two operating rooms, pre op bays, and PACU bays.",
+            "sourceUrl": "https://polkinghorngrouparchitects.com/project/plum-creek-asc/",
+            "image": null
+          },
+          {
+            "name": "3rd Bed Tower, Dell Children's Medical Center",
+            "location": "Austin, TX",
+            "year": "2013",
+            "summary": "Polkinghorn Group Architects completed 3rd Bed Tower at Dell Children's Medical Center. The 83,000 square foot addition adds a 72 bed patient tower.",
+            "sourceUrl": "https://polkinghorngrouparchitects.com/project/dell-childrens-medical-center/",
+            "image": null
+          }
+        ]
+      }
+    },
+    {
+      "slug": "miro-rivera-architects",
+      "name": "Miró Rivera Architects",
+      "website": "https://www.mirorivera.com/",
+      "summary": "Miró Rivera Architects completed Westridge Residence and Casa Lotus.",
+      "office": "505 Powell Street, Austin, TX 78703",
+      "officeSourceUrl": "https://www.mirorivera.com/contact",
+      "locality": "Austin",
+      "postalCode": "78703",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "Miró Rivera Architects completed Westridge Residence and Casa Lotus.",
+        "about": "Miró Rivera Architects keeps an office at 505 Powell Street, Austin, TX 78703. Juan Miró and Miguel Rivera are named on the earlier office record.",
+        "style": "Miró Rivera Architects completed Casa Lotus. Roman brick organizes the house between a limestone bluff and a private lagoon.",
+        "services": [
+          "Architecture",
+          "Residential",
+          "Education"
+        ],
+        "sourceUrl": "https://www.mirorivera.com/contact",
+        "homepageScreenshot": {
+          "src": "/directory/austin-texas-miro-rivera-architects.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Westridge Residence",
+            "location": "Austin, TX",
+            "year": "Year not stated",
+            "summary": "Miró Rivera Architects completed Westridge Residence. The house and guest apartment are linked by a deck, a pool, and a rebar canopy.",
+            "sourceUrl": "https://www.mirorivera.com/westridge-residence",
+            "image": null
+          },
+          {
+            "name": "Casa Lotus",
+            "location": "Austin, TX",
+            "year": "Year not stated",
+            "summary": "Miró Rivera Architects completed Casa Lotus. Roman brick organizes the house between a limestone bluff and a private lagoon, with a central atrium and oculus.",
+            "sourceUrl": "https://www.mirorivera.com/casa-lotus",
+            "image": null
+          },
+          {
+            "name": "Casa del Lago",
+            "location": "Austin, TX",
+            "year": "Year not stated",
+            "summary": "Miró Rivera Architects completed Casa del Lago. The brick pavilion overlooks Lake Austin under a steel trellis with aluminum louvers.",
+            "sourceUrl": "https://www.mirorivera.com/casa-del-lago",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "residential": [
+            {
+              "name": "Westridge Residence",
+              "location": "Austin, TX",
+              "year": "Year not stated",
+              "summary": "Miró Rivera Architects completed Westridge Residence. The house and guest apartment are linked by a deck, a pool, and a rebar canopy.",
+              "sourceUrl": "https://www.mirorivera.com/westridge-residence",
+              "image": null
+            },
+            {
+              "name": "Casa Lotus",
+              "location": "Austin, TX",
+              "year": "Year not stated",
+              "summary": "Miró Rivera Architects completed Casa Lotus. Roman brick organizes the house between a limestone bluff and a private lagoon, with a central atrium and oculus.",
+              "sourceUrl": "https://www.mirorivera.com/casa-lotus",
+              "image": null
+            },
+            {
+              "name": "Casa del Lago",
+              "location": "Austin, TX",
+              "year": "Year not stated",
+              "summary": "Miró Rivera Architects completed Casa del Lago. The brick pavilion overlooks Lake Austin under a steel trellis with aluminum louvers.",
+              "sourceUrl": "https://www.mirorivera.com/casa-del-lago",
+              "image": null
+            }
+          ],
+          "education-civic": [
+            {
+              "name": "Texas Exes Alumni Center",
+              "location": "Austin, TX",
+              "year": "Year not stated",
+              "summary": "Miró Rivera Architects completed Texas Exes Alumni Center. The renovation adds a double height entry, a Legends Room, a board room, and a roof deck.",
+              "sourceUrl": "https://www.mirorivera.com/texas-exes-alumni-center",
+              "image": null
+            },
+            {
+              "name": "St. Michael's Catholic Academy",
+              "location": "Austin, TX",
+              "year": "Year not stated",
+              "summary": "Miró Rivera Architects completed St. Michael's Catholic Academy. The renovation converts office space into a student lounge, study hall, and updated classrooms.",
+              "sourceUrl": "https://www.mirorivera.com/st-michaels-catholic-academy",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "mckinney-york-architects",
+      "name": "McKinney York Architects",
+      "website": "https://www.mckinneyyork.com/",
+      "summary": "McKinney York Architects completed Rollingwood Residence and Winter Park Residence.",
+      "office": "1301 East 7th Street, Austin, TX 78702",
+      "officeSourceUrl": "https://www.mckinneyyork.com/contact/",
+      "locality": "Austin",
+      "postalCode": "78702",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "McKinney York Architects completed Rollingwood Residence and Winter Park Residence.",
+        "about": "McKinney York Architects keeps an office at 1301 East 7th Street, Austin, TX 78702. Heather McKinney is named on project pages.",
+        "style": "McKinney York Architects completed Rollingwood Residence. The house near Zilker Park uses stone, burned wood, and a detached garage studio.",
+        "services": [
+          "Architecture",
+          "Interior design",
+          "Residential",
+          "Commercial",
+          "Education"
+        ],
+        "sourceUrl": "https://www.mckinneyyork.com/contact/",
+        "homepageScreenshot": {
+          "src": "/directory/austin-texas-mckinney-york-architects.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Rollingwood Residence",
+            "location": "Austin, TX",
+            "year": "Year not stated",
+            "summary": "McKinney York Architects completed Rollingwood Residence. The 4,000 square foot house sits near Zilker Park, with stone, burned wood, and a detached garage studio.",
+            "sourceUrl": "https://www.mckinneyyork.com/work/rollingwood-residence/",
+            "image": null
+          },
+          {
+            "name": "Winter Park Residence",
+            "location": "Austin, TX",
+            "year": "Year not stated",
+            "summary": "McKinney York Architects completed Winter Park Residence. The whole house redesign reorganizes ceilings, adds a library hall, and opens rooms to terraces and gardens.",
+            "sourceUrl": "https://www.mckinneyyork.com/work/winter-park-residence/",
+            "image": null
+          },
+          {
+            "name": "Valley Residence",
+            "location": "Austin, TX",
+            "year": "Year not stated",
+            "summary": "McKinney York Architects completed Valley Residence. The West Lake Hills house uses limestone, an L shaped entry canopy, and terraces stepping down to a pool.",
+            "sourceUrl": "https://www.mckinneyyork.com/work/valley-residence/",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "residential": [
+            {
+              "name": "Rollingwood Residence",
+              "location": "Austin, TX",
+              "year": "Year not stated",
+              "summary": "McKinney York Architects completed Rollingwood Residence. The 4,000 square foot house sits near Zilker Park, with stone, burned wood, and a detached garage studio.",
+              "sourceUrl": "https://www.mckinneyyork.com/work/rollingwood-residence/",
+              "image": null
+            },
+            {
+              "name": "Winter Park Residence",
+              "location": "Austin, TX",
+              "year": "Year not stated",
+              "summary": "McKinney York Architects completed Winter Park Residence. The whole house redesign reorganizes ceilings, adds a library hall, and opens rooms to terraces and gardens.",
+              "sourceUrl": "https://www.mckinneyyork.com/work/winter-park-residence/",
+              "image": null
+            },
+            {
+              "name": "Valley Residence",
+              "location": "Austin, TX",
+              "year": "Year not stated",
+              "summary": "McKinney York Architects completed Valley Residence. The West Lake Hills house uses limestone, an L shaped entry canopy, and terraces stepping down to a pool.",
+              "sourceUrl": "https://www.mckinneyyork.com/work/valley-residence/",
+              "image": null
+            }
+          ],
+          "commercial": [
+            {
+              "name": "Frost Bank Regional Headquarters",
+              "location": "Corpus Christi, TX",
+              "year": "Year not stated",
+              "summary": "McKinney York Architects completed Frost Bank Regional Headquarters. The five story office and retail bank sits on Shoreline Boulevard west of Corpus Christi Bay.",
+              "sourceUrl": "https://www.mckinneyyork.com/work/frost-bank-regional-headquarters/",
+              "image": null
+            },
+            {
+              "name": "Texas Restaurant Association Headquarters",
+              "location": "Austin, TX",
+              "year": "Year not stated",
+              "summary": "McKinney York Architects completed Texas Restaurant Association Headquarters. The tenant finish out provides collaboration rooms, open offices, and a quiet office.",
+              "sourceUrl": "https://www.mckinneyyork.com/work/texas-restaurant-association-headquarters/",
+              "image": null
+            }
+          ],
+          "education-civic": [
+            {
+              "name": "Texas School for the Deaf Administration Welcome Center and Early Learning Center",
+              "location": "Austin, TX",
+              "year": "Year not stated",
+              "summary": "McKinney York Architects completed Texas School for the Deaf Administration Welcome Center and Early Learning Center. The 25,000 square foot building uses DeafSpace principles for classrooms and public entry.",
+              "sourceUrl": "https://www.mckinneyyork.com/work/texas-school-for-the-deaf/",
+              "image": null
+            },
+            {
+              "name": "Library Commons Renovation",
+              "location": "Austin, TX",
+              "year": "Year not stated",
+              "summary": "McKinney York Architects completed Library Commons Renovation. The Austin International School library occupies the front of a former church, with reading niches and custom millwork.",
+              "sourceUrl": "https://www.mckinneyyork.com/work/library-commons-renovation/",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "clayton-korte",
+      "name": "Clayton Korte",
+      "website": "https://claytonkorte.com/",
+      "summary": "Clayton Korte completed Windsor Residence and Hartford Residence.",
+      "office": "2201 N. Lamar Boulevard, Austin, TX 78705",
+      "officeSourceUrl": "https://claytonkorte.com/contact/",
+      "locality": "Austin",
+      "postalCode": "78705",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "Clayton Korte completed Windsor Residence and Hartford Residence.",
+        "about": "Clayton Korte keeps an office at 2201 N. Lamar Boulevard, Austin, TX 78705. Paul Clayton and Brian Korte are named as principals.",
+        "style": "Clayton Korte completed Windsor Residence. The Tarrytown renovation adds two modern boxes to an early twentieth century brick house.",
+        "services": [
+          "Architecture",
+          "Interior design",
+          "Residential",
+          "Commercial",
+          "Civic"
+        ],
+        "sourceUrl": "https://claytonkorte.com/contact/",
+        "homepageScreenshot": {
+          "src": "/directory/austin-texas-clayton-korte.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Windsor Residence",
+            "location": "Austin, TX",
+            "year": "Year not stated",
+            "summary": "Clayton Korte completed Windsor Residence. The Tarrytown renovation adds two modern boxes and new interiors to an early twentieth century brick house.",
+            "sourceUrl": "https://claytonkorte.com/project/windsor-residence/",
+            "image": null
+          },
+          {
+            "name": "Hartford Residence",
+            "location": "Austin, TX",
+            "year": "Year not stated",
+            "summary": "Clayton Korte completed Hartford Residence. Two gabled volumes connect through a glass foyer above a sunken pool yard.",
+            "sourceUrl": "https://claytonkorte.com/project/hartford-residence/",
+            "image": null
+          },
+          {
+            "name": "Judge's Hill Residence",
+            "location": "Austin, TX",
+            "year": "2021",
+            "summary": "Clayton Korte completed Judge's Hill Residence. The 2021 renovation keeps the 1952 mid century house and updates interiors with walnut, marble, and skylights.",
+            "sourceUrl": "https://claytonkorte.com/project/judges-hill-residence/",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "residential": [
+            {
+              "name": "Windsor Residence",
+              "location": "Austin, TX",
+              "year": "Year not stated",
+              "summary": "Clayton Korte completed Windsor Residence. The Tarrytown renovation adds two modern boxes and new interiors to an early twentieth century brick house.",
+              "sourceUrl": "https://claytonkorte.com/project/windsor-residence/",
+              "image": null
+            },
+            {
+              "name": "Hartford Residence",
+              "location": "Austin, TX",
+              "year": "Year not stated",
+              "summary": "Clayton Korte completed Hartford Residence. Two gabled volumes connect through a glass foyer above a sunken pool yard.",
+              "sourceUrl": "https://claytonkorte.com/project/hartford-residence/",
+              "image": null
+            },
+            {
+              "name": "Judge's Hill Residence",
+              "location": "Austin, TX",
+              "year": "2021",
+              "summary": "Clayton Korte completed Judge's Hill Residence. The 2021 renovation keeps the 1952 mid century house and updates interiors with walnut, marble, and skylights.",
+              "sourceUrl": "https://claytonkorte.com/project/judges-hill-residence/",
+              "image": null
+            }
+          ],
+          "commercial": [
+            {
+              "name": "Cosmic Saltillo",
+              "location": "Austin, TX",
+              "year": "Year not stated",
+              "summary": "Clayton Korte completed Cosmic Saltillo. Two former Texaco warehouses now hold a coffee and spirit bar, a taqueria, and a garden courtyard.",
+              "sourceUrl": "https://claytonkorte.com/project/cosmic-saltillo/",
+              "image": null
+            },
+            {
+              "name": "Jeffrey's",
+              "location": "Austin, TX",
+              "year": "Year not stated",
+              "summary": "Clayton Korte completed Jeffrey's. The Clarksville restaurant renovation also updates Josephine House and Garage Office around a central courtyard.",
+              "sourceUrl": "https://claytonkorte.com/project/jeffreys/",
+              "image": null
+            },
+            {
+              "name": "Commodore Perry Estate, Auberge Resorts Collection",
+              "location": "Austin, TX",
+              "year": "Year not stated",
+              "summary": "Clayton Korte completed Commodore Perry Estate, Auberge Resorts Collection. The work restores the historic mansion and carriage house and adds the Lutie's restaurant.",
+              "sourceUrl": "https://claytonkorte.com/project/commodore-perry-estate-auberge-resorts-collection/",
+              "image": null
+            }
+          ],
+          "interior-design": [
+            {
+              "name": "Cosmic Saltillo",
+              "location": "Austin, TX",
+              "year": "Year not stated",
+              "summary": "Clayton Korte completed Cosmic Saltillo. Clayton Korte lists architecture and interior design for the warehouse conversion into a restaurant and bar.",
+              "sourceUrl": "https://claytonkorte.com/project/cosmic-saltillo/",
+              "image": null
+            },
+            {
+              "name": "Windsor Residence",
+              "location": "Austin, TX",
+              "year": "Year not stated",
+              "summary": "Clayton Korte completed Windsor Residence. Clayton Korte lists architecture and interior design for the Tarrytown renovation.",
+              "sourceUrl": "https://claytonkorte.com/project/windsor-residence/",
+              "image": null
+            },
+            {
+              "name": "Judge's Hill Residence",
+              "location": "Austin, TX",
+              "year": "2021",
+              "summary": "Clayton Korte completed Judge's Hill Residence. Clayton Korte lists architecture and interior design for the 2021 renovation.",
+              "sourceUrl": "https://claytonkorte.com/project/judges-hill-residence/",
+              "image": null
+            }
+          ],
+          "education-civic": [
+            {
+              "name": "Kingsbury Commons at Pease Park",
+              "location": "Austin, TX",
+              "year": "Year not stated",
+              "summary": "Clayton Korte completed Kingsbury Commons at Pease Park. The first park phase restores the Tudor Cottage and adds a restroom building and a storage building.",
+              "sourceUrl": "https://claytonkorte.com/project/kingsbury-commons-at-pease-park/",
+              "image": null
+            },
+            {
+              "name": "Women and Their Work",
+              "location": "Austin, TX",
+              "year": "2021",
+              "summary": "Clayton Korte completed Women and Their Work. The former grocery became a gallery and opened to the public in July 2021.",
+              "sourceUrl": "https://claytonkorte.com/project/5138/",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "studio8-architects",
+      "name": "Studio8 Architects",
+      "website": "https://studio8architects.com/",
+      "summary": "Studio8 Architects completed Texas Mutual Insurance Company Headquarters and HID Global World Headquarters.",
+      "office": "1300 Red River Street, Suite 530, Austin, TX 78701",
+      "officeSourceUrl": "https://studio8architects.com/",
+      "locality": "Austin",
+      "postalCode": "78701",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "Studio8 Architects completed Texas Mutual Insurance Company Headquarters and HID Global World Headquarters.",
+        "about": "Studio8 Architects keeps an office at 1300 Red River Street, Suite 530, Austin, TX 78701.",
+        "style": "Studio8 Architects completed Texas Mutual Insurance Company Headquarters. The Mueller headquarters consolidates 600 employees.",
+        "services": [
+          "Architecture",
+          "Interior design",
+          "Commercial",
+          "Healthcare",
+          "Education"
+        ],
+        "sourceUrl": "https://studio8architects.com/",
+        "homepageScreenshot": {
+          "src": "/directory/austin-texas-studio8-architects.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Texas Mutual Insurance Company Headquarters",
+            "location": "Austin, TX",
+            "year": "Year not stated",
+            "summary": "Studio8 Architects completed Texas Mutual Insurance Company Headquarters. The Mueller headquarters consolidates 600 employees and includes a 1.2 mile indoor walking loop.",
+            "sourceUrl": "https://studio8architects.com/projects/texas-mutual-insurance-company-headquarters/",
+            "image": null
+          },
+          {
+            "name": "HID Global World Headquarters",
+            "location": "Austin, TX",
+            "year": "Year not stated",
+            "summary": "Studio8 Architects completed HID Global World Headquarters. The 245,000 square foot Austin facility combines office, manufacturing, and warehouse space.",
+            "sourceUrl": "https://studio8architects.com/projects/hid-global-world-headquarters/",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "commercial": [
+            {
+              "name": "Texas Mutual Insurance Company Headquarters",
+              "location": "Austin, TX",
+              "year": "Year not stated",
+              "summary": "Studio8 Architects completed Texas Mutual Insurance Company Headquarters. The Mueller headquarters consolidates 600 employees and includes a 1.2 mile indoor walking loop.",
+              "sourceUrl": "https://studio8architects.com/projects/texas-mutual-insurance-company-headquarters/",
+              "image": null
+            },
+            {
+              "name": "HID Global World Headquarters",
+              "location": "Austin, TX",
+              "year": "Year not stated",
+              "summary": "Studio8 Architects completed HID Global World Headquarters. The 245,000 square foot Austin facility combines office, manufacturing, and warehouse space.",
+              "sourceUrl": "https://studio8architects.com/projects/hid-global-world-headquarters/",
+              "image": null
+            }
+          ],
+          "interior-design": [
+            {
+              "name": "Manifold and Gottesman",
+              "location": "Austin, TX",
+              "year": "Year not stated",
+              "summary": "Studio8 Architects completed Manifold and Gottesman. The 3,818 square foot interior finish out sits on the second level of 1608 West 5th.",
+              "sourceUrl": "https://studio8architects.com/projects/manifold-gottesman/",
+              "image": null
+            },
+            {
+              "name": "Flex",
+              "location": "Austin, TX",
+              "year": "Year not stated",
+              "summary": "Studio8 Architects completed Flex. The 31,817 square foot U.S. headquarters interior includes a boardroom, open workstations, and a break room.",
+              "sourceUrl": "https://studio8architects.com/projects/flex/",
+              "image": null
+            },
+            {
+              "name": "Texas Mutual Insurance Company Headquarters",
+              "location": "Austin, TX",
+              "year": "Year not stated",
+              "summary": "Studio8 Architects completed Texas Mutual Insurance Company Headquarters. Studio8 Architects lists interior design for the Mueller headquarters.",
+              "sourceUrl": "https://studio8architects.com/projects/texas-mutual-insurance-company-headquarters/",
+              "image": null
+            }
+          ],
+          "healthcare": [
+            {
+              "name": "People's Community Clinic",
+              "location": "Austin, TX",
+              "year": "Year not stated",
+              "summary": "Studio8 Architects completed People's Community Clinic. The 59,000 square foot clinic reuse of a 1982 building doubled annual patient capacity from 10,000 to 20,000.",
+              "sourceUrl": "https://studio8architects.com/projects/peoples-community-clinic/",
+              "image": null
+            },
+            {
+              "name": "Westlake Dermatology",
+              "location": "Cedar Park, TX",
+              "year": "Year not stated",
+              "summary": "Studio8 Architects completed Westlake Dermatology. The 4,000 square foot expansion adds nine patient rooms, a nurses station, and a waiting area.",
+              "sourceUrl": "https://studio8architects.com/projects/westlake-dermatology/",
+              "image": null
+            }
+          ],
+          "education-civic": [
+            {
+              "name": "Austin Community College Rio Grande Campus",
+              "location": "Austin, TX",
+              "year": "Year not stated",
+              "summary": "Studio8 Architects completed Austin Community College Rio Grande Campus. The 140,000 square foot renovation of a century old building adds labs, a learning lab, and a library.",
+              "sourceUrl": "https://studio8architects.com/projects/austin-community-college-rio-grande/",
+              "image": null
+            },
+            {
+              "name": "UT Austin Elementary School",
+              "location": "Austin, TX",
+              "year": "Year not stated",
+              "summary": "Studio8 Architects completed UT Austin Elementary School. Two new buildings add offices, a cafeteria, a gym, a library, and an outdoor teaching area.",
+              "sourceUrl": "https://studio8architects.com/projects/university-of-texas-elementary-charter-school/",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "michael-hsu-office-of-architecture",
+      "name": "Michael Hsu Office of Architecture",
+      "website": "https://hsuoffice.com/",
+      "summary": "Michael Hsu Office of Architecture completed Greenbelt Residence and Clarksville Residence.",
+      "office": "826 Houston Street, Suite 100, Austin, TX 78756",
+      "officeSourceUrl": "https://hsuoffice.com/contact/",
+      "locality": "Austin",
+      "postalCode": "78756",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "Michael Hsu Office of Architecture completed Greenbelt Residence and Clarksville Residence.",
+        "about": "Michael Hsu Office of Architecture keeps an office at 826 Houston Street, Suite 100, Austin, TX 78756. Michael Hsu is named as founder.",
+        "style": "Michael Hsu Office of Architecture completed Clarksville Residence. The Austin house lists architecture and interior design.",
+        "services": [
+          "Architecture",
+          "Interior design",
+          "Residential",
+          "Commercial",
+          "Hospitality"
+        ],
+        "sourceUrl": "https://hsuoffice.com/contact/",
+        "homepageScreenshot": {
+          "src": "/directory/austin-texas-michael-hsu-office-of-architecture.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Greenbelt Residence",
+            "location": "Austin, TX",
+            "year": "Year not stated",
+            "summary": "Michael Hsu Office of Architecture completed Greenbelt Residence. The Austin house is listed for architecture and residential work.",
+            "sourceUrl": "https://hsuoffice.com/catalogue/greenbelt-residence/",
+            "image": null
+          },
+          {
+            "name": "Clarksville Residence",
+            "location": "Austin, TX",
+            "year": "Year not stated",
+            "summary": "Michael Hsu Office of Architecture completed Clarksville Residence. The Austin house lists architecture, interior design, and residential work.",
+            "sourceUrl": "https://hsuoffice.com/catalogue/clarksville-residence/",
+            "image": null
+          },
+          {
+            "name": "Zilker Residence",
+            "location": "Austin, TX",
+            "year": "Year not stated",
+            "summary": "Michael Hsu Office of Architecture completed Zilker Residence. The Austin house lists architecture, interior design, and residential work.",
+            "sourceUrl": "https://hsuoffice.com/catalogue/zilker-residence/",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "residential": [
+            {
+              "name": "Greenbelt Residence",
+              "location": "Austin, TX",
+              "year": "Year not stated",
+              "summary": "Michael Hsu Office of Architecture completed Greenbelt Residence. The Austin house is listed for architecture and residential work.",
+              "sourceUrl": "https://hsuoffice.com/catalogue/greenbelt-residence/",
+              "image": null
+            },
+            {
+              "name": "Clarksville Residence",
+              "location": "Austin, TX",
+              "year": "Year not stated",
+              "summary": "Michael Hsu Office of Architecture completed Clarksville Residence. The Austin house lists architecture, interior design, and residential work.",
+              "sourceUrl": "https://hsuoffice.com/catalogue/clarksville-residence/",
+              "image": null
+            },
+            {
+              "name": "Zilker Residence",
+              "location": "Austin, TX",
+              "year": "Year not stated",
+              "summary": "Michael Hsu Office of Architecture completed Zilker Residence. The Austin house lists architecture, interior design, and residential work.",
+              "sourceUrl": "https://hsuoffice.com/catalogue/zilker-residence/",
+              "image": null
+            }
+          ],
+          "commercial": [
+            {
+              "name": "8VC Headquarters",
+              "location": "Austin, TX",
+              "year": "Year not stated",
+              "summary": "Michael Hsu Office of Architecture completed 8VC Headquarters. The Austin workplace is an adaptive reuse office with architecture and interior design.",
+              "sourceUrl": "https://hsuoffice.com/catalogue/8vc-headquarters/",
+              "image": null
+            },
+            {
+              "name": "LINE Austin Hotel",
+              "location": "Austin, TX",
+              "year": "Year not stated",
+              "summary": "Michael Hsu Office of Architecture completed LINE Austin Hotel. The Austin hotel lists architecture, interior design, and hospitality.",
+              "sourceUrl": "https://hsuoffice.com/catalogue/line-austin-hotel/",
+              "image": null
+            },
+            {
+              "name": "South Congress Hotel",
+              "location": "Austin, TX",
+              "year": "Year not stated",
+              "summary": "Michael Hsu Office of Architecture completed South Congress Hotel. Michael Hsu Office of Architecture served as design architect, with Dick Clark + Associates as architect of record.",
+              "sourceUrl": "https://hsuoffice.com/catalogue/south-congress-hotel/",
+              "image": null
+            }
+          ],
+          "interior-design": [
+            {
+              "name": "8VC Headquarters",
+              "location": "Austin, TX",
+              "year": "Year not stated",
+              "summary": "Michael Hsu Office of Architecture completed 8VC Headquarters. The page lists architecture and interior design for the Austin workplace.",
+              "sourceUrl": "https://hsuoffice.com/catalogue/8vc-headquarters/",
+              "image": null
+            },
+            {
+              "name": "LINE Austin Hotel",
+              "location": "Austin, TX",
+              "year": "Year not stated",
+              "summary": "Michael Hsu Office of Architecture completed LINE Austin Hotel. The page lists architecture and interior design, with Knibb Design as interior design collaborator.",
+              "sourceUrl": "https://hsuoffice.com/catalogue/line-austin-hotel/",
+              "image": null
+            },
+            {
+              "name": "Hotel Ella",
+              "location": "Austin, TX",
+              "year": "Year not stated",
+              "summary": "Michael Hsu Office of Architecture completed Hotel Ella. The Austin hotel lists architecture, interior design, and hotel work.",
+              "sourceUrl": "https://hsuoffice.com/catalogue/hotel-ella/",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "rhode-partners",
+      "name": "Rhode Partners",
+      "website": "https://www.rhodepartners.com/",
+      "summary": "Rhode Partners completed Villas on 24th and Icon.",
+      "office": "515 Congress Avenue, Suite 1600, Austin, TX 78701",
+      "officeSourceUrl": "https://www.rhodepartners.com/contact",
+      "locality": "Austin",
+      "postalCode": "78701",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "Rhode Partners completed Villas on 24th and Icon.",
+        "about": "Rhode Partners keeps an office at 515 Congress Avenue, Suite 1600, Austin, TX 78701. Brett Rhode is named as founding principal.",
+        "style": "Rhode Partners completed Villas on 24th. The 30 story West Campus tower holds 199 units and 670 beds.",
+        "services": [
+          "Architecture",
+          "Interior design",
+          "Residential",
+          "Hospitality"
+        ],
+        "sourceUrl": "https://www.rhodepartners.com/contact",
+        "homepageScreenshot": {
+          "src": "/directory/austin-texas-rhode-partners.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Villas on 24th",
+            "location": "Austin, TX",
+            "year": "2025",
+            "summary": "Rhode Partners completed Villas on 24th. The 30 story student housing tower holds 199 units and 670 beds, with architecture and interior design.",
+            "sourceUrl": "https://www.rhodepartners.com/villas-on-24th",
+            "image": null
+          },
+          {
+            "name": "Icon",
+            "location": "Austin, TX",
+            "year": "2025",
+            "summary": "Rhode Partners completed Icon. The 30 story student housing tower at 22nd and San Antonio holds 216 units and was completed in fall 2025.",
+            "sourceUrl": "https://www.rhodepartners.com/icon",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "residential": [
+            {
+              "name": "Villas on 24th",
+              "location": "Austin, TX",
+              "year": "2025",
+              "summary": "Rhode Partners completed Villas on 24th. The 30 story student housing tower holds 199 units and 670 beds, with architecture and interior design.",
+              "sourceUrl": "https://www.rhodepartners.com/villas-on-24th",
+              "image": null
+            },
+            {
+              "name": "Icon",
+              "location": "Austin, TX",
+              "year": "2025",
+              "summary": "Rhode Partners completed Icon. The 30 story student housing tower at 22nd and San Antonio holds 216 units and was completed in fall 2025.",
+              "sourceUrl": "https://www.rhodepartners.com/icon",
+              "image": null
+            }
+          ],
+          "commercial": [
+            {
+              "name": "The Loren at Lady Bird Lake",
+              "location": "Austin, TX",
+              "year": "2022",
+              "summary": "Rhode Partners completed The Loren at Lady Bird Lake. The eight story hotel holds 108 rooms and 24 condominiums, with architecture and interior design.",
+              "sourceUrl": "https://www.rhodepartners.com/the-loren-at-ladybird-lake",
+              "image": null
+            },
+            {
+              "name": "East Austin Hotel",
+              "location": "Austin, TX",
+              "year": "2019",
+              "summary": "Rhode Partners completed East Austin Hotel. The four story hotel at 6th and Waller holds 75 rooms around a courtyard and pool.",
+              "sourceUrl": "https://www.rhodepartners.com/east-austin-hotel",
+              "image": null
+            }
+          ],
+          "interior-design": [
+            {
+              "name": "The Loren at Lady Bird Lake",
+              "location": "Austin, TX",
+              "year": "2022",
+              "summary": "Rhode Partners completed The Loren at Lady Bird Lake. Rhode Partners lists architecture and interior design for the hotel and residences.",
+              "sourceUrl": "https://www.rhodepartners.com/the-loren-at-ladybird-lake",
+              "image": null
+            },
+            {
+              "name": "Villas on 24th",
+              "location": "Austin, TX",
+              "year": "2025",
+              "summary": "Rhode Partners completed Villas on 24th. Rhode Partners lists architecture and interior design for the student housing tower.",
+              "sourceUrl": "https://www.rhodepartners.com/villas-on-24th",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "dick-clark-associates",
+      "name": "Dick Clark + Associates",
+      "website": "https://dcarch.com/",
+      "summary": "Dick Clark + Associates completed 007 House and Mountain Top Residence.",
+      "office": "2422 E. 7th Street, Suite 300, Austin, TX 78702",
+      "officeSourceUrl": "https://dcarch.com/contact/",
+      "locality": "Austin",
+      "postalCode": "78702",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "Dick Clark + Associates completed 007 House and Mountain Top Residence.",
+        "about": "Dick Clark + Associates keeps an office at 2422 E. 7th Street, Suite 300, Austin, TX 78702.",
+        "style": "Dick Clark + Associates completed 007 House. The corner lot house uses cascading roofs and a screen wall for privacy.",
+        "services": [
+          "Architecture",
+          "Interior design",
+          "Residential",
+          "Commercial",
+          "Hospitality"
+        ],
+        "sourceUrl": "https://dcarch.com/contact/",
+        "homepageScreenshot": {
+          "src": "/directory/austin-texas-dick-clark-associates.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "007 House",
+            "location": "Austin, TX",
+            "year": "Year not stated",
+            "summary": "Dick Clark + Associates completed 007 House. The 2,780 square foot corner lot house uses cascading roofs, a screen wall, and landscape for privacy.",
+            "sourceUrl": "https://dcarch.com/work/007-house-folts/",
+            "image": null
+          },
+          {
+            "name": "Mountain Top Residence",
+            "location": "Austin, TX",
+            "year": "Year not stated",
+            "summary": "Dick Clark + Associates completed Mountain Top Residence. The 4,300 square foot house uses a radial plan toward views of the Colorado River and downtown Austin.",
+            "sourceUrl": "https://dcarch.com/work/mountain-top-residence/",
+            "image": null
+          },
+          {
+            "name": "The Bohn House",
+            "location": "Austin, TX",
+            "year": "Year not stated",
+            "summary": "Dick Clark + Associates completed The Bohn House. The work adapts a 1938 Art Deco house and adds a two story wing.",
+            "sourceUrl": "https://dcarch.com/work/the-bohn-house/",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "residential": [
+            {
+              "name": "007 House",
+              "location": "Austin, TX",
+              "year": "Year not stated",
+              "summary": "Dick Clark + Associates completed 007 House. The 2,780 square foot corner lot house uses cascading roofs, a screen wall, and landscape for privacy.",
+              "sourceUrl": "https://dcarch.com/work/007-house-folts/",
+              "image": null
+            },
+            {
+              "name": "Mountain Top Residence",
+              "location": "Austin, TX",
+              "year": "Year not stated",
+              "summary": "Dick Clark + Associates completed Mountain Top Residence. The 4,300 square foot house uses a radial plan toward views of the Colorado River and downtown Austin.",
+              "sourceUrl": "https://dcarch.com/work/mountain-top-residence/",
+              "image": null
+            },
+            {
+              "name": "The Bohn House",
+              "location": "Austin, TX",
+              "year": "Year not stated",
+              "summary": "Dick Clark + Associates completed The Bohn House. The work adapts a 1938 Art Deco house and adds a two story wing.",
+              "sourceUrl": "https://dcarch.com/work/the-bohn-house/",
+              "image": null
+            }
+          ],
+          "commercial": [
+            {
+              "name": "South Congress Hotel",
+              "location": "Austin, TX",
+              "year": "Year not stated",
+              "summary": "Dick Clark + Associates completed South Congress Hotel. The 83 room hotel was designed with Michael Hsu Office of Architecture and includes ground floor restaurants and retail.",
+              "sourceUrl": "https://dcarch.com/work/south-congress-hotel/",
+              "image": null
+            },
+            {
+              "name": "Lonesome Dove",
+              "location": "Austin, TX",
+              "year": "Year not stated",
+              "summary": "Dick Clark + Associates completed Lonesome Dove. The 5,400 square foot downtown restaurant uses leather, wood, and an urban Western interior.",
+              "sourceUrl": "https://dcarch.com/work/lonesome-dove/",
+              "image": null
+            },
+            {
+              "name": "Bay View Restaurant",
+              "location": "Horseshoe Bay, TX",
+              "year": "Year not stated",
+              "summary": "Dick Clark + Associates completed Bay View Restaurant. The 7,800 square foot restaurant overlooks Lake LBJ, with a bar and a wood ceiling dining room.",
+              "sourceUrl": "https://dcarch.com/work/bay-view-restaurant/",
+              "image": null
+            }
+          ],
+          "interior-design": [
+            {
+              "name": "Lonesome Dove",
+              "location": "Austin, TX",
+              "year": "Year not stated",
+              "summary": "Dick Clark + Associates completed Lonesome Dove. The interiors layer leather, wood, and taxidermy in the downtown dining rooms.",
+              "sourceUrl": "https://dcarch.com/work/lonesome-dove/",
+              "image": null
+            },
+            {
+              "name": "Bay View Restaurant",
+              "location": "Horseshoe Bay, TX",
+              "year": "Year not stated",
+              "summary": "Dick Clark + Associates completed Bay View Restaurant. The interiors use a tiered bar soffit, a wood ceiling, and limestone that wraps from the exterior.",
+              "sourceUrl": "https://dcarch.com/work/bay-view-restaurant/",
+              "image": null
+            },
+            {
+              "name": "The Grove",
+              "location": "Austin, TX",
+              "year": "Year not stated",
+              "summary": "Dick Clark + Associates completed The Grove. The 3,500 square foot wine bar includes a wine display, a contemporary bar, and a deck under live oaks.",
+              "sourceUrl": "https://dcarch.com/work/the-grove/",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "oconnell-robertson",
+      "name": "O'Connell Robertson",
+      "website": "https://oconnellrobertson.com/",
+      "summary": "O'Connell Robertson completed Central Health Rosewood Zaragosa Clinic and Central Health Southeast Health and Wellness Center.",
+      "office": "811 Barton Springs Road, Suite 900, Austin, TX 78704",
+      "officeSourceUrl": "https://oconnellrobertson.com/contact-us/",
+      "locality": "Austin",
+      "postalCode": "78704",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "O'Connell Robertson completed Central Health Rosewood Zaragosa Clinic and Central Health Southeast Health and Wellness Center.",
+        "about": "O'Connell Robertson keeps an office at 811 Barton Springs Road, Suite 900, Austin, TX 78704.",
+        "style": "O'Connell Robertson completed Central Health Southeast Health and Wellness Center. The 65,000 square foot Austin clinic offers primary, specialty, dental, and behavioral care.",
+        "services": [
+          "Architecture",
+          "Healthcare",
+          "Education"
+        ],
+        "sourceUrl": "https://oconnellrobertson.com/contact-us/",
+        "homepageScreenshot": {
+          "src": "/directory/austin-texas-oconnell-robertson.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Central Health Rosewood Zaragosa Clinic",
+            "location": "Austin, TX",
+            "year": "Year not stated",
+            "summary": "O'Connell Robertson completed Central Health Rosewood Zaragosa Clinic. The remodeled multispecialty clinic includes waiting, laboratory, pharmacy, and specialty care rooms.",
+            "sourceUrl": "https://oconnellrobertson.com/ocr-projects/central-health-rosewood-zaragosa-clinic/",
+            "image": null
+          },
+          {
+            "name": "Central Health Southeast Health and Wellness Center",
+            "location": "Austin, TX",
+            "year": "Year not stated",
+            "summary": "O'Connell Robertson completed Central Health Southeast Health and Wellness Center. The 65,000 square foot clinic offers primary care, specialty care, dental, behavioral health, pharmacy, lab, and radiology.",
+            "sourceUrl": "https://oconnellrobertson.com/ocr-projects/central-health-southeast-health-and-wellness-center/",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "healthcare": [
+            {
+              "name": "Central Health Rosewood Zaragosa Clinic",
+              "location": "Austin, TX",
+              "year": "Year not stated",
+              "summary": "O'Connell Robertson completed Central Health Rosewood Zaragosa Clinic. The remodeled multispecialty clinic includes waiting, laboratory, pharmacy, and specialty care rooms.",
+              "sourceUrl": "https://oconnellrobertson.com/ocr-projects/central-health-rosewood-zaragosa-clinic/",
+              "image": null
+            },
+            {
+              "name": "Central Health Southeast Health and Wellness Center",
+              "location": "Austin, TX",
+              "year": "Year not stated",
+              "summary": "O'Connell Robertson completed Central Health Southeast Health and Wellness Center. The 65,000 square foot clinic offers primary care, specialty care, dental, behavioral health, pharmacy, lab, and radiology.",
+              "sourceUrl": "https://oconnellrobertson.com/ocr-projects/central-health-southeast-health-and-wellness-center/",
+              "image": null
+            }
+          ],
+          "education-civic": [
+            {
+              "name": "Newton Collins Elementary School, Del Valle ISD",
+              "location": "Del Valle, TX",
+              "year": "Year not stated",
+              "summary": "O'Connell Robertson completed Newton Collins Elementary School, Del Valle ISD. The campus holds 1,000 students around a central library.",
+              "sourceUrl": "https://oconnellrobertson.com/ocr-projects/newton-collins-elementary-school-del-valle-isd/",
+              "image": null
+            },
+            {
+              "name": "Westwood High School, Round Rock ISD",
+              "location": "Austin, TX",
+              "year": "Year not stated",
+              "summary": "O'Connell Robertson completed Westwood High School, Round Rock ISD. The phased renovation and expansion supports 2,600 students on a 27 acre campus.",
+              "sourceUrl": "https://oconnellrobertson.com/ocr-projects/westwood-high-school-round-rock-isd/",
+              "image": null
+            },
+            {
+              "name": "Danville Middle School, Comal ISD",
+              "location": "New Braunfels, TX",
+              "year": "Year not stated",
+              "summary": "O'Connell Robertson completed Danville Middle School, Comal ISD. The 166,000 square foot school places the library at the center of the plan.",
+              "sourceUrl": "https://oconnellrobertson.com/ocr-projects/danville-middle-school-comal-isd/",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "bgk-architects",
+      "name": "BGK Architects",
+      "website": "https://www.bgkarchitects.com/",
+      "summary": "BGK Architects completed Willow Hall and Highland Campus Health Sciences Programs.",
+      "office": "1224 East 12th Street, Suite 320, Austin, TX 78702",
+      "officeSourceUrl": "https://www.bgkarchitects.com/contact",
+      "locality": "Austin",
+      "postalCode": "78702",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "BGK Architects completed Willow Hall and Highland Campus Health Sciences Programs.",
+        "about": "BGK Architects keeps an office at 1224 East 12th Street, Suite 320, Austin, TX 78702.",
+        "style": "BGK Architects completed Willow Hall. The 107,000 square foot health professions building sits on the Texas State Round Rock campus.",
+        "services": [
+          "Architecture",
+          "Education"
+        ],
+        "sourceUrl": "https://www.bgkarchitects.com/contact",
+        "homepageScreenshot": {
+          "src": "/directory/austin-texas-bgk-architects.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Willow Hall",
+            "location": "Round Rock, TX",
+            "year": "Year not stated",
+            "summary": "BGK Architects completed Willow Hall. The 107,000 square foot health professions building sits on the Texas State University Round Rock campus.",
+            "sourceUrl": "https://www.bgkarchitects.com/project/willow-hall-health-and-science",
+            "image": null
+          },
+          {
+            "name": "Highland Campus Health Sciences Programs",
+            "location": "Austin, TX",
+            "year": "Year not stated",
+            "summary": "BGK Architects completed Highland Campus Health Sciences Programs. The 25,000 square foot adaptive reuse creates clinical teaching space at Austin Community College.",
+            "sourceUrl": "https://www.bgkarchitects.com/project/highland-campus-health-sciences-programs",
+            "image": null
+          },
+          {
+            "name": "Texas State Round Rock Health Professions Programs",
+            "location": "Round Rock, TX",
+            "year": "Year not stated",
+            "summary": "BGK Architects completed Texas State Round Rock Health Professions Programs. The work includes St. David's School of Nursing, Willow Hall, and Esperanza Hall.",
+            "sourceUrl": "https://www.bgkarchitects.com/project/texas-state-round-rock-health-professions-programs",
+            "image": null
+          }
+        ]
+      }
+    },
+    {
+      "slug": "pfluger-architects",
+      "name": "Pfluger Architects",
+      "website": "https://pflugerarchitects.com/",
+      "summary": "Pfluger Architects completed San Gabriel Campus and Performing Arts Center.",
+      "office": "3232 E. Cesar Chavez Street, Suite 2-240, Austin, TX 78702",
+      "officeSourceUrl": "https://pflugerarchitects.com/contact/",
+      "locality": "Austin",
+      "postalCode": "78702",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "Pfluger Architects completed San Gabriel Campus and Performing Arts Center.",
+        "about": "Pfluger Architects keeps an office at 3232 E. Cesar Chavez Street, Suite 2-240, Austin, TX 78702. The Austin office page says Pfluger Architects was founded in Austin in 1972.",
+        "style": "Pfluger Architects completed San Gabriel Campus. The Austin Community College Phase 1 building is LEED Gold certified.",
+        "services": [
+          "Architecture",
+          "Education"
+        ],
+        "sourceUrl": "https://pflugerarchitects.com/contact/",
+        "homepageScreenshot": {
+          "src": "/directory/austin-texas-pfluger-architects.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "San Gabriel Campus",
+            "location": "Leander, TX",
+            "year": "Year not stated",
+            "summary": "Pfluger Architects completed San Gabriel Campus. The Austin Community College Phase 1 building is LEED Gold certified and anchors the Leander campus.",
+            "sourceUrl": "https://pflugerarchitects.com/portfolio/san-gabriel-campus/",
+            "image": null
+          },
+          {
+            "name": "Performing Arts Center",
+            "location": "Austin, TX",
+            "year": "Year not stated",
+            "summary": "Pfluger Architects completed Performing Arts Center. The Austin ISD venue is LEED Gold certified and holds a 5 star Austin Energy Green Building rating.",
+            "sourceUrl": "https://pflugerarchitects.com/portfolio/performing-arts-center/",
+            "image": null
+          },
+          {
+            "name": "Tom Glenn High School",
+            "location": "Leander, TX",
+            "year": "Year not stated",
+            "summary": "Pfluger Architects completed Tom Glenn High School. The Leander ISD campus organizes academic houses around a central library and cafeteria.",
+            "sourceUrl": "https://pflugerarchitects.com/portfolio/tom-glenn-high-school/",
+            "image": null
+          }
+        ]
+      }
+    },
+    {
+      "slug": "lake-flato-austin",
+      "name": "Lake|Flato Architects",
+      "website": "https://www.lakeflato.com/",
+      "summary": "Lake|Flato Architects completed House Zero and Rollingwood Residence.",
+      "office": "1224 East 12th Street, Suite 412, Austin, TX 78702",
+      "officeSourceUrl": "https://www.lakeflato.com/contact/",
+      "locality": "Austin",
+      "postalCode": "78702",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "National",
+        "hook": "Lake|Flato Architects completed House Zero and Rollingwood Residence.",
+        "about": "Lake|Flato Architects keeps an Austin office at 1224 East 12th Street, Suite 412, Austin, TX 78702. The San Antonio office is the headquarters.",
+        "style": "Lake|Flato Architects completed House Zero. The Austin house uses printed concrete walls framed by wood.",
+        "services": [
+          "Architecture",
+          "Interior design",
+          "Residential",
+          "Hospitality",
+          "Education"
+        ],
+        "sourceUrl": "https://www.lakeflato.com/contact/",
+        "homepageScreenshot": {
+          "src": "/directory/austin-texas-lake-flato-austin.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "House Zero",
+            "location": "Austin, TX",
+            "year": "Year not stated",
+            "summary": "Lake|Flato Architects completed House Zero. The 3,000 square foot Austin house uses ICON concrete printing, with architecture and interiors by Lake|Flato Architects.",
+            "sourceUrl": "https://www.lakeflato.com/project/house-zero/",
+            "image": null
+          },
+          {
+            "name": "Rollingwood Residence",
+            "location": "Austin, TX",
+            "year": "Year not stated",
+            "summary": "Lake|Flato Architects completed Rollingwood Residence. The house stacks program on a sloping hill, with an offset gable roof and a path to a dry creek.",
+            "sourceUrl": "https://www.lakeflato.com/project/rollingwood-residence/",
+            "image": null
+          },
+          {
+            "name": "Hog Pen Creek Residence",
+            "location": "Austin, TX",
+            "year": "Year not stated",
+            "summary": "Lake|Flato Architects completed Hog Pen Creek Residence. The house steps down a Lake Austin hillside along a boardwalk, lap pool, and screened pavilion.",
+            "sourceUrl": "https://www.lakeflato.com/project/hog-pen-creek-residence/",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "residential": [
+            {
+              "name": "House Zero",
+              "location": "Austin, TX",
+              "year": "Year not stated",
+              "summary": "Lake|Flato Architects completed House Zero. The 3,000 square foot Austin house uses ICON concrete printing, with architecture and interiors by Lake|Flato Architects.",
+              "sourceUrl": "https://www.lakeflato.com/project/house-zero/",
+              "image": null
+            },
+            {
+              "name": "Rollingwood Residence",
+              "location": "Austin, TX",
+              "year": "Year not stated",
+              "summary": "Lake|Flato Architects completed Rollingwood Residence. The house stacks program on a sloping hill, with an offset gable roof and a path to a dry creek.",
+              "sourceUrl": "https://www.lakeflato.com/project/rollingwood-residence/",
+              "image": null
+            },
+            {
+              "name": "Hog Pen Creek Residence",
+              "location": "Austin, TX",
+              "year": "Year not stated",
+              "summary": "Lake|Flato Architects completed Hog Pen Creek Residence. The house steps down a Lake Austin hillside along a boardwalk, lap pool, and screened pavilion.",
+              "sourceUrl": "https://www.lakeflato.com/project/hog-pen-creek-residence/",
+              "image": null
+            }
+          ],
+          "commercial": [
+            {
+              "name": "Hotel Magdalena",
+              "location": "Austin, TX",
+              "year": "Year not stated",
+              "summary": "Lake|Flato Architects completed Hotel Magdalena. The mass timber boutique hotel on South Congress includes a restaurant, pool, and courtyard.",
+              "sourceUrl": "https://www.lakeflato.com/project/hotel-magdalena/",
+              "image": null
+            },
+            {
+              "name": "Canopy Hotel Austin",
+              "location": "Austin, TX",
+              "year": "Year not stated",
+              "summary": "Lake|Flato Architects completed Canopy Hotel Austin. Lake|Flato Architects served as design architect for the 140 room hotel on West 6th Street.",
+              "sourceUrl": "https://www.lakeflato.com/project/canopy-hotel-austin/",
+              "image": null
+            },
+            {
+              "name": "Soho House Austin",
+              "location": "Austin, TX",
+              "year": "Year not stated",
+              "summary": "Lake|Flato Architects completed Soho House Austin. The 37,800 square foot project includes a 49 key hotel, club, restaurant, cinema, and rooftop pool.",
+              "sourceUrl": "https://www.lakeflato.com/project/soho-house-austin/",
+              "image": null
+            }
+          ],
+          "interior-design": [
+            {
+              "name": "House Zero",
+              "location": "Austin, TX",
+              "year": "Year not stated",
+              "summary": "Lake|Flato Architects completed House Zero. The project page lists architecture and interiors for the Austin house.",
+              "sourceUrl": "https://www.lakeflato.com/project/house-zero/",
+              "image": null
+            },
+            {
+              "name": "Bakery Lorraine",
+              "location": "Austin, TX",
+              "year": "Year not stated",
+              "summary": "Lake|Flato Architects completed Bakery Lorraine. The 2,557 square foot Domain cafe is listed as an interiors project.",
+              "sourceUrl": "https://www.lakeflato.com/project/bakery-lorraine/",
+              "image": null
+            },
+            {
+              "name": "Equinox Austin",
+              "location": "Austin, TX",
+              "year": "Year not stated",
+              "summary": "Lake|Flato Architects completed Equinox Austin. The 30,000 square foot South Congress fitness club lists architecture and interiors.",
+              "sourceUrl": "https://www.lakeflato.com/project/equinox/",
+              "image": null
+            }
+          ],
+          "education-civic": [
+            {
+              "name": "University of Texas at Austin Harry Ransom Center",
+              "location": "Austin, TX",
+              "year": "Year not stated",
+              "summary": "Lake|Flato Architects completed University of Texas at Austin Harry Ransom Center. The 40,000 square foot renovation adds exhibit space, a 125 seat theater, and research rooms.",
+              "sourceUrl": "https://www.lakeflato.com/project/ut-austin-harry-ransom-center/",
+              "image": null
+            },
+            {
+              "name": "University of Texas at Austin AT&T Executive Education Center",
+              "location": "Austin, TX",
+              "year": "2008",
+              "summary": "Lake|Flato Architects completed University of Texas at Austin AT&T Executive Education Center. The 322,000 square foot hotel and conference center opened in August 2008.",
+              "sourceUrl": "https://www.lakeflato.com/project/ut-austin-att-executive-education-center/",
+              "image": null
+            },
+            {
+              "name": "The Holdsworth Center",
+              "location": "Austin, TX",
+              "year": "Year not stated",
+              "summary": "Lake|Flato Architects completed The Holdsworth Center. The educator retreat includes classrooms, a lecture space, and 186 overnight rooms.",
+              "sourceUrl": "https://www.lakeflato.com/project/holdsworth-center/",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "perkins-and-will-austin",
+      "name": "Perkins&Will",
+      "website": "https://perkinswill.com/studio/austin/",
+      "summary": "Perkins&Will completed Union on 24th and Oak Lawn Place.",
+      "office": "310 Comal Street, Suite 100, Austin, TX 78702",
+      "officeSourceUrl": "https://perkinswill.com/studio/austin/",
+      "locality": "Austin",
+      "postalCode": "78702",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "National",
+        "hook": "Perkins&Will completed Union on 24th and Oak Lawn Place.",
+        "about": "Perkins&Will keeps an Austin office at 310 Comal Street, Suite 100, Austin, TX 78702. Koleman Uresti is named managing director.",
+        "style": "Perkins&Will completed Union on 24th. The 552 unit tower near the University of Texas was completed in 2024.",
+        "services": [
+          "Architecture",
+          "Interior design",
+          "Residential",
+          "Commercial",
+          "Healthcare",
+          "Education"
+        ],
+        "sourceUrl": "https://perkinswill.com/studio/austin/",
+        "projects": [
+          {
+            "name": "Union on 24th",
+            "location": "Austin, TX",
+            "year": "2024",
+            "summary": "Perkins&Will completed Union on 24th. The 552 unit tower near the University of Texas holds 800,000 square feet and was completed in 2024.",
+            "sourceUrl": "https://perkinswill.com/project/union-on-24th/",
+            "image": null
+          },
+          {
+            "name": "Oak Lawn Place",
+            "location": "Dallas, TX",
+            "year": "2024",
+            "summary": "Perkins&Will completed Oak Lawn Place. The 84 unit affordable senior housing building was completed in 2024.",
+            "sourceUrl": "https://perkinswill.com/project/oak-lawn-place/",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "residential": [
+            {
+              "name": "Union on 24th",
+              "location": "Austin, TX",
+              "year": "2024",
+              "summary": "Perkins&Will completed Union on 24th. The 552 unit tower near the University of Texas holds 800,000 square feet and was completed in 2024.",
+              "sourceUrl": "https://perkinswill.com/project/union-on-24th/",
+              "image": null
+            },
+            {
+              "name": "Oak Lawn Place",
+              "location": "Dallas, TX",
+              "year": "2024",
+              "summary": "Perkins&Will completed Oak Lawn Place. The 84 unit affordable senior housing building was completed in 2024.",
+              "sourceUrl": "https://perkinswill.com/project/oak-lawn-place/",
+              "image": null
+            }
+          ],
+          "commercial": [
+            {
+              "name": "Orrick Law Office",
+              "location": "Austin, TX",
+              "year": "2024",
+              "summary": "Perkins&Will completed Orrick Law Office. The 9,646 square foot Indeed Tower tenant improvement was completed in 2024.",
+              "sourceUrl": "https://perkinswill.com/project/orrick-law-office/",
+              "image": null
+            },
+            {
+              "name": "Indeed Headquarters Austin",
+              "location": "Austin, TX",
+              "year": "2023",
+              "summary": "Perkins&Will completed Indeed Headquarters Austin. The 307,000 square foot, 10 level workplace was completed in 2023.",
+              "sourceUrl": "https://perkinswill.com/project/indeed-headquarters-austin/",
+              "image": null
+            }
+          ],
+          "interior-design": [
+            {
+              "name": "Designing Our Austin Studio",
+              "location": "Austin, TX",
+              "year": "2019",
+              "summary": "Perkins&Will completed Designing Our Austin Studio. The 15,000 square foot Austin workplace was completed in 2019.",
+              "sourceUrl": "https://perkinswill.com/project/our-austin-studio/",
+              "image": null
+            },
+            {
+              "name": "Orrick Law Office",
+              "location": "Austin, TX",
+              "year": "2024",
+              "summary": "Perkins&Will completed Orrick Law Office. The tenant improvement includes offices, conference rooms, and a reception area.",
+              "sourceUrl": "https://perkinswill.com/project/orrick-law-office/",
+              "image": null
+            },
+            {
+              "name": "Indeed Headquarters Austin",
+              "location": "Austin, TX",
+              "year": "2023",
+              "summary": "Perkins&Will completed Indeed Headquarters Austin. The workplace uses activity based settings across ten levels.",
+              "sourceUrl": "https://perkinswill.com/project/indeed-headquarters-austin/",
+              "image": null
+            }
+          ],
+          "healthcare": [
+            {
+              "name": "UT Southwestern Medical Center at RedBird",
+              "location": "Dallas, TX",
+              "year": "2021",
+              "summary": "Perkins&Will completed UT Southwestern Medical Center at RedBird. The 154,115 square foot outpatient center occupies a former Sears and was completed in 2021.",
+              "sourceUrl": "https://perkinswill.com/project/ut-southwestern-medical-center-at-redbird/",
+              "image": null
+            },
+            {
+              "name": "Methodist Celina Medical Center",
+              "location": "Celina, TX",
+              "year": "2025",
+              "summary": "Perkins&Will completed Methodist Celina Medical Center. The four story, 50 bed hospital was completed in 2025.",
+              "sourceUrl": "https://perkinswill.com/project/methodist-celina-medical-center/",
+              "image": null
+            },
+            {
+              "name": "Children's Health Plano Heart Center Cardiology and Fetal Clinic",
+              "location": "Plano, TX",
+              "year": "2023",
+              "summary": "Perkins&Will completed Children's Health Plano Heart Center Cardiology and Fetal Clinic. The 16,763 square foot clinic was completed in 2023.",
+              "sourceUrl": "https://perkinswill.com/project/childrens-health-plano-heart-center-cardiology-and-fetal-clinic/",
+              "image": null
+            }
+          ],
+          "education-civic": [
+            {
+              "name": "Eastside Early College High School",
+              "location": "Austin, TX",
+              "year": "2022",
+              "summary": "Perkins&Will completed Eastside Early College High School. The 173,000 square foot campus reconstructs parts of L.C. Anderson High School and adds a four story academic tower.",
+              "sourceUrl": "https://perkinswill.com/project/eastside-early-college-high-school/",
+              "image": null
+            },
+            {
+              "name": "Austin Community College Highland Campus, Phase II",
+              "location": "Austin, TX",
+              "year": "2022",
+              "summary": "Perkins&Will completed Austin Community College Highland Campus, Phase II. The 420,000 square foot mall conversion was completed in 2022 with BGK Architects.",
+              "sourceUrl": "https://perkinswill.com/project/acc-highland-campus-phase-ii/",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "gensler-austin",
+      "name": "Gensler",
+      "website": "https://www.gensler.com/offices/austin",
+      "summary": "Gensler completed Fairmont Austin and 500 West 2nd Street.",
+      "office": "1011 South Congress Avenue, Building 1, Suite 200, Austin, TX 78704",
+      "officeSourceUrl": "https://www.gensler.com/offices/austin",
+      "locality": "Austin",
+      "postalCode": "78704",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "National",
+        "hook": "Gensler completed Fairmont Austin and 500 West 2nd Street.",
+        "about": "Gensler keeps an Austin office at 1011 South Congress Avenue, Building 1, Suite 200, Austin, TX 78704. Todd Runkle and Kirsten Cessna are named co-managing directors.",
+        "style": "Gensler completed Fairmont Austin. The 37 story hotel next to the convention center holds 1,048 rooms.",
+        "services": [
+          "Architecture",
+          "Interior design",
+          "Commercial",
+          "Hospitality",
+          "Education",
+          "Civic"
+        ],
+        "sourceUrl": "https://www.gensler.com/offices/austin",
+        "homepageScreenshot": {
+          "src": "/directory/austin-texas-gensler-austin.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Fairmont Austin",
+            "location": "Austin, TX",
+            "year": "Year not stated",
+            "summary": "Gensler completed Fairmont Austin. The 37 story hotel next to the Austin Convention Center holds 1,048 rooms and connects by sky bridge.",
+            "sourceUrl": "https://www.gensler.com/projects/fairmont-austin-hotel",
+            "image": null
+          },
+          {
+            "name": "500 West 2nd Street",
+            "location": "Austin, TX",
+            "year": "Year not stated",
+            "summary": "Gensler completed 500 West 2nd Street. The 29 story office tower holds 500,000 square feet, with terraces and ground floor retail.",
+            "sourceUrl": "https://www.gensler.com/projects/500-west-2nd-street",
+            "image": null
+          },
+          {
+            "name": "Third + Shoal",
+            "location": "Austin, TX",
+            "year": "Year not stated",
+            "summary": "Gensler completed Third + Shoal. The 29 story office tower is Austin's first LEED Platinum tower, with balconies and a roof terrace.",
+            "sourceUrl": "https://www.gensler.com/projects/third-and-shoal",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "commercial": [
+            {
+              "name": "Fairmont Austin",
+              "location": "Austin, TX",
+              "year": "Year not stated",
+              "summary": "Gensler completed Fairmont Austin. The 37 story hotel next to the Austin Convention Center holds 1,048 rooms and connects by sky bridge.",
+              "sourceUrl": "https://www.gensler.com/projects/fairmont-austin-hotel",
+              "image": null
+            },
+            {
+              "name": "500 West 2nd Street",
+              "location": "Austin, TX",
+              "year": "Year not stated",
+              "summary": "Gensler completed 500 West 2nd Street. The 29 story office tower holds 500,000 square feet, with terraces and ground floor retail.",
+              "sourceUrl": "https://www.gensler.com/projects/500-west-2nd-street",
+              "image": null
+            },
+            {
+              "name": "Third + Shoal",
+              "location": "Austin, TX",
+              "year": "Year not stated",
+              "summary": "Gensler completed Third + Shoal. The 29 story office tower is Austin's first LEED Platinum tower, with balconies and a roof terrace.",
+              "sourceUrl": "https://www.gensler.com/projects/third-and-shoal",
+              "image": null
+            }
+          ],
+          "interior-design": [
+            {
+              "name": "NVIDIA Austin",
+              "location": "Austin, TX",
+              "year": "Year not stated",
+              "summary": "Gensler completed NVIDIA Austin. The workplace uses an open plan, low paneled workstations, and enclosed collaboration pods.",
+              "sourceUrl": "https://www.gensler.com/projects/nvidia-austin",
+              "image": null
+            },
+            {
+              "name": "Gensler Austin at Music Lane",
+              "location": "Austin, TX",
+              "year": "Year not stated",
+              "summary": "Gensler completed Gensler Austin at Music Lane. The 24,000 square foot office occupies two floors with three outdoor terraces.",
+              "sourceUrl": "https://www.gensler.com/projects/gensler-austin-at-music-lane",
+              "image": null
+            },
+            {
+              "name": "Whole Foods Market Headquarters",
+              "location": "Austin, TX",
+              "year": "Year not stated",
+              "summary": "Gensler completed Whole Foods Market Headquarters. The 140,000 square foot office addition uses an open plan and views to Shoal Creek.",
+              "sourceUrl": "https://www.gensler.com/projects/whole-foods-market-headquarters",
+              "image": null
+            }
+          ],
+          "education-civic": [
+            {
+              "name": "Travis County Civil and Family Courts",
+              "location": "Austin, TX",
+              "year": "Year not stated",
+              "summary": "Gensler completed Travis County Civil and Family Courts. The downtown courthouse includes a self help law center, childcare, and a public plaza.",
+              "sourceUrl": "https://www.gensler.com/projects/travis-county-civil-and-family-courthouse",
+              "image": null
+            },
+            {
+              "name": "Austin Community College Highland Campus Dillard's Building 3000 Renovation",
+              "location": "Austin, TX",
+              "year": "Year not stated",
+              "summary": "Gensler completed Austin Community College Highland Campus Dillard's Building 3000 Renovation. The former department store now serves Austin Community College and Austin PBS.",
+              "sourceUrl": "https://www.gensler.com/projects/austin-community-college-highland-campus-dillards-building",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "stantec-austin",
+      "name": "Stantec",
+      "website": "https://www.stantec.com/en/offices/united-states-locations/texas-offices/austin-6th-street-texas-office",
+      "summary": "Stantec completed Ottobock US Headquarters and Austin Energy Headquarters.",
+      "office": "200 West 6th Street, Suite 1800, Austin, TX 78701",
+      "officeSourceUrl": "https://www.stantec.com/en/offices/united-states-locations/texas-offices/austin-6th-street-texas-office",
+      "locality": "Austin",
+      "postalCode": "78701",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "National",
+        "hook": "Stantec completed Ottobock US Headquarters and Austin Energy Headquarters.",
+        "about": "Stantec keeps an Austin office at 200 West 6th Street, Suite 1800, Austin, TX 78701.",
+        "style": "Stantec completed Austin Energy Headquarters. The 280,000 square foot Mueller headquarters is LEED Platinum.",
+        "services": [
+          "Architecture",
+          "Interior design",
+          "Commercial",
+          "Healthcare",
+          "Education"
+        ],
+        "sourceUrl": "https://www.stantec.com/en/offices/united-states-locations/texas-offices/austin-6th-street-texas-office",
+        "homepageScreenshot": {
+          "src": "/directory/austin-texas-stantec-austin.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Ottobock US Headquarters",
+            "location": "Austin, TX",
+            "year": "Year not stated",
+            "summary": "Stantec completed Ottobock US Headquarters. The 37,000 square foot North Austin workplace includes a product showroom and a raised floor.",
+            "sourceUrl": "https://www.stantec.com/en/projects/united-states-projects/o/ottobock-us-headquarters",
+            "image": null
+          },
+          {
+            "name": "Austin Energy Headquarters",
+            "location": "Austin, TX",
+            "year": "Year not stated",
+            "summary": "Stantec completed Austin Energy Headquarters. The 280,000 square foot Mueller headquarters is LEED Platinum, with ELS as exterior design architect.",
+            "sourceUrl": "https://www.stantec.com/en/projects/united-states-projects/a/austin-energy-headquarters",
+            "image": null
+          },
+          {
+            "name": "University of Texas Investment Management Company Office Relocation",
+            "location": "Austin, TX",
+            "year": "Year not stated",
+            "summary": "Stantec completed University of Texas Investment Management Company Office Relocation. The two story downtown office was complete when the page was checked.",
+            "sourceUrl": "https://www.stantec.com/en/projects/united-states-projects/u/university-texas-investment-management-company-office-relocation",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "commercial": [
+            {
+              "name": "Ottobock US Headquarters",
+              "location": "Austin, TX",
+              "year": "Year not stated",
+              "summary": "Stantec completed Ottobock US Headquarters. The 37,000 square foot North Austin workplace includes a product showroom and a raised floor.",
+              "sourceUrl": "https://www.stantec.com/en/projects/united-states-projects/o/ottobock-us-headquarters",
+              "image": null
+            },
+            {
+              "name": "Austin Energy Headquarters",
+              "location": "Austin, TX",
+              "year": "Year not stated",
+              "summary": "Stantec completed Austin Energy Headquarters. The 280,000 square foot Mueller headquarters is LEED Platinum, with ELS as exterior design architect.",
+              "sourceUrl": "https://www.stantec.com/en/projects/united-states-projects/a/austin-energy-headquarters",
+              "image": null
+            },
+            {
+              "name": "University of Texas Investment Management Company Office Relocation",
+              "location": "Austin, TX",
+              "year": "Year not stated",
+              "summary": "Stantec completed University of Texas Investment Management Company Office Relocation. The two story downtown office was complete when the page was checked.",
+              "sourceUrl": "https://www.stantec.com/en/projects/united-states-projects/u/university-texas-investment-management-company-office-relocation",
+              "image": null
+            }
+          ],
+          "interior-design": [
+            {
+              "name": "Ottobock US Headquarters",
+              "location": "Austin, TX",
+              "year": "Year not stated",
+              "summary": "Stantec completed Ottobock US Headquarters. The workplace interior includes a showroom, mezzanine meeting rooms, and a social hub.",
+              "sourceUrl": "https://www.stantec.com/en/projects/united-states-projects/o/ottobock-us-headquarters",
+              "image": null
+            },
+            {
+              "name": "University of Texas Investment Management Company Office Relocation",
+              "location": "Austin, TX",
+              "year": "Year not stated",
+              "summary": "Stantec completed University of Texas Investment Management Company Office Relocation. The interior balances private offices with shared analyst space.",
+              "sourceUrl": "https://www.stantec.com/en/projects/united-states-projects/u/university-texas-investment-management-company-office-relocation",
+              "image": null
+            }
+          ],
+          "healthcare": [
+            {
+              "name": "Texas Children's Hospital North Austin Campus",
+              "location": "Austin, TX",
+              "year": "Year not stated",
+              "summary": "Stantec completed Texas Children's Hospital North Austin Campus. The four building campus includes a NICU, PICU, operating rooms, and an emergency center.",
+              "sourceUrl": "https://www.stantec.com/en/projects/united-states-projects/t/texas-childrens-hospital-north-austin-campus",
+              "image": null
+            },
+            {
+              "name": "Austin State Hospital Brain Health Campus and Hospital Replacement",
+              "location": "Austin, TX",
+              "year": "Year not stated",
+              "summary": "Stantec completed Austin State Hospital Brain Health Campus and Hospital Replacement. The 380,000 square foot hospital holds 240 private patient beds.",
+              "sourceUrl": "https://www.stantec.com/en/projects/united-states-projects/a/austin-state-hospital-brain-health-campus-hospital-replacement",
+              "image": null
+            },
+            {
+              "name": "University of Texas at Austin Dell Medical District",
+              "location": "Austin, TX",
+              "year": "Year not stated",
+              "summary": "Stantec completed University of Texas at Austin Dell Medical District. Stantec led the Health Learning Building and served as architect of record with ZGF for later district buildings.",
+              "sourceUrl": "https://www.stantec.com/en/projects/united-states-projects/u/university-of-texas-austin-dell-medical-district",
+              "image": null
+            }
+          ],
+          "education-civic": [
+            {
+              "name": "Doss Elementary School",
+              "location": "Austin, TX",
+              "year": "Year not stated",
+              "summary": "Stantec completed Doss Elementary School. The 145,000 square foot replacement school serves 940 students and uses a treehouse theme.",
+              "sourceUrl": "https://www.stantec.com/en/projects/united-states-projects/d/doss-elementary-school",
+              "image": null
+            },
+            {
+              "name": "Rosedale School",
+              "location": "Austin, TX",
+              "year": "Year not stated",
+              "summary": "Stantec completed Rosedale School. The 76,600 square foot Austin ISD school serves students with significant special needs and includes an integrated medical clinic.",
+              "sourceUrl": "https://www.stantec.com/en/projects/united-states-projects/r/rosedale-school-design-buildings-engineering",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hks-austin",
+      "name": "HKS",
+      "website": "https://www.hksinc.com/our-offices/austin/",
+      "summary": "HKS completed Dell Seton Medical Center at The University of Texas and Moody Outpatient Center at Parkland Hospital.",
+      "office": "98 San Jacinto Blvd, Suite 500, Austin, TX 78701",
+      "officeSourceUrl": "https://www.hksinc.com/our-offices/austin/",
+      "locality": "Austin",
+      "postalCode": "78701",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "National",
+        "hook": "HKS completed Dell Seton Medical Center at The University of Texas and Moody Outpatient Center at Parkland Hospital.",
+        "about": "HKS keeps an Austin office at 98 San Jacinto Blvd, Suite 500, Austin, TX 78701. Chi Lee is named office director.",
+        "style": "HKS completed Dell Seton Medical Center at The University of Texas. The 195 bed teaching hospital is Austin's Level 1 trauma center for adults.",
+        "services": [
+          "Architecture",
+          "Healthcare"
+        ],
+        "sourceUrl": "https://www.hksinc.com/our-offices/austin/",
+        "homepageScreenshot": {
+          "src": "/directory/austin-texas-hks-austin.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Dell Seton Medical Center at The University of Texas",
+            "location": "Austin, TX",
+            "year": "Year not stated",
+            "summary": "HKS completed Dell Seton Medical Center at The University of Texas. The 517,000 square foot teaching hospital holds 195 beds and is Austin's Level 1 trauma center for adults.",
+            "sourceUrl": "https://www.hksinc.com/what-we-do/projects/dell-seton-medical-center-at-the-university-of-texas/",
+            "image": null
+          },
+          {
+            "name": "Moody Outpatient Center at Parkland Hospital",
+            "location": "Dallas, TX",
+            "year": "Year not stated",
+            "summary": "HKS completed Moody Outpatient Center at Parkland Hospital. The 525,000 square foot building consolidates 24 specialty clinics.",
+            "sourceUrl": "https://www.hksinc.com/what-we-do/projects/moody-outpatient-center-at-parkland/",
+            "image": null
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kirksey-architecture-austin",
+      "name": "Kirksey Architecture",
+      "website": "https://www.kirksey.com/contact",
+      "summary": "Kirksey Architecture completed Eastside Village and Barbara Jordan State Office Building and Capitol Complex Mall.",
+      "office": "1023 Springdale Road, Building 11A, Austin, TX 78721",
+      "officeSourceUrl": "https://www.kirksey.com/contact",
+      "locality": "Austin",
+      "postalCode": "78721",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "National",
+        "hook": "Kirksey Architecture completed Eastside Village and Barbara Jordan State Office Building and Capitol Complex Mall.",
+        "about": "Kirksey Architecture keeps an Austin office at 1023 Springdale Road, Building 11A, Austin, TX 78721.",
+        "style": "Kirksey Architecture completed Eastside Village. The East 6th Street office uses Austin Common Brick and reclaimed longleaf pine.",
+        "services": [
+          "Architecture",
+          "Commercial",
+          "Education"
+        ],
+        "sourceUrl": "https://www.kirksey.com/contact",
+        "homepageScreenshot": {
+          "src": "/directory/austin-texas-kirksey-architecture-austin.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Eastside Village",
+            "location": "Austin, TX",
+            "year": "Year not stated",
+            "summary": "Kirksey Architecture completed Eastside Village. The 98,000 square foot East 6th Street office uses Austin Common Brick and reclaimed longleaf pine.",
+            "sourceUrl": "https://www.kirksey.com/projects/eastside-village",
+            "image": null
+          },
+          {
+            "name": "Barbara Jordan State Office Building and Capitol Complex Mall",
+            "location": "Austin, TX",
+            "year": "Year not stated",
+            "summary": "Kirksey Architecture completed Barbara Jordan State Office Building and Capitol Complex Mall. Kirksey Architecture served as architect of record for the 416,000 square foot office building, garage, and mall.",
+            "sourceUrl": "https://www.kirksey.com/projects/tfc-capitol-complex-texas-mall-garage",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "commercial": [
+            {
+              "name": "Eastside Village",
+              "location": "Austin, TX",
+              "year": "Year not stated",
+              "summary": "Kirksey Architecture completed Eastside Village. The 98,000 square foot East 6th Street office uses Austin Common Brick and reclaimed longleaf pine.",
+              "sourceUrl": "https://www.kirksey.com/projects/eastside-village",
+              "image": null
+            },
+            {
+              "name": "Barbara Jordan State Office Building and Capitol Complex Mall",
+              "location": "Austin, TX",
+              "year": "Year not stated",
+              "summary": "Kirksey Architecture completed Barbara Jordan State Office Building and Capitol Complex Mall. Kirksey Architecture served as architect of record for the 416,000 square foot office building, garage, and mall.",
+              "sourceUrl": "https://www.kirksey.com/projects/tfc-capitol-complex-texas-mall-garage",
+              "image": null
+            }
+          ],
+          "education-civic": [
+            {
+              "name": "Austin ISD Norman-Sims Elementary School Modernization",
+              "location": "Austin, TX",
+              "year": "Year not stated",
+              "summary": "Kirksey Architecture completed Austin ISD Norman-Sims Elementary School Modernization. The 70,000 square foot campus combines two schools and is LEED Silver.",
+              "sourceUrl": "https://www.kirksey.com/projects/austin-isd-norman-sims-elementary-school",
+              "image": null
+            },
+            {
+              "name": "Fort Bend ISD Lakeview Elementary School",
+              "location": "Sugar Land, TX",
+              "year": "Year not stated",
+              "summary": "Kirksey Architecture completed Fort Bend ISD Lakeview Elementary School. The 90,000 square foot replacement campus serves 600 students.",
+              "sourceUrl": "https://www.kirksey.com/projects/fort-bend-isd-lakeview-elementary-school",
+              "image": null
+            },
+            {
+              "name": "Round Rock ISD Aquatic Facility",
+              "location": "Round Rock, TX",
+              "year": "Year not stated",
+              "summary": "Kirksey Architecture completed Round Rock ISD Aquatic Facility. The 48,500 square foot facility includes a 50 meter competition pool and a warm water pool.",
+              "sourceUrl": "https://www.kirksey.com/projects/round-rock-isd-aquatic-facility",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "the-beck-group-austin",
+      "name": "The Beck Group",
+      "website": "https://www.beckgroup.com/locations/austin/",
+      "summary": "The Beck Group completed Ronald McDonald Suite at St. David's Medical Center and Ronald McDonald Suite at Dell Children's Medical Center of Central Texas.",
+      "office": "1401 East 6th Street, Building 1, Suite 500, Austin, TX 78702",
+      "officeSourceUrl": "https://www.beckgroup.com/contact/",
+      "locality": "Austin",
+      "postalCode": "78702",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "National",
+        "hook": "The Beck Group completed Ronald McDonald Suite at St. David's Medical Center and Ronald McDonald Suite at Dell Children's Medical Center of Central Texas.",
+        "about": "The Beck Group keeps an Austin office at 1401 East 6th Street, Building 1, Suite 500, Austin, TX 78702. Ryan Therrell is named regional director.",
+        "style": "The Beck Group completed Ronald McDonald Suite at St. David's Medical Center. The Beck Group designed and built the family room beside the NICU.",
+        "services": [
+          "Architecture",
+          "Healthcare",
+          "Construction"
+        ],
+        "sourceUrl": "https://www.beckgroup.com/contact/",
+        "projects": [
+          {
+            "name": "Ronald McDonald Suite at St. David's Medical Center",
+            "location": "Austin, TX",
+            "year": "Year not stated",
+            "summary": "The Beck Group completed Ronald McDonald Suite at St. David's Medical Center. The Beck Group designed and built the 1,300 square foot family room beside the NICU.",
+            "sourceUrl": "https://www.beckgroup.com/projects/ronald-mcdonald-suite-st-davids-medical-center/",
+            "image": null
+          },
+          {
+            "name": "Ronald McDonald Suite at Dell Children's Medical Center of Central Texas",
+            "location": "Austin, TX",
+            "year": "Year not stated",
+            "summary": "The Beck Group completed Ronald McDonald Suite at Dell Children's Medical Center of Central Texas. The Beck Group designed and built the 1,075 square foot family room beside the NICU.",
+            "sourceUrl": "https://www.beckgroup.com/projects/ronald-mcdonald-suite-dell-childrens-medical-center-central-texas/",
+            "image": null
+          }
+        ]
+      }
+    },
+    {
+      "slug": "bsa-austin",
+      "name": "BSA",
+      "website": "https://www.bsadesign.com/healthcare-architecture-firm-in-austin-tx/",
+      "summary": "BSA completed UCHealth Greeley Hospital and Jacksonville Memorial Hospital Medical Office Building Expansion.",
+      "office": "1600 S. 1st Street, Suite 150, Austin, TX 78704",
+      "officeSourceUrl": "https://www.bsadesign.com/healthcare-architecture-firm-in-austin-tx/",
+      "locality": "Austin",
+      "postalCode": "78704",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "National",
+        "hook": "BSA completed UCHealth Greeley Hospital and Jacksonville Memorial Hospital Medical Office Building Expansion.",
+        "about": "BSA keeps an Austin office at 1600 S. 1st Street, Suite 150, Austin, TX 78704.",
+        "style": "BSA completed UCHealth Greeley Hospital. The 325,500 square foot hospital combines emergency, surgical, inpatient, and outpatient care.",
+        "services": [
+          "Architecture",
+          "Healthcare"
+        ],
+        "sourceUrl": "https://www.bsadesign.com/healthcare-architecture-firm-in-austin-tx/",
+        "homepageScreenshot": {
+          "src": "/directory/austin-texas-bsa-austin.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "UCHealth Greeley Hospital",
+            "location": "Greeley, CO",
+            "year": "Year not stated",
+            "summary": "BSA completed UCHealth Greeley Hospital. The 325,500 square foot hospital includes emergency, surgery, inpatient, and outpatient services.",
+            "sourceUrl": "https://www.bsadesign.com/project/uchealth-greeley-hospital/",
+            "image": null
+          },
+          {
+            "name": "Jacksonville Memorial Hospital Medical Office Building Expansion",
+            "location": "Jacksonville, IL",
+            "year": "Year not stated",
+            "summary": "BSA completed Jacksonville Memorial Hospital Medical Office Building Expansion. The 36,000 square foot addition includes primary care, oncology, infusion, and a conference center.",
+            "sourceUrl": "https://www.bsadesign.com/project/medical-office-building-expansion-jacksonville-memorial-hospital/",
+            "image": null
+          },
+          {
+            "name": "UCHealth Steadman Hawkins Clinic Denver",
+            "location": "Englewood, CO",
+            "year": "Year not stated",
+            "summary": "BSA completed UCHealth Steadman Hawkins Clinic Denver. The sports medicine clinic includes physical therapy, MRI, orthopedic clinics, and an eight room surgery center.",
+            "sourceUrl": "https://www.bsadesign.com/project/uchealth-steadman-hawkins-clinic-denver/",
+            "image": null
+          }
+        ]
+      }
+    },
+    {
+      "slug": "marmon-mok-austin",
+      "name": "Marmon Mok Architecture",
+      "website": "https://marmonmok.com/",
+      "summary": "Marmon Mok Architecture completed Methodist Hospital Mother Baby Expansion and University Health Women's and Children's Hospital.",
+      "office": "900 East 6th Street, Suite 105, Austin, TX 78702",
+      "officeSourceUrl": "https://marmonmok.com/",
+      "locality": "Austin",
+      "postalCode": "78702",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "National",
+        "hook": "Marmon Mok Architecture completed Methodist Hospital Mother Baby Expansion and University Health Women's and Children's Hospital.",
+        "about": "Marmon Mok Architecture keeps an Austin office at 900 East 6th Street, Suite 105, Austin, TX 78702. The San Antonio office is the headquarters.",
+        "style": "Marmon Mok Architecture completed University Health Women's and Children's Hospital. Marmon Mok Architecture designed the San Antonio hospital with ZGF Architects.",
+        "services": [
+          "Architecture",
+          "Healthcare"
+        ],
+        "sourceUrl": "https://marmonmok.com/",
+        "homepageScreenshot": {
+          "src": "/directory/austin-texas-marmon-mok-austin.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Methodist Hospital Mother Baby Expansion",
+            "location": "San Antonio, TX",
+            "year": "Year not stated",
+            "summary": "Marmon Mok Architecture completed Methodist Hospital Mother Baby Expansion. The postpartum renovation reworks nine rooms, a nurses station, and connecting corridors.",
+            "sourceUrl": "https://marmonmok.com/projects/methodist-hospital-mother-baby-expansion/",
+            "image": null
+          },
+          {
+            "name": "University Health Women's and Children's Hospital",
+            "location": "San Antonio, TX",
+            "year": "Year not stated",
+            "summary": "Marmon Mok Architecture completed University Health Women's and Children's Hospital. Marmon Mok Architecture designed the 14 story hospital with ZGF Architects.",
+            "sourceUrl": "https://marmonmok.com/projects/university-health-systems-womens-childrens-hospital/",
+            "image": null
+          }
+        ]
+      }
     }
   ],
   "categories": [
@@ -345,79 +2542,81 @@
       "crumb": "Residential",
       "title": "Best residential architects in Austin, Texas",
       "card": "Houses, apartments, and residential buildings.",
-      "summary": "Houses, apartments, and residential buildings. A firm is listed only with a named completed project in this category.",
+      "summary": "Recorded work includes Barton Hills Residence, Terrace Mountain Residence, Vaulted House, North Hills Drive Residence. A firm is listed only with a named completed project in this category.",
+      "intro": "This page lists firms with a recorded office and a named completed residential project. The work includes houses, apartments, and residential buildings. Local and boutique firms are listed first, then national firms with an Austin office.",
+      "methodology": "A firm is listed only with a street address on that homepage or another checked office record, and with two or three named completed residential projects on project pages. National firms stay on the list only when they publish an Austin metro office. Boutique means a small Austin metro office. Local means headquarters in the Austin metro. The order is editorial, not a score. Registration is marked not verified. Project photographs are not shown.",
       "firms": [
         {
-          "slug": "perkins-and-will-austin",
-          "evidence": "Union on 24th, a completed residential project.",
-          "projectName": "Union on 24th",
-          "projectUrl": "https://perkinswill.com/project/union-on-24th/"
-        },
-        {
-          "slug": "lake-flato-austin",
-          "evidence": "House Zero, a completed residential project.",
-          "projectName": "House Zero",
-          "projectUrl": "https://www.lakeflato.com/project/house-zero/"
-        },
-        {
-          "slug": "miro-rivera-architects",
-          "evidence": "Westridge Residence, a completed residential project.",
-          "projectName": "Westridge Residence",
-          "projectUrl": "https://www.mirorivera.com/westridge-residence"
-        },
-        {
-          "slug": "mckinney-york-architects",
-          "evidence": "Rollingwood Residence, a completed residential project.",
-          "projectName": "Rollingwood Residence",
-          "projectUrl": "https://www.mckinneyyork.com/work/rollingwood-residence/"
-        },
-        {
-          "slug": "clayton-korte",
-          "evidence": "Rolling Hills Residence at Wildcat Hollow, a completed residential project.",
-          "projectName": "Rolling Hills Residence at Wildcat Hollow",
-          "projectUrl": "https://claytonkorte.com/project/wildcat-hollow-residence/"
-        },
-        {
-          "slug": "michael-hsu-office-of-architecture",
-          "evidence": "Greenbelt Residence, a completed residential project.",
-          "projectName": "Greenbelt Residence",
-          "projectUrl": "https://hsuoffice.com/catalogue/greenbelt-residence/"
-        },
-        {
-          "slug": "rhode-partners",
-          "evidence": "Villas on 24th, a completed residential project.",
-          "projectName": "Villas on 24th",
-          "projectUrl": "https://www.rhodepartners.com/villas-on-24th"
-        },
-        {
-          "slug": "dick-clark-associates",
-          "evidence": "007 House, a completed residential project.",
-          "projectName": "007 House",
-          "projectUrl": "https://dcarch.com/work/007-house-folts/"
-        },
-        {
           "slug": "alterstudio-architecture",
-          "evidence": "Barton Hills Residence, a completed residential project.",
+          "evidence": "Barton Hills Residence, a completed project by Alterstudio Architecture.",
           "projectName": "Barton Hills Residence",
           "projectUrl": "https://alterstudio.net/work/barton-hills-residence"
         },
         {
+          "slug": "a-parallel-architecture",
+          "evidence": "Terrace Mountain Residence, a completed project by A Parallel Architecture.",
+          "projectName": "Terrace Mountain Residence",
+          "projectUrl": "https://www.aparallel.com/residential/projects/terrace-mountain-residence"
+        },
+        {
           "slug": "matt-fajkus-architecture",
-          "evidence": "Vaulted House, a completed residential project.",
+          "evidence": "Vaulted House, a completed project by Matt Fajkus Architecture.",
           "projectName": "Vaulted House",
           "projectUrl": "https://www.mfarchitecture.com/work-vaulted-house"
         },
         {
           "slug": "webber-studio",
-          "evidence": "North Hills Drive Residence, a completed residential project.",
+          "evidence": "North Hills Drive Residence, a completed project by Webber + Studio.",
           "projectName": "North Hills Drive Residence",
           "projectUrl": "https://webberstudio.com/projects/north-hills-drive-residence/"
         },
         {
-          "slug": "a-parallel-architecture",
-          "evidence": "Terrace Mountain Residence, a completed residential project.",
-          "projectName": "Terrace Mountain Residence",
-          "projectUrl": "https://www.aparallel.com/residential/projects/terrace-mountain-residence"
+          "slug": "miro-rivera-architects",
+          "evidence": "Westridge Residence, a completed project by Miró Rivera Architects.",
+          "projectName": "Westridge Residence",
+          "projectUrl": "https://www.mirorivera.com/westridge-residence"
+        },
+        {
+          "slug": "mckinney-york-architects",
+          "evidence": "Rollingwood Residence, a completed project by McKinney York Architects.",
+          "projectName": "Rollingwood Residence",
+          "projectUrl": "https://www.mckinneyyork.com/work/rollingwood-residence/"
+        },
+        {
+          "slug": "clayton-korte",
+          "evidence": "Windsor Residence, a completed project by Clayton Korte.",
+          "projectName": "Windsor Residence",
+          "projectUrl": "https://claytonkorte.com/project/windsor-residence/"
+        },
+        {
+          "slug": "michael-hsu-office-of-architecture",
+          "evidence": "Greenbelt Residence, a completed project by Michael Hsu Office of Architecture.",
+          "projectName": "Greenbelt Residence",
+          "projectUrl": "https://hsuoffice.com/catalogue/greenbelt-residence/"
+        },
+        {
+          "slug": "rhode-partners",
+          "evidence": "Villas on 24th, a completed project by Rhode Partners.",
+          "projectName": "Villas on 24th",
+          "projectUrl": "https://www.rhodepartners.com/villas-on-24th"
+        },
+        {
+          "slug": "dick-clark-associates",
+          "evidence": "007 House, a completed project by Dick Clark + Associates.",
+          "projectName": "007 House",
+          "projectUrl": "https://dcarch.com/work/007-house-folts/"
+        },
+        {
+          "slug": "lake-flato-austin",
+          "evidence": "House Zero, a completed project by Lake|Flato Architects.",
+          "projectName": "House Zero",
+          "projectUrl": "https://www.lakeflato.com/project/house-zero/"
+        },
+        {
+          "slug": "perkins-and-will-austin",
+          "evidence": "Union on 24th, a completed project by Perkins&Will.",
+          "projectName": "Union on 24th",
+          "projectUrl": "https://perkinswill.com/project/union-on-24th/"
         }
       ]
     },
@@ -426,67 +2625,87 @@
       "crumb": "Commercial",
       "title": "Best commercial architects in Austin, Texas",
       "card": "Offices, hotels, shops, and workplace buildings.",
-      "summary": "Offices, hotels, shops, and workplace buildings. A firm is listed only with a named completed project in this category.",
+      "summary": "Recorded work includes Ghostline Kitchens, RigUp Office, Cosmic Saltillo, Texas Mutual Insurance Company Headquarters. A firm is listed only with a named completed project in this category.",
+      "intro": "This page lists firms with a recorded office and a named completed commercial project. The work includes offices, hotels, shops, and workplace buildings. Local and boutique firms are listed first, then national firms with an Austin office.",
+      "methodology": "A firm is listed only with a street address on that homepage or another checked office record, and with two or three named completed commercial projects on project pages. National firms stay on the list only when they publish an Austin metro office. Boutique means a small Austin metro office. Local means headquarters in the Austin metro. The order is editorial, not a score. Registration is marked not verified. Project photographs are not shown.",
       "firms": [
         {
-          "slug": "perkins-and-will-austin",
-          "evidence": "Orrick Law Office, a completed commercial project.",
-          "projectName": "Orrick Law Office",
-          "projectUrl": "https://perkinswill.com/project/orrick-law-office/"
+          "slug": "a-parallel-architecture",
+          "evidence": "Ghostline Kitchens, a completed project by A Parallel Architecture.",
+          "projectName": "Ghostline Kitchens",
+          "projectUrl": "https://www.aparallel.com/commercial/projects/ghostline-kitchens"
         },
         {
-          "slug": "gensler-austin",
-          "evidence": "Fairmont Austin, a completed commercial project.",
-          "projectName": "Fairmont Austin",
-          "projectUrl": "https://www.gensler.com/projects/fairmont-austin-hotel"
+          "slug": "matt-fajkus-architecture",
+          "evidence": "RigUp Office, a completed project by Matt Fajkus Architecture.",
+          "projectName": "RigUp Office",
+          "projectUrl": "https://www.mfarchitecture.com/work-rigup"
         },
         {
-          "slug": "stantec-austin",
-          "evidence": "Ottobock US Headquarters, a completed commercial project.",
-          "projectName": "Ottobock US Headquarters",
-          "projectUrl": "https://www.stantec.com/en/projects/united-states-projects/o/ottobock-us-headquarters"
-        },
-        {
-          "slug": "kirksey-architecture-austin",
-          "evidence": "The Domain, a completed commercial project.",
-          "projectName": "The Domain",
-          "projectUrl": "https://www.kirksey.com/projects/the-domain"
-        },
-        {
-          "slug": "lake-flato-austin",
-          "evidence": "Hotel Magdalena, a completed commercial project.",
-          "projectName": "Hotel Magdalena",
-          "projectUrl": "https://www.lakeflato.com/project/hotel-magdalena/"
+          "slug": "mckinney-york-architects",
+          "evidence": "Frost Bank Regional Headquarters, a completed project by McKinney York Architects.",
+          "projectName": "Frost Bank Regional Headquarters",
+          "projectUrl": "https://www.mckinneyyork.com/work/frost-bank-regional-headquarters/"
         },
         {
           "slug": "clayton-korte",
-          "evidence": "Seaholm Power Plant, a completed commercial project.",
-          "projectName": "Seaholm Power Plant",
-          "projectUrl": "https://claytonkorte.com/project/seaholm-power-plant/"
+          "evidence": "Cosmic Saltillo, a completed project by Clayton Korte.",
+          "projectName": "Cosmic Saltillo",
+          "projectUrl": "https://claytonkorte.com/project/cosmic-saltillo/"
         },
         {
           "slug": "studio8-architects",
-          "evidence": "7700 Parmer Campus Masterplan, a completed commercial project.",
-          "projectName": "7700 Parmer Campus Masterplan",
-          "projectUrl": "https://studio8architects.com/projects/7700-parmer-campus-masterplan/"
+          "evidence": "Texas Mutual Insurance Company Headquarters, a completed project by Studio8 Architects.",
+          "projectName": "Texas Mutual Insurance Company Headquarters",
+          "projectUrl": "https://studio8architects.com/projects/texas-mutual-insurance-company-headquarters/"
         },
         {
           "slug": "michael-hsu-office-of-architecture",
-          "evidence": "8VC Headquarters, a completed commercial project.",
+          "evidence": "8VC Headquarters, a completed project by Michael Hsu Office of Architecture.",
           "projectName": "8VC Headquarters",
           "projectUrl": "https://hsuoffice.com/catalogue/8vc-headquarters/"
         },
         {
           "slug": "rhode-partners",
-          "evidence": "Icon, a completed commercial project.",
-          "projectName": "Icon",
-          "projectUrl": "https://www.rhodepartners.com/icon"
+          "evidence": "The Loren at Lady Bird Lake, a completed project by Rhode Partners.",
+          "projectName": "The Loren at Lady Bird Lake",
+          "projectUrl": "https://www.rhodepartners.com/the-loren-at-ladybird-lake"
         },
         {
           "slug": "dick-clark-associates",
-          "evidence": "The Oasis, a completed commercial project.",
-          "projectName": "The Oasis",
-          "projectUrl": "https://dcarch.com/work/the-oasis/"
+          "evidence": "South Congress Hotel, a completed project by Dick Clark + Associates.",
+          "projectName": "South Congress Hotel",
+          "projectUrl": "https://dcarch.com/work/south-congress-hotel/"
+        },
+        {
+          "slug": "lake-flato-austin",
+          "evidence": "Hotel Magdalena, a completed project by Lake|Flato Architects.",
+          "projectName": "Hotel Magdalena",
+          "projectUrl": "https://www.lakeflato.com/project/hotel-magdalena/"
+        },
+        {
+          "slug": "perkins-and-will-austin",
+          "evidence": "Orrick Law Office, a completed project by Perkins&Will.",
+          "projectName": "Orrick Law Office",
+          "projectUrl": "https://perkinswill.com/project/orrick-law-office/"
+        },
+        {
+          "slug": "gensler-austin",
+          "evidence": "Fairmont Austin, a completed project by Gensler.",
+          "projectName": "Fairmont Austin",
+          "projectUrl": "https://www.gensler.com/projects/fairmont-austin-hotel"
+        },
+        {
+          "slug": "stantec-austin",
+          "evidence": "Ottobock US Headquarters, a completed project by Stantec.",
+          "projectName": "Ottobock US Headquarters",
+          "projectUrl": "https://www.stantec.com/en/projects/united-states-projects/o/ottobock-us-headquarters"
+        },
+        {
+          "slug": "kirksey-architecture-austin",
+          "evidence": "Eastside Village, a completed project by Kirksey Architecture.",
+          "projectName": "Eastside Village",
+          "projectUrl": "https://www.kirksey.com/projects/eastside-village"
         }
       ]
     },
@@ -495,55 +2714,69 @@
       "crumb": "Interior design",
       "title": "Best interior designers in Austin, Texas",
       "card": "Practices with a named completed interior project.",
-      "summary": "Practices with a named completed interior project. A firm is listed only with a named completed project in this category.",
+      "summary": "Recorded work includes Paperboy East Austin, Cosmic Saltillo, Manifold and Gottesman, 8VC Headquarters. A firm is listed only with a named completed project in this category.",
+      "intro": "This page lists firms with a recorded office and a named completed interior design project. The work includes completed interior projects. Local and boutique firms are listed first, then national firms with an Austin office.",
+      "methodology": "A firm is listed only with a street address on that homepage or another checked office record, and with two or three named completed interior-design projects on project pages. National firms stay on the list only when they publish an Austin metro office. Boutique means a small Austin metro office. Local means headquarters in the Austin metro. The order is editorial, not a score. Registration is marked not verified. Project photographs are not shown.",
       "firms": [
         {
-          "slug": "perkins-and-will-austin",
-          "evidence": "Perkins&Will Austin Studio, a completed interior project.",
-          "projectName": "Perkins&Will Austin Studio",
-          "projectUrl": "https://perkinswill.com/project/our-austin-studio/"
-        },
-        {
-          "slug": "gensler-austin",
-          "evidence": "NVIDIA Austin, a completed interior project.",
-          "projectName": "NVIDIA Austin",
-          "projectUrl": "https://www.gensler.com/projects/nvidia-austin"
-        },
-        {
-          "slug": "stantec-austin",
-          "evidence": "Ottobock US Headquarters, a completed interior project.",
-          "projectName": "Ottobock US Headquarters",
-          "projectUrl": "https://www.stantec.com/en/projects/united-states-projects/o/ottobock-us-headquarters"
-        },
-        {
-          "slug": "lake-flato-austin",
-          "evidence": "Hotel Magdalena, a completed interior project.",
-          "projectName": "Hotel Magdalena",
-          "projectUrl": "https://www.lakeflato.com/project/hotel-magdalena/"
+          "slug": "chioco-design",
+          "evidence": "Paperboy East Austin, a completed project by Chioco Design.",
+          "projectName": "Paperboy East Austin",
+          "projectUrl": "https://www.chioco.com/paperboyeastaustin"
         },
         {
           "slug": "clayton-korte",
-          "evidence": "Cosmic Saltillo, a completed interior project.",
+          "evidence": "Cosmic Saltillo, a completed project by Clayton Korte.",
           "projectName": "Cosmic Saltillo",
           "projectUrl": "https://claytonkorte.com/project/cosmic-saltillo/"
         },
         {
           "slug": "studio8-architects",
-          "evidence": "Manifold & Gottesman, a completed interior project.",
-          "projectName": "Manifold & Gottesman",
-          "projectUrl": "https://studio8architects.com/bulletin/projects/manifold-gottesman/"
+          "evidence": "Manifold and Gottesman, a completed project by Studio8 Architects.",
+          "projectName": "Manifold and Gottesman",
+          "projectUrl": "https://studio8architects.com/projects/manifold-gottesman/"
         },
         {
           "slug": "michael-hsu-office-of-architecture",
-          "evidence": "8VC Headquarters, a completed interior project.",
+          "evidence": "8VC Headquarters, a completed project by Michael Hsu Office of Architecture.",
           "projectName": "8VC Headquarters",
           "projectUrl": "https://hsuoffice.com/catalogue/8vc-headquarters/"
         },
         {
+          "slug": "rhode-partners",
+          "evidence": "The Loren at Lady Bird Lake, a completed project by Rhode Partners.",
+          "projectName": "The Loren at Lady Bird Lake",
+          "projectUrl": "https://www.rhodepartners.com/the-loren-at-ladybird-lake"
+        },
+        {
           "slug": "dick-clark-associates",
-          "evidence": "Lonesome Dove, a completed interior project.",
+          "evidence": "Lonesome Dove, a completed project by Dick Clark + Associates.",
           "projectName": "Lonesome Dove",
           "projectUrl": "https://dcarch.com/work/lonesome-dove/"
+        },
+        {
+          "slug": "lake-flato-austin",
+          "evidence": "House Zero, a completed project by Lake|Flato Architects.",
+          "projectName": "House Zero",
+          "projectUrl": "https://www.lakeflato.com/project/house-zero/"
+        },
+        {
+          "slug": "perkins-and-will-austin",
+          "evidence": "Designing Our Austin Studio, a completed project by Perkins&Will.",
+          "projectName": "Designing Our Austin Studio",
+          "projectUrl": "https://perkinswill.com/project/our-austin-studio/"
+        },
+        {
+          "slug": "gensler-austin",
+          "evidence": "NVIDIA Austin, a completed project by Gensler.",
+          "projectName": "NVIDIA Austin",
+          "projectUrl": "https://www.gensler.com/projects/nvidia-austin"
+        },
+        {
+          "slug": "stantec-austin",
+          "evidence": "Ottobock US Headquarters, a completed project by Stantec.",
+          "projectName": "Ottobock US Headquarters",
+          "projectUrl": "https://www.stantec.com/en/projects/united-states-projects/o/ottobock-us-headquarters"
         }
       ]
     },
@@ -552,49 +2785,69 @@
       "crumb": "Healthcare",
       "title": "Best healthcare architects in Austin, Texas",
       "card": "Clinics, hospitals, and healthcare buildings.",
-      "summary": "Clinics, hospitals, and healthcare buildings. A firm is listed only with a named completed project in this category.",
+      "summary": "Recorded work includes Baylor Scott and White Health Downtown, Plum Creek ASC, Central Health Rosewood Zaragosa Clinic, People's Community Clinic. A firm is listed only with a named completed project in this category.",
+      "intro": "This page lists firms with a recorded office and a named completed healthcare project. The work includes hospitals, clinics, and medical offices. Local and boutique firms are listed first, then national firms with an Austin office.",
+      "methodology": "A firm is listed only with a street address on that homepage or another checked office record, and with two or three named completed healthcare projects on project pages. National firms stay on the list only when they publish an Austin metro office. Boutique means a small Austin metro office. Local means headquarters in the Austin metro. The order is editorial, not a score. Registration is marked not verified. Project photographs are not shown.",
       "firms": [
         {
+          "slug": "haddon-cowan-architects",
+          "evidence": "Baylor Scott and White Health Downtown, a completed project by Haddon+Cowan Architects.",
+          "projectName": "Baylor Scott and White Health Downtown",
+          "projectUrl": "https://haddoncowan.com/portfolio-item/baylor-scott-white-health-downtown/"
+        },
+        {
+          "slug": "polkinghorn-group-architects",
+          "evidence": "Central Texas Brain and Spine, a completed project by Polkinghorn Group Architects.",
+          "projectName": "Central Texas Brain and Spine",
+          "projectUrl": "https://polkinghorngrouparchitects.com/project/central-texas-brain-and-spine/"
+        },
+        {
+          "slug": "oconnell-robertson",
+          "evidence": "Central Health Rosewood Zaragosa Clinic, a completed project by O'Connell Robertson.",
+          "projectName": "Central Health Rosewood Zaragosa Clinic",
+          "projectUrl": "https://oconnellrobertson.com/ocr-projects/central-health-rosewood-zaragosa-clinic/"
+        },
+        {
+          "slug": "studio8-architects",
+          "evidence": "People's Community Clinic, a completed project by Studio8 Architects.",
+          "projectName": "People's Community Clinic",
+          "projectUrl": "https://studio8architects.com/projects/peoples-community-clinic/"
+        },
+        {
+          "slug": "perkins-and-will-austin",
+          "evidence": "UT Southwestern Medical Center at RedBird, a completed project by Perkins&Will.",
+          "projectName": "UT Southwestern Medical Center at RedBird",
+          "projectUrl": "https://perkinswill.com/project/ut-southwestern-medical-center-at-redbird/"
+        },
+        {
           "slug": "hks-austin",
-          "evidence": "Dell Seton Medical Center at The University of Texas, a completed healthcare project.",
+          "evidence": "Dell Seton Medical Center at The University of Texas, a completed project by HKS.",
           "projectName": "Dell Seton Medical Center at The University of Texas",
           "projectUrl": "https://www.hksinc.com/what-we-do/projects/dell-seton-medical-center-at-the-university-of-texas/"
         },
         {
           "slug": "stantec-austin",
-          "evidence": "Texas Children's Hospital North Austin Campus, a completed healthcare project.",
+          "evidence": "Texas Children's Hospital North Austin Campus, a completed project by Stantec.",
           "projectName": "Texas Children's Hospital North Austin Campus",
           "projectUrl": "https://www.stantec.com/en/projects/united-states-projects/t/texas-childrens-hospital-north-austin-campus"
         },
         {
           "slug": "the-beck-group-austin",
-          "evidence": "Ascension Seton Medical Center Women's Hospital, a completed healthcare project.",
-          "projectName": "Ascension Seton Medical Center Women's Hospital",
-          "projectUrl": "https://www.beckgroup.com/projects/ascension-seton-medical-center/"
+          "evidence": "Ronald McDonald Suite at St. David's Medical Center, a completed project by The Beck Group.",
+          "projectName": "Ronald McDonald Suite at St. David's Medical Center",
+          "projectUrl": "https://www.beckgroup.com/projects/ronald-mcdonald-suite-st-davids-medical-center/"
         },
         {
           "slug": "bsa-austin",
-          "evidence": "Central Health Adaptive Reuse Healthcare Facility, a completed healthcare project.",
-          "projectName": "Central Health Adaptive Reuse Healthcare Facility",
-          "projectUrl": "https://www.bsadesign.com/project/adaptive-reuse-healthcare-design/"
+          "evidence": "UCHealth Greeley Hospital, a completed project by BSA.",
+          "projectName": "UCHealth Greeley Hospital",
+          "projectUrl": "https://www.bsadesign.com/project/uchealth-greeley-hospital/"
         },
         {
-          "slug": "bgk-architects",
-          "evidence": "Central Health Hancock Headquarters & Multi-Service Clinic, a completed healthcare project.",
-          "projectName": "Central Health Hancock Headquarters & Multi-Service Clinic",
-          "projectUrl": "https://www.bgkarchitects.com/central-health-offices-central-clinic"
-        },
-        {
-          "slug": "oconnell-robertson",
-          "evidence": "Central Health Del Valle Campus, a completed healthcare project.",
-          "projectName": "Central Health Del Valle Campus",
-          "projectUrl": "https://oconnellrobertson.com/ocr-projects/central-health-del-valle-campus/"
-        },
-        {
-          "slug": "studio8-architects",
-          "evidence": "People's Community Clinic, a completed healthcare project.",
-          "projectName": "People's Community Clinic",
-          "projectUrl": "https://studio8architects.com/bulletin/peoples-community-clinic-doubles-patient-capacity-at-new-facility/"
+          "slug": "marmon-mok-austin",
+          "evidence": "Methodist Hospital Mother Baby Expansion, a completed project by Marmon Mok Architecture.",
+          "projectName": "Methodist Hospital Mother Baby Expansion",
+          "projectUrl": "https://marmonmok.com/projects/methodist-hospital-mother-baby-expansion/"
         }
       ]
     },
@@ -603,61 +2856,81 @@
       "crumb": "Education and civic",
       "title": "Best education and civic architects in Austin, Texas",
       "card": "Schools, universities, libraries, and public buildings.",
-      "summary": "Schools, universities, libraries, and public buildings. A firm is listed only with a named completed project in this category.",
+      "summary": "Recorded work includes Texas School for the Deaf Administration Welcome Center and Early Learning Center, Texas Exes Alumni Center, Kingsbury Commons at Pease Park, Austin Community College Rio Grande Campus. A firm is listed only with a named completed project in this category.",
+      "intro": "This page lists firms with a recorded office and a named completed education and civic project. The work includes schools, universities, libraries, museums, and civic buildings. Local and boutique firms are listed first, then national firms with an Austin office.",
+      "methodology": "A firm is listed only with a street address on that homepage or another checked office record, and with two or three named completed education-civic projects on project pages. National firms stay on the list only when they publish an Austin metro office. Boutique means a small Austin metro office. Local means headquarters in the Austin metro. The order is editorial, not a score. Registration is marked not verified. Project photographs are not shown.",
       "firms": [
         {
-          "slug": "perkins-and-will-austin",
-          "evidence": "Eastside Early College High School, a completed education or civic project.",
-          "projectName": "Eastside Early College High School",
-          "projectUrl": "https://perkinswill.com/project/eastside-early-college-high-school/"
-        },
-        {
-          "slug": "gensler-austin",
-          "evidence": "Travis County Civil and Family Courts, a completed education or civic project.",
-          "projectName": "Travis County Civil and Family Courts",
-          "projectUrl": "https://www.gensler.com/projects/travis-county-civil-and-family-courthouse"
-        },
-        {
-          "slug": "stantec-austin",
-          "evidence": "Doss Elementary School, a completed education or civic project.",
-          "projectName": "Doss Elementary School",
-          "projectUrl": "https://www.stantec.com/en/projects/united-states-projects/d/doss-elementary-school"
-        },
-        {
-          "slug": "kirksey-architecture-austin",
-          "evidence": "Norman-Sims Elementary, a completed education or civic project.",
-          "projectName": "Norman-Sims Elementary",
-          "projectUrl": "https://www.kirksey.com/articles/norman-sims-elementary-first-project-to-receive-both-cidie-design-and-cidie-experience-certifications"
-        },
-        {
-          "slug": "lake-flato-austin",
-          "evidence": "University of Texas at Austin Harry Ransom Center, a completed education or civic project.",
-          "projectName": "University of Texas at Austin Harry Ransom Center",
-          "projectUrl": "https://www.lakeflato.com/project/ut-austin-harry-ransom-center/"
+          "slug": "mckinney-york-architects",
+          "evidence": "Texas School for the Deaf Administration Welcome Center and Early Learning Center, a completed project by McKinney York Architects.",
+          "projectName": "Texas School for the Deaf Administration Welcome Center and Early Learning Center",
+          "projectUrl": "https://www.mckinneyyork.com/work/texas-school-for-the-deaf/"
         },
         {
           "slug": "miro-rivera-architects",
-          "evidence": "AISD Performing Arts Center, a completed education or civic project.",
-          "projectName": "AISD Performing Arts Center",
-          "projectUrl": "https://www.mirorivera.com/aisd-performing-arts-center"
-        },
-        {
-          "slug": "pfluger-architects",
-          "evidence": "San Gabriel Campus, a completed education or civic project.",
-          "projectName": "San Gabriel Campus",
-          "projectUrl": "https://pflugerarchitects.com/portfolio/san-gabriel-campus/"
+          "evidence": "Texas Exes Alumni Center, a completed project by Miró Rivera Architects.",
+          "projectName": "Texas Exes Alumni Center",
+          "projectUrl": "https://www.mirorivera.com/texas-exes-alumni-center"
         },
         {
           "slug": "clayton-korte",
-          "evidence": "Kingsbury Commons at Pease Park, a completed education or civic project.",
+          "evidence": "Kingsbury Commons at Pease Park, a completed project by Clayton Korte.",
           "projectName": "Kingsbury Commons at Pease Park",
           "projectUrl": "https://claytonkorte.com/project/kingsbury-commons-at-pease-park/"
         },
         {
           "slug": "studio8-architects",
-          "evidence": "City of Austin Dougherty Arts Center, a completed education or civic project.",
-          "projectName": "City of Austin Dougherty Arts Center",
-          "projectUrl": "https://studio8architects.com/bulletin/projects/the-dougherty-arts-center/"
+          "evidence": "Austin Community College Rio Grande Campus, a completed project by Studio8 Architects.",
+          "projectName": "Austin Community College Rio Grande Campus",
+          "projectUrl": "https://studio8architects.com/projects/austin-community-college-rio-grande/"
+        },
+        {
+          "slug": "pfluger-architects",
+          "evidence": "San Gabriel Campus, a completed project by Pfluger Architects.",
+          "projectName": "San Gabriel Campus",
+          "projectUrl": "https://pflugerarchitects.com/portfolio/san-gabriel-campus/"
+        },
+        {
+          "slug": "oconnell-robertson",
+          "evidence": "Newton Collins Elementary School, Del Valle ISD, a completed project by O'Connell Robertson.",
+          "projectName": "Newton Collins Elementary School, Del Valle ISD",
+          "projectUrl": "https://oconnellrobertson.com/ocr-projects/newton-collins-elementary-school-del-valle-isd/"
+        },
+        {
+          "slug": "bgk-architects",
+          "evidence": "Willow Hall, a completed project by BGK Architects.",
+          "projectName": "Willow Hall",
+          "projectUrl": "https://www.bgkarchitects.com/project/willow-hall-health-and-science"
+        },
+        {
+          "slug": "lake-flato-austin",
+          "evidence": "University of Texas at Austin Harry Ransom Center, a completed project by Lake|Flato Architects.",
+          "projectName": "University of Texas at Austin Harry Ransom Center",
+          "projectUrl": "https://www.lakeflato.com/project/ut-austin-harry-ransom-center/"
+        },
+        {
+          "slug": "perkins-and-will-austin",
+          "evidence": "Eastside Early College High School, a completed project by Perkins&Will.",
+          "projectName": "Eastside Early College High School",
+          "projectUrl": "https://perkinswill.com/project/eastside-early-college-high-school/"
+        },
+        {
+          "slug": "gensler-austin",
+          "evidence": "Travis County Civil and Family Courts, a completed project by Gensler.",
+          "projectName": "Travis County Civil and Family Courts",
+          "projectUrl": "https://www.gensler.com/projects/travis-county-civil-and-family-courthouse"
+        },
+        {
+          "slug": "stantec-austin",
+          "evidence": "Doss Elementary School, a completed project by Stantec.",
+          "projectName": "Doss Elementary School",
+          "projectUrl": "https://www.stantec.com/en/projects/united-states-projects/d/doss-elementary-school"
+        },
+        {
+          "slug": "kirksey-architecture-austin",
+          "evidence": "Austin ISD Norman-Sims Elementary School Modernization, a completed project by Kirksey Architecture.",
+          "projectName": "Austin ISD Norman-Sims Elementary School Modernization",
+          "projectUrl": "https://www.kirksey.com/projects/austin-isd-norman-sims-elementary-school"
         }
       ]
     }

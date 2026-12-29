@@ -245,7 +245,6 @@ Siana documents notable architecture across global cities and writes about it wi
 - [William Rawn Associates](https://sianaarchitecture.com/d/architects/william-rawn-associates): Boston, Massachusetts profile.
 - [Goody Clancy](https://sianaarchitecture.com/d/architects/goody-clancy): Boston, Massachusetts profile.
 - [Bruner/Cott Architects](https://sianaarchitecture.com/d/architects/bruner-cott): Boston, Massachusetts profile.
-- [E4H Environments for Health Architecture](https://sianaarchitecture.com/d/architects/e4h-environments-for-health): Boston, Massachusetts profile.
 - [Isgenuity](https://sianaarchitecture.com/d/architects/isgenuity): Boston, Massachusetts profile.
 - [Ellenzweig](https://sianaarchitecture.com/d/architects/ellenzweig): Boston, Massachusetts profile.
 - [CannonDesign (Boston)](https://sianaarchitecture.com/d/architects/cannondesign-boston): Boston, Massachusetts profile.
@@ -932,6 +931,30 @@ Siana documents notable architecture across global cities and writes about it wi
 - [FXCollaborative](https://sianaarchitecture.com/d/architects/fxcollaborative): New York, New York profile.
 - [Handel Architects](https://sianaarchitecture.com/d/architects/handel-architects): New York, New York profile.
 - [Morris Adjmi Architects](https://sianaarchitecture.com/d/architects/morris-adjmi-architects): New York, New York profile.
+
+- [Moskow Linn Architects](https://sianaarchitecture.com/d/architects/moskow-linn-architects): Boston, Massachusetts profile.
+- [Catalano Architects](https://sianaarchitecture.com/d/architects/catalano-architects): Boston, Massachusetts profile.
+- [Hacin](https://sianaarchitecture.com/d/architects/hacin): Boston, Massachusetts profile.
+- [Utile](https://sianaarchitecture.com/d/architects/utile): Boston, Massachusetts profile.
+- [Merge Architects](https://sianaarchitecture.com/d/architects/merge-architects): Boston, Massachusetts profile.
+- [Bergmeyer](https://sianaarchitecture.com/d/architects/bergmeyer): Boston, Massachusetts profile.
+- [Linea 5](https://sianaarchitecture.com/d/architects/linea-5): Boston, Massachusetts profile.
+- [Annum Architects](https://sianaarchitecture.com/d/architects/annum-architects): Boston, Massachusetts profile.
+- [Schwartz/Silver Architects](https://sianaarchitecture.com/d/architects/schwartz-silver-architects): Boston, Massachusetts profile.
+- [Flansburgh Architects](https://sianaarchitecture.com/d/architects/flansburgh-architects): Boston, Massachusetts profile.
+- [Tappe Architects](https://sianaarchitecture.com/d/architects/tappe-architects): Boston, Massachusetts profile.
+- [HDR](https://sianaarchitecture.com/d/architects/hdr-boston): Boston, Massachusetts profile.
+- [FORMA Design](https://sianaarchitecture.com/d/architects/forma-design): Washington, District of Columbia profile.
+- [GTM Architects](https://sianaarchitecture.com/d/architects/gtm-architects): Washington, District of Columbia profile.
+- [LSY Architects](https://sianaarchitecture.com/d/architects/lsy-architects): Washington, District of Columbia profile.
+- [Wittman Estes](https://sianaarchitecture.com/d/architects/wittman-estes): Seattle, Washington profile.
+- [Suyama Peterson Deguchi](https://sianaarchitecture.com/d/architects/suyama-peterson-deguchi): Seattle, Washington profile.
+- [BuildingWork](https://sianaarchitecture.com/d/architects/buildingwork): Seattle, Washington profile.
+- [GGLO](https://sianaarchitecture.com/d/architects/gglo): Seattle, Washington profile.
+- [Johnston Architects](https://sianaarchitecture.com/d/architects/johnston-architects): Seattle, Washington profile.
+- [ARC Architects](https://sianaarchitecture.com/d/architects/arc-architects): Seattle, Washington profile.
+- [Ankrom Moisan (Seattle)](https://sianaarchitecture.com/d/architects/ankrom-moisan-seattle): Seattle, Washington profile.
+- [Miller Hayashi Architects](https://sianaarchitecture.com/d/architects/miller-hayashi-architects): Seattle, Washington profile.
 
 ## Optional
 - [XML sitemap](https://sianaarchitecture.com/sitemap.xml): Full list of indexable URLs.

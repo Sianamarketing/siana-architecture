@@ -6,9 +6,9 @@
   "edition": "2026",
   "checked": "29 December 2026",
   "title": "Best architects in Charleston, South Carolina",
-  "summary": "9 practices with a recorded office for Charleston, South Carolina are on this guide. Category pages list firms with a named completed project in that kind of work.",
+  "summary": "26 firms with a recorded office for Charleston, South Carolina are on this guide. Category pages list firms with named completed projects in that kind of work.",
   "placeLine": "Charleston, South Carolina, with houses, workplaces, clinics, schools, and interiors among the recorded work.",
-  "sourcesNote": "Firms were checked on 29 December 2026. A practice is listed only with a street or office address, a named principal or practice lead, and a named completed project on a project page. Registration is marked not verified unless a license record was checked. A category is listed only with a named completed project. License records can be searched at the South Carolina LLR license lookup. Project photographs are not shown.",
+  "sourcesNote": "Firms were checked on 29 December 2026. A firm is listed only with a street or office address and named completed projects on project pages. Registration is marked not verified unless a license record was checked. License records can be searched at the South Carolina LLR license lookup. Project photographs are not shown.",
   "licenseSearchUrl": "https://verify.llronline.com/LicLookup/LookupMain.aspx",
   "licenseSearchLabel": "South Carolina LLR license lookup",
   "listed": true,
@@ -18,10 +18,10 @@
     "liollio-architecture",
     "smha-charleston",
     "bello-garris-architects",
-    "caplea-coe-architects",
     "goff-dantonio-associates",
-    "greenbergfarrow-charleston",
-    "kevan-hoertdoerfer-architects"
+    "gba-architecture",
+    "novus-architects",
+    "glenn-keyes-architects"
   ],
   "hashRedirects": {
     "residential": "residential",
@@ -34,7 +34,7 @@
       "slug": "ls3p-charleston",
       "name": "LS3P",
       "website": "https://www.ls3p.com/ls3p-charleston/",
-      "summary": "The Charleston office is named on the practice pages. Office recorded at 205 1/2 King Street, Charleston, SC 29401.",
+      "summary": "LS3P completed Courier Square Phase 2, The Pinch Hotel, and MUSC Health Ashley River Tower.",
       "office": "205 1/2 King Street, Charleston, SC 29401",
       "officeSourceUrl": "https://www.ls3p.com/ls3p-charleston/",
       "locality": "Charleston",
@@ -42,13 +42,184 @@
       "registration": "Architect registration: Not verified.",
       "registrationStatus": "unverified",
       "licenseNumber": null,
-      "checked": "29 December 2026"
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "LS3P completed Courier Square Phase 2, The Pinch Hotel, and MUSC Health Ashley River Tower.",
+        "about": "LS3P keeps a Charleston office at 205 1/2 King Street, Charleston, SC 29401. LS3P was founded in Charleston in 1963 and designs housing, hotels, healthcare buildings, schools, and interiors.",
+        "style": "LS3P completed Courier Square Phase 2. LS3P used hand-carved stone, wrought iron, and ground-floor retail to fit a large residential block into downtown Charleston.",
+        "services": [
+          "Architecture",
+          "Interior design",
+          "Planning",
+          "Residential",
+          "Healthcare",
+          "Education"
+        ],
+        "sourceUrl": "https://www.ls3p.com/ls3p-charleston/",
+        "homepageScreenshot": {
+          "src": "/directory/charleston-south-carolina-ls3p-charleston.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Courier Square Phase 2",
+            "location": "Charleston, SC",
+            "year": "2026",
+            "summary": "LS3P completed Courier Square Phase 2. LS3P organized four residential buildings around pedestrian alleys, courtyards, and Oak Park on a downtown Charleston site.",
+            "sourceUrl": "https://www.ls3p.com/portfolio/courier-square-phase-2/",
+            "image": null
+          },
+          {
+            "name": "Simmons Park",
+            "location": "Daniel Island, Charleston, SC",
+            "year": "2016",
+            "summary": "LS3P completed Simmons Park. LS3P designed 269 apartments around a preserved row of live oaks in the Daniel Island town center.",
+            "sourceUrl": "https://www.ls3p.com/portfolio/the-residence-at-simmons-park/",
+            "image": null
+          },
+          {
+            "name": "511 Meeting Street",
+            "location": "Charleston, SC",
+            "year": "2018",
+            "summary": "LS3P completed 511 Meeting Street. LS3P adapted a historic property into 221 apartments with street-level retail and a parking deck.",
+            "sourceUrl": "https://www.ls3p.com/portfolio/511-meeting/",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "residential": [
+            {
+              "name": "Courier Square Phase 2",
+              "location": "Charleston, SC",
+              "year": "2026",
+              "summary": "LS3P completed Courier Square Phase 2. LS3P organized four residential buildings around pedestrian alleys, courtyards, and Oak Park on a downtown Charleston site.",
+              "sourceUrl": "https://www.ls3p.com/portfolio/courier-square-phase-2/",
+              "image": null
+            },
+            {
+              "name": "Simmons Park",
+              "location": "Daniel Island, Charleston, SC",
+              "year": "2016",
+              "summary": "LS3P completed Simmons Park. LS3P designed 269 apartments around a preserved row of live oaks in the Daniel Island town center.",
+              "sourceUrl": "https://www.ls3p.com/portfolio/the-residence-at-simmons-park/",
+              "image": null
+            },
+            {
+              "name": "511 Meeting Street",
+              "location": "Charleston, SC",
+              "year": "2018",
+              "summary": "LS3P completed 511 Meeting Street. LS3P adapted a historic property into 221 apartments with street-level retail and a parking deck.",
+              "sourceUrl": "https://www.ls3p.com/portfolio/511-meeting/",
+              "image": null
+            }
+          ],
+          "commercial": [
+            {
+              "name": "The Pinch Hotel",
+              "location": "Charleston, SC",
+              "year": "2022",
+              "summary": "LS3P completed The Pinch Hotel. LS3P adapted historic buildings dating to 1843 into a luxury hotel with retail, dining, and a central mews.",
+              "sourceUrl": "https://www.ls3p.com/portfolio/the-pinch/",
+              "image": null
+            },
+            {
+              "name": "Moxy Hotel",
+              "location": "Charleston, SC",
+              "year": "2024",
+              "summary": "LS3P completed the Moxy Hotel. LS3P served as design architect for a 131-key hotel at 547 Meeting Street with a rooftop terrace.",
+              "sourceUrl": "https://www.ls3p.com/portfolio/moxy-hotel/",
+              "image": null
+            },
+            {
+              "name": "The Nickel Hotel",
+              "location": "Charleston, SC",
+              "year": "2025",
+              "summary": "LS3P completed The Nickel Hotel. LS3P designed a 50-key hotel on Upper King Street with a courtyard, lounge, and rooftop bar.",
+              "sourceUrl": "https://www.ls3p.com/portfolio/the-nickel/",
+              "image": null
+            }
+          ],
+          "interior-design": [
+            {
+              "name": "PURE Insurance Office Upfit",
+              "location": "Charleston, SC",
+              "year": "2025",
+              "summary": "LS3P completed the PURE Insurance Office Upfit. LS3P adapted a former fertilizer warehouse into a workplace with more daylight and a quieter interior palette.",
+              "sourceUrl": "https://www.ls3p.com/portfolio/pure-insurance-office-upfit/",
+              "image": null
+            },
+            {
+              "name": "Aloft Charleston Crosstown Three Graces Bar",
+              "location": "Charleston, SC",
+              "year": "2022",
+              "summary": "LS3P completed the Aloft Charleston Crosstown Three Graces Bar. LS3P designed a rooftop cocktail garden with arched openings, a sculptural back bar, and skyline views.",
+              "sourceUrl": "https://www.ls3p.com/portfolio/aloft-charleston-crosstown-three-graces-bar/",
+              "image": null
+            }
+          ],
+          "healthcare": [
+            {
+              "name": "MUSC Children's Health R. Keith Summey Medical Pavilion",
+              "location": "North Charleston, SC",
+              "year": "2019",
+              "summary": "LS3P completed the MUSC Children's Health R. Keith Summey Medical Pavilion. LS3P designed a pediatric ambulatory center with induction rooms and standardized exam pods.",
+              "sourceUrl": "https://www.ls3p.com/portfolio/musc-childrens-health-r-keith-summey-medical-pavilion/",
+              "image": null
+            },
+            {
+              "name": "MUSC Health Ashley River Tower",
+              "location": "Charleston, SC",
+              "year": "2008",
+              "summary": "LS3P completed MUSC Health Ashley River Tower. LS3P worked with NBBJ on a replacement hospital with a conservatory, diagnostic building, and 156-bed patient tower.",
+              "sourceUrl": "https://www.ls3p.com/portfolio/ashley-river-tower-muha/",
+              "image": null
+            },
+            {
+              "name": "MUSC College of Dental Medicine",
+              "location": "Charleston, SC",
+              "year": "2010",
+              "summary": "LS3P completed the MUSC College of Dental Medicine. LS3P designed a six-floor teaching clinic with operatories, oral surgery rooms, and a central sterile department.",
+              "sourceUrl": "https://www.ls3p.com/portfolio/college-of-dental-medicine-medical-university-of-south-carolina/",
+              "image": null
+            }
+          ],
+          "education-civic": [
+            {
+              "name": "Charleston County Teddie E. Pryor Social Services Building",
+              "location": "North Charleston, SC",
+              "year": "2021",
+              "summary": "LS3P completed the Charleston County Teddie E. Pryor Social Services Building. LS3P designed a three-story civic hub for county social service departments.",
+              "sourceUrl": "https://www.ls3p.com/portfolio/charleston-county-teddie-e-pryor-social-services-building/",
+              "image": null
+            },
+            {
+              "name": "C.E. Williams Middle School",
+              "location": "Charleston, SC",
+              "year": "2024",
+              "summary": "LS3P completed C.E. Williams Middle School. LS3P replaced a 1950s school with a 137,000 square foot campus organized by grade-level neighborhoods.",
+              "sourceUrl": "https://www.ls3p.com/portfolio/ce-williams-middle-school/",
+              "image": null
+            },
+            {
+              "name": "Meeting Street Academy",
+              "location": "Charleston, SC",
+              "year": "2020",
+              "summary": "LS3P completed Meeting Street Academy. LS3P designed a downtown school for Meeting Street Schools with a secure entry and community event space.",
+              "sourceUrl": "https://www.ls3p.com/portfolio/meeting-street-academy/",
+              "image": null
+            }
+          ]
+        }
+      }
     },
     {
       "slug": "mcmillan-pazdan-smith-charleston",
       "name": "McMillan Pazdan Smith Architecture",
       "website": "https://www.mcmillanpazdansmith.com/locations/charleston/",
-      "summary": "The Charleston office is named on the practice pages. Office recorded at 850 Morrison Drive, Suite 600, Charleston, SC 29403.",
+      "summary": "McMillan Pazdan Smith completed Williams Terrace Senior Housing, The Dewberry Hotel, and MUSC Health Clements Ferry Pavilion.",
       "office": "850 Morrison Drive, Suite 600, Charleston, SC 29403",
       "officeSourceUrl": "https://www.mcmillanpazdansmith.com/locations/charleston/",
       "locality": "Charleston",
@@ -56,13 +227,170 @@
       "registration": "Architect registration: Not verified.",
       "registrationStatus": "unverified",
       "licenseNumber": null,
-      "checked": "29 December 2026"
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "National",
+        "hook": "McMillan Pazdan Smith completed Williams Terrace Senior Housing, The Dewberry Hotel, and MUSC Health Clements Ferry Pavilion.",
+        "about": "McMillan Pazdan Smith keeps a Charleston office at 850 Morrison Drive, Suite 600, Charleston, SC 29403. McMillan Pazdan Smith designs housing, hotels, offices, healthcare buildings, schools, and libraries.",
+        "style": "McMillan Pazdan Smith completed Williams Terrace Senior Housing. McMillan Pazdan Smith split the senior housing into two volumes around a courtyard and used exterior piazzas for circulation.",
+        "services": [
+          "Architecture",
+          "Interior design",
+          "Residential",
+          "Healthcare",
+          "Education",
+          "Civic"
+        ],
+        "sourceUrl": "https://www.mcmillanpazdansmith.com/locations/charleston/",
+        "projects": [
+          {
+            "name": "Williams Terrace Senior Housing",
+            "location": "Charleston, SC",
+            "year": "Year not stated",
+            "summary": "McMillan Pazdan Smith completed Williams Terrace Senior Housing. McMillan Pazdan Smith designed 41 accessible senior apartments with exterior piazzas, a courtyard, and a rooftop community room.",
+            "sourceUrl": "https://www.mcmillanpazdansmith.com/project/williams-terrace-senior-housing/",
+            "image": null
+          },
+          {
+            "name": "The Ashley",
+            "location": "West Ashley, Charleston, SC",
+            "year": "2017",
+            "summary": "McMillan Pazdan Smith completed The Ashley. McMillan Pazdan Smith designed a 174-unit apartment complex with a clubhouse and pool in West Ashley.",
+            "sourceUrl": "https://www.mcmillanpazdansmith.com/project/the-ashley/",
+            "image": null
+          },
+          {
+            "name": "400 Meeting Street",
+            "location": "Charleston, SC",
+            "year": "Year not stated",
+            "summary": "McMillan Pazdan Smith completed 400 Meeting Street. McMillan Pazdan Smith designed 41 four-bedroom apartments in two buildings near the College of Charleston.",
+            "sourceUrl": "https://www.mcmillanpazdansmith.com/project/400-meeting-street/",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "residential": [
+            {
+              "name": "Williams Terrace Senior Housing",
+              "location": "Charleston, SC",
+              "year": "Year not stated",
+              "summary": "McMillan Pazdan Smith completed Williams Terrace Senior Housing. McMillan Pazdan Smith designed 41 accessible senior apartments with exterior piazzas, a courtyard, and a rooftop community room.",
+              "sourceUrl": "https://www.mcmillanpazdansmith.com/project/williams-terrace-senior-housing/",
+              "image": null
+            },
+            {
+              "name": "The Ashley",
+              "location": "West Ashley, Charleston, SC",
+              "year": "2017",
+              "summary": "McMillan Pazdan Smith completed The Ashley. McMillan Pazdan Smith designed a 174-unit apartment complex with a clubhouse and pool in West Ashley.",
+              "sourceUrl": "https://www.mcmillanpazdansmith.com/project/the-ashley/",
+              "image": null
+            },
+            {
+              "name": "400 Meeting Street",
+              "location": "Charleston, SC",
+              "year": "Year not stated",
+              "summary": "McMillan Pazdan Smith completed 400 Meeting Street. McMillan Pazdan Smith designed 41 four-bedroom apartments in two buildings near the College of Charleston.",
+              "sourceUrl": "https://www.mcmillanpazdansmith.com/project/400-meeting-street/",
+              "image": null
+            }
+          ],
+          "commercial": [
+            {
+              "name": "The Dewberry Hotel",
+              "location": "Charleston, SC",
+              "year": "Year not stated",
+              "summary": "McMillan Pazdan Smith completed The Dewberry Hotel. McMillan Pazdan Smith worked with Gibson Guess Architects on the core and shell of the renovated Mendell Rivers Federal Building.",
+              "sourceUrl": "https://www.mcmillanpazdansmith.com/project/the-dewberry-hotel/",
+              "image": null
+            },
+            {
+              "name": "Gateway Mount Pleasant",
+              "location": "Mount Pleasant, SC",
+              "year": "Year not stated",
+              "summary": "McMillan Pazdan Smith completed Gateway Mount Pleasant. McMillan Pazdan Smith designed 60,000 square feet of office space over parking at the foot of the Ravenel Bridge.",
+              "sourceUrl": "https://www.mcmillanpazdansmith.com/project/gateway-mount-pleasant/",
+              "image": null
+            }
+          ],
+          "interior-design": [
+            {
+              "name": "Choate Construction",
+              "location": "Mount Pleasant, SC",
+              "year": "2017",
+              "summary": "McMillan Pazdan Smith completed the Choate Construction office upfit. McMillan Pazdan Smith designed an interior with exposed concrete, wood paneling, and glass conference rooms.",
+              "sourceUrl": "https://www.mcmillanpazdansmith.com/project/choate-construction/",
+              "image": null
+            },
+            {
+              "name": "Elliott Davis, Charleston",
+              "location": "Charleston, SC",
+              "year": "2018",
+              "summary": "McMillan Pazdan Smith completed Elliott Davis, Charleston. McMillan Pazdan Smith renovated the downtown office and expanded it from 12,000 to more than 20,000 square feet.",
+              "sourceUrl": "https://www.mcmillanpazdansmith.com/project/elliott-davis-charleston/",
+              "image": null
+            }
+          ],
+          "healthcare": [
+            {
+              "name": "MUSC Health Clements Ferry Pavilion",
+              "location": "Charleston, SC",
+              "year": "Year not stated",
+              "summary": "McMillan Pazdan Smith completed the MUSC Health Clements Ferry Pavilion. McMillan Pazdan Smith designed an 80,000 square foot medical facility with universal exam rooms and a shared registration desk.",
+              "sourceUrl": "https://www.mcmillanpazdansmith.com/project/musc-health-clements-ferry-pavilion/",
+              "image": null
+            },
+            {
+              "name": "MUSC Health Kiawah Partners Medical Pavilion",
+              "location": "Johns Island, SC",
+              "year": "Year not stated",
+              "summary": "McMillan Pazdan Smith completed the MUSC Health Kiawah Partners Medical Pavilion. McMillan Pazdan Smith designed a freestanding emergency department and medical office building for the Sea Islands.",
+              "sourceUrl": "https://www.mcmillanpazdansmith.com/project/musc-health-kiawah-partners-medical-pavilion-fsed-mob/",
+              "image": null
+            },
+            {
+              "name": "MUSC Shawn Jenkins Children's Hospital and Pearl Tourville Women's Pavilion",
+              "location": "Charleston, SC",
+              "year": "Year not stated",
+              "summary": "McMillan Pazdan Smith completed the MUSC Shawn Jenkins Children's Hospital and Pearl Tourville Women's Pavilion. McMillan Pazdan Smith worked with Perkins and Will on the replacement hospital.",
+              "sourceUrl": "https://www.mcmillanpazdansmith.com/project/musc-shawn-jenkins-childrens-hospital-and-pearl-tourville-womens-pavilion/",
+              "image": null
+            }
+          ],
+          "education-civic": [
+            {
+              "name": "Keith Summey Branch, Charleston County Public Library",
+              "location": "North Charleston, SC",
+              "year": "Year not stated",
+              "summary": "McMillan Pazdan Smith completed the Keith Summey Branch. McMillan Pazdan Smith designed a 20,000 square foot library with a children's wing, makerspace, and teen area.",
+              "sourceUrl": "https://www.mcmillanpazdansmith.com/project/keith-summey-branch-charleston-county-public-library/",
+              "image": null
+            },
+            {
+              "name": "Lucy Garrett Beckham High School",
+              "location": "Mount Pleasant, SC",
+              "year": "Year not stated",
+              "summary": "McMillan Pazdan Smith completed Lucy Garrett Beckham High School. McMillan Pazdan Smith designed a 245,000 square foot high school for 1,500 students in Mount Pleasant.",
+              "sourceUrl": "https://www.mcmillanpazdansmith.com/project/lucy-garrett-beckham-high-school-charleston-county-school-district/",
+              "image": null
+            },
+            {
+              "name": "Bees Ferry West Ashley Branch, Charleston County Public Library",
+              "location": "Charleston, SC",
+              "year": "Year not stated",
+              "summary": "McMillan Pazdan Smith completed the Bees Ferry West Ashley Branch. McMillan Pazdan Smith designed a 20,000 square foot library beside a middle school and athletic fields.",
+              "sourceUrl": "https://www.mcmillanpazdansmith.com/project/charleston-county-public-library-bees-ferry-west-ashley-branch/",
+              "image": null
+            }
+          ]
+        }
+      }
     },
     {
       "slug": "liollio-architecture",
       "name": "Liollio Architecture",
       "website": "https://www.liollio.com/",
-      "summary": "Dinos Liollio, AIA (Principal) is named on the practice pages. Office recorded at 1640 Meeting Street Road, Suite 202, Charleston, SC 29405.",
+      "summary": "Liollio Architecture completed Pinnacle Bank Corporate Headquarters, The Citadel Daniel Library, and James Island Town Hall.",
       "office": "1640 Meeting Street Road, Suite 202, Charleston, SC 29405",
       "officeSourceUrl": "https://www.liollio.com/contact",
       "locality": "Charleston",
@@ -70,13 +398,113 @@
       "registration": "Architect registration: Not verified.",
       "registrationStatus": "unverified",
       "licenseNumber": null,
-      "checked": "29 December 2026"
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "Liollio Architecture completed Pinnacle Bank Corporate Headquarters, The Citadel Daniel Library, and James Island Town Hall.",
+        "about": "Liollio Architecture keeps an office at 1640 Meeting Street Road, Suite 202, Charleston, SC 29405. Liollio Architecture designs civic buildings, libraries, offices, and public facilities.",
+        "style": "Liollio Architecture completed James Island Town Hall. Liollio Architecture used a linear plan, a front porch, and local vernacular forms for the council chambers and offices.",
+        "services": [
+          "Architecture",
+          "Interior design",
+          "Historic preservation",
+          "Civic",
+          "Education"
+        ],
+        "sourceUrl": "https://www.liollio.com/contact",
+        "homepageScreenshot": {
+          "src": "/directory/charleston-south-carolina-liollio-architecture.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Pinnacle Bank Corporate Headquarters",
+            "location": "Charleston, SC",
+            "year": "Year not stated",
+            "summary": "Liollio Architecture completed Pinnacle Bank Corporate Headquarters. Liollio Architecture designed a tenant upfit with 20,000 square feet of office space and ground-floor banking rooms at Morrison Yard.",
+            "sourceUrl": "https://www.liollio.com/pinnacle-bank",
+            "image": null
+          },
+          {
+            "name": "Old City Jail c.1802",
+            "location": "Charleston, SC",
+            "year": "Year not stated",
+            "summary": "Liollio Architecture completed Old City Jail c.1802. Liollio Architecture rehabilitated the 18,000 square foot landmark for offices, events, and tours.",
+            "sourceUrl": "https://www.liollio.com/oldcityjail",
+            "image": null
+          },
+          {
+            "name": "Brighton Park Swim Club at Nexton",
+            "location": "Summerville, SC",
+            "year": "Year not stated",
+            "summary": "Liollio Architecture completed Brighton Park Swim Club at Nexton. Liollio Architecture designed a competition pool, screened pavilion, and locker rooms for the Brighton Park neighborhood.",
+            "sourceUrl": "https://www.liollio.com/brighton-park-swim-club",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "commercial": [
+            {
+              "name": "Pinnacle Bank Corporate Headquarters",
+              "location": "Charleston, SC",
+              "year": "Year not stated",
+              "summary": "Liollio Architecture completed Pinnacle Bank Corporate Headquarters. Liollio Architecture designed a tenant upfit with 20,000 square feet of office space and ground-floor banking rooms at Morrison Yard.",
+              "sourceUrl": "https://www.liollio.com/pinnacle-bank",
+              "image": null
+            },
+            {
+              "name": "Old City Jail c.1802",
+              "location": "Charleston, SC",
+              "year": "Year not stated",
+              "summary": "Liollio Architecture completed Old City Jail c.1802. Liollio Architecture rehabilitated the 18,000 square foot landmark for offices, events, and tours.",
+              "sourceUrl": "https://www.liollio.com/oldcityjail",
+              "image": null
+            },
+            {
+              "name": "Brighton Park Swim Club at Nexton",
+              "location": "Summerville, SC",
+              "year": "Year not stated",
+              "summary": "Liollio Architecture completed Brighton Park Swim Club at Nexton. Liollio Architecture designed a competition pool, screened pavilion, and locker rooms for the Brighton Park neighborhood.",
+              "sourceUrl": "https://www.liollio.com/brighton-park-swim-club",
+              "image": null
+            }
+          ],
+          "education-civic": [
+            {
+              "name": "The Citadel Daniel Library",
+              "location": "Charleston, SC",
+              "year": "Year not stated",
+              "summary": "Liollio Architecture completed The Citadel Daniel Library. Liollio Architecture renovated the 39,000 square foot library and added a circular stair between the first and second floors.",
+              "sourceUrl": "https://www.liollio.com/citadel-daniel-library",
+              "image": null
+            },
+            {
+              "name": "Dorchester County Library North Charleston",
+              "location": "North Charleston, SC",
+              "year": "Year not stated",
+              "summary": "Liollio Architecture completed Dorchester County Library North Charleston. Liollio Architecture designed a 15,000 square foot branch shared with Fort Dorchester High School.",
+              "sourceUrl": "https://www.liollio.com/dcl-north-charleston",
+              "image": null
+            },
+            {
+              "name": "James Island Town Hall",
+              "location": "James Island, SC",
+              "year": "Year not stated",
+              "summary": "Liollio Architecture completed James Island Town Hall. Liollio Architecture designed a 6,000 square foot town hall with council chambers and administrative offices.",
+              "sourceUrl": "https://www.liollio.com/james-island-town-hall",
+              "image": null
+            }
+          ]
+        }
+      }
     },
     {
       "slug": "smha-charleston",
       "name": "Stubbs Muldrow Herin Architects (SMHa)",
       "website": "https://www.smha.com/",
-      "summary": "Margie Longshore, AIA; Chris Altman, AIA; Billy Connell, AIA; Jeff Johnston, AIA is named on the practice pages. Office recorded at 400 Hibben Street, Suite 100, Mount Pleasant, SC 29464.",
+      "summary": "SMHa completed The Hub at Point Hope, MUSC Health East Cooper, and Mount Pleasant Academy.",
       "office": "400 Hibben Street, Suite 100, Mount Pleasant, SC 29464",
       "officeSourceUrl": "https://www.smha.com/",
       "locality": "Mount Pleasant",
@@ -84,27 +512,315 @@
       "registration": "Architect registration: Not verified.",
       "registrationStatus": "unverified",
       "licenseNumber": null,
-      "checked": "29 December 2026"
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "SMHa completed The Hub at Point Hope, MUSC Health East Cooper, and Mount Pleasant Academy.",
+        "about": "SMHa keeps an office at 400 Hibben Street, Suite 100, Mount Pleasant, SC 29464. SMHa designs commercial buildings, healthcare facilities, schools, and interiors.",
+        "style": "SMHa completed The Hub at Point Hope. SMHa shaped the community room as a gabled hall with glass ends and used reclaimed wood inside.",
+        "services": [
+          "Architecture",
+          "Interior design",
+          "Commercial",
+          "Healthcare",
+          "Education"
+        ],
+        "sourceUrl": "https://www.smha.com/",
+        "homepageScreenshot": {
+          "src": "/directory/charleston-south-carolina-smha-charleston.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "The Hub at Point Hope",
+            "location": "Charleston, SC",
+            "year": "2020",
+            "summary": "SMHa completed The Hub at Point Hope. SMHa designed a 6,013 square foot community and sales building with a gabled community room and reclaimed wood interiors.",
+            "sourceUrl": "https://www.smha.com/the-hub-at-point-hope",
+            "image": null
+          },
+          {
+            "name": "111 Coleman Blvd.",
+            "location": "Mount Pleasant, SC",
+            "year": "2017",
+            "summary": "SMHa completed 111 Coleman Blvd. SMHa designed a 42,000 square foot office building and parking garage beside Shem Creek.",
+            "sourceUrl": "https://www.smha.com/111-coleman-blvd",
+            "image": null
+          },
+          {
+            "name": "Daniel Island Square",
+            "location": "Charleston, SC",
+            "year": "2017",
+            "summary": "SMHa completed Daniel Island Square. SMHa designed a 48,000 square foot office building with a restaurant and brewery on the first floor.",
+            "sourceUrl": "https://www.smha.com/daniel-island-square",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "commercial": [
+            {
+              "name": "The Hub at Point Hope",
+              "location": "Charleston, SC",
+              "year": "2020",
+              "summary": "SMHa completed The Hub at Point Hope. SMHa designed a 6,013 square foot community and sales building with a gabled community room and reclaimed wood interiors.",
+              "sourceUrl": "https://www.smha.com/the-hub-at-point-hope",
+              "image": null
+            },
+            {
+              "name": "111 Coleman Blvd.",
+              "location": "Mount Pleasant, SC",
+              "year": "2017",
+              "summary": "SMHa completed 111 Coleman Blvd. SMHa designed a 42,000 square foot office building and parking garage beside Shem Creek.",
+              "sourceUrl": "https://www.smha.com/111-coleman-blvd",
+              "image": null
+            },
+            {
+              "name": "Daniel Island Square",
+              "location": "Charleston, SC",
+              "year": "2017",
+              "summary": "SMHa completed Daniel Island Square. SMHa designed a 48,000 square foot office building with a restaurant and brewery on the first floor.",
+              "sourceUrl": "https://www.smha.com/daniel-island-square",
+              "image": null
+            }
+          ],
+          "interior-design": [
+            {
+              "name": "The Hub at Point Hope",
+              "location": "Charleston, SC",
+              "year": "2020",
+              "summary": "SMHa completed The Hub at Point Hope. SMHa designed the interior architecture, including reclaimed wood paneling and a cypress live-edge counter.",
+              "sourceUrl": "https://www.smha.com/the-hub-at-point-hope",
+              "image": null
+            },
+            {
+              "name": "111 Coleman Blvd.",
+              "location": "Mount Pleasant, SC",
+              "year": "2017",
+              "summary": "SMHa completed 111 Coleman Blvd. SMHa designed the building and the interior tenant improvements, including Tabula Rasa.",
+              "sourceUrl": "https://www.smha.com/111-coleman-blvd",
+              "image": null
+            }
+          ],
+          "healthcare": [
+            {
+              "name": "MUSC Health East Cooper",
+              "location": "Mount Pleasant, SC",
+              "year": "2012",
+              "summary": "SMHa completed MUSC Health East Cooper. SMHa designed an 84,000 square foot clinic that consolidated specialty practices in Mount Pleasant.",
+              "sourceUrl": "https://www.smha.com/musc-health-east-cooper",
+              "image": null
+            },
+            {
+              "name": "Lowcountry Endoscopy Center",
+              "location": "Goose Creek, SC",
+              "year": "2020",
+              "summary": "SMHa completed Lowcountry Endoscopy Center. SMHa designed a 15,810 square foot ambulatory surgery center with four procedure rooms and sixteen recovery bays.",
+              "sourceUrl": "https://www.smha.com/lowcountry-endoscopy-center",
+              "image": null
+            },
+            {
+              "name": "Tides Medical Arts Building",
+              "location": "Mount Pleasant, SC",
+              "year": "2007",
+              "summary": "SMHa completed Tides Medical Arts Building. SMHa designed a 59,000 square foot medical office building on the Cooper River.",
+              "sourceUrl": "https://www.smha.com/tides-medical-arts-building",
+              "image": null
+            }
+          ],
+          "education-civic": [
+            {
+              "name": "Mount Pleasant Academy",
+              "location": "Mount Pleasant, SC",
+              "year": "2009",
+              "summary": "SMHa completed Mount Pleasant Academy. SMHa designed a 70,000 square foot elementary school for 615 students in the Old Village.",
+              "sourceUrl": "https://www.smha.com/mount-pleasant-academy",
+              "image": null
+            },
+            {
+              "name": "Berkeley Education Center",
+              "location": "Moncks Corner, SC",
+              "year": "2019",
+              "summary": "SMHa completed Berkeley Education Center. SMHa renovated the 1929 high school and added 7,000 square feet for district offices and community meetings.",
+              "sourceUrl": "https://www.smha.com/berkeley-education-center",
+              "image": null
+            },
+            {
+              "name": "Ladson Elementary School",
+              "location": "Ladson, SC",
+              "year": "2026",
+              "summary": "SMHa completed Ladson Elementary School. SMHa designed a 112,000 square foot replacement school for Charleston County School District.",
+              "sourceUrl": "https://www.smha.com/ladson-elementary-school",
+              "image": null
+            }
+          ]
+        }
+      }
     },
     {
       "slug": "bello-garris-architects",
       "name": "Bello Garris Architects",
       "website": "https://bellogarris.com/",
-      "summary": "Bello Garris Principals is named on the practice pages. Office recorded at 76 Spring Street, Charleston, SC 29403.",
+      "summary": "Bello Garris Architects completed Legare Street Residence, Linguard Mixed Use, and Patten Seed Corporate Office.",
       "office": "76 Spring Street, Charleston, SC 29403",
-      "officeSourceUrl": "https://bellogarris.com/project/linguard-mixed-use/",
+      "officeSourceUrl": "https://bellogarris.com/",
       "locality": "Charleston",
       "postalCode": "29403",
       "registration": "Architect registration: Not verified.",
       "registrationStatus": "unverified",
       "licenseNumber": null,
-      "checked": "29 December 2026"
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "Bello Garris Architects completed Legare Street Residence, Linguard Mixed Use, and Patten Seed Corporate Office.",
+        "about": "Bello Garris Architects keeps an office at 76 Spring Street, Charleston, SC 29403. Bello Garris Architects designs houses, hotels, mixed-use buildings, interiors, and school additions.",
+        "style": "Bello Garris Architects completed Legare Street Residence. Bello Garris Architects removed later additions and rebuilt the interior of an 1861 house.",
+        "services": [
+          "Architecture",
+          "Interior design",
+          "Residential",
+          "Hospitality",
+          "Historic preservation"
+        ],
+        "sourceUrl": "https://bellogarris.com/",
+        "homepageScreenshot": {
+          "src": "/directory/charleston-south-carolina-bello-garris-architects.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Legare Street Residence",
+            "location": "Charleston, SC",
+            "year": "Year not stated",
+            "summary": "Bello Garris Architects completed Legare Street Residence. Bello Garris Architects renovated an 1861 house into a three-bedroom residence and removed later additions.",
+            "sourceUrl": "https://bellogarris.com/project/legare-street-residence/",
+            "image": null
+          },
+          {
+            "name": "Nashmor Residence",
+            "location": "Charleston, SC",
+            "year": "Year not stated",
+            "summary": "Bello Garris Architects completed Nashmor Residence. Bello Garris Architects designed a 6,000 square foot shingle-style house on a tidal marsh.",
+            "sourceUrl": "https://bellogarris.com/project/nashmor-residence/",
+            "image": null
+          },
+          {
+            "name": "Queen Street Residence",
+            "location": "Charleston, SC",
+            "year": "Year not stated",
+            "summary": "Bello Garris Architects completed Queen Street Residence. Bello Garris Architects renovated an 1840s house into a four-bedroom residence and opened the floor plan.",
+            "sourceUrl": "https://bellogarris.com/project/queen-street-residence/",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "residential": [
+            {
+              "name": "Legare Street Residence",
+              "location": "Charleston, SC",
+              "year": "Year not stated",
+              "summary": "Bello Garris Architects completed Legare Street Residence. Bello Garris Architects renovated an 1861 house into a three-bedroom residence and removed later additions.",
+              "sourceUrl": "https://bellogarris.com/project/legare-street-residence/",
+              "image": null
+            },
+            {
+              "name": "Nashmor Residence",
+              "location": "Charleston, SC",
+              "year": "Year not stated",
+              "summary": "Bello Garris Architects completed Nashmor Residence. Bello Garris Architects designed a 6,000 square foot shingle-style house on a tidal marsh.",
+              "sourceUrl": "https://bellogarris.com/project/nashmor-residence/",
+              "image": null
+            },
+            {
+              "name": "Queen Street Residence",
+              "location": "Charleston, SC",
+              "year": "Year not stated",
+              "summary": "Bello Garris Architects completed Queen Street Residence. Bello Garris Architects renovated an 1840s house into a four-bedroom residence and opened the floor plan.",
+              "sourceUrl": "https://bellogarris.com/project/queen-street-residence/",
+              "image": null
+            }
+          ],
+          "commercial": [
+            {
+              "name": "Linguard Mixed Use",
+              "location": "Charleston, SC",
+              "year": "Year not stated",
+              "summary": "Bello Garris Architects completed Linguard Mixed Use. Bello Garris Architects designed ground-floor retail with apartments above on an infill lot near the City Market.",
+              "sourceUrl": "https://bellogarris.com/project/linguard-mixed-use/",
+              "image": null
+            },
+            {
+              "name": "The Loutrel",
+              "location": "Charleston, SC",
+              "year": "2021",
+              "summary": "Bello Garris Architects completed The Loutrel. Bello Garris Architects served as design architect for a 50-room hotel with a rooftop terrace beside the Market.",
+              "sourceUrl": "https://bellogarris.com/project/the-loutrel/",
+              "image": null
+            },
+            {
+              "name": "Garco Mill Renovation",
+              "location": "North Charleston, SC",
+              "year": "Year not stated",
+              "summary": "Bello Garris Architects completed Garco Mill Renovation. Bello Garris Architects adapted the mill for restaurant, retail, bar, and office uses.",
+              "sourceUrl": "https://bellogarris.com/project/garco-mill-renovation/",
+              "image": null
+            }
+          ],
+          "interior-design": [
+            {
+              "name": "Patten Seed Corporate Office",
+              "location": "Charleston, SC",
+              "year": "Year not stated",
+              "summary": "Bello Garris Architects completed Patten Seed Corporate Office. Bello Garris Architects designed a 5,800 square foot office upfit with earthen colors and a moss wall.",
+              "sourceUrl": "https://bellogarris.com/project/patten-seed-corporate-office/",
+              "image": null
+            },
+            {
+              "name": "Indigo Road Corporate Office",
+              "location": "Charleston, SC",
+              "year": "Year not stated",
+              "summary": "Bello Garris Architects completed Indigo Road Corporate Office. Bello Garris Architects designed a 2,300 square foot headquarters interior with wood, light colors, and glazed office walls.",
+              "sourceUrl": "https://bellogarris.com/project/indigo-road-corporate-office/",
+              "image": null
+            },
+            {
+              "name": "BEECH Restaurant",
+              "location": "Daniel Island, SC",
+              "year": "Year not stated",
+              "summary": "Bello Garris Architects completed BEECH Restaurant. Bello Garris Architects upfitted a 1,400 square foot restaurant shell on Daniel Island.",
+              "sourceUrl": "https://bellogarris.com/project/beech-restaurant/",
+              "image": null
+            }
+          ],
+          "education-civic": [
+            {
+              "name": "The Sandcastle",
+              "location": "Kiawah Island, SC",
+              "year": "Year not stated",
+              "summary": "Bello Garris Architects completed The Sandcastle. Bello Garris Architects renovated the Kiawah community center and added a bath house, bar, and pool terrace.",
+              "sourceUrl": "https://bellogarris.com/project/the-sandcastle/",
+              "image": null
+            },
+            {
+              "name": "The Cooper School Addition",
+              "location": "Charleston, SC",
+              "year": "Year not stated",
+              "summary": "Bello Garris Architects completed The Cooper School Addition. Bello Garris Architects converted a former residence into middle-school classrooms, a science lab, and an elevator.",
+              "sourceUrl": "https://bellogarris.com/project/the-cooper-school-addition/",
+              "image": null
+            }
+          ]
+        }
+      }
     },
     {
       "slug": "caplea-coe-architects",
       "name": "Caplea Coe Architects",
       "website": "https://www.capleacoe.com/",
-      "summary": "The Charleston office is named on the practice pages. Office recorded at 1643 Means Street, Charleston, SC 29412.",
+      "summary": "Caplea Coe Architects completed Folly Tower House, MUSC Interim Children's Emergency Department, and Harbor View Elementary School.",
       "office": "1643 Means Street, Charleston, SC 29412",
       "officeSourceUrl": "https://www.capleacoe.com/about",
       "locality": "Charleston",
@@ -112,13 +828,116 @@
       "registration": "Architect registration: Not verified.",
       "registrationStatus": "unverified",
       "licenseNumber": null,
-      "checked": "29 December 2026"
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "Caplea Coe Architects completed Folly Tower House, MUSC Interim Children's Emergency Department, and Harbor View Elementary School.",
+        "about": "Caplea Coe Architects keeps an office at 1643 Means Street, Charleston, SC 29412. Caplea Coe Architects designs houses, healthcare renovations, schools, and public safety buildings.",
+        "style": "Caplea Coe Architects completed Folly Tower House. Caplea Coe Architects used a stair tower, rooftop deck, and coastal materials for a Folly Beach house.",
+        "services": [
+          "Architecture",
+          "Interior design",
+          "Residential",
+          "Healthcare",
+          "Education",
+          "Public safety"
+        ],
+        "sourceUrl": "https://www.capleacoe.com/about",
+        "homepageScreenshot": {
+          "src": "/directory/charleston-south-carolina-caplea-coe-architects.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Folly Tower House",
+            "location": "Folly Beach, SC",
+            "year": "Year not stated",
+            "summary": "Caplea Coe Architects completed Folly Tower House. Caplea Coe Architects designed a contemporary beach house with a stair tower, rooftop deck, and pool.",
+            "sourceUrl": "https://www.capleacoe.com/folly-beach-tower-house",
+            "image": null
+          },
+          {
+            "name": "Byrnes Downs House Renovation",
+            "location": "Charleston, SC",
+            "year": "Year not stated",
+            "summary": "Caplea Coe Architects completed Byrnes Downs House Renovation. Caplea Coe Architects renovated a two-bedroom bungalow, moved the entry, and added a second floor.",
+            "sourceUrl": "https://www.capleacoe.com/byrnes-down-house",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "residential": [
+            {
+              "name": "Folly Tower House",
+              "location": "Folly Beach, SC",
+              "year": "Year not stated",
+              "summary": "Caplea Coe Architects completed Folly Tower House. Caplea Coe Architects designed a contemporary beach house with a stair tower, rooftop deck, and pool.",
+              "sourceUrl": "https://www.capleacoe.com/folly-beach-tower-house",
+              "image": null
+            },
+            {
+              "name": "Byrnes Downs House Renovation",
+              "location": "Charleston, SC",
+              "year": "Year not stated",
+              "summary": "Caplea Coe Architects completed Byrnes Downs House Renovation. Caplea Coe Architects renovated a two-bedroom bungalow, moved the entry, and added a second floor.",
+              "sourceUrl": "https://www.capleacoe.com/byrnes-down-house",
+              "image": null
+            }
+          ],
+          "healthcare": [
+            {
+              "name": "MUSC Interim Children's Emergency Department",
+              "location": "Charleston, SC",
+              "year": "Year not stated",
+              "summary": "Caplea Coe Architects completed the MUSC Interim Children's Emergency Department. Caplea Coe Architects designed a pediatric emergency department with eight exam rooms and aquatic wayfinding graphics.",
+              "sourceUrl": "https://www.capleacoe.com/musc-interim-childrens-emergency-department",
+              "image": null
+            },
+            {
+              "name": "MUSC Storm Eye Optical Store",
+              "location": "Charleston, SC",
+              "year": "Year not stated",
+              "summary": "Caplea Coe Architects completed the MUSC Storm Eye Optical Store. Caplea Coe Architects renovated the waiting area, exam rooms, and optical sales space.",
+              "sourceUrl": "https://www.capleacoe.com/musc-storm-eye-optical-store",
+              "image": null
+            }
+          ],
+          "education-civic": [
+            {
+              "name": "Charleston County Consolidated 911 and Emergency Operations Center",
+              "location": "Charleston, SC",
+              "year": "Year not stated",
+              "summary": "Caplea Coe Architects completed the Charleston County Consolidated 911 and Emergency Operations Center. Caplea Coe Architects designed an 18,000 square foot call center and emergency operations building.",
+              "sourceUrl": "https://www.capleacoe.com/charleston-county-eoc",
+              "image": null
+            },
+            {
+              "name": "Harbor View Elementary School",
+              "location": "James Island, SC",
+              "year": "Year not stated",
+              "summary": "Caplea Coe Architects completed Harbor View Elementary School. Caplea Coe Architects designed an 80,000 square foot replacement school for 600 students.",
+              "sourceUrl": "https://www.capleacoe.com/harbor-view-elementary-school",
+              "image": null
+            },
+            {
+              "name": "McClellanville Middle School",
+              "location": "McClellanville, SC",
+              "year": "Year not stated",
+              "summary": "Caplea Coe Architects completed McClellanville Middle School. Caplea Coe Architects renovated a 1920s schoolhouse and added classrooms, a cafeteria, and a restored gymnasium.",
+              "sourceUrl": "https://www.capleacoe.com/mcclellanville-middle-school",
+              "image": null
+            }
+          ]
+        }
+      }
     },
     {
       "slug": "goff-dantonio-associates",
       "name": "Goff D'Antonio Associates",
       "website": "https://www.goffdantonio.com/",
-      "summary": "Goff D'Antonio Partners is named on the practice pages. Office recorded at 34 Radcliffe Street, Charleston, SC 29403.",
+      "summary": "Goff D'Antonio Associates completed 577 Meeting Street, HarbourView Inn, and Oakland Elementary School.",
       "office": "34 Radcliffe Street, Charleston, SC 29403",
       "officeSourceUrl": "https://www.goffdantonio.com/company",
       "locality": "Charleston",
@@ -126,13 +945,1405 @@
       "registration": "Architect registration: Not verified.",
       "registrationStatus": "unverified",
       "licenseNumber": null,
-      "checked": "29 December 2026"
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "Goff D'Antonio Associates completed 577 Meeting Street, HarbourView Inn, and Oakland Elementary School.",
+        "about": "Goff D'Antonio Associates keeps an office at 34 Radcliffe Street, Charleston, SC 29403. Goff D'Antonio Associates designs housing, hotels, medical offices, and schools.",
+        "style": "Goff D'Antonio Associates completed HarbourView Inn. Goff D'Antonio Associates designed a 52-room inn and retail complex opposite Waterfront Park.",
+        "services": [
+          "Architecture",
+          "Interior design",
+          "Residential",
+          "Healthcare",
+          "Education"
+        ],
+        "sourceUrl": "https://www.goffdantonio.com/company",
+        "homepageScreenshot": {
+          "src": "/directory/charleston-south-carolina-goff-dantonio-associates.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "577 Meeting Street",
+            "location": "Charleston, SC",
+            "year": "Year not stated",
+            "summary": "Goff D'Antonio Associates completed 577 Meeting Street. Goff D'Antonio Associates designed 118 apartments over a garage podium and adapted three historic buildings for retail and amenity space.",
+            "sourceUrl": "https://www.goffdantonio.com/work/residential/577-meeting-street",
+            "image": null
+          },
+          {
+            "name": "Element 29",
+            "location": "Charleston, SC",
+            "year": "2020",
+            "summary": "Goff D'Antonio Associates completed Element 29. Goff D'Antonio Associates designed a 190-unit apartment project over podium parking with a pool deck and club room.",
+            "sourceUrl": "https://www.goffdantonio.com/work/residential/element-29",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "residential": [
+            {
+              "name": "577 Meeting Street",
+              "location": "Charleston, SC",
+              "year": "Year not stated",
+              "summary": "Goff D'Antonio Associates completed 577 Meeting Street. Goff D'Antonio Associates designed 118 apartments over a garage podium and adapted three historic buildings for retail and amenity space.",
+              "sourceUrl": "https://www.goffdantonio.com/work/residential/577-meeting-street",
+              "image": null
+            },
+            {
+              "name": "Element 29",
+              "location": "Charleston, SC",
+              "year": "2020",
+              "summary": "Goff D'Antonio Associates completed Element 29. Goff D'Antonio Associates designed a 190-unit apartment project over podium parking with a pool deck and club room.",
+              "sourceUrl": "https://www.goffdantonio.com/work/residential/element-29",
+              "image": null
+            }
+          ],
+          "commercial": [
+            {
+              "name": "102 President Street",
+              "location": "Charleston, SC",
+              "year": "2023",
+              "summary": "Goff D'Antonio Associates completed 102 President Street. Goff D'Antonio Associates designed a mixed-use building with retail, parking, and 102 rental units near MUSC.",
+              "sourceUrl": "https://www.goffdantonio.com/work/mixed-use/102-president-street",
+              "image": null
+            },
+            {
+              "name": "HarbourView Inn",
+              "location": "Charleston, SC",
+              "year": "1998",
+              "summary": "Goff D'Antonio Associates completed HarbourView Inn. Goff D'Antonio Associates designed a 52-room inn and retail complex opposite Waterfront Park.",
+              "sourceUrl": "https://www.goffdantonio.com/work/hospitality/harbourview-inn",
+              "image": null
+            },
+            {
+              "name": "34 Radcliffe Street",
+              "location": "Charleston, SC",
+              "year": "2001",
+              "summary": "Goff D'Antonio Associates completed 34 Radcliffe Street. Goff D'Antonio Associates renovated a 1940s warehouse into office space with exposed brick and steel trusses.",
+              "sourceUrl": "https://www.goffdantonio.com/work/office/34-radcliffe-street",
+              "image": null
+            }
+          ],
+          "healthcare": [
+            {
+              "name": "Surgical Associates Office",
+              "location": "Charleston, SC",
+              "year": "2003",
+              "summary": "Goff D'Antonio Associates completed Surgical Associates Office. Goff D'Antonio Associates designed an 8,000 square foot medical office for five surgeons on Albemarle Road.",
+              "sourceUrl": "https://www.goffdantonio.com/work/healthcare/surgical-associates-office",
+              "image": null
+            },
+            {
+              "name": "Ellis Oaks Medical Office Park",
+              "location": "James Island, SC",
+              "year": "2006",
+              "summary": "Goff D'Antonio Associates completed Ellis Oaks Medical Office Park. Goff D'Antonio Associates designed two medical office buildings on a three-acre James Island parcel.",
+              "sourceUrl": "https://www.goffdantonio.com/work/healthcare/ellis-oaks-medical-office-park",
+              "image": null
+            }
+          ],
+          "education-civic": [
+            {
+              "name": "Oakland Elementary School",
+              "location": "Charleston, SC",
+              "year": "2010",
+              "summary": "Goff D'Antonio Associates completed Oakland Elementary School. Goff D'Antonio Associates designed a 74,000 square foot elementary school for 600 students.",
+              "sourceUrl": "https://www.goffdantonio.com/work/education/oakland-elementary-school",
+              "image": null
+            },
+            {
+              "name": "Mason Preparatory School Lower School Middle School Renovation",
+              "location": "Charleston, SC",
+              "year": "Year not stated",
+              "summary": "Goff D'Antonio Associates completed the Mason Preparatory School renovation. Goff D'Antonio Associates added a lower school and renovated the middle school on the existing campus.",
+              "sourceUrl": "https://www.goffdantonio.com/work/education/mason-preparatory-school-lower-school-middle-school-renovation",
+              "image": null
+            },
+            {
+              "name": "Ashley Hall Library and Science Center",
+              "location": "Charleston, SC",
+              "year": "2009",
+              "summary": "Goff D'Antonio Associates completed Ashley Hall Library and Science Center. Goff D'Antonio Associates worked with Shepley Bulfinch on a new library and renovated science classrooms.",
+              "sourceUrl": "https://www.goffdantonio.com/work/education/ashley-hall-library-and-science-center",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "kevan-hoertdoerfer-architects",
+      "name": "Kevan Hoertdoerfer Architects",
+      "website": "https://hoertdoerferarchitects.com/",
+      "summary": "Kevan Hoertdoerfer Architects completed Sky Residence, Bluff House, and Ink N Ivy.",
+      "office": "538 King Street, Charleston, SC",
+      "officeSourceUrl": "https://hoertdoerferarchitects.com/",
+      "locality": "Charleston",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "Kevan Hoertdoerfer Architects completed Sky Residence, Bluff House, and Ink N Ivy.",
+        "about": "Kevan Hoertdoerfer Architects keeps an office at 538 King Street, Charleston, SC. Kevan Hoertdoerfer Architects designs houses, restaurants, and renovations.",
+        "style": "Kevan Hoertdoerfer Architects completed Sky Residence. Kevan Hoertdoerfer Architects placed a single-family residence above an existing downtown building.",
+        "services": [
+          "Architecture",
+          "Residential",
+          "Commercial",
+          "Interior design"
+        ],
+        "sourceUrl": "https://hoertdoerferarchitects.com/",
+        "homepageScreenshot": {
+          "src": "/directory/charleston-south-carolina-kevan-hoertdoerfer-architects.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Sky Residence",
+            "location": "Charleston, SC",
+            "year": "Year not stated",
+            "summary": "Kevan Hoertdoerfer Architects completed Sky Residence. Kevan Hoertdoerfer Architects designed a single-family residence above an existing downtown building.",
+            "sourceUrl": "https://hoertdoerferarchitects.com/sky-residence/",
+            "image": null
+          },
+          {
+            "name": "Bluff House",
+            "location": "Coastal South Carolina",
+            "year": "Year not stated",
+            "summary": "Kevan Hoertdoerfer Architects completed Bluff House. Kevan Hoertdoerfer Architects designed and built a residential compound on a bluff overlooking the water.",
+            "sourceUrl": "https://hoertdoerferarchitects.com/bluff-house/",
+            "image": null
+          },
+          {
+            "name": "Isle of Palms Residence",
+            "location": "Isle of Palms, SC",
+            "year": "Year not stated",
+            "summary": "Kevan Hoertdoerfer Architects completed Isle of Palms Residence. Kevan Hoertdoerfer Architects designed a two-part house with living spaces along the south side and service rooms to the north.",
+            "sourceUrl": "https://hoertdoerferarchitects.com/isle-of-palms-residence/",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "residential": [
+            {
+              "name": "Sky Residence",
+              "location": "Charleston, SC",
+              "year": "Year not stated",
+              "summary": "Kevan Hoertdoerfer Architects completed Sky Residence. Kevan Hoertdoerfer Architects designed a single-family residence above an existing downtown building.",
+              "sourceUrl": "https://hoertdoerferarchitects.com/sky-residence/",
+              "image": null
+            },
+            {
+              "name": "Bluff House",
+              "location": "Coastal South Carolina",
+              "year": "Year not stated",
+              "summary": "Kevan Hoertdoerfer Architects completed Bluff House. Kevan Hoertdoerfer Architects designed and built a residential compound on a bluff overlooking the water.",
+              "sourceUrl": "https://hoertdoerferarchitects.com/bluff-house/",
+              "image": null
+            },
+            {
+              "name": "Isle of Palms Residence",
+              "location": "Isle of Palms, SC",
+              "year": "Year not stated",
+              "summary": "Kevan Hoertdoerfer Architects completed Isle of Palms Residence. Kevan Hoertdoerfer Architects designed a two-part house with living spaces along the south side and service rooms to the north.",
+              "sourceUrl": "https://hoertdoerferarchitects.com/isle-of-palms-residence/",
+              "image": null
+            }
+          ],
+          "commercial": [
+            {
+              "name": "Ink N Ivy",
+              "location": "Charleston, SC",
+              "year": "Year not stated",
+              "summary": "Kevan Hoertdoerfer Architects completed Ink N Ivy. Kevan Hoertdoerfer Architects renovated an 1895 King Street storefront into a two-story restaurant and bar.",
+              "sourceUrl": "https://hoertdoerferarchitects.com/ink-n-ivy/",
+              "image": null
+            },
+            {
+              "name": "Taco Boy",
+              "location": "Charleston, SC",
+              "year": "Year not stated",
+              "summary": "Kevan Hoertdoerfer Architects completed Taco Boy. Kevan Hoertdoerfer Architects renovated a warehouse into a restaurant with reclaimed lumber, greywater collection, and a green roof.",
+              "sourceUrl": "https://hoertdoerferarchitects.com/taco-boy/",
+              "image": null
+            }
+          ],
+          "interior-design": [
+            {
+              "name": "Ink N Ivy",
+              "location": "Charleston, SC",
+              "year": "Year not stated",
+              "summary": "Kevan Hoertdoerfer Architects completed Ink N Ivy. Kevan Hoertdoerfer Architects renovated an 1895 King Street storefront into a two-story restaurant and bar.",
+              "sourceUrl": "https://hoertdoerferarchitects.com/ink-n-ivy/",
+              "image": null
+            },
+            {
+              "name": "Taco Boy",
+              "location": "Charleston, SC",
+              "year": "Year not stated",
+              "summary": "Kevan Hoertdoerfer Architects completed Taco Boy. Kevan Hoertdoerfer Architects renovated a warehouse into a restaurant with reclaimed lumber, greywater collection, and a green roof.",
+              "sourceUrl": "https://hoertdoerferarchitects.com/taco-boy/",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "b-studio-architecture",
+      "name": "b Studio Architecture",
+      "website": "https://bstudioarch.com/",
+      "summary": "b Studio Architecture completed Dingle Street Home, Core House, and Poogan's Smokehouse.",
+      "office": "1103 Justice Street, North Charleston, SC 29405",
+      "officeSourceUrl": "https://bstudioarch.com/contact/",
+      "locality": "North Charleston",
+      "postalCode": "29405",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "b Studio Architecture completed Dingle Street Home, Core House, and Poogan's Smokehouse.",
+        "about": "b Studio Architecture keeps an office at 1103 Justice Street, North Charleston, SC 29405. b Studio Architecture designs houses, restaurants, and office renovations.",
+        "style": "b Studio Architecture completed Core House. b Studio Architecture adapted the Charleston single-house plan with deep south porches and movable screens.",
+        "services": [
+          "Architecture",
+          "Residential",
+          "Commercial",
+          "Interior design"
+        ],
+        "sourceUrl": "https://bstudioarch.com/contact/",
+        "homepageScreenshot": {
+          "src": "/directory/charleston-south-carolina-b-studio-architecture.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Dingle Street Home",
+            "location": "Charleston, SC",
+            "year": "Year not stated",
+            "summary": "b Studio Architecture completed Dingle Street Home. b Studio Architecture restored a small historic cottage and built a modern main house behind it.",
+            "sourceUrl": "https://bstudioarch.com/portfolio/dingle-street-home/",
+            "image": null
+          },
+          {
+            "name": "Core House",
+            "location": "Charleston, SC",
+            "year": "Year not stated",
+            "summary": "b Studio Architecture completed Core House. b Studio Architecture designed a contemporary single house with deep south porches and pivoting screens.",
+            "sourceUrl": "https://bstudioarch.com/portfolio/core-house/",
+            "image": null
+          },
+          {
+            "name": "Fitzgerald Residence",
+            "location": "Charleston, SC",
+            "year": "Year not stated",
+            "summary": "b Studio Architecture completed Fitzgerald Residence. b Studio Architecture raised an 1835 house out of the flood zone and added a kitchen and primary suite.",
+            "sourceUrl": "https://bstudioarch.com/portfolio/fitzgerald-residence/",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "residential": [
+            {
+              "name": "Dingle Street Home",
+              "location": "Charleston, SC",
+              "year": "Year not stated",
+              "summary": "b Studio Architecture completed Dingle Street Home. b Studio Architecture restored a small historic cottage and built a modern main house behind it.",
+              "sourceUrl": "https://bstudioarch.com/portfolio/dingle-street-home/",
+              "image": null
+            },
+            {
+              "name": "Core House",
+              "location": "Charleston, SC",
+              "year": "Year not stated",
+              "summary": "b Studio Architecture completed Core House. b Studio Architecture designed a contemporary single house with deep south porches and pivoting screens.",
+              "sourceUrl": "https://bstudioarch.com/portfolio/core-house/",
+              "image": null
+            },
+            {
+              "name": "Fitzgerald Residence",
+              "location": "Charleston, SC",
+              "year": "Year not stated",
+              "summary": "b Studio Architecture completed Fitzgerald Residence. b Studio Architecture raised an 1835 house out of the flood zone and added a kitchen and primary suite.",
+              "sourceUrl": "https://bstudioarch.com/portfolio/fitzgerald-residence/",
+              "image": null
+            }
+          ],
+          "commercial": [
+            {
+              "name": "Poogan's Smokehouse",
+              "location": "Charleston, SC",
+              "year": "Year not stated",
+              "summary": "b Studio Architecture completed Poogan's Smokehouse. b Studio Architecture converted a former repair garage into a restaurant with a skylight and high ceilings.",
+              "sourceUrl": "https://bstudioarch.com/portfolio/poogans-smokehouse/",
+              "image": null
+            },
+            {
+              "name": "Justice Transformation",
+              "location": "North Charleston, SC",
+              "year": "Year not stated",
+              "summary": "b Studio Architecture completed Justice Transformation. b Studio Architecture renovated a house into an office with a weathered steel facade.",
+              "sourceUrl": "https://bstudioarch.com/portfolio/justice-transformation/",
+              "image": null
+            }
+          ],
+          "interior-design": [
+            {
+              "name": "Poogan's Smokehouse",
+              "location": "Charleston, SC",
+              "year": "Year not stated",
+              "summary": "b Studio Architecture completed Poogan's Smokehouse. b Studio Architecture converted a former repair garage into a restaurant with a skylight and high ceilings.",
+              "sourceUrl": "https://bstudioarch.com/portfolio/poogans-smokehouse/",
+              "image": null
+            },
+            {
+              "name": "Justice Transformation",
+              "location": "North Charleston, SC",
+              "year": "Year not stated",
+              "summary": "b Studio Architecture completed Justice Transformation. b Studio Architecture renovated a house into an office with a weathered steel facade.",
+              "sourceUrl": "https://bstudioarch.com/portfolio/justice-transformation/",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "anderson-studio",
+      "name": "Anderson Studio of Architecture and Design",
+      "website": "https://www.theandersonstudio.com/",
+      "summary": "Anderson Studio of Architecture and Design completed River Watch, Rivercourse Refuge, and Duneside Escape.",
+      "office": "171 Church Street, Suite 270, Charleston, SC 29401",
+      "officeSourceUrl": "https://www.theandersonstudio.com/",
+      "locality": "Charleston",
+      "postalCode": "29401",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "Anderson Studio of Architecture and Design completed River Watch, Rivercourse Refuge, and Duneside Escape.",
+        "about": "Anderson Studio of Architecture and Design keeps an office at 171 Church Street, Suite 270, Charleston, SC 29401. Anderson Studio of Architecture and Design designs houses and residential interiors.",
+        "style": "Anderson Studio of Architecture and Design completed River Watch. Anderson Studio of Architecture and Design set the house around existing oaks and kept the massing low.",
+        "services": [
+          "Architecture",
+          "Interior architecture",
+          "Residential"
+        ],
+        "sourceUrl": "https://www.theandersonstudio.com/",
+        "projects": [
+          {
+            "name": "River Watch",
+            "location": "Charleston area, SC",
+            "year": "Year not stated",
+            "summary": "Anderson Studio of Architecture and Design completed River Watch. Anderson Studio of Architecture and Design wrapped the house around a live oak and a loblolly pine.",
+            "sourceUrl": "https://www.theandersonstudio.com/project/river-watch/",
+            "image": null
+          },
+          {
+            "name": "Rivercourse Refuge",
+            "location": "Kiawah Island, SC",
+            "year": "Year not stated",
+            "summary": "Anderson Studio of Architecture and Design completed Rivercourse Refuge. Anderson Studio of Architecture and Design joined the main house and primary suite with a wood and glass bridge.",
+            "sourceUrl": "https://www.theandersonstudio.com/project/rivercourse-refuge/",
+            "image": null
+          },
+          {
+            "name": "Duneside Escape",
+            "location": "South Carolina coast",
+            "year": "Year not stated",
+            "summary": "Anderson Studio of Architecture and Design completed Duneside Escape. Anderson Studio of Architecture and Design designed an oceanfront house with guest suites, a pool, and a sun deck.",
+            "sourceUrl": "https://www.theandersonstudio.com/project/duneside-escape/",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "residential": [
+            {
+              "name": "River Watch",
+              "location": "Charleston area, SC",
+              "year": "Year not stated",
+              "summary": "Anderson Studio of Architecture and Design completed River Watch. Anderson Studio of Architecture and Design wrapped the house around a live oak and a loblolly pine.",
+              "sourceUrl": "https://www.theandersonstudio.com/project/river-watch/",
+              "image": null
+            },
+            {
+              "name": "Rivercourse Refuge",
+              "location": "Kiawah Island, SC",
+              "year": "Year not stated",
+              "summary": "Anderson Studio of Architecture and Design completed Rivercourse Refuge. Anderson Studio of Architecture and Design joined the main house and primary suite with a wood and glass bridge.",
+              "sourceUrl": "https://www.theandersonstudio.com/project/rivercourse-refuge/",
+              "image": null
+            },
+            {
+              "name": "Duneside Escape",
+              "location": "South Carolina coast",
+              "year": "Year not stated",
+              "summary": "Anderson Studio of Architecture and Design completed Duneside Escape. Anderson Studio of Architecture and Design designed an oceanfront house with guest suites, a pool, and a sun deck.",
+              "sourceUrl": "https://www.theandersonstudio.com/project/duneside-escape/",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "glenn-keyes-architects",
+      "name": "Glenn Keyes Architects",
+      "website": "https://glennkeyesarchitects.com/",
+      "summary": "Glenn Keyes Architects completed 51 East Bay Street, Charleston City Market, and Charleston County Courthouse.",
+      "office": "12 Vanderhorst Street, Charleston, SC 29403",
+      "officeSourceUrl": "https://glennkeyesarchitects.com/contact",
+      "locality": "Charleston",
+      "postalCode": "29403",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "Glenn Keyes Architects completed 51 East Bay Street, Charleston City Market, and Charleston County Courthouse.",
+        "about": "Glenn Keyes Architects keeps an office at 12 Vanderhorst Street, Charleston, SC 29403. Glenn Keyes Architects restores houses, commercial buildings, markets, and civic landmarks.",
+        "style": "Glenn Keyes Architects completed Charleston City Market. Glenn Keyes Architects repaired the market sheds and rebuilt Market Hall as a conditioned vendor hall.",
+        "services": [
+          "Historic preservation",
+          "Residential",
+          "Commercial",
+          "Civic"
+        ],
+        "sourceUrl": "https://glennkeyesarchitects.com/contact",
+        "homepageScreenshot": {
+          "src": "/directory/charleston-south-carolina-glenn-keyes-architects.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "51 East Bay Street",
+            "location": "Charleston, SC",
+            "year": "Year not stated",
+            "summary": "Glenn Keyes Architects completed 51 East Bay Street. Glenn Keyes Architects restored the main house and adapted the carriage house and stable into guest quarters and an indoor pool.",
+            "sourceUrl": "https://glennkeyesarchitects.com/51-east-bay-street",
+            "image": null
+          },
+          {
+            "name": "Inglis Arch House",
+            "location": "Charleston, SC",
+            "year": "Year not stated",
+            "summary": "Glenn Keyes Architects completed Inglis Arch House. Glenn Keyes Architects added a spiral stair and adapted the rear dependency as a library and guest quarters.",
+            "sourceUrl": "https://glennkeyesarchitects.com/inglis-arch-house",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "residential": [
+            {
+              "name": "51 East Bay Street",
+              "location": "Charleston, SC",
+              "year": "Year not stated",
+              "summary": "Glenn Keyes Architects completed 51 East Bay Street. Glenn Keyes Architects restored the main house and adapted the carriage house and stable into guest quarters and an indoor pool.",
+              "sourceUrl": "https://glennkeyesarchitects.com/51-east-bay-street",
+              "image": null
+            },
+            {
+              "name": "Inglis Arch House",
+              "location": "Charleston, SC",
+              "year": "Year not stated",
+              "summary": "Glenn Keyes Architects completed Inglis Arch House. Glenn Keyes Architects added a spiral stair and adapted the rear dependency as a library and guest quarters.",
+              "sourceUrl": "https://glennkeyesarchitects.com/inglis-arch-house",
+              "image": null
+            }
+          ],
+          "commercial": [
+            {
+              "name": "William Aiken House",
+              "location": "Charleston, SC",
+              "year": "Year not stated",
+              "summary": "Glenn Keyes Architects completed William Aiken House. Glenn Keyes Architects restored ornamental plaster and doors and rebuilt the iron gates and fence.",
+              "sourceUrl": "https://glennkeyesarchitects.com/william-aiken-house",
+              "image": null
+            },
+            {
+              "name": "233 King Street",
+              "location": "Charleston, SC",
+              "year": "Year not stated",
+              "summary": "Glenn Keyes Architects completed 233 King Street. Glenn Keyes Architects rehabilitated a fire-damaged building and added a rear wing with a three-story atrium.",
+              "sourceUrl": "https://glennkeyesarchitects.com/233-king-street",
+              "image": null
+            }
+          ],
+          "education-civic": [
+            {
+              "name": "Charleston City Market",
+              "location": "Charleston, SC",
+              "year": "2010",
+              "summary": "Glenn Keyes Architects completed Charleston City Market. Glenn Keyes Architects rehabilitated the market sheds and Market Hall in two phases.",
+              "sourceUrl": "https://glennkeyesarchitects.com/charleston-city-market",
+              "image": null
+            },
+            {
+              "name": "Charleston County Courthouse",
+              "location": "Charleston, SC",
+              "year": "Year not stated",
+              "summary": "Glenn Keyes Architects completed Charleston County Courthouse. Glenn Keyes Architects restored the exterior and reconstructed the interior from historic documentation.",
+              "sourceUrl": "https://glennkeyesarchitects.com/charleston-county-courthouse",
+              "image": null
+            },
+            {
+              "name": "Aiken-Rhett House",
+              "location": "Charleston, SC",
+              "year": "2006",
+              "summary": "Glenn Keyes Architects completed Aiken-Rhett House. Glenn Keyes Architects restored the exterior of the museum house.",
+              "sourceUrl": "https://glennkeyesarchitects.com/aiken-rhett-house",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "simons-young-associates",
+      "name": "Simons Young + Associates",
+      "website": "https://www.youngandwales.com/",
+      "summary": "Simons Young + Associates completed Switzer House, King Street Mixed Use, and Aiken Rhett Installation.",
+      "office": "3 Morris Street, Suite B, Charleston, SC 29403",
+      "officeSourceUrl": "https://www.youngandwales.com/",
+      "locality": "Charleston",
+      "postalCode": "29403",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "Simons Young + Associates completed Switzer House, King Street Mixed Use, and Aiken Rhett Installation.",
+        "about": "Simons Young + Associates keeps an office at 3 Morris Street, Suite B, Charleston, SC 29403. Simons Young + Associates designs houses, mixed-use buildings, and museum installations. The youngandwales.com pages still print the Simons Young + Associates name and the same street office.",
+        "style": "Simons Young + Associates completed King Street Mixed Use. Simons Young + Associates proportioned the 2022 building like a single house and set a side porch back from the street.",
+        "services": [
+          "Architecture",
+          "Historic preservation",
+          "Residential",
+          "Commercial",
+          "Civic"
+        ],
+        "sourceUrl": "https://www.youngandwales.com/",
+        "homepageScreenshot": {
+          "src": "/directory/charleston-south-carolina-simons-young-associates.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Switzer House",
+            "location": "Charleston, SC",
+            "year": "Year not stated",
+            "summary": "Simons Young + Associates completed Switzer House. Simons Young + Associates restored Federal woodwork and added a double-height screen porch.",
+            "sourceUrl": "https://www.youngandwales.com/switzer-house",
+            "image": null
+          },
+          {
+            "name": "Rhett House",
+            "location": "Summerville, SC",
+            "year": "Year not stated",
+            "summary": "Simons Young + Associates completed Rhett House. Simons Young + Associates removed a later addition and joined new rooms to the historic house with glass hyphens.",
+            "sourceUrl": "https://www.youngandwales.com/rhett-house",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "residential": [
+            {
+              "name": "Switzer House",
+              "location": "Charleston, SC",
+              "year": "Year not stated",
+              "summary": "Simons Young + Associates completed Switzer House. Simons Young + Associates restored Federal woodwork and added a double-height screen porch.",
+              "sourceUrl": "https://www.youngandwales.com/switzer-house",
+              "image": null
+            },
+            {
+              "name": "Rhett House",
+              "location": "Summerville, SC",
+              "year": "Year not stated",
+              "summary": "Simons Young + Associates completed Rhett House. Simons Young + Associates removed a later addition and joined new rooms to the historic house with glass hyphens.",
+              "sourceUrl": "https://www.youngandwales.com/rhett-house",
+              "image": null
+            }
+          ],
+          "commercial": [
+            {
+              "name": "King Street Mixed Use",
+              "location": "Charleston, SC",
+              "year": "2022",
+              "summary": "Simons Young + Associates completed King Street Mixed Use. Simons Young + Associates designed a narrow mixed-use building at 540 King Street with retail, offices, and a residence.",
+              "sourceUrl": "https://www.youngandwales.com/kingstreetmixeduse",
+              "image": null
+            },
+            {
+              "name": "King Street Rehabilitation and Addition",
+              "location": "Charleston, SC",
+              "year": "Year not stated",
+              "summary": "Simons Young + Associates completed King Street Rehabilitation and Addition. Simons Young + Associates restored plaster finishes and added a commercial kitchen and second-floor offices.",
+              "sourceUrl": "https://www.youngandwales.com/king-street-rehabilitation-and-addition",
+              "image": null
+            },
+            {
+              "name": "Broad Street Adaptive Reuse",
+              "location": "Charleston, SC",
+              "year": "Year not stated",
+              "summary": "Simons Young + Associates completed Broad Street Adaptive Reuse. Simons Young + Associates renovated two 1790s buildings for retail, offices, and a rooftop terrace.",
+              "sourceUrl": "https://www.youngandwales.com/broad-street-adaptive-reuse",
+              "image": null
+            }
+          ],
+          "education-civic": [
+            {
+              "name": "Aiken Rhett Installation",
+              "location": "Charleston, SC",
+              "year": "Year not stated",
+              "summary": "Simons Young + Associates completed Aiken Rhett Installation. Simons Young + Associates designed a cantilevered steel walkway and display cases at the museum house.",
+              "sourceUrl": "https://www.youngandwales.com/aiken-rhett-installation",
+              "image": null
+            },
+            {
+              "name": "College of Charleston Solar Pavilion",
+              "location": "Charleston, SC",
+              "year": "Year not stated",
+              "summary": "Simons Young + Associates completed College of Charleston Solar Pavilion. Simons Young + Associates designed a campus pavilion with a central support and a cantilevered solar canopy.",
+              "sourceUrl": "https://www.youngandwales.com/college-of-charleston-solar-pavilion",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "gba-architecture",
+      "name": "GBA Architecture",
+      "website": "https://www.gbaarchitecture.com/",
+      "summary": "GBA Architecture completed 83 Mary Street, Beemok Hospitality Collection Office Upfit, and Moultrie Middle School.",
+      "office": "493 King Street, Suite 100, Charleston, SC 29403",
+      "officeSourceUrl": "https://www.gbaarchitecture.com/contact",
+      "locality": "Charleston",
+      "postalCode": "29403",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "GBA Architecture completed 83 Mary Street, Beemok Hospitality Collection Office Upfit, and Moultrie Middle School.",
+        "about": "GBA Architecture keeps an office at 493 King Street, Suite 100, Charleston, SC 29403. GBA Architecture designs commercial buildings, interiors, clinics, schools, and animal care facilities.",
+        "style": "GBA Architecture completed 83 Mary Street. GBA Architecture designed a four-story mixed-use building with high ceilings and a rooftop terrace.",
+        "services": [
+          "Architecture",
+          "Interior design",
+          "Commercial",
+          "Healthcare",
+          "Education"
+        ],
+        "sourceUrl": "https://www.gbaarchitecture.com/contact",
+        "homepageScreenshot": {
+          "src": "/directory/charleston-south-carolina-gba-architecture.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "83 Mary Street",
+            "location": "Charleston, SC",
+            "year": "2019",
+            "summary": "GBA Architecture completed 83 Mary Street. GBA Architecture designed a four-story mixed-use building with flexible floors and a rooftop terrace.",
+            "sourceUrl": "https://www.gbaarchitecture.com/83-mary-street",
+            "image": null
+          },
+          {
+            "name": "Carolina One Downtown",
+            "location": "Charleston, SC",
+            "year": "Year not stated",
+            "summary": "GBA Architecture completed Carolina One Downtown. GBA Architecture renovated a 1970 office building on Rutledge Avenue into a more open workplace.",
+            "sourceUrl": "https://www.gbaarchitecture.com/carolina-one-downtown",
+            "image": null
+          },
+          {
+            "name": "Carolina One Daniel Island",
+            "location": "Daniel Island, SC",
+            "year": "Year not stated",
+            "summary": "GBA Architecture completed Carolina One Daniel Island. GBA Architecture designed a 6,000 square foot office on a tidal marsh.",
+            "sourceUrl": "https://www.gbaarchitecture.com/carolina-one-daniel-island",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "commercial": [
+            {
+              "name": "83 Mary Street",
+              "location": "Charleston, SC",
+              "year": "2019",
+              "summary": "GBA Architecture completed 83 Mary Street. GBA Architecture designed a four-story mixed-use building with flexible floors and a rooftop terrace.",
+              "sourceUrl": "https://www.gbaarchitecture.com/83-mary-street",
+              "image": null
+            },
+            {
+              "name": "Carolina One Downtown",
+              "location": "Charleston, SC",
+              "year": "Year not stated",
+              "summary": "GBA Architecture completed Carolina One Downtown. GBA Architecture renovated a 1970 office building on Rutledge Avenue into a more open workplace.",
+              "sourceUrl": "https://www.gbaarchitecture.com/carolina-one-downtown",
+              "image": null
+            },
+            {
+              "name": "Carolina One Daniel Island",
+              "location": "Daniel Island, SC",
+              "year": "Year not stated",
+              "summary": "GBA Architecture completed Carolina One Daniel Island. GBA Architecture designed a 6,000 square foot office on a tidal marsh.",
+              "sourceUrl": "https://www.gbaarchitecture.com/carolina-one-daniel-island",
+              "image": null
+            }
+          ],
+          "interior-design": [
+            {
+              "name": "Beemok Hospitality Collection Office Upfit",
+              "location": "Charleston, SC",
+              "year": "Year not stated",
+              "summary": "GBA Architecture completed Beemok Hospitality Collection Office Upfit. GBA Architecture reworked 6,000 square feet of office space at 152 Market Street and the Riviera Theatre.",
+              "sourceUrl": "https://www.gbaarchitecture.com/beemok-hospitality",
+              "image": null
+            },
+            {
+              "name": "Réforme Dermatology",
+              "location": "Mount Pleasant, SC",
+              "year": "Year not stated",
+              "summary": "GBA Architecture completed Réforme Dermatology. GBA Architecture designed a 3,100 square foot dermatology suite with six exam rooms around a central nurse station.",
+              "sourceUrl": "https://www.gbaarchitecture.com/reforme-dermatology",
+              "image": null
+            }
+          ],
+          "healthcare": [
+            {
+              "name": "Réforme Dermatology",
+              "location": "Mount Pleasant, SC",
+              "year": "Year not stated",
+              "summary": "GBA Architecture completed Réforme Dermatology. GBA Architecture designed a dermatology clinic with exam rooms, a lab, and a reception area.",
+              "sourceUrl": "https://www.gbaarchitecture.com/reforme-dermatology",
+              "image": null
+            },
+            {
+              "name": "Charleston Animal Society",
+              "location": "North Charleston, SC",
+              "year": "Year not stated",
+              "summary": "GBA Architecture completed Charleston Animal Society. GBA Architecture designed a 32,000 square foot animal care center with separated housing for healthy, sick, and quarantined animals.",
+              "sourceUrl": "https://www.gbaarchitecture.com/charleston-animal-society",
+              "image": null
+            },
+            {
+              "name": "Beaufort County Animal Shelter",
+              "location": "Beaufort, SC",
+              "year": "Year not stated",
+              "summary": "GBA Architecture completed Beaufort County Animal Shelter. GBA Architecture designed a 21,000 square foot campus with an adoption center, medical clinic, and intake facility.",
+              "sourceUrl": "https://www.gbaarchitecture.com/beaufort-county-animal-shelter",
+              "image": null
+            }
+          ],
+          "education-civic": [
+            {
+              "name": "Moultrie Middle School",
+              "location": "Mount Pleasant, SC",
+              "year": "Year not stated",
+              "summary": "GBA Architecture completed Moultrie Middle School. GBA Architecture designed a 120,000 square foot middle school and later added 19,000 square feet.",
+              "sourceUrl": "https://www.gbaarchitecture.com/moultrie-middle-school",
+              "image": null
+            },
+            {
+              "name": "Carolina Park Elementary School Addition",
+              "location": "Mount Pleasant, SC",
+              "year": "Year not stated",
+              "summary": "GBA Architecture completed Carolina Park Elementary School Addition. GBA Architecture designed an 11,100 square foot wing with eight classrooms.",
+              "sourceUrl": "https://www.gbaarchitecture.com/carolina-park-elementary-school-addition",
+              "image": null
+            },
+            {
+              "name": "Trident Technical College Building 920",
+              "location": "North Charleston, SC",
+              "year": "Year not stated",
+              "summary": "GBA Architecture completed Trident Technical College Building 920. GBA Architecture converted a 55,000 square foot warehouse into classrooms, labs, and an auditorium.",
+              "sourceUrl": "https://www.gbaarchitecture.com/trident-technical-college-building-920",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "lauren-sanchez-design",
+      "name": "Lauren Sanchez Design",
+      "website": "https://www.laurensanchezdesign.com/",
+      "summary": "Lauren Sanchez Design completed Preservation with Purpose and Historic Transformation.",
+      "office": "701 King Street, Charleston, SC",
+      "officeSourceUrl": "https://www.laurensanchezdesign.com/contact",
+      "locality": "Charleston",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "Lauren Sanchez Design completed Preservation with Purpose and Historic Transformation.",
+        "about": "Lauren Sanchez Design keeps an office at 701 King Street, Charleston, SC. Lauren Sanchez Design provides architecture and interior design for houses and renovations.",
+        "style": "Lauren Sanchez Design completed Preservation with Purpose. Lauren Sanchez Design restored historic trim and fitted three flats inside an 1816 building.",
+        "services": [
+          "Interior design",
+          "Architecture",
+          "Residential"
+        ],
+        "sourceUrl": "https://www.laurensanchezdesign.com/contact",
+        "homepageScreenshot": {
+          "src": "/directory/charleston-south-carolina-lauren-sanchez-design.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Preservation with Purpose",
+            "location": "Charleston, SC",
+            "year": "Year not stated",
+            "summary": "Lauren Sanchez Design completed Preservation with Purpose. Lauren Sanchez Design restored an 1816 mixed-use building and fitted three luxury flats.",
+            "sourceUrl": "https://www.laurensanchezdesign.com/portfolio-collections/my-portfolio/preservation-with-purpose",
+            "image": null
+          },
+          {
+            "name": "Historic Transformation",
+            "location": "Charleston, SC",
+            "year": "Year not stated",
+            "summary": "Lauren Sanchez Design completed Historic Transformation. Lauren Sanchez Design renovated a historic Charleston house for a family of four and updated the carriage house.",
+            "sourceUrl": "https://www.laurensanchezdesign.com/portfolio-collections/my-portfolio/historic-transformation",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "interior-design": [
+            {
+              "name": "Preservation with Purpose",
+              "location": "Charleston, SC",
+              "year": "Year not stated",
+              "summary": "Lauren Sanchez Design completed Preservation with Purpose. Lauren Sanchez Design restored an 1816 mixed-use building and fitted three luxury flats.",
+              "sourceUrl": "https://www.laurensanchezdesign.com/portfolio-collections/my-portfolio/preservation-with-purpose",
+              "image": null
+            },
+            {
+              "name": "Historic Transformation",
+              "location": "Charleston, SC",
+              "year": "Year not stated",
+              "summary": "Lauren Sanchez Design completed Historic Transformation. Lauren Sanchez Design renovated a historic Charleston house for a family of four and updated the carriage house.",
+              "sourceUrl": "https://www.laurensanchezdesign.com/portfolio-collections/my-portfolio/historic-transformation",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "claudia-leonard-interiors",
+      "name": "Claudia Leonard Interiors",
+      "website": "https://www.claudialeonardinteriors.com/",
+      "summary": "Claudia Leonard Interiors completed Downtown Charleston Bachelor Pad and Daniel Island Mod House.",
+      "office": "56 Broad Street, Suite 2B, Charleston, SC",
+      "officeSourceUrl": "https://www.claudialeonardinteriors.com/contact",
+      "locality": "Charleston",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "Claudia Leonard Interiors completed Downtown Charleston Bachelor Pad and Daniel Island Mod House.",
+        "about": "Claudia Leonard Interiors keeps an office at 56 Broad Street, Suite 2B, Charleston, SC. Claudia Leonard Interiors designs residential renovations and furnishings.",
+        "style": "Claudia Leonard Interiors completed Downtown Charleston Bachelor Pad. Claudia Leonard Interiors carried out a full gut renovation and furnished the apartment.",
+        "services": [
+          "Interior design",
+          "Residential renovation"
+        ],
+        "sourceUrl": "https://www.claudialeonardinteriors.com/contact",
+        "homepageScreenshot": {
+          "src": "/directory/charleston-south-carolina-claudia-leonard-interiors.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Downtown Charleston Bachelor Pad",
+            "location": "Charleston, SC",
+            "year": "Year not stated",
+            "summary": "Claudia Leonard Interiors completed Downtown Charleston Bachelor Pad. Claudia Leonard Interiors completed a full gut renovation, furnishings, and architectural design.",
+            "sourceUrl": "https://www.claudialeonardinteriors.com/portfolio/charleston-bachelor-pad-condo",
+            "image": null
+          },
+          {
+            "name": "Daniel Island Mod House",
+            "location": "Daniel Island, SC",
+            "year": "Year not stated",
+            "summary": "Claudia Leonard Interiors completed Daniel Island Mod House. Claudia Leonard Interiors completed a full gut renovation and architectural design on Daniel Island.",
+            "sourceUrl": "https://www.claudialeonardinteriors.com/portfolio/daniel-island-mod-house",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "interior-design": [
+            {
+              "name": "Downtown Charleston Bachelor Pad",
+              "location": "Charleston, SC",
+              "year": "Year not stated",
+              "summary": "Claudia Leonard Interiors completed Downtown Charleston Bachelor Pad. Claudia Leonard Interiors completed a full gut renovation, furnishings, and architectural design.",
+              "sourceUrl": "https://www.claudialeonardinteriors.com/portfolio/charleston-bachelor-pad-condo",
+              "image": null
+            },
+            {
+              "name": "Daniel Island Mod House",
+              "location": "Daniel Island, SC",
+              "year": "Year not stated",
+              "summary": "Claudia Leonard Interiors completed Daniel Island Mod House. Claudia Leonard Interiors completed a full gut renovation and architectural design on Daniel Island.",
+              "sourceUrl": "https://www.claudialeonardinteriors.com/portfolio/daniel-island-mod-house",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "cortney-bishop-design",
+      "name": "Cortney Bishop Design",
+      "website": "https://cortneybishop.com/",
+      "summary": "Cortney Bishop Design completed The Cape on Kiawah and The Easterly.",
+      "office": "1630 Meeting Street, Building 3, Charleston, SC 29405",
+      "officeSourceUrl": "https://cortneybishop.com/",
+      "locality": "Charleston",
+      "postalCode": "29405",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "Cortney Bishop Design completed The Cape on Kiawah and The Easterly.",
+        "about": "Cortney Bishop Design keeps an office at 1630 Meeting Street, Building 3, Charleston, SC 29405. Cortney Bishop Design designs residential and commercial interiors.",
+        "style": "Cortney Bishop Design completed The Cape on Kiawah. Cortney Bishop Design published the finished Kiawah interiors on a dedicated project page.",
+        "services": [
+          "Interior design",
+          "Residential",
+          "Commercial"
+        ],
+        "sourceUrl": "https://cortneybishop.com/",
+        "projects": [
+          {
+            "name": "The Cape on Kiawah",
+            "location": "Kiawah Island, SC",
+            "year": "Year not stated",
+            "summary": "Cortney Bishop Design completed The Cape on Kiawah. Cortney Bishop Design furnished and finished the Kiawah house, as shown on the dedicated project page.",
+            "sourceUrl": "https://cortneybishop.com/portfolio/the-cape/",
+            "image": null
+          },
+          {
+            "name": "The Easterly",
+            "location": "Charleston area, SC",
+            "year": "Year not stated",
+            "summary": "Cortney Bishop Design completed The Easterly. Cortney Bishop Design completed the interiors shown on the dedicated project page.",
+            "sourceUrl": "https://cortneybishop.com/portfolio/the-easterly/",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "interior-design": [
+            {
+              "name": "The Cape on Kiawah",
+              "location": "Kiawah Island, SC",
+              "year": "Year not stated",
+              "summary": "Cortney Bishop Design completed The Cape on Kiawah. Cortney Bishop Design furnished and finished the Kiawah house, as shown on the dedicated project page.",
+              "sourceUrl": "https://cortneybishop.com/portfolio/the-cape/",
+              "image": null
+            },
+            {
+              "name": "The Easterly",
+              "location": "Charleston area, SC",
+              "year": "Year not stated",
+              "summary": "Cortney Bishop Design completed The Easterly. Cortney Bishop Design completed the interiors shown on the dedicated project page.",
+              "sourceUrl": "https://cortneybishop.com/portfolio/the-easterly/",
+              "image": null
+            }
+          ]
+        },
+        "homepageScreenshot": {
+          "src": "/directory/charleston-south-carolina-cortney-bishop-design.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        }
+      }
+    },
+    {
+      "slug": "haute-design",
+      "name": "Haute Design",
+      "website": "https://hautedesign.com/",
+      "summary": "Haute Design completed Charleston Harbor Resort and Marina and The Tides Hotel.",
+      "office": "1049 Morrison Drive, Suite 101, Charleston, SC 29403",
+      "officeSourceUrl": "https://hautedesign.com/",
+      "locality": "Charleston",
+      "postalCode": "29403",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "Haute Design completed Charleston Harbor Resort and Marina and The Tides Hotel.",
+        "about": "Haute Design keeps an office at 1049 Morrison Drive, Suite 101, Charleston, SC 29403. Haute Design designs residential, hospitality, and commercial interiors.",
+        "style": "Haute Design completed Charleston Harbor Resort and Marina. Haute Design designed the Mount Pleasant resort interiors.",
+        "services": [
+          "Interior design",
+          "Hospitality",
+          "Residential",
+          "Commercial"
+        ],
+        "sourceUrl": "https://hautedesign.com/",
+        "projects": [
+          {
+            "name": "Charleston Harbor Resort and Marina",
+            "location": "Mount Pleasant, SC",
+            "year": "Year not stated",
+            "summary": "Haute Design completed Charleston Harbor Resort and Marina. Haute Design designed the commercial interiors for the Mount Pleasant resort and marina.",
+            "sourceUrl": "https://hautedesign.com/project/charleston-harbor-resort-and-marina/",
+            "image": null
+          },
+          {
+            "name": "The Tides Hotel",
+            "location": "Folly Beach, SC",
+            "year": "Year not stated",
+            "summary": "Haute Design completed The Tides Hotel. Haute Design designed interiors for the Folly Beach hotel.",
+            "sourceUrl": "https://hautedesign.com/project/the-tides-hotel/",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "interior-design": [
+            {
+              "name": "Charleston Harbor Resort and Marina",
+              "location": "Mount Pleasant, SC",
+              "year": "Year not stated",
+              "summary": "Haute Design completed Charleston Harbor Resort and Marina. Haute Design designed the commercial interiors for the Mount Pleasant resort and marina.",
+              "sourceUrl": "https://hautedesign.com/project/charleston-harbor-resort-and-marina/",
+              "image": null
+            },
+            {
+              "name": "The Tides Hotel",
+              "location": "Folly Beach, SC",
+              "year": "Year not stated",
+              "summary": "Haute Design completed The Tides Hotel. Haute Design designed interiors for the Folly Beach hotel.",
+              "sourceUrl": "https://hautedesign.com/project/the-tides-hotel/",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "michael-mitchell",
+      "name": "Michael Mitchell",
+      "website": "https://www.michaelmitchellinc.com/",
+      "summary": "Michael Mitchell completed Wagener Terrace Cottage and Downtown Pied-a-Terre.",
+      "office": "414 King Street, Charleston, SC 29403",
+      "officeSourceUrl": "https://www.michaelmitchellinc.com/contact",
+      "locality": "Charleston",
+      "postalCode": "29403",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "Michael Mitchell completed Wagener Terrace Cottage and Downtown Pied-a-Terre.",
+        "about": "Michael Mitchell keeps a showroom and office at 414 King Street, Charleston, SC 29403. Michael Mitchell designs residential interiors.",
+        "style": "Michael Mitchell completed Wagener Terrace Cottage. Michael Mitchell designed the Charleston cottage interiors.",
+        "services": [
+          "Interior design",
+          "Residential"
+        ],
+        "sourceUrl": "https://www.michaelmitchellinc.com/contact",
+        "homepageScreenshot": {
+          "src": "/directory/charleston-south-carolina-michael-mitchell.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Wagener Terrace Cottage",
+            "location": "Charleston, SC",
+            "year": "Year not stated",
+            "summary": "Michael Mitchell completed Wagener Terrace Cottage. Michael Mitchell designed the Charleston cottage interiors shown on the dedicated project page.",
+            "sourceUrl": "https://www.michaelmitchellinc.com/portfolio/project-one-ephnc-a3a6k-4343r-2btz8",
+            "image": null
+          },
+          {
+            "name": "Downtown Pied-a-Terre",
+            "location": "Charleston, SC",
+            "year": "Year not stated",
+            "summary": "Michael Mitchell completed Downtown Pied-a-Terre. Michael Mitchell designed the downtown apartment interiors shown on the dedicated project page.",
+            "sourceUrl": "https://www.michaelmitchellinc.com/portfolio/project-one-ephnc-a3a6k-3fh6m-g9ssg-3ylmm",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "interior-design": [
+            {
+              "name": "Wagener Terrace Cottage",
+              "location": "Charleston, SC",
+              "year": "Year not stated",
+              "summary": "Michael Mitchell completed Wagener Terrace Cottage. Michael Mitchell designed the Charleston cottage interiors shown on the dedicated project page.",
+              "sourceUrl": "https://www.michaelmitchellinc.com/portfolio/project-one-ephnc-a3a6k-4343r-2btz8",
+              "image": null
+            },
+            {
+              "name": "Downtown Pied-a-Terre",
+              "location": "Charleston, SC",
+              "year": "Year not stated",
+              "summary": "Michael Mitchell completed Downtown Pied-a-Terre. Michael Mitchell designed the downtown apartment interiors shown on the dedicated project page.",
+              "sourceUrl": "https://www.michaelmitchellinc.com/portfolio/project-one-ephnc-a3a6k-3fh6m-g9ssg-3ylmm",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "provenance-lee-interiors",
+      "name": "Provenance Lee Interiors",
+      "website": "https://provenanceleeinteriors.com/",
+      "summary": "Provenance Lee Interiors completed Fontenay Place and Julian Price Estate.",
+      "office": "677 King Street, Charleston, SC 29403",
+      "officeSourceUrl": "https://provenanceleeinteriors.com/contact/",
+      "locality": "Charleston",
+      "postalCode": "29403",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "Provenance Lee Interiors completed Fontenay Place and Julian Price Estate.",
+        "about": "Provenance Lee Interiors keeps an office at 677 King Street, Charleston, SC 29403. Provenance Lee Interiors designs residential interiors and historic renovations.",
+        "style": "Provenance Lee Interiors completed Julian Price Estate. Provenance Lee Interiors renovated the dining room of the 1920s Tudor house.",
+        "services": [
+          "Interior design",
+          "Historic preservation",
+          "Residential"
+        ],
+        "sourceUrl": "https://provenanceleeinteriors.com/contact/",
+        "homepageScreenshot": {
+          "src": "/directory/charleston-south-carolina-provenance-lee-interiors.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Fontenay Place",
+            "location": "Carolina coast",
+            "year": "Year not stated",
+            "summary": "Provenance Lee Interiors completed Fontenay Place. Provenance Lee Interiors reworked the floor plan and used a blue palette throughout the coastal house.",
+            "sourceUrl": "https://provenanceleeinteriors.com/portfolio/fontenay-place-charleston-interior-design/",
+            "image": null
+          },
+          {
+            "name": "Julian Price Estate",
+            "location": "Charleston, SC",
+            "year": "Year not stated",
+            "summary": "Provenance Lee Interiors completed Julian Price Estate. Provenance Lee Interiors renovated the dining room of the 1920s Tudor house with a crystal chandelier and silver leaf ceiling.",
+            "sourceUrl": "https://provenanceleeinteriors.com/portfolio/julian-price-estate-charleston-interior-design/",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "interior-design": [
+            {
+              "name": "Fontenay Place",
+              "location": "Carolina coast",
+              "year": "Year not stated",
+              "summary": "Provenance Lee Interiors completed Fontenay Place. Provenance Lee Interiors reworked the floor plan and used a blue palette throughout the coastal house.",
+              "sourceUrl": "https://provenanceleeinteriors.com/portfolio/fontenay-place-charleston-interior-design/",
+              "image": null
+            },
+            {
+              "name": "Julian Price Estate",
+              "location": "Charleston, SC",
+              "year": "Year not stated",
+              "summary": "Provenance Lee Interiors completed Julian Price Estate. Provenance Lee Interiors renovated the dining room of the 1920s Tudor house with a crystal chandelier and silver leaf ceiling.",
+              "sourceUrl": "https://provenanceleeinteriors.com/portfolio/julian-price-estate-charleston-interior-design/",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "pwd-studio",
+      "name": "PWD Studio",
+      "website": "https://www.pwdstudio.com/",
+      "summary": "PWD Studio completed Beyond the Pines and Reviving Thomas.",
+      "office": "774 S Shelmore Blvd., Ste 110, Mount Pleasant, SC 29464",
+      "officeSourceUrl": "https://www.pwdstudio.com/contact",
+      "locality": "Mount Pleasant",
+      "postalCode": "29464",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "PWD Studio completed Beyond the Pines and Reviving Thomas.",
+        "about": "PWD Studio keeps an office at 774 S Shelmore Blvd., Ste 110, Mount Pleasant, SC 29464. PWD Studio designs residential interiors and historic renovations.",
+        "style": "PWD Studio completed Reviving Thomas. PWD Studio restored a circa 1830s Charleston single house and furnished the rooms.",
+        "services": [
+          "Interior design",
+          "Residential",
+          "Historic preservation"
+        ],
+        "sourceUrl": "https://www.pwdstudio.com/contact",
+        "homepageScreenshot": {
+          "src": "/directory/charleston-south-carolina-pwd-studio.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Beyond the Pines",
+            "location": "Mount Pleasant, SC",
+            "year": "Year not stated",
+            "summary": "PWD Studio completed Beyond the Pines. PWD Studio designed the interiors of a new family house with oak passageways, a double-island kitchen, and rooms planned around daily use.",
+            "sourceUrl": "https://www.pwdstudio.com/portfolio/beyond-the-pines",
+            "image": null
+          },
+          {
+            "name": "Reviving Thomas",
+            "location": "Charleston, SC",
+            "year": "Year not stated",
+            "summary": "PWD Studio completed Reviving Thomas. PWD Studio restored a circa 1830s Charleston single house and furnished the interiors.",
+            "sourceUrl": "https://www.pwdstudio.com/portfolio/reviving-thomas",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "interior-design": [
+            {
+              "name": "Beyond the Pines",
+              "location": "Mount Pleasant, SC",
+              "year": "Year not stated",
+              "summary": "PWD Studio completed Beyond the Pines. PWD Studio designed the interiors of a new family house with oak passageways, a double-island kitchen, and rooms planned around daily use.",
+              "sourceUrl": "https://www.pwdstudio.com/portfolio/beyond-the-pines",
+              "image": null
+            },
+            {
+              "name": "Reviving Thomas",
+              "location": "Charleston, SC",
+              "year": "Year not stated",
+              "summary": "PWD Studio completed Reviving Thomas. PWD Studio restored a circa 1830s Charleston single house and furnished the interiors.",
+              "sourceUrl": "https://www.pwdstudio.com/portfolio/reviving-thomas",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "chd-interiors",
+      "name": "CHD Interiors",
+      "website": "https://chdinteriors.com/",
+      "summary": "CHD Interiors completed Historic Downtown Charleston Home and Charleston SC Penthouse.",
+      "office": "280 West Coleman Blvd., Mount Pleasant, SC 29464",
+      "officeSourceUrl": "https://chdinteriors.com/contact/",
+      "locality": "Mount Pleasant",
+      "postalCode": "29464",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "CHD Interiors completed Historic Downtown Charleston Home and Charleston SC Penthouse.",
+        "about": "CHD Interiors keeps an office at 280 West Coleman Blvd., Mount Pleasant, SC 29464. CHD Interiors designs residential interiors.",
+        "style": "CHD Interiors completed Charleston SC Penthouse. CHD Interiors furnished the downtown apartment, including the living room, office, and main suite.",
+        "services": [
+          "Interior design",
+          "Residential"
+        ],
+        "sourceUrl": "https://chdinteriors.com/contact/",
+        "homepageScreenshot": {
+          "src": "/directory/charleston-south-carolina-chd-interiors.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Historic Downtown Charleston Home",
+            "location": "Charleston, SC",
+            "year": "Year not stated",
+            "summary": "CHD Interiors completed Historic Downtown Charleston Home. CHD Interiors combined colorful art with neutral finishes in the downtown house.",
+            "sourceUrl": "https://www.chdinteriors.com/portfolio-items/home-in-charleston-sc/",
+            "image": null
+          },
+          {
+            "name": "Charleston SC Penthouse",
+            "location": "Charleston, SC",
+            "year": "Year not stated",
+            "summary": "CHD Interiors completed Charleston SC Penthouse. CHD Interiors furnished the penthouse, including the living room, office, guest rooms, and main suite.",
+            "sourceUrl": "https://www.chdinteriors.com/portfolio-items/charleston-sc-penthouse/",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "interior-design": [
+            {
+              "name": "Historic Downtown Charleston Home",
+              "location": "Charleston, SC",
+              "year": "Year not stated",
+              "summary": "CHD Interiors completed Historic Downtown Charleston Home. CHD Interiors combined colorful art with neutral finishes in the downtown house.",
+              "sourceUrl": "https://www.chdinteriors.com/portfolio-items/home-in-charleston-sc/",
+              "image": null
+            },
+            {
+              "name": "Charleston SC Penthouse",
+              "location": "Charleston, SC",
+              "year": "Year not stated",
+              "summary": "CHD Interiors completed Charleston SC Penthouse. CHD Interiors furnished the penthouse, including the living room, office, guest rooms, and main suite.",
+              "sourceUrl": "https://www.chdinteriors.com/portfolio-items/charleston-sc-penthouse/",
+              "image": null
+            }
+          ]
+        }
+      }
     },
     {
       "slug": "greenbergfarrow-charleston",
       "name": "GreenbergFarrow",
       "website": "https://greenbergfarrow.com/",
-      "summary": "The Charleston office is named on the practice pages. Office recorded at 22 Westedge Street, Suite 500, Charleston, SC 29403.",
+      "summary": "GreenbergFarrow completed MUSC Concierge and Primary Care and Coastal Dermatology.",
       "office": "22 Westedge Street, Suite 500, Charleston, SC 29403",
       "officeSourceUrl": "https://greenbergfarrow.com/connect/",
       "locality": "Charleston",
@@ -140,21 +2351,412 @@
       "registration": "Architect registration: Not verified.",
       "registrationStatus": "unverified",
       "licenseNumber": null,
-      "checked": "29 December 2026"
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "National",
+        "hook": "GreenbergFarrow completed MUSC Concierge and Primary Care and Coastal Dermatology.",
+        "about": "GreenbergFarrow keeps a Charleston office at 22 Westedge Street, Suite 500, Charleston, SC 29403. GreenbergFarrow designs healthcare clinics and medical office interiors.",
+        "style": "GreenbergFarrow completed MUSC Concierge and Primary Care. GreenbergFarrow fitted a 6,500 square foot Mount Pleasant suite for primary care and concierge medicine.",
+        "services": [
+          "Architecture",
+          "Interior design",
+          "Healthcare"
+        ],
+        "sourceUrl": "https://greenbergfarrow.com/connect/",
+        "homepageScreenshot": {
+          "src": "/directory/charleston-south-carolina-greenbergfarrow-charleston.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "MUSC Concierge and Primary Care",
+            "location": "Mount Pleasant, SC",
+            "year": "Year not stated",
+            "summary": "GreenbergFarrow completed MUSC Concierge and Primary Care. GreenbergFarrow designed a 6,500 square foot clinic with primary care and concierge exam rooms.",
+            "sourceUrl": "https://greenbergfarrow.com/project/musc-concierge-and-primary-care/",
+            "image": null
+          },
+          {
+            "name": "Coastal Dermatology",
+            "location": "Myrtle Beach, SC",
+            "year": "Year not stated",
+            "summary": "GreenbergFarrow completed Coastal Dermatology. GreenbergFarrow designed the clinic build-out and later expansion for dermatology and Mohs surgery.",
+            "sourceUrl": "https://greenbergfarrow.com/project/coastal-dermatology/",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "healthcare": [
+            {
+              "name": "MUSC Concierge and Primary Care",
+              "location": "Mount Pleasant, SC",
+              "year": "Year not stated",
+              "summary": "GreenbergFarrow completed MUSC Concierge and Primary Care. GreenbergFarrow designed a 6,500 square foot clinic with primary care and concierge exam rooms.",
+              "sourceUrl": "https://greenbergfarrow.com/project/musc-concierge-and-primary-care/",
+              "image": null
+            },
+            {
+              "name": "Coastal Dermatology",
+              "location": "Myrtle Beach, SC",
+              "year": "Year not stated",
+              "summary": "GreenbergFarrow completed Coastal Dermatology. GreenbergFarrow designed the clinic build-out and later expansion for dermatology and Mohs surgery.",
+              "sourceUrl": "https://greenbergfarrow.com/project/coastal-dermatology/",
+              "image": null
+            }
+          ]
+        }
+      }
     },
     {
-      "slug": "kevan-hoertdoerfer-architects",
-      "name": "Kevan Hoertdoerfer Architects",
-      "website": "https://hoertdoerferarchitects.com/",
-      "summary": "Kevan Hoertdoerfer, AIA (Principal) is named on the practice pages. Office recorded at 538 King Street, Charleston, SC 29403.",
-      "office": "538 King Street, Charleston, SC 29403",
-      "officeSourceUrl": "https://www.mapquest.com/us/south-carolina/kevan-hoertdoerfer-architects-350300481",
+      "slug": "coast-architects",
+      "name": "Coast Architects",
+      "website": "https://coastarchitects.net/",
+      "summary": "Coast Architects completed Palmetto Digestive, The Southeastern Spine Institute, and Physicians' Eye Surgery Center.",
+      "office": "671 St Andrews Blvd, Charleston, SC 29407",
+      "officeSourceUrl": "https://coastarchitects.net/",
+      "locality": "Charleston",
+      "postalCode": "29407",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "Coast Architects completed Palmetto Digestive, The Southeastern Spine Institute, and Physicians' Eye Surgery Center.",
+        "about": "Coast Architects keeps an office at 671 St Andrews Blvd, Charleston, SC 29407. Coast Architects designs medical offices, clinics, and commercial buildings.",
+        "style": "Coast Architects completed Palmetto Digestive. Coast Architects designed a Mount Pleasant clinic and endoscopy center with procedure rooms and recovery bays.",
+        "services": [
+          "Architecture",
+          "Interior design",
+          "Healthcare",
+          "Commercial"
+        ],
+        "sourceUrl": "https://coastarchitects.net/",
+        "homepageScreenshot": {
+          "src": "/directory/charleston-south-carolina-coast-architects.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Palmetto Digestive",
+            "location": "Mount Pleasant, SC",
+            "year": "2021",
+            "summary": "Coast Architects completed Palmetto Digestive. Coast Architects designed an 8,900 square foot clinic and endoscopy center.",
+            "sourceUrl": "https://coastarchitects.net/project/palmetto-digestive/",
+            "image": null
+          },
+          {
+            "name": "The Southeastern Spine Institute",
+            "location": "Mount Pleasant, SC",
+            "year": "2012",
+            "summary": "Coast Architects completed The Southeastern Spine Institute. Coast Architects designed an 18,000 square foot medical office with MRI, X-ray, and physical therapy.",
+            "sourceUrl": "https://coastarchitects.net/project/the-southeastern-spine-institute/",
+            "image": null
+          },
+          {
+            "name": "Physicians' Eye Surgery Center",
+            "location": "Charleston, SC",
+            "year": "2006",
+            "summary": "Coast Architects completed Physicians' Eye Surgery Center. Coast Architects designed an eye surgery center in Charleston.",
+            "sourceUrl": "https://coastarchitects.net/project/physicians-eye-surgery-center/",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "healthcare": [
+            {
+              "name": "Palmetto Digestive",
+              "location": "Mount Pleasant, SC",
+              "year": "2021",
+              "summary": "Coast Architects completed Palmetto Digestive. Coast Architects designed an 8,900 square foot clinic and endoscopy center.",
+              "sourceUrl": "https://coastarchitects.net/project/palmetto-digestive/",
+              "image": null
+            },
+            {
+              "name": "The Southeastern Spine Institute",
+              "location": "Mount Pleasant, SC",
+              "year": "2012",
+              "summary": "Coast Architects completed The Southeastern Spine Institute. Coast Architects designed an 18,000 square foot medical office with MRI, X-ray, and physical therapy.",
+              "sourceUrl": "https://coastarchitects.net/project/the-southeastern-spine-institute/",
+              "image": null
+            },
+            {
+              "name": "Physicians' Eye Surgery Center",
+              "location": "Charleston, SC",
+              "year": "2006",
+              "summary": "Coast Architects completed Physicians' Eye Surgery Center. Coast Architects designed an eye surgery center in Charleston.",
+              "sourceUrl": "https://coastarchitects.net/project/physicians-eye-surgery-center/",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "novus-architects",
+      "name": "Novus Architects",
+      "website": "https://novusarchitects.com/",
+      "summary": "Novus Architects completed Roper Rehabilitation Hospital, Hope Lodge, and Southeastern Spine Institute.",
+      "office": "532 King Street, Suite B, Charleston, SC 29403",
+      "officeSourceUrl": "https://novusarchitects.com/contact/",
       "locality": "Charleston",
       "postalCode": "29403",
       "registration": "Architect registration: Not verified.",
       "registrationStatus": "unverified",
       "licenseNumber": null,
-      "checked": "29 December 2026"
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "Novus Architects completed Roper Rehabilitation Hospital, Hope Lodge, and Southeastern Spine Institute.",
+        "about": "Novus Architects keeps a Charleston office at 532 King Street, Suite B, Charleston, SC 29403. Novus Architects designs hospitals, clinics, and healthcare renovations.",
+        "style": "Novus Architects completed Roper Rehabilitation Hospital. Novus Architects designed the Charleston rehabilitation hospital for Roper St. Francis.",
+        "services": [
+          "Architecture",
+          "Interior design",
+          "Healthcare"
+        ],
+        "sourceUrl": "https://novusarchitects.com/contact/",
+        "homepageScreenshot": {
+          "src": "/directory/charleston-south-carolina-novus-architects.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Roper Rehabilitation Hospital",
+            "location": "Charleston, SC",
+            "year": "2010",
+            "summary": "Novus Architects completed Roper Rehabilitation Hospital. Novus Architects designed the rehabilitation hospital for Roper St. Francis.",
+            "sourceUrl": "https://novusarchitects.com/portfolio/roper-rehabilitation-hospital/",
+            "image": null
+          },
+          {
+            "name": "Hope Lodge",
+            "location": "Charleston, SC",
+            "year": "2008",
+            "summary": "Novus Architects completed Hope Lodge. Novus Architects designed the American Cancer Society Hope Lodge in Charleston.",
+            "sourceUrl": "https://novusarchitects.com/portfolio/american-cancer-society-hope-lodge/",
+            "image": null
+          },
+          {
+            "name": "Southeastern Spine Institute",
+            "location": "Mount Pleasant, SC",
+            "year": "2020",
+            "summary": "Novus Architects completed Southeastern Spine Institute. Novus Architects designed the Mount Pleasant spine clinic.",
+            "sourceUrl": "https://novusarchitects.com/portfolio/southeastern-spine-institute/",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "healthcare": [
+            {
+              "name": "Roper Rehabilitation Hospital",
+              "location": "Charleston, SC",
+              "year": "2010",
+              "summary": "Novus Architects completed Roper Rehabilitation Hospital. Novus Architects designed the rehabilitation hospital for Roper St. Francis.",
+              "sourceUrl": "https://novusarchitects.com/portfolio/roper-rehabilitation-hospital/",
+              "image": null
+            },
+            {
+              "name": "Hope Lodge",
+              "location": "Charleston, SC",
+              "year": "2008",
+              "summary": "Novus Architects completed Hope Lodge. Novus Architects designed the American Cancer Society Hope Lodge in Charleston.",
+              "sourceUrl": "https://novusarchitects.com/portfolio/american-cancer-society-hope-lodge/",
+              "image": null
+            },
+            {
+              "name": "Southeastern Spine Institute",
+              "location": "Mount Pleasant, SC",
+              "year": "2020",
+              "summary": "Novus Architects completed Southeastern Spine Institute. Novus Architects designed the Mount Pleasant spine clinic.",
+              "sourceUrl": "https://novusarchitects.com/portfolio/southeastern-spine-institute/",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "little-charleston",
+      "name": "Little Diversified Architectural Consulting",
+      "website": "https://www.littleonline.com/",
+      "summary": "Little completed Cape Fear Valley Medical Center Expansion and West Ashley Center for Advanced Studies.",
+      "office": "1360 Truxtun Ave, Suite 200, North Charleston, SC 29405",
+      "officeSourceUrl": "https://www.littleonline.com/offices/charleston/",
+      "locality": "North Charleston",
+      "postalCode": "29405",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "National",
+        "hook": "Little completed Cape Fear Valley Medical Center Expansion and West Ashley Center for Advanced Studies.",
+        "about": "Little keeps a Charleston office at 1360 Truxtun Ave, Suite 200, North Charleston, SC 29405. Little designs healthcare buildings and schools.",
+        "style": "Little completed West Ashley Center for Advanced Studies. Little designed maker labs and career programs for Charleston County School District.",
+        "services": [
+          "Architecture",
+          "Interior architecture",
+          "Healthcare",
+          "Education"
+        ],
+        "sourceUrl": "https://www.littleonline.com/offices/charleston/",
+        "homepageScreenshot": {
+          "src": "/directory/charleston-south-carolina-little-charleston.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Cape Fear Valley Medical Center Expansion",
+            "location": "Fayetteville, NC",
+            "year": "Year not stated",
+            "summary": "Little completed Cape Fear Valley Medical Center Expansion. Little added two stories and nearly 100 beds to the Valley Pavilion.",
+            "sourceUrl": "https://www.littleonline.com/work/project/cape-fear-valley-health-system/",
+            "image": null
+          },
+          {
+            "name": "Orlando Health South Lake Hospital",
+            "location": "Leesburg, FL",
+            "year": "Year not stated",
+            "summary": "Little completed Orlando Health South Lake Hospital. Little designed an ambulatory campus with an emergency department, diagnostics, and a medical office building.",
+            "sourceUrl": "https://www.littleonline.com/work/project/south-lake-hospital-blue-cedar/",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "healthcare": [
+            {
+              "name": "Cape Fear Valley Medical Center Expansion",
+              "location": "Fayetteville, NC",
+              "year": "Year not stated",
+              "summary": "Little completed Cape Fear Valley Medical Center Expansion. Little added two stories and nearly 100 beds to the Valley Pavilion.",
+              "sourceUrl": "https://www.littleonline.com/work/project/cape-fear-valley-health-system/",
+              "image": null
+            },
+            {
+              "name": "Orlando Health South Lake Hospital",
+              "location": "Leesburg, FL",
+              "year": "Year not stated",
+              "summary": "Little completed Orlando Health South Lake Hospital. Little designed an ambulatory campus with an emergency department, diagnostics, and a medical office building.",
+              "sourceUrl": "https://www.littleonline.com/work/project/south-lake-hospital-blue-cedar/",
+              "image": null
+            }
+          ],
+          "education-civic": [
+            {
+              "name": "West Ashley Center for Advanced Studies",
+              "location": "Charleston, SC",
+              "year": "Year not stated",
+              "summary": "Little completed West Ashley Center for Advanced Studies. Little designed an 84,415 square foot career and technical school for Charleston County School District.",
+              "sourceUrl": "https://www.littleonline.com/work/project/west-ashley-center-for-advanced-studies/",
+              "image": null
+            },
+            {
+              "name": "Founders Hall, University of South Carolina Lancaster",
+              "location": "Lancaster, SC",
+              "year": "Year not stated",
+              "summary": "Little completed Founders Hall at the University of South Carolina Lancaster. Little designed a 39,622 square foot academic building with classrooms and a lecture hall.",
+              "sourceUrl": "https://www.littleonline.com/work/project/usc-lancaster/",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "moseley-architects-charleston",
+      "name": "Moseley Architects",
+      "website": "https://www.moseleydesigns.com/",
+      "summary": "Moseley completed Charleston County Juvenile Detention Center, Camden Elementary School, and the University of South Carolina Upstate Library Expansion.",
+      "office": "997 Morrison Drive, Suite 601, Charleston, SC 29403",
+      "officeSourceUrl": "https://www.moseleydesigns.com/contact",
+      "locality": "Charleston",
+      "postalCode": "29403",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "National",
+        "hook": "Moseley completed Charleston County Juvenile Detention Center, Camden Elementary School, and the University of South Carolina Upstate Library Expansion.",
+        "about": "Moseley keeps a Charleston office at 997 Morrison Drive, Suite 601, Charleston, SC 29403. Moseley designs schools, libraries, and civic buildings.",
+        "style": "Moseley completed Charleston County Juvenile Detention Center. Moseley used carpeted halls, lounges, and daylight in the North Charleston facility.",
+        "services": [
+          "Architecture",
+          "Interior design",
+          "Education",
+          "Civic"
+        ],
+        "sourceUrl": "https://www.moseleydesigns.com/contact",
+        "homepageScreenshot": {
+          "src": "/directory/charleston-south-carolina-moseley-architects-charleston.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Charleston County Juvenile Detention Center",
+            "location": "North Charleston, SC",
+            "year": "Year not stated",
+            "summary": "Moseley completed Charleston County Juvenile Detention Center. Moseley designed a 29,409 square foot juvenile facility with housing units, classrooms, and a medical suite.",
+            "sourceUrl": "https://www.moseleydesigns.com/projects/charleston-juvenile-detention-sc",
+            "image": null
+          },
+          {
+            "name": "Camden Elementary School",
+            "location": "Camden, SC",
+            "year": "Year not stated",
+            "summary": "Moseley completed Camden Elementary School. Moseley designed a 92,018 square foot replacement school for 800 students.",
+            "sourceUrl": "https://www.moseleydesigns.com/projects/camden-elementary-sc",
+            "image": null
+          },
+          {
+            "name": "University of South Carolina Upstate Library Expansion",
+            "location": "Spartanburg, SC",
+            "year": "Year not stated",
+            "summary": "Moseley completed the University of South Carolina Upstate Library Expansion. Moseley designed a 24,000 square foot addition and renovated 3,000 square feet of the existing library.",
+            "sourceUrl": "https://www.moseleydesigns.com/projects/usc-upstate-library-sc",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "education-civic": [
+            {
+              "name": "Charleston County Juvenile Detention Center",
+              "location": "North Charleston, SC",
+              "year": "Year not stated",
+              "summary": "Moseley completed Charleston County Juvenile Detention Center. Moseley designed a 29,409 square foot juvenile facility with housing units, classrooms, and a medical suite.",
+              "sourceUrl": "https://www.moseleydesigns.com/projects/charleston-juvenile-detention-sc",
+              "image": null
+            },
+            {
+              "name": "Camden Elementary School",
+              "location": "Camden, SC",
+              "year": "Year not stated",
+              "summary": "Moseley completed Camden Elementary School. Moseley designed a 92,018 square foot replacement school for 800 students.",
+              "sourceUrl": "https://www.moseleydesigns.com/projects/camden-elementary-sc",
+              "image": null
+            },
+            {
+              "name": "University of South Carolina Upstate Library Expansion",
+              "location": "Spartanburg, SC",
+              "year": "Year not stated",
+              "summary": "Moseley completed the University of South Carolina Upstate Library Expansion. Moseley designed a 24,000 square foot addition and renovated 3,000 square feet of the existing library.",
+              "sourceUrl": "https://www.moseleydesigns.com/projects/usc-upstate-library-sc",
+              "image": null
+            }
+          ]
+        }
+      }
     }
   ],
   "categories": [
@@ -164,42 +2766,68 @@
       "title": "Best residential architects in Charleston, South Carolina",
       "card": "Houses, apartments, and residential buildings.",
       "summary": "Houses, apartments, and residential buildings. A firm is listed only with a named completed project in this category.",
+      "intro": "Charleston residential work includes downtown houses, beach houses, and apartment buildings. Each listed firm has a Charleston metro street office and dedicated pages for completed residential projects.",
+      "methodology": "A firm is listed only with a verified street office in the Charleston metro and two or three named completed residential projects on dedicated project pages. Unbuilt, in-progress, and future-tense projects are left out.",
       "firms": [
         {
           "slug": "ls3p-charleston",
-          "evidence": "Courier Square Phase 2, a completed residential project.",
+          "evidence": "Courier Square Phase 2, a completed project.",
           "projectName": "Courier Square Phase 2",
           "projectUrl": "https://www.ls3p.com/portfolio/courier-square-phase-2/"
         },
         {
           "slug": "mcmillan-pazdan-smith-charleston",
-          "evidence": "City of Charleston Lowline Affordable Housing, a completed residential project.",
-          "projectName": "City of Charleston Lowline Affordable Housing",
-          "projectUrl": "https://www.mcmillanpazdansmith.com/project/city-of-charleston-lowline-affordable-housing/"
-        },
-        {
-          "slug": "liollio-architecture",
-          "evidence": "Josiah Smith Tennent House c.1859, a completed residential project.",
-          "projectName": "Josiah Smith Tennent House c.1859",
-          "projectUrl": "https://www.liollio.com/josiah-smith-tennent-house"
+          "evidence": "Williams Terrace Senior Housing, a completed project.",
+          "projectName": "Williams Terrace Senior Housing",
+          "projectUrl": "https://www.mcmillanpazdansmith.com/project/williams-terrace-senior-housing/"
         },
         {
           "slug": "bello-garris-architects",
-          "evidence": "Legare Street Residence, a completed residential project.",
+          "evidence": "Legare Street Residence, a completed project.",
           "projectName": "Legare Street Residence",
           "projectUrl": "https://bellogarris.com/project/legare-street-residence/"
         },
         {
           "slug": "goff-dantonio-associates",
-          "evidence": "577 Meeting Street, a completed residential project.",
+          "evidence": "577 Meeting Street, a completed project.",
           "projectName": "577 Meeting Street",
           "projectUrl": "https://www.goffdantonio.com/work/residential/577-meeting-street"
         },
         {
           "slug": "kevan-hoertdoerfer-architects",
-          "evidence": "SKY Residence, a completed residential project.",
-          "projectName": "SKY Residence",
-          "projectUrl": "https://hoertdoerferarchitects.com/dwell-magazines-big-idea-sky-residence/"
+          "evidence": "Sky Residence, a completed project.",
+          "projectName": "Sky Residence",
+          "projectUrl": "https://hoertdoerferarchitects.com/sky-residence/"
+        },
+        {
+          "slug": "caplea-coe-architects",
+          "evidence": "Folly Tower House, a completed project.",
+          "projectName": "Folly Tower House",
+          "projectUrl": "https://www.capleacoe.com/folly-beach-tower-house"
+        },
+        {
+          "slug": "b-studio-architecture",
+          "evidence": "Dingle Street Home, a completed project.",
+          "projectName": "Dingle Street Home",
+          "projectUrl": "https://bstudioarch.com/portfolio/dingle-street-home/"
+        },
+        {
+          "slug": "anderson-studio",
+          "evidence": "River Watch, a completed project.",
+          "projectName": "River Watch",
+          "projectUrl": "https://www.theandersonstudio.com/project/river-watch/"
+        },
+        {
+          "slug": "glenn-keyes-architects",
+          "evidence": "51 East Bay Street, a completed project.",
+          "projectName": "51 East Bay Street",
+          "projectUrl": "https://glennkeyesarchitects.com/51-east-bay-street"
+        },
+        {
+          "slug": "simons-young-associates",
+          "evidence": "Switzer House, a completed project.",
+          "projectName": "Switzer House",
+          "projectUrl": "https://www.youngandwales.com/switzer-house"
         }
       ]
     },
@@ -209,48 +2837,74 @@
       "title": "Best commercial architects in Charleston, South Carolina",
       "card": "Offices, hotels, shops, and workplace buildings.",
       "summary": "Offices, hotels, shops, and workplace buildings. A firm is listed only with a named completed project in this category.",
+      "intro": "Charleston commercial work includes hotels, offices, restaurants, and mixed-use buildings. Each listed firm has a Charleston metro street office and dedicated pages for completed commercial projects.",
+      "methodology": "A firm is listed only with a verified street office in the Charleston metro and two or three named completed commercial projects on dedicated project pages.",
       "firms": [
         {
           "slug": "ls3p-charleston",
-          "evidence": "The Nickel Hotel, a completed commercial project.",
-          "projectName": "The Nickel Hotel",
-          "projectUrl": "https://www.ls3p.com/portfolio/the-nickel/"
+          "evidence": "The Pinch Hotel, a completed project.",
+          "projectName": "The Pinch Hotel",
+          "projectUrl": "https://www.ls3p.com/portfolio/the-pinch/"
         },
         {
           "slug": "mcmillan-pazdan-smith-charleston",
-          "evidence": "The Dewberry Hotel, a completed commercial project.",
+          "evidence": "The Dewberry Hotel, a completed project.",
           "projectName": "The Dewberry Hotel",
           "projectUrl": "https://www.mcmillanpazdansmith.com/project/the-dewberry-hotel/"
         },
         {
           "slug": "liollio-architecture",
-          "evidence": "Brighton Park Swim Club at Nexton, a completed commercial project.",
-          "projectName": "Brighton Park Swim Club at Nexton",
-          "projectUrl": "https://www.liollio.com/brighton-park-swim-club"
+          "evidence": "Pinnacle Bank Corporate Headquarters, a completed project.",
+          "projectName": "Pinnacle Bank Corporate Headquarters",
+          "projectUrl": "https://www.liollio.com/pinnacle-bank"
         },
         {
           "slug": "smha-charleston",
-          "evidence": "The Hub at Point Hope, a completed commercial project.",
+          "evidence": "The Hub at Point Hope, a completed project.",
           "projectName": "The Hub at Point Hope",
           "projectUrl": "https://www.smha.com/the-hub-at-point-hope"
         },
         {
           "slug": "bello-garris-architects",
-          "evidence": "Linguard Mixed Use, a completed commercial project.",
+          "evidence": "Linguard Mixed Use, a completed project.",
           "projectName": "Linguard Mixed Use",
           "projectUrl": "https://bellogarris.com/project/linguard-mixed-use/"
         },
         {
           "slug": "goff-dantonio-associates",
-          "evidence": "102 President Street, a completed commercial project.",
+          "evidence": "102 President Street, a completed project.",
           "projectName": "102 President Street",
           "projectUrl": "https://www.goffdantonio.com/work/mixed-use/102-president-street"
         },
         {
           "slug": "kevan-hoertdoerfer-architects",
-          "evidence": "Ink N Ivy, a completed commercial project.",
+          "evidence": "Ink N Ivy, a completed project.",
           "projectName": "Ink N Ivy",
           "projectUrl": "https://hoertdoerferarchitects.com/ink-n-ivy/"
+        },
+        {
+          "slug": "b-studio-architecture",
+          "evidence": "Poogan's Smokehouse, a completed project.",
+          "projectName": "Poogan's Smokehouse",
+          "projectUrl": "https://bstudioarch.com/portfolio/poogans-smokehouse/"
+        },
+        {
+          "slug": "gba-architecture",
+          "evidence": "83 Mary Street, a completed project.",
+          "projectName": "83 Mary Street",
+          "projectUrl": "https://www.gbaarchitecture.com/83-mary-street"
+        },
+        {
+          "slug": "glenn-keyes-architects",
+          "evidence": "William Aiken House, a completed project.",
+          "projectName": "William Aiken House",
+          "projectUrl": "https://glennkeyesarchitects.com/william-aiken-house"
+        },
+        {
+          "slug": "simons-young-associates",
+          "evidence": "King Street Mixed Use, a completed project.",
+          "projectName": "King Street Mixed Use",
+          "projectUrl": "https://www.youngandwales.com/kingstreetmixeduse"
         }
       ]
     },
@@ -260,36 +2914,98 @@
       "title": "Best interior designers in Charleston, South Carolina",
       "card": "Practices with a named completed interior project.",
       "summary": "Practices with a named completed interior project. A firm is listed only with a named completed project in this category.",
+      "intro": "Charleston interior work includes houses, offices, restaurants, and hotels. Each listed firm has a Charleston metro street office and dedicated pages for completed interior projects.",
+      "methodology": "A firm is listed only with a verified street office in the Charleston metro and two or three named completed interior projects on dedicated project pages. Projects credited to another interior designer are left out.",
       "firms": [
         {
           "slug": "ls3p-charleston",
-          "evidence": "The Nickel Hotel, a completed interior project.",
-          "projectName": "The Nickel Hotel",
-          "projectUrl": "https://www.ls3p.com/portfolio/the-nickel/"
+          "evidence": "PURE Insurance Office Upfit, a completed project.",
+          "projectName": "PURE Insurance Office Upfit",
+          "projectUrl": "https://www.ls3p.com/portfolio/pure-insurance-office-upfit/"
         },
         {
           "slug": "mcmillan-pazdan-smith-charleston",
-          "evidence": "The Dewberry Hotel, a completed interior project.",
-          "projectName": "The Dewberry Hotel",
-          "projectUrl": "https://www.mcmillanpazdansmith.com/project/the-dewberry-hotel/"
+          "evidence": "Choate Construction, a completed project.",
+          "projectName": "Choate Construction",
+          "projectUrl": "https://www.mcmillanpazdansmith.com/project/choate-construction/"
         },
         {
           "slug": "bello-garris-architects",
-          "evidence": "Legare Street Residence, a completed interior project.",
-          "projectName": "Legare Street Residence",
-          "projectUrl": "https://bellogarris.com/project/legare-street-residence/"
+          "evidence": "Patten Seed Corporate Office, a completed project.",
+          "projectName": "Patten Seed Corporate Office",
+          "projectUrl": "https://bellogarris.com/project/patten-seed-corporate-office/"
         },
         {
-          "slug": "goff-dantonio-associates",
-          "evidence": "Society Street Building, a completed interior project.",
-          "projectName": "Society Street Building",
-          "projectUrl": "https://www.goffdantonio.com/work/hospitality/society-street-building"
+          "slug": "smha-charleston",
+          "evidence": "The Hub at Point Hope, a completed project.",
+          "projectName": "The Hub at Point Hope",
+          "projectUrl": "https://www.smha.com/the-hub-at-point-hope"
         },
         {
           "slug": "kevan-hoertdoerfer-architects",
-          "evidence": "Ink N Ivy, a completed interior project.",
+          "evidence": "Ink N Ivy, a completed project.",
           "projectName": "Ink N Ivy",
           "projectUrl": "https://hoertdoerferarchitects.com/ink-n-ivy/"
+        },
+        {
+          "slug": "b-studio-architecture",
+          "evidence": "Poogan's Smokehouse, a completed project.",
+          "projectName": "Poogan's Smokehouse",
+          "projectUrl": "https://bstudioarch.com/portfolio/poogans-smokehouse/"
+        },
+        {
+          "slug": "gba-architecture",
+          "evidence": "Beemok Hospitality Collection Office Upfit, a completed project.",
+          "projectName": "Beemok Hospitality Collection Office Upfit",
+          "projectUrl": "https://www.gbaarchitecture.com/beemok-hospitality"
+        },
+        {
+          "slug": "lauren-sanchez-design",
+          "evidence": "Preservation with Purpose, a completed project.",
+          "projectName": "Preservation with Purpose",
+          "projectUrl": "https://www.laurensanchezdesign.com/portfolio-collections/my-portfolio/preservation-with-purpose"
+        },
+        {
+          "slug": "claudia-leonard-interiors",
+          "evidence": "Downtown Charleston Bachelor Pad, a completed project.",
+          "projectName": "Downtown Charleston Bachelor Pad",
+          "projectUrl": "https://www.claudialeonardinteriors.com/portfolio/charleston-bachelor-pad-condo"
+        },
+        {
+          "slug": "cortney-bishop-design",
+          "evidence": "The Cape on Kiawah, a completed project.",
+          "projectName": "The Cape on Kiawah",
+          "projectUrl": "https://cortneybishop.com/portfolio/the-cape/"
+        },
+        {
+          "slug": "haute-design",
+          "evidence": "Charleston Harbor Resort and Marina, a completed project.",
+          "projectName": "Charleston Harbor Resort and Marina",
+          "projectUrl": "https://hautedesign.com/project/charleston-harbor-resort-and-marina/"
+        },
+        {
+          "slug": "michael-mitchell",
+          "evidence": "Wagener Terrace Cottage, a completed project.",
+          "projectName": "Wagener Terrace Cottage",
+          "projectUrl": "https://www.michaelmitchellinc.com/portfolio/project-one-ephnc-a3a6k-4343r-2btz8"
+        },
+        {
+          "slug": "provenance-lee-interiors",
+          "evidence": "Fontenay Place, a completed project.",
+          "projectName": "Fontenay Place",
+          "projectUrl": "https://provenanceleeinteriors.com/portfolio/fontenay-place-charleston-interior-design/"
+        },
+        {
+          "slug": "pwd-studio",
+          "evidence": "Beyond the Pines, a completed project.",
+          "projectName": "Beyond the Pines",
+          "projectUrl": "https://www.pwdstudio.com/portfolio/beyond-the-pines"
+        },
+        {
+          "slug": "chd-interiors",
+          "evidence": "Historic Downtown Charleston Home, a completed project.",
+          "projectName": "Historic Downtown Charleston Home",
+          "projectUrl": "https://www.chdinteriors.com/portfolio-items/home-in-charleston-sc/"
         }
       ]
     },
@@ -299,30 +3015,68 @@
       "title": "Best healthcare architects in Charleston, South Carolina",
       "card": "Clinics, hospitals, and healthcare buildings.",
       "summary": "Clinics, hospitals, and healthcare buildings. A firm is listed only with a named completed project in this category.",
+      "intro": "Charleston healthcare work includes hospitals, clinics, medical offices, and animal care buildings. Each listed firm has a Charleston metro street office and dedicated pages for completed healthcare projects.",
+      "methodology": "A firm is listed only with a verified street office in the Charleston metro and two or three named completed healthcare projects on dedicated project pages.",
       "firms": [
         {
           "slug": "ls3p-charleston",
-          "evidence": "MUSC Children's Health R. Keith Summey Medical Pavilion, a completed healthcare project.",
+          "evidence": "MUSC Children's Health R. Keith Summey Medical Pavilion, a completed project.",
           "projectName": "MUSC Children's Health R. Keith Summey Medical Pavilion",
           "projectUrl": "https://www.ls3p.com/portfolio/musc-childrens-health-r-keith-summey-medical-pavilion/"
         },
         {
           "slug": "mcmillan-pazdan-smith-charleston",
-          "evidence": "MUSC Health Clements Ferry Pavilion, a completed healthcare project.",
+          "evidence": "MUSC Health Clements Ferry Pavilion, a completed project.",
           "projectName": "MUSC Health Clements Ferry Pavilion",
           "projectUrl": "https://www.mcmillanpazdansmith.com/project/musc-health-clements-ferry-pavilion/"
         },
         {
           "slug": "caplea-coe-architects",
-          "evidence": "SC DHEC Public Health & Environmental Lab, a completed healthcare project.",
-          "projectName": "SC DHEC Public Health & Environmental Lab",
-          "projectUrl": "https://www.capleacoe.com/public-health-lab"
+          "evidence": "MUSC Interim Children's Emergency Department, a completed project.",
+          "projectName": "MUSC Interim Children's Emergency Department",
+          "projectUrl": "https://www.capleacoe.com/musc-interim-childrens-emergency-department"
+        },
+        {
+          "slug": "goff-dantonio-associates",
+          "evidence": "Surgical Associates Office, a completed project.",
+          "projectName": "Surgical Associates Office",
+          "projectUrl": "https://www.goffdantonio.com/work/healthcare/surgical-associates-office"
+        },
+        {
+          "slug": "smha-charleston",
+          "evidence": "MUSC Health East Cooper, a completed project.",
+          "projectName": "MUSC Health East Cooper",
+          "projectUrl": "https://www.smha.com/musc-health-east-cooper"
+        },
+        {
+          "slug": "gba-architecture",
+          "evidence": "Réforme Dermatology, a completed project.",
+          "projectName": "Réforme Dermatology",
+          "projectUrl": "https://www.gbaarchitecture.com/reforme-dermatology"
         },
         {
           "slug": "greenbergfarrow-charleston",
-          "evidence": "MUSC Concierge and Primary Care, a completed healthcare project.",
+          "evidence": "MUSC Concierge and Primary Care, a completed project.",
           "projectName": "MUSC Concierge and Primary Care",
           "projectUrl": "https://greenbergfarrow.com/project/musc-concierge-and-primary-care/"
+        },
+        {
+          "slug": "coast-architects",
+          "evidence": "Palmetto Digestive, a completed project.",
+          "projectName": "Palmetto Digestive",
+          "projectUrl": "https://coastarchitects.net/project/palmetto-digestive/"
+        },
+        {
+          "slug": "novus-architects",
+          "evidence": "Roper Rehabilitation Hospital, a completed project.",
+          "projectName": "Roper Rehabilitation Hospital",
+          "projectUrl": "https://novusarchitects.com/portfolio/roper-rehabilitation-hospital/"
+        },
+        {
+          "slug": "little-charleston",
+          "evidence": "Cape Fear Valley Medical Center Expansion, a completed project.",
+          "projectName": "Cape Fear Valley Medical Center Expansion",
+          "projectUrl": "https://www.littleonline.com/work/project/cape-fear-valley-health-system/"
         }
       ]
     },
@@ -332,36 +3086,80 @@
       "title": "Best education and civic architects in Charleston, South Carolina",
       "card": "Schools, universities, libraries, and public buildings.",
       "summary": "Schools, universities, libraries, and public buildings. A firm is listed only with a named completed project in this category.",
+      "intro": "Charleston education and civic work includes schools, libraries, town halls, and public buildings. Each listed firm has a Charleston metro street office and dedicated pages for completed education or civic projects.",
+      "methodology": "A firm is listed only with a verified street office in the Charleston metro and two or three named completed education or civic projects on dedicated project pages.",
       "firms": [
         {
           "slug": "ls3p-charleston",
-          "evidence": "Charleston County Teddie E. Pryor Social Services Building, a completed education or civic project.",
+          "evidence": "Charleston County Teddie E. Pryor Social Services Building, a completed project.",
           "projectName": "Charleston County Teddie E. Pryor Social Services Building",
           "projectUrl": "https://www.ls3p.com/portfolio/charleston-county-teddie-e-pryor-social-services-building/"
         },
         {
           "slug": "mcmillan-pazdan-smith-charleston",
-          "evidence": "Johns Island Library Renovation, a completed education or civic project.",
-          "projectName": "Johns Island Library Renovation",
-          "projectUrl": "https://www.mcmillanpazdansmith.com/johns-island-library-reopens-shows-off-renovations/"
+          "evidence": "Keith Summey Branch, Charleston County Public Library, a completed project.",
+          "projectName": "Keith Summey Branch, Charleston County Public Library",
+          "projectUrl": "https://www.mcmillanpazdansmith.com/project/keith-summey-branch-charleston-county-public-library/"
         },
         {
           "slug": "liollio-architecture",
-          "evidence": "The Citadel Daniel Library, a completed education or civic project.",
+          "evidence": "The Citadel Daniel Library, a completed project.",
           "projectName": "The Citadel Daniel Library",
           "projectUrl": "https://www.liollio.com/citadel-daniel-library"
         },
         {
           "slug": "smha-charleston",
-          "evidence": "Mount Pleasant Academy, a completed education or civic project.",
+          "evidence": "Mount Pleasant Academy, a completed project.",
           "projectName": "Mount Pleasant Academy",
           "projectUrl": "https://www.smha.com/mount-pleasant-academy"
         },
         {
           "slug": "caplea-coe-architects",
-          "evidence": "Charleston County Consolidated 911 & Emergency Operations Center, a completed education or civic project.",
-          "projectName": "Charleston County Consolidated 911 & Emergency Operations Center",
+          "evidence": "Charleston County Consolidated 911 and Emergency Operations Center, a completed project.",
+          "projectName": "Charleston County Consolidated 911 and Emergency Operations Center",
           "projectUrl": "https://www.capleacoe.com/charleston-county-eoc"
+        },
+        {
+          "slug": "goff-dantonio-associates",
+          "evidence": "Oakland Elementary School, a completed project.",
+          "projectName": "Oakland Elementary School",
+          "projectUrl": "https://www.goffdantonio.com/work/education/oakland-elementary-school"
+        },
+        {
+          "slug": "gba-architecture",
+          "evidence": "Moultrie Middle School, a completed project.",
+          "projectName": "Moultrie Middle School",
+          "projectUrl": "https://www.gbaarchitecture.com/moultrie-middle-school"
+        },
+        {
+          "slug": "bello-garris-architects",
+          "evidence": "The Sandcastle, a completed project.",
+          "projectName": "The Sandcastle",
+          "projectUrl": "https://bellogarris.com/project/the-sandcastle/"
+        },
+        {
+          "slug": "glenn-keyes-architects",
+          "evidence": "Charleston City Market, a completed project.",
+          "projectName": "Charleston City Market",
+          "projectUrl": "https://glennkeyesarchitects.com/charleston-city-market"
+        },
+        {
+          "slug": "simons-young-associates",
+          "evidence": "Aiken Rhett Installation, a completed project.",
+          "projectName": "Aiken Rhett Installation",
+          "projectUrl": "https://www.youngandwales.com/aiken-rhett-installation"
+        },
+        {
+          "slug": "little-charleston",
+          "evidence": "West Ashley Center for Advanced Studies, a completed project.",
+          "projectName": "West Ashley Center for Advanced Studies",
+          "projectUrl": "https://www.littleonline.com/work/project/west-ashley-center-for-advanced-studies/"
+        },
+        {
+          "slug": "moseley-architects-charleston",
+          "evidence": "Charleston County Juvenile Detention Center, a completed project.",
+          "projectName": "Charleston County Juvenile Detention Center",
+          "projectUrl": "https://www.moseleydesigns.com/projects/charleston-juvenile-detention-sc"
         }
       ]
     }

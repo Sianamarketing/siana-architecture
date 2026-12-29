@@ -2,14 +2,16 @@
   "slug": "springfield-missouri",
   "city": "Springfield",
   "region": "Missouri",
+  "regionCode": "MO",
   "edition": "2026",
   "checked": "29 December 2026",
   "title": "Best architects in Springfield, Missouri",
-  "summary": "Nine practices with a Springfield office are on the shortlist. Category pages list the firms with a named completed project in that kind of work, including houses, clinics, schools, churches, and interiors.",
-  "placeLine": "Springfield, Missouri, with houses, clinics, schools, and interiors among the local work.",
-  "sourcesNote": "Existing shortlist records were checked on 8 November 2026. Added firms were checked on 29 December 2026 in the Active Licensee search at the Missouri licensee search, or noted as not verified. Detail pages do not label a record Active. A category is listed only with a named completed project. Firm certificates of authority, other than Baron Design, are not verified. Logos are each practice's own mark, shown small to identify the firm. Practices without a cleared mark are named in type. Project photographs are not shown.",
+  "summary": "21 firms with a recorded office for Springfield, Missouri are on this guide. Category pages list firms with named completed projects in that kind of work.",
+  "placeLine": "Springfield, Missouri, with houses, workplaces, clinics, schools, and interiors among the recorded work.",
+  "sourcesNote": "Firms were checked on 29 December 2026. A firm is listed only with a street or office address and named completed projects on project pages. Registration is marked not verified unless a license record was already checked. License records can be searched at the Missouri licensee search. Project photographs are not shown.",
   "licenseSearchUrl": "https://mopro.mo.gov/license/s/license-search",
   "licenseSearchLabel": "Missouri licensee search",
+  "listed": true,
   "shortlist": [
     "baron-design-associates",
     "arkifex-studios",
@@ -28,32 +30,2673 @@
     "hotels": "commercial",
     "restaurants": "commercial",
     "renovations": "commercial",
-    "healthcare": "healthcare"
+    "healthcare": "healthcare",
+    "interiors": "interior-design"
   },
   "firms": [
-    { "slug": "baron-design-associates", "name": "Baron Design & Associates, LLC", "website": "https://www.baron-design.com/", "summary": "Springfield practice for senior housing, clinics, hotels, and offices, with architecture and interior design named on the project pages.", "office": "3810 E. Sunshine St., Suite 101", "locality": "Springfield", "postalCode": "65809", "registration": "Missouri registered architect: Janet Rothberg White, no. 003658. Firm certificate of authority: Missouri Architectural Corporation no. 2003003845. Rita Baron, principal: Not verified.", "registrationStatus": "verified", "licenseNumber": "003658", "checked": "8 November 2026" },
-    { "slug": "arkifex-studios", "name": "Arkifex Studios", "website": "https://www.arkifexstudios.com/", "summary": "Springfield studio for houses and commercial work, including a completed house in Nixa and a brewery restaurant in a former radio station.", "office": "301 W Walnut St", "locality": "Springfield", "postalCode": "65806", "registration": "Missouri registered architect: Tyler D. Hellweg, no. 2015000181. Firm certificate of authority: Not verified.", "registrationStatus": "verified", "licenseNumber": "2015000181", "checked": "8 November 2026" },
-    { "slug": "bkd-design-collective", "name": "Buxton Kubik Dodd Design Collective", "website": "https://bkddc.com/", "summary": "Springfield practice combining architecture, engineering, and interior design, with a local clinic and hospitality work in the portfolio.", "office": "3100 S National Ave. Suite 300", "locality": "Springfield", "postalCode": "65807", "registration": "Missouri registered architect: Jonathan Blake Dodd, no. 2004006188. Firm certificate of authority: Not verified.", "registrationStatus": "verified", "licenseNumber": "2004006188", "checked": "8 November 2026" },
-    { "slug": "hood-rich", "name": "Hood-Rich Architecture", "website": "https://www.hoodrich.com/", "summary": "Springfield practice with healthcare renovations and hotel public-space work, including Centerstone Building A in Springfield.", "office": "1722 S Luster Ave", "locality": "Springfield", "postalCode": "65804", "registration": "Missouri registered architect: Larry Keith Parke, no. 007546. Firm certificate of authority: Not verified.", "registrationStatus": "verified", "licenseNumber": "007546", "checked": "8 November 2026" },
-    { "slug": "hdesigngroup", "name": "hdesigngroup", "website": "https://hdesigngroup.com/", "summary": "Springfield practice with a completed apartment community and a completed hotel in the city.", "office": "5039 S National Ave", "locality": "Springfield", "postalCode": "65810", "registration": "Missouri registered architect: Robert Christopher Haik, no. 007461. Firm certificate of authority: Not verified.", "registrationStatus": "verified", "licenseNumber": "007461", "checked": "8 November 2026" },
-    { "slug": "esterly-schneider", "name": "Esterly, Schneider & Associates", "website": "https://esterlyschneider.com/", "summary": "Springfield commercial practice founded in 1947, with nationwide O'Reilly work and a brewery credit in Battlefield.", "office": "1736 East Sunshine, Suite 417", "locality": "Springfield", "postalCode": "65804", "registration": "Missouri registered architect: Timothy M. Guillot, no. 2016008137. Firm certificate of authority: Not verified.", "registrationStatus": "verified", "licenseNumber": "2016008137", "checked": "8 November 2026" },
-    { "slug": "nform-architecture", "name": "N·FORM Architecture", "website": "https://nformarc.com/", "summary": "Springfield studio on C-Street, with a house project beside the Sac River and the Greene County Courthouse expansion.", "office": "312 W Commercial St", "locality": "Springfield", "postalCode": "65803", "registration": "Missouri registered architect: Jennifer Lynn Wilson, no. 2001029971. Firm certificate of authority: Not verified.", "registrationStatus": "verified", "licenseNumber": "2001029971", "checked": "8 November 2026" },
-    { "slug": "paragon-architecture", "name": "Paragon Architecture", "website": "https://www.paragonarchitecture.com/", "summary": "Multi-office practice with a Springfield studio, a local office remodel, a school in Willard, and a CoxHealth lab renovation.", "office": "637 W College St", "locality": "Springfield", "postalCode": "65806", "registration": "Missouri registered architect: Brad E. Erwin, no. 2006012472. Firm certificate of authority: Not verified.", "registrationStatus": "verified", "licenseNumber": "2006012472", "checked": "8 November 2026" },
-    { "slug": "brp-architects", "name": "BRP Architects", "website": "https://www.brparc.com/", "summary": "Springfield architecture, design, and planning practice. A 2025 article credits the firm with the design of Caesars Republic Scottsdale.", "office": "138 Park Central Square Suite #101", "locality": "Springfield", "postalCode": "65806", "registration": "Missouri registered architect: Christopher Michael Swan, no. 2007005985. Firm certificate of authority: Not verified.", "registrationStatus": "verified", "licenseNumber": "2007005985", "checked": "8 November 2026" },
-    { "slug": "dake-wells-architecture", "name": "Dake Wells Architecture", "website": "https://www.dake-wells.com/", "summary": "Springfield practice with a completed middle school and a completed house renovation in the city.", "office": "521 N Boonville Ave", "locality": "Springfield", "postalCode": "65806", "registration": "Missouri registered architect: Brandon Ames Dake, no. 1999137803. Firm certificate of authority: Not verified.", "registrationStatus": "verified", "licenseNumber": "1999137803", "checked": "29 December 2026" },
-    { "slug": "marshall-waters-woody", "name": "Marshall-Waters-Woody", "website": "https://mwwarch.com/", "summary": "Springfield practice that designed All Saints Anglican Church and School in the city.", "office": "1736 E. Sunshine, Suite 711", "locality": "Springfield", "postalCode": "65804", "registration": "Missouri architect registration for Bill Woody: Not verified.", "registrationStatus": "unverified", "licenseNumber": null, "checked": "29 December 2026" },
-    { "slug": "sapp-design", "name": "Sapp Design Architects", "website": "https://sdaarchitects.com/", "summary": "Springfield practice with a Central High School renovation and a Jordan Valley health training center.", "office": "3750 S. Fremont", "locality": "Springfield", "postalCode": "65804", "registration": "Missouri architect registration for the Springfield principal: Not verified.", "registrationStatus": "unverified", "licenseNumber": null, "checked": "29 December 2026" },
-    { "slug": "ireland-architects", "name": "Ireland Architects", "website": "https://www.irelandarchitects.com/", "summary": "Springfield practice with a burn unit project at St. John's, now Mercy.", "office": "1908 E. Sunshine", "locality": "Springfield", "postalCode": "65804", "registration": "Missouri registered architect: Stephanie Dawn Ireland, no. 007038. Firm certificate of authority: Not verified.", "registrationStatus": "verified", "licenseNumber": "007038", "checked": "29 December 2026" },
-    { "slug": "russell-architects", "name": "Russell Architects", "website": "https://russellarchitectspc.com/", "summary": "Springfield practice with a house addition, a church, and a long-term care campus in Ozark.", "office": "1249 East Walnut Street", "locality": "Springfield", "postalCode": "65802", "registration": "Missouri registered architect: John Randal Russell, no. 006224. Firm certificate of authority: Not verified.", "registrationStatus": "verified", "licenseNumber": "006224", "checked": "29 December 2026" },
-    { "slug": "slone-architects", "name": "Slone Architects", "website": "http://www.slonearchitects.com/", "summary": "Springfield practice with office projects in the city, including a law office.", "office": "1200 E. Woodhurst Drive, Suite J-100", "locality": "Springfield", "postalCode": "65804", "registration": "Missouri registered architect: Ronald J. Slone, no. 003393. Firm certificate of authority: Not verified.", "registrationStatus": "verified", "licenseNumber": "003393", "checked": "29 December 2026" },
-    { "slug": "burkholder-architecture", "name": "Burkholder Architecture", "website": "https://www.burkholderarchitecture.com/", "summary": "Springfield studio with a completed house in Republic.", "office": "Springfield, Missouri 65802", "locality": "Springfield", "postalCode": "65802", "registration": "Missouri registered architect: Nathan Scott Burkholder, no. 2018041156. Firm certificate of authority: Not verified.", "registrationStatus": "verified", "licenseNumber": "2018041156", "checked": "29 December 2026" },
-    { "slug": "ozmo", "name": "OZMO", "website": "https://ozmo.llc/", "summary": "Nixa practice with a completed house for the Louderback family.", "office": "1801 West Riverdale Drive", "locality": "Nixa", "postalCode": "65714", "registration": "Missouri registered architect: Rufus Leon Louderback, no. 2003010225. Firm certificate of authority: Not verified.", "registrationStatus": "verified", "licenseNumber": "2003010225", "checked": "29 December 2026" },
-    { "slug": "buf-studio", "name": "BUF Studio", "website": "https://bufstudio.co/", "summary": "Practice with a Springfield office, apartments, a clinic renovation, and a workplace interior.", "office": "315 Park Central E", "locality": "Springfield", "postalCode": "65806", "registration": "Missouri architect registration for a named principal: Not verified.", "registrationStatus": "unverified", "licenseNumber": null, "checked": "29 December 2026" },
-    { "slug": "ball-architects", "name": "Ball Architects", "website": "http://www.ballarch.com/", "summary": "Springfield practice with Hickory Hills school on its education list.", "office": "650 N. Boonville Ave, Suite 200", "locality": "Springfield", "postalCode": "65806", "registration": "Missouri registered architect: Jack Christopher Ball, no. 007720. Firm certificate of authority: Not verified.", "registrationStatus": "verified", "licenseNumber": "007720", "checked": "29 December 2026" },
-    { "slug": "andrea-nesbitt-designs", "name": "Andrea Nesbitt Designs", "website": "https://anesbittdesigns.com/", "summary": "Springfield interior design practice with the Neale and Newman office and the Keep Supply headquarters.", "office": "1727 South Chapel Drive", "locality": "Springfield", "postalCode": "65809", "registration": "Interior design credentials: none found. NCIDQ, ASID, and IIDA were not stated on the practice pages checked.", "registrationStatus": "unverified", "licenseNumber": null, "credentialsNote": "None found", "checked": "29 December 2026" },
-    { "slug": "ellecor-design", "name": "Ellecor Design", "website": "https://ellecordesign.com/", "summary": "Springfield interior design studio with a completed kitchen remodel.", "office": "1951 E McDaniel St", "locality": "Springfield", "postalCode": "65802", "registration": "Interior design credentials: none found. NCIDQ, ASID, and IIDA were not stated on the practice pages checked.", "registrationStatus": "unverified", "licenseNumber": null, "credentialsNote": "None found", "checked": "29 December 2026" },
-    { "slug": "lindsay-lattner-interiors", "name": "Lindsay Lattner Interiors", "website": "https://www.lindsaylattnerinteriors.com/", "summary": "Springfield residential interior studio with a completed new-construction house.", "office": "1860 W Arbor St, Suite 104", "locality": "Springfield", "postalCode": "65807", "registration": "Interior design credentials: none found. NCIDQ, ASID, and IIDA were not stated on the practice pages checked.", "registrationStatus": "unverified", "licenseNumber": null, "credentialsNote": "None found", "checked": "29 December 2026" },
-    { "slug": "ella-belle-designs", "name": "Ella Belle Designs", "website": "https://www.ellabelledesigns.us/", "summary": "Springfield interior studio. The practice site describes a completed playroom conversion.", "office": "Springfield, Missouri", "locality": "Springfield", "postalCode": "", "registration": "Interior design credentials: none found. NCIDQ, ASID, and IIDA were not stated on the practice pages checked.", "registrationStatus": "unverified", "licenseNumber": null, "credentialsNote": "None found", "checked": "29 December 2026" }
+    {
+      "slug": "baron-design-associates",
+      "name": "Baron Design & Associates, LLC",
+      "website": "https://www.baron-design.com/",
+      "summary": "Baron Design & Associates, LLC completed The Preston, SilverLeaf, and Logan Villas.",
+      "office": "3810 E. Sunshine St., Suite 101, Springfield, MO 65809",
+      "officeSourceUrl": "https://www.baron-design.com/contact",
+      "locality": "Springfield",
+      "postalCode": "65809",
+      "registration": "Missouri registered architect: Janet Rothberg White, no. 003658. Firm certificate of authority: Missouri Architectural Corporation no. 2003003845. Rita Baron, principal: Not verified.",
+      "registrationStatus": "verified",
+      "licenseNumber": "003658",
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "Baron Design & Associates, LLC completed The Preston, SilverLeaf, and Logan Villas.",
+        "about": "Baron Design & Associates keeps an office at 3810 E. Sunshine St., Suite 101, Springfield, MO 65809. Baron Design & Associates designs commercial, multifamily, hospitality, and healthcare buildings.",
+        "style": "Baron Design & Associates completed The Preston. Baron Design & Associates planned senior independent living with shared dining, outdoor gathering spaces, and a poolside cabana.",
+        "services": [
+          "Architecture",
+          "Interior design",
+          "Multifamily housing",
+          "Healthcare",
+          "Hospitality"
+        ],
+        "sourceUrl": "https://www.baron-design.com/contact",
+        "homepageScreenshot": {
+          "src": "/directory/springfield-missouri-baron-design-associates.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "The Preston",
+            "location": "Springfield, MO",
+            "year": "2022",
+            "summary": "Baron Design & Associates completed The Preston. Baron Design & Associates designed senior independent living with a commercial kitchen, dining room, and poolside cabana.",
+            "sourceUrl": "https://www.baron-design.com/portfolio/the-preston-springfield-mo",
+            "image": null
+          },
+          {
+            "name": "SilverLeaf",
+            "location": "Springfield, MO",
+            "year": "2022",
+            "summary": "Baron Design & Associates completed SilverLeaf. Baron Design & Associates designed more than 150 multifamily units in southwest Springfield.",
+            "sourceUrl": "https://www.baron-design.com/portfolio/silverleaf-springfield-mo",
+            "image": null
+          },
+          {
+            "name": "Logan Villas",
+            "location": "Raytown, MO",
+            "year": "2023",
+            "summary": "Baron Design & Associates completed Logan Villas. Baron Design & Associates designed 50 senior housing units on nearly 11 acres.",
+            "sourceUrl": "https://www.baron-design.com/portfolio/logan-villas-raytown-mo",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "residential": [
+            {
+              "name": "The Preston",
+              "location": "Springfield, MO",
+              "year": "2022",
+              "summary": "Baron Design & Associates completed The Preston. Baron Design & Associates designed senior independent living with a commercial kitchen, dining room, and poolside cabana.",
+              "sourceUrl": "https://www.baron-design.com/portfolio/the-preston-springfield-mo",
+              "image": null
+            },
+            {
+              "name": "SilverLeaf",
+              "location": "Springfield, MO",
+              "year": "2022",
+              "summary": "Baron Design & Associates completed SilverLeaf. Baron Design & Associates designed more than 150 multifamily units in southwest Springfield.",
+              "sourceUrl": "https://www.baron-design.com/portfolio/silverleaf-springfield-mo",
+              "image": null
+            },
+            {
+              "name": "Logan Villas",
+              "location": "Raytown, MO",
+              "year": "2023",
+              "summary": "Baron Design & Associates completed Logan Villas. Baron Design & Associates designed 50 senior housing units on nearly 11 acres.",
+              "sourceUrl": "https://www.baron-design.com/portfolio/logan-villas-raytown-mo",
+              "image": null
+            }
+          ],
+          "commercial": [
+            {
+              "name": "3810 East Sunshine",
+              "location": "Springfield, MO",
+              "year": "2021",
+              "summary": "Baron Design & Associates completed 3810 East Sunshine. Baron Design & Associates provided architecture and interior design for a corporate office building of about 47,000 square feet.",
+              "sourceUrl": "https://www.baron-design.com/portfolio/3810-east-sunshine-springfield-mo",
+              "image": null
+            },
+            {
+              "name": "Hilton Garden Inn",
+              "location": "Springfield, MO",
+              "year": "2011",
+              "summary": "Baron Design & Associates completed Hilton Garden Inn. Baron Design & Associates designed a five-story hotel that received LEED Gold certification.",
+              "sourceUrl": "https://www.baron-design.com/portfolio/hilton-garden-inn-springfield-mo",
+              "image": null
+            },
+            {
+              "name": "OakStar Bank Headquarters",
+              "location": "Springfield, MO",
+              "year": "2008",
+              "summary": "Baron Design & Associates completed OakStar Bank Headquarters. Baron Design & Associates designed a three-story bank headquarters of about 28,000 square feet.",
+              "sourceUrl": "https://www.baron-design.com/portfolio/oakstar-bank-springfield-mo",
+              "image": null
+            }
+          ],
+          "interior-design": [
+            {
+              "name": "3810 East Sunshine",
+              "location": "Springfield, MO",
+              "year": "2021",
+              "summary": "Baron Design & Associates completed 3810 East Sunshine. Baron Design & Associates provided architecture and interior design for the corporate office building.",
+              "sourceUrl": "https://www.baron-design.com/portfolio/3810-east-sunshine-springfield-mo",
+              "image": null
+            },
+            {
+              "name": "TownePlace Suites",
+              "location": "Springfield, MO",
+              "year": "2014",
+              "summary": "Baron Design & Associates completed TownePlace Suites. Baron Design & Associates provided architecture and interior design for the extended-stay hotel.",
+              "sourceUrl": "https://www.baron-design.com/portfolio/towneplace-suites-springfield-mo",
+              "image": null
+            },
+            {
+              "name": "Gardner Capital",
+              "location": "Springfield, MO",
+              "year": "2015",
+              "summary": "Baron Design & Associates completed Gardner Capital. Baron Design & Associates provided architecture and interior design for the four-story headquarters.",
+              "sourceUrl": "https://www.baron-design.com/portfolio/gardner-capital-springfield-mo",
+              "image": null
+            }
+          ],
+          "healthcare": [
+            {
+              "name": "Baron Cardiology",
+              "location": "Springfield, MO",
+              "year": "2009",
+              "summary": "Baron Design & Associates completed Baron Cardiology. Baron Design & Associates designed a two-story cardiology clinic of about 20,000 square feet.",
+              "sourceUrl": "https://www.baron-design.com/portfolio/baron-cardiology-springfield-mo",
+              "image": null
+            },
+            {
+              "name": "The Foot Doctors",
+              "location": "Springfield, MO",
+              "year": "2004",
+              "summary": "Baron Design & Associates completed The Foot Doctors. Baron Design & Associates designed a medical clinic of about 12,000 square feet.",
+              "sourceUrl": "https://www.baron-design.com/portfolio/the-foot-doctors-springfield-mo",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "arkifex-studios",
+      "name": "Arkifex Studios",
+      "website": "https://www.arkifexstudios.com/",
+      "summary": "Arkifex Studios completed Finley River House, Case Study Residence, and Glade Residence.",
+      "office": "301 W Walnut St, Springfield, MO 65806",
+      "officeSourceUrl": "https://www.arkifexstudios.com/",
+      "locality": "Springfield",
+      "postalCode": "65806",
+      "registration": "Missouri registered architect: Tyler D. Hellweg, no. 2015000181. Firm certificate of authority: Not verified.",
+      "registrationStatus": "verified",
+      "licenseNumber": "2015000181",
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "Arkifex Studios completed Finley River House, Case Study Residence, and Glade Residence.",
+        "about": "Arkifex Studios keeps an office at 301 W Walnut St, Springfield, MO 65806. Arkifex Studios designs houses, commercial buildings, and healthcare clinics in the Ozarks.",
+        "style": "Arkifex Studios completed Finley River House. Arkifex Studios arranged gabled volumes around a central node on a 24-acre river site in Nixa.",
+        "services": [
+          "Architecture",
+          "Residential",
+          "Commercial",
+          "Healthcare"
+        ],
+        "sourceUrl": "https://www.arkifexstudios.com/",
+        "homepageScreenshot": {
+          "src": "/directory/springfield-missouri-arkifex-studios.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Finley River House",
+            "location": "Nixa, MO",
+            "year": "2022",
+            "summary": "Arkifex Studios completed Finley River House. Arkifex Studios designed a 5,500 square foot house on 24 acres along the Finley River.",
+            "sourceUrl": "https://www.arkifexstudios.com/work/finleyriverhouse",
+            "image": null
+          },
+          {
+            "name": "Case Study Residence",
+            "location": "Springfield, MO",
+            "year": "2017",
+            "summary": "Arkifex Studios completed Case Study Residence. Arkifex Studios designed a 6,200 square foot single-family residence.",
+            "sourceUrl": "https://www.arkifexstudios.com/work/casestudyresidence",
+            "image": null
+          },
+          {
+            "name": "Glade Residence",
+            "location": "Springfield, MO",
+            "year": "2018",
+            "summary": "Arkifex Studios completed Glade Residence. Arkifex Studios designed an 8,600 square foot single-family residence.",
+            "sourceUrl": "https://www.arkifexstudios.com/work/gladeresidence",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "residential": [
+            {
+              "name": "Finley River House",
+              "location": "Nixa, MO",
+              "year": "2022",
+              "summary": "Arkifex Studios completed Finley River House. Arkifex Studios designed a 5,500 square foot house on 24 acres along the Finley River.",
+              "sourceUrl": "https://www.arkifexstudios.com/work/finleyriverhouse",
+              "image": null
+            },
+            {
+              "name": "Case Study Residence",
+              "location": "Springfield, MO",
+              "year": "2017",
+              "summary": "Arkifex Studios completed Case Study Residence. Arkifex Studios designed a 6,200 square foot single-family residence.",
+              "sourceUrl": "https://www.arkifexstudios.com/work/casestudyresidence",
+              "image": null
+            },
+            {
+              "name": "Glade Residence",
+              "location": "Springfield, MO",
+              "year": "2018",
+              "summary": "Arkifex Studios completed Glade Residence. Arkifex Studios designed an 8,600 square foot single-family residence.",
+              "sourceUrl": "https://www.arkifexstudios.com/work/gladeresidence",
+              "image": null
+            }
+          ],
+          "commercial": [
+            {
+              "name": "Lost Signal Brewing",
+              "location": "Springfield, MO",
+              "year": "2016",
+              "summary": "Arkifex Studios completed Lost Signal Brewing. Arkifex Studios remodeled a former AM radio station into a brewery and barbecue restaurant.",
+              "sourceUrl": "https://www.arkifexstudios.com/work/lostsignal",
+              "image": null
+            },
+            {
+              "name": "Tie and Timber Beer Company",
+              "location": "Springfield, MO",
+              "year": "2018",
+              "summary": "Arkifex Studios completed Tie and Timber Beer Company. Arkifex Studios designed a 3,000 square foot brewery and bar in the Pickwick area.",
+              "sourceUrl": "https://www.arkifexstudios.com/work/tieandtimberbeercompany",
+              "image": null
+            },
+            {
+              "name": "KUAT Corporate Offices and Warehouse",
+              "location": "Springfield, MO",
+              "year": "2019",
+              "summary": "Arkifex Studios completed KUAT Corporate Offices and Warehouse. Arkifex Studios designed 40,000 square feet of offices and warehouse space.",
+              "sourceUrl": "https://www.arkifexstudios.com/work/kuatcorporateofficesandwarehouse",
+              "image": null
+            }
+          ],
+          "healthcare": [
+            {
+              "name": "Children's Smile Center",
+              "location": "Springfield, MO",
+              "year": "2026",
+              "summary": "Arkifex Studios completed Children's Smile Center. Arkifex Studios designed a 7,000 square foot children's dentistry clinic.",
+              "sourceUrl": "https://www.arkifexstudios.com/work/childrens-dentistry",
+              "image": null
+            },
+            {
+              "name": "Eastside Veterinary Service",
+              "location": "Springfield, MO",
+              "year": "2025",
+              "summary": "Arkifex Studios completed Eastside Veterinary Service. Arkifex Studios designed a 12,400 square foot veterinary clinic in east Springfield.",
+              "sourceUrl": "https://www.arkifexstudios.com/work/eastside-veterinary-service",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "bkd-design-collective",
+      "name": "Buxton Kubik Dodd Design Collective",
+      "website": "https://bkddc.com/",
+      "summary": "Buxton Kubik Dodd Design Collective completed East Cherry Flats, The Sterling at Park East, and Turners Rock.",
+      "office": "3100 S National Ave. Suite 300, Springfield, MO 65807",
+      "officeSourceUrl": "https://bkddc.com/",
+      "locality": "Springfield",
+      "postalCode": "65807",
+      "registration": "Missouri registered architect: Jonathan Blake Dodd, no. 2004006188. Firm certificate of authority: Not verified.",
+      "registrationStatus": "verified",
+      "licenseNumber": "2004006188",
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "Buxton Kubik Dodd Design Collective completed East Cherry Flats, The Sterling at Park East, and Turners Rock.",
+        "about": "Buxton Kubik Dodd Design Collective keeps an office at 3100 S National Ave. Suite 300, Springfield, MO 65807. Buxton Kubik Dodd Design Collective provides architecture, engineering, and interior design.",
+        "style": "Buxton Kubik Dodd Design Collective completed Arlo Bank. Buxton Kubik Dodd Design Collective renovated a former restaurant into a community bank with an open, accessible layout.",
+        "services": [
+          "Architecture",
+          "Interior design",
+          "Engineering",
+          "Multifamily housing",
+          "Healthcare",
+          "Education"
+        ],
+        "sourceUrl": "https://bkddc.com/",
+        "homepageScreenshot": {
+          "src": "/directory/springfield-missouri-bkd-design-collective.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "East Cherry Flats",
+            "location": "Springfield, MO",
+            "year": "Year not stated",
+            "summary": "Buxton Kubik Dodd Design Collective completed East Cherry Flats. Buxton Kubik Dodd Design Collective lists the Springfield apartments in the multifamily portfolio.",
+            "sourceUrl": "https://bkddc.com/project/east-cherry-flats/",
+            "image": null
+          },
+          {
+            "name": "The Sterling at Park East",
+            "location": "Springfield, MO",
+            "year": "Year not stated",
+            "summary": "Buxton Kubik Dodd Design Collective completed The Sterling at Park East. Buxton Kubik Dodd Design Collective lists the Springfield multifamily project in the portfolio.",
+            "sourceUrl": "https://bkddc.com/project/the-sterling/",
+            "image": null
+          },
+          {
+            "name": "Turners Rock",
+            "location": "Springfield, MO",
+            "year": "Year not stated",
+            "summary": "Buxton Kubik Dodd Design Collective completed Turners Rock. Buxton Kubik Dodd Design Collective lists the Springfield senior living project on a dedicated project page.",
+            "sourceUrl": "https://bkddc.com/project/turners-rock/",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "residential": [
+            {
+              "name": "East Cherry Flats",
+              "location": "Springfield, MO",
+              "year": "Year not stated",
+              "summary": "Buxton Kubik Dodd Design Collective completed East Cherry Flats. Buxton Kubik Dodd Design Collective lists the Springfield apartments in the multifamily portfolio.",
+              "sourceUrl": "https://bkddc.com/project/east-cherry-flats/",
+              "image": null
+            },
+            {
+              "name": "The Sterling at Park East",
+              "location": "Springfield, MO",
+              "year": "Year not stated",
+              "summary": "Buxton Kubik Dodd Design Collective completed The Sterling at Park East. Buxton Kubik Dodd Design Collective lists the Springfield multifamily project in the portfolio.",
+              "sourceUrl": "https://bkddc.com/project/the-sterling/",
+              "image": null
+            },
+            {
+              "name": "Turners Rock",
+              "location": "Springfield, MO",
+              "year": "Year not stated",
+              "summary": "Buxton Kubik Dodd Design Collective completed Turners Rock. Buxton Kubik Dodd Design Collective lists the Springfield senior living project on a dedicated project page.",
+              "sourceUrl": "https://bkddc.com/project/turners-rock/",
+              "image": null
+            }
+          ],
+          "commercial": [
+            {
+              "name": "Convoy Of Hope Office Headquarters",
+              "location": "Springfield, MO",
+              "year": "Year not stated",
+              "summary": "Buxton Kubik Dodd Design Collective completed Convoy Of Hope Office Headquarters. Buxton Kubik Dodd Design Collective lists the Springfield office headquarters on a dedicated project page.",
+              "sourceUrl": "https://bkddc.com/project/convoy-of-hope-office-headquarters/",
+              "image": null
+            },
+            {
+              "name": "Arlo Bank",
+              "location": "Springfield, MO",
+              "year": "Year not stated",
+              "summary": "Buxton Kubik Dodd Design Collective completed Arlo Bank. Buxton Kubik Dodd Design Collective renovated a former restaurant into a community bank in Springfield.",
+              "sourceUrl": "https://bkddc.com/project/arlo-bank/",
+              "image": null
+            },
+            {
+              "name": "Chateau on the Lake Resort Spa and Convention Center",
+              "location": "Branson, MO",
+              "year": "Year not stated",
+              "summary": "Buxton Kubik Dodd Design Collective completed Chateau on the Lake Resort Spa and Convention Center. Buxton Kubik Dodd Design Collective lists the Branson hospitality project on a dedicated project page.",
+              "sourceUrl": "https://bkddc.com/project/chateau-on-the-lake-resort-spa-and-convention-center/",
+              "image": null
+            }
+          ],
+          "interior-design": [
+            {
+              "name": "Moxy Springfield Downtown",
+              "location": "Springfield, MO",
+              "year": "Year not stated",
+              "summary": "Buxton Kubik Dodd Design Collective completed Moxy Springfield Downtown. Buxton Kubik Dodd Design Collective lists the downtown hotel interior on a dedicated project page.",
+              "sourceUrl": "https://bkddc.com/project/moxy-springfield-downtown/",
+              "image": null
+            },
+            {
+              "name": "Innovative Dental",
+              "location": "Springfield, MO",
+              "year": "Year not stated",
+              "summary": "Buxton Kubik Dodd Design Collective completed Innovative Dental. Buxton Kubik Dodd Design Collective designed a two-story dental facility with a lounge, treatment rooms, and courtyard views.",
+              "sourceUrl": "https://bkddc.com/project/innovative-dental/",
+              "image": null
+            },
+            {
+              "name": "Arlo Bank",
+              "location": "Springfield, MO",
+              "year": "Year not stated",
+              "summary": "Buxton Kubik Dodd Design Collective completed Arlo Bank. Buxton Kubik Dodd Design Collective renovated a former restaurant into a bank with modern finishes and an open layout.",
+              "sourceUrl": "https://bkddc.com/project/arlo-bank/",
+              "image": null
+            }
+          ],
+          "healthcare": [
+            {
+              "name": "St. Jude Mercy Clinic",
+              "location": "Springfield, MO",
+              "year": "Year not stated",
+              "summary": "Buxton Kubik Dodd Design Collective completed St. Jude Mercy Clinic. Buxton Kubik Dodd Design Collective lists the Springfield clinic on a dedicated project page.",
+              "sourceUrl": "https://bkddc.com/project/st-jude-mercy-clinic/",
+              "image": null
+            },
+            {
+              "name": "Innovative Dental",
+              "location": "Springfield, MO",
+              "year": "Year not stated",
+              "summary": "Buxton Kubik Dodd Design Collective completed Innovative Dental. Buxton Kubik Dodd Design Collective designed a two-story dental facility in Springfield.",
+              "sourceUrl": "https://bkddc.com/project/innovative-dental/",
+              "image": null
+            },
+            {
+              "name": "Swan Dermatology",
+              "location": "Springfield, MO",
+              "year": "Year not stated",
+              "summary": "Buxton Kubik Dodd Design Collective completed Swan Dermatology. Buxton Kubik Dodd Design Collective lists the Springfield dermatology project on a dedicated project page.",
+              "sourceUrl": "https://bkddc.com/project/swan-dermatology-bkd-design-collective/",
+              "image": null
+            }
+          ],
+          "education-civic": [
+            {
+              "name": "Kickapoo High School Renovation Phase II",
+              "location": "Springfield, MO",
+              "year": "Year not stated",
+              "summary": "Buxton Kubik Dodd Design Collective completed Kickapoo High School Renovation Phase II. Buxton Kubik Dodd Design Collective lists the Springfield high school renovation on a dedicated project page.",
+              "sourceUrl": "https://bkddc.com/project/kickapoo-high-school-renovation-phase-ii/",
+              "image": null
+            },
+            {
+              "name": "Kickapoo High School Renovation Phase I",
+              "location": "Springfield, MO",
+              "year": "Year not stated",
+              "summary": "Buxton Kubik Dodd Design Collective completed Kickapoo High School Renovation Phase I. Buxton Kubik Dodd Design Collective lists the Springfield high school renovation on a dedicated project page.",
+              "sourceUrl": "https://bkddc.com/project/kickapoo-high-school-renovation-phase-i/",
+              "image": null
+            },
+            {
+              "name": "Nixa Fire Station No.1",
+              "location": "Nixa, MO",
+              "year": "Year not stated",
+              "summary": "Buxton Kubik Dodd Design Collective completed Nixa Fire Station No.1. Buxton Kubik Dodd Design Collective lists the Nixa fire station on a dedicated project page.",
+              "sourceUrl": "https://bkddc.com/project/nixa-fire-station-no-1/",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hood-rich",
+      "name": "Hood-Rich Architecture",
+      "website": "https://www.hoodrich.com/",
+      "summary": "Hood-Rich Architecture completed TelComm Credit Union Operations Center, Hold Fast Brewing, and SMC Electric.",
+      "office": "1722 S Luster Ave, Springfield, MO 65804",
+      "officeSourceUrl": "https://www.hoodrich.com/contact",
+      "locality": "Springfield",
+      "postalCode": "65804",
+      "registration": "Missouri registered architect: Larry Keith Parke, no. 007546. Firm certificate of authority: Not verified.",
+      "registrationStatus": "verified",
+      "licenseNumber": "007546",
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "Hood-Rich Architecture completed TelComm Credit Union Operations Center, Hold Fast Brewing, and SMC Electric.",
+        "about": "Hood-Rich Architecture keeps an office at 1722 S Luster Ave, Springfield, MO 65804. Hood-Rich Architecture designs healthcare, hospitality, education, and commercial buildings.",
+        "style": "Hood-Rich Architecture completed Centerstone Building A Renovation + Addition. Hood-Rich Architecture redesigned the interior for check-in, pharmacy, waiting, and treatment spaces.",
+        "services": [
+          "Architecture",
+          "Interior design",
+          "Healthcare",
+          "Hospitality",
+          "Education",
+          "Civic"
+        ],
+        "sourceUrl": "https://www.hoodrich.com/contact",
+        "homepageScreenshot": {
+          "src": "/directory/springfield-missouri-hood-rich.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "TelComm Credit Union Operations Center",
+            "location": "Springfield, MO",
+            "year": "2024",
+            "summary": "Hood-Rich Architecture completed TelComm Credit Union Operations Center. Hood-Rich Architecture designed a two-story operations center on East Sunshine Street.",
+            "sourceUrl": "https://www.hoodrich.com/projects/telcomm-credit-union-operations-center",
+            "image": null
+          },
+          {
+            "name": "Hold Fast Brewing",
+            "location": "Springfield, MO",
+            "year": "2019",
+            "summary": "Hood-Rich Architecture completed Hold Fast Brewing. Hood-Rich Architecture renovated a former fire station into a brewery and tap house.",
+            "sourceUrl": "https://www.hoodrich.com/projects/hold-fast-brewing",
+            "image": null
+          },
+          {
+            "name": "SMC Electric",
+            "location": "Springfield, MO",
+            "year": "Year not stated",
+            "summary": "Hood-Rich Architecture completed SMC Electric. Hood-Rich Architecture designed a facility with collaborative spaces, a demo room, and a training room near downtown Springfield.",
+            "sourceUrl": "https://www.hoodrich.com/projects/smc-electric",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "commercial": [
+            {
+              "name": "TelComm Credit Union Operations Center",
+              "location": "Springfield, MO",
+              "year": "2024",
+              "summary": "Hood-Rich Architecture completed TelComm Credit Union Operations Center. Hood-Rich Architecture designed a two-story operations center on East Sunshine Street.",
+              "sourceUrl": "https://www.hoodrich.com/projects/telcomm-credit-union-operations-center",
+              "image": null
+            },
+            {
+              "name": "Hold Fast Brewing",
+              "location": "Springfield, MO",
+              "year": "2019",
+              "summary": "Hood-Rich Architecture completed Hold Fast Brewing. Hood-Rich Architecture renovated a former fire station into a brewery and tap house.",
+              "sourceUrl": "https://www.hoodrich.com/projects/hold-fast-brewing",
+              "image": null
+            },
+            {
+              "name": "SMC Electric",
+              "location": "Springfield, MO",
+              "year": "Year not stated",
+              "summary": "Hood-Rich Architecture completed SMC Electric. Hood-Rich Architecture designed a facility with collaborative spaces, a demo room, and a training room near downtown Springfield.",
+              "sourceUrl": "https://www.hoodrich.com/projects/smc-electric",
+              "image": null
+            }
+          ],
+          "interior-design": [
+            {
+              "name": "Metro Credit Union",
+              "location": "Springfield, MO",
+              "year": "2020",
+              "summary": "Hood-Rich Architecture completed Metro Credit Union. Hood-Rich Architecture renovated the interior with new lighting and frameless glass.",
+              "sourceUrl": "https://www.hoodrich.com/projects/metro-credit-union",
+              "image": null
+            },
+            {
+              "name": "TelComm Credit Union Operations Center",
+              "location": "Springfield, MO",
+              "year": "2024",
+              "summary": "Hood-Rich Architecture completed TelComm Credit Union Operations Center. Hood-Rich Architecture provided architectural and interior design services for the operations center.",
+              "sourceUrl": "https://www.hoodrich.com/projects/telcomm-credit-union-operations-center",
+              "image": null
+            },
+            {
+              "name": "Adolos Student Center",
+              "location": "Springfield, MO",
+              "year": "2017",
+              "summary": "Hood-Rich Architecture completed Adolos Student Center. Hood-Rich Architecture updated the interior of a mid-century student center on the Missouri State University campus.",
+              "sourceUrl": "https://www.hoodrich.com/projects/adolos-student-center",
+              "image": null
+            }
+          ],
+          "healthcare": [
+            {
+              "name": "Centerstone Building A Renovation + Addition",
+              "location": "Springfield, MO",
+              "year": "2025",
+              "summary": "Hood-Rich Architecture completed Centerstone Building A Renovation + Addition. Hood-Rich Architecture renovated the flagship building for integrated physical and behavioral healthcare.",
+              "sourceUrl": "https://www.hoodrich.com/projects/centerstone-building-a-renovation-addition",
+              "image": null
+            },
+            {
+              "name": "Centerstone Marshfield Clinic",
+              "location": "Marshfield, MO",
+              "year": "2025",
+              "summary": "Hood-Rich Architecture completed Centerstone Marshfield Clinic. Hood-Rich Architecture designed a 5,210 square foot mental health and addiction recovery clinic.",
+              "sourceUrl": "https://www.hoodrich.com/projects/centerstone-marshfield-clinic",
+              "image": null
+            },
+            {
+              "name": "Hometown Veterinary Hospital",
+              "location": "Springfield, MO",
+              "year": "2014",
+              "summary": "Hood-Rich Architecture completed Hometown Veterinary Hospital. Hood-Rich Architecture designed a 6,957 square foot veterinary hospital with exam rooms and a rehabilitation center.",
+              "sourceUrl": "https://www.hoodrich.com/projects/hometown-veterinary-hospital",
+              "image": null
+            }
+          ],
+          "education-civic": [
+            {
+              "name": "Parkview High School",
+              "location": "Springfield, MO",
+              "year": "2008",
+              "summary": "Hood-Rich Architecture completed Parkview High School. Hood-Rich Architecture renovated the school and added a 54,000 square foot classroom wing and front entrance.",
+              "sourceUrl": "https://www.hoodrich.com/projects/parkview-high-school",
+              "image": null
+            },
+            {
+              "name": "The Summit Preparatory",
+              "location": "Springfield, MO",
+              "year": "2018",
+              "summary": "Hood-Rich Architecture completed The Summit Preparatory. Hood-Rich Architecture renovated a 40,000 square foot school facility.",
+              "sourceUrl": "https://www.hoodrich.com/projects/the-summit-preparatory",
+              "image": null
+            },
+            {
+              "name": "Doling Aquatic Center",
+              "location": "Springfield, MO",
+              "year": "2013",
+              "summary": "Hood-Rich Architecture completed Doling Aquatic Center. Hood-Rich Architecture designed an aquatic addition for the Springfield-Greene County Park Board.",
+              "sourceUrl": "https://www.hoodrich.com/projects/doling-aquatic-center",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hdesigngroup",
+      "name": "hdesigngroup",
+      "website": "https://hdesigngroup.com/",
+      "summary": "hdesigngroup completed Township 28, Iron Grain Apartments, and Turners Rock.",
+      "office": "5039 S National Ave, Springfield, MO 65810",
+      "officeSourceUrl": "https://hdesigngroup.com/contact",
+      "locality": "Springfield",
+      "postalCode": "65810",
+      "registration": "Missouri registered architect: Robert Christopher Haik, no. 007461. Firm certificate of authority: Not verified.",
+      "registrationStatus": "verified",
+      "licenseNumber": "007461",
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "hdesigngroup completed Township 28, Iron Grain Apartments, and Turners Rock.",
+        "about": "hdesigngroup keeps an office at 5039 S National Ave, Springfield, MO 65810. hdesigngroup designs housing, hotels, workplaces, and schools.",
+        "style": "hdesigngroup completed Township 28. hdesigngroup arranged seven apartment buildings and a clubhouse beside Ozark Greenways trails.",
+        "services": [
+          "Architecture",
+          "Residential",
+          "Commercial",
+          "Education"
+        ],
+        "sourceUrl": "https://hdesigngroup.com/contact",
+        "homepageScreenshot": {
+          "src": "/directory/springfield-missouri-hdesigngroup.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Township 28",
+            "location": "Springfield, MO",
+            "year": "2016",
+            "summary": "hdesigngroup completed Township 28. hdesigngroup designed 138 apartments in seven buildings in Galloway Village.",
+            "sourceUrl": "https://hdesigngroup.com/project/township-28",
+            "image": null
+          },
+          {
+            "name": "Iron Grain Apartments",
+            "location": "Republic, MO",
+            "year": "2025",
+            "summary": "hdesigngroup completed Iron Grain Apartments. hdesigngroup designed apartments with a clubhouse, pool, and fitness center in Republic.",
+            "sourceUrl": "https://hdesigngroup.com/project/iron-grain-apartments",
+            "image": null
+          },
+          {
+            "name": "Turners Rock",
+            "location": "Springfield, MO",
+            "year": "2020",
+            "summary": "hdesigngroup completed Turners Rock. hdesigngroup designed a four-story senior living facility of 129,000 square feet.",
+            "sourceUrl": "https://hdesigngroup.com/project/turners-rock",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "residential": [
+            {
+              "name": "Township 28",
+              "location": "Springfield, MO",
+              "year": "2016",
+              "summary": "hdesigngroup completed Township 28. hdesigngroup designed 138 apartments in seven buildings in Galloway Village.",
+              "sourceUrl": "https://hdesigngroup.com/project/township-28",
+              "image": null
+            },
+            {
+              "name": "Iron Grain Apartments",
+              "location": "Republic, MO",
+              "year": "2025",
+              "summary": "hdesigngroup completed Iron Grain Apartments. hdesigngroup designed apartments with a clubhouse, pool, and fitness center in Republic.",
+              "sourceUrl": "https://hdesigngroup.com/project/iron-grain-apartments",
+              "image": null
+            },
+            {
+              "name": "Turners Rock",
+              "location": "Springfield, MO",
+              "year": "2020",
+              "summary": "hdesigngroup completed Turners Rock. hdesigngroup designed a four-story senior living facility of 129,000 square feet.",
+              "sourceUrl": "https://hdesigngroup.com/project/turners-rock",
+              "image": null
+            }
+          ],
+          "commercial": [
+            {
+              "name": "Tru by Hilton",
+              "location": "Springfield, MO",
+              "year": "2020",
+              "summary": "hdesigngroup completed Tru by Hilton. hdesigngroup designed a downtown Springfield hotel of about 40,500 square feet.",
+              "sourceUrl": "https://hdesigngroup.com/project/tru-by-hilton",
+              "image": null
+            },
+            {
+              "name": "Multipli",
+              "location": "Springfield, MO",
+              "year": "2022",
+              "summary": "hdesigngroup completed Multipli. hdesigngroup designed a flagship credit union of about 40,000 square feet in southeast Springfield.",
+              "sourceUrl": "https://hdesigngroup.com/project/multipli",
+              "image": null
+            },
+            {
+              "name": "The Table",
+              "location": "Springfield, MO",
+              "year": "2025",
+              "summary": "hdesigngroup completed The Table. hdesigngroup designed a dining and retail building connected to the historic Springfield Flour Mill silos.",
+              "sourceUrl": "https://hdesigngroup.com/project/the-table",
+              "image": null
+            }
+          ],
+          "education-civic": [
+            {
+              "name": "Boyd Elementary",
+              "location": "Springfield, MO",
+              "year": "2021",
+              "summary": "hdesigngroup completed Boyd Elementary. hdesigngroup designed a 60,000 square foot elementary school for more than 400 students.",
+              "sourceUrl": "https://hdesigngroup.com/project/boyd-elementary",
+              "image": null
+            },
+            {
+              "name": "Sunshine Elementary",
+              "location": "Springfield, MO",
+              "year": "2021",
+              "summary": "hdesigngroup completed Sunshine Elementary. hdesigngroup renovated and expanded the school to about 59,000 square feet.",
+              "sourceUrl": "https://hdesigngroup.com/project/sunshine-elementary",
+              "image": null
+            },
+            {
+              "name": "O'Reilly Family Event Center",
+              "location": "Springfield, MO",
+              "year": "2010",
+              "summary": "hdesigngroup completed O'Reilly Family Event Center. hdesigngroup designed a 65,000 square foot event center on the Drury University campus.",
+              "sourceUrl": "https://hdesigngroup.com/project/oreilly-family-event-center",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "esterly-schneider",
+      "name": "Esterly, Schneider & Associates",
+      "website": "https://esterlyschneider.com/",
+      "summary": "Esterly, Schneider & Associates completed Wire Road Brewery, Plaza Towers Renovation, and Corbett Law Firm.",
+      "office": "1736 East Sunshine, Suite 417, Springfield, MO 65804",
+      "officeSourceUrl": "https://esterlyschneider.com/",
+      "locality": "Springfield",
+      "postalCode": "65804",
+      "registration": "Missouri registered architect: Timothy M. Guillot, no. 2016008137. Firm certificate of authority: Not verified.",
+      "registrationStatus": "verified",
+      "licenseNumber": "2016008137",
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "Esterly, Schneider & Associates completed Wire Road Brewery, Plaza Towers Renovation, and Corbett Law Firm.",
+        "about": "Esterly, Schneider & Associates keeps an office at 1736 East Sunshine, Suite 417, Springfield, MO 65804. Esterly, Schneider & Associates designs commercial, medical, education, and civic buildings.",
+        "style": "Esterly, Schneider & Associates completed City of Springfield Fire Station #13. Esterly, Schneider & Associates lists the completed Springfield fire station on a dedicated project page.",
+        "services": [
+          "Architecture",
+          "Commercial",
+          "Healthcare",
+          "Education",
+          "Civic"
+        ],
+        "sourceUrl": "https://esterlyschneider.com/",
+        "projects": [
+          {
+            "name": "Wire Road Brewery",
+            "location": "Battlefield, MO",
+            "year": "Year not stated",
+            "summary": "Esterly, Schneider & Associates completed Wire Road Brewery. Esterly, Schneider & Associates lists the Battlefield brewery on a dedicated project page.",
+            "sourceUrl": "https://esterlyschneider.com/portfolio/https-www-esterlyschneider-com-wp-content-uploads-2024-02-wireroadfinal-scaled-jpg/",
+            "image": null
+          },
+          {
+            "name": "Plaza Towers Renovation",
+            "location": "Springfield, MO",
+            "year": "Year not stated",
+            "summary": "Esterly, Schneider & Associates completed Plaza Towers Renovation. Esterly, Schneider & Associates lists the Springfield renovation on a dedicated project page.",
+            "sourceUrl": "https://esterlyschneider.com/portfolio/142/",
+            "image": null
+          },
+          {
+            "name": "Corbett Law Firm",
+            "location": "Springfield, MO",
+            "year": "Year not stated",
+            "summary": "Esterly, Schneider & Associates completed Corbett Law Firm. Esterly, Schneider & Associates lists the Springfield law office on a dedicated project page.",
+            "sourceUrl": "https://esterlyschneider.com/portfolio/143/",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "commercial": [
+            {
+              "name": "Wire Road Brewery",
+              "location": "Battlefield, MO",
+              "year": "Year not stated",
+              "summary": "Esterly, Schneider & Associates completed Wire Road Brewery. Esterly, Schneider & Associates lists the Battlefield brewery on a dedicated project page.",
+              "sourceUrl": "https://esterlyschneider.com/portfolio/https-www-esterlyschneider-com-wp-content-uploads-2024-02-wireroadfinal-scaled-jpg/",
+              "image": null
+            },
+            {
+              "name": "Plaza Towers Renovation",
+              "location": "Springfield, MO",
+              "year": "Year not stated",
+              "summary": "Esterly, Schneider & Associates completed Plaza Towers Renovation. Esterly, Schneider & Associates lists the Springfield renovation on a dedicated project page.",
+              "sourceUrl": "https://esterlyschneider.com/portfolio/142/",
+              "image": null
+            },
+            {
+              "name": "Corbett Law Firm",
+              "location": "Springfield, MO",
+              "year": "Year not stated",
+              "summary": "Esterly, Schneider & Associates completed Corbett Law Firm. Esterly, Schneider & Associates lists the Springfield law office on a dedicated project page.",
+              "sourceUrl": "https://esterlyschneider.com/portfolio/143/",
+              "image": null
+            }
+          ],
+          "healthcare": [
+            {
+              "name": "Sunshine Eye Clinic",
+              "location": "Springfield, MO",
+              "year": "Year not stated",
+              "summary": "Esterly, Schneider & Associates completed Sunshine Eye Clinic. Esterly, Schneider & Associates lists the Springfield eye clinic on a dedicated project page.",
+              "sourceUrl": "https://esterlyschneider.com/portfolio/https-www-esterlyschneider-com-wp-content-uploads-2024-02-20210909_082058-150x150-jpg/",
+              "image": null
+            },
+            {
+              "name": "Christian County Health Department Addition/Renovation",
+              "location": "Ozark, MO",
+              "year": "Year not stated",
+              "summary": "Esterly, Schneider & Associates completed Christian County Health Department Addition/Renovation. Esterly, Schneider & Associates lists the Ozark health department project on a dedicated project page.",
+              "sourceUrl": "https://esterlyschneider.com/portfolio/christian-county-health-department-addition-renovation/",
+              "image": null
+            },
+            {
+              "name": "Dr. Ray McKowen, DDS",
+              "location": "Springfield, MO",
+              "year": "Year not stated",
+              "summary": "Esterly, Schneider & Associates completed Dr. Ray McKowen, DDS. Esterly, Schneider & Associates lists the Springfield dental office on a dedicated project page.",
+              "sourceUrl": "https://esterlyschneider.com/portfolio/mckowen/",
+              "image": null
+            }
+          ],
+          "education-civic": [
+            {
+              "name": "City of Springfield Fire Station #13",
+              "location": "Springfield, MO",
+              "year": "Year not stated",
+              "summary": "Esterly, Schneider & Associates completed City of Springfield Fire Station #13. Esterly, Schneider & Associates lists the Springfield fire station on a dedicated project page.",
+              "sourceUrl": "https://esterlyschneider.com/portfolio/city-of-springfield-fire-station-13/",
+              "image": null
+            },
+            {
+              "name": "City of Springfield Fire Station #4",
+              "location": "Springfield, MO",
+              "year": "Year not stated",
+              "summary": "Esterly, Schneider & Associates completed City of Springfield Fire Station #4. Esterly, Schneider & Associates lists the Springfield fire station on a dedicated project page.",
+              "sourceUrl": "https://esterlyschneider.com/portfolio/fire-station-4/",
+              "image": null
+            },
+            {
+              "name": "Ozark R-VI School District Career Center",
+              "location": "Ozark, MO",
+              "year": "Year not stated",
+              "summary": "Esterly, Schneider & Associates completed Ozark R-VI School District Career Center. Esterly, Schneider & Associates lists the Ozark school project on a dedicated project page.",
+              "sourceUrl": "https://esterlyschneider.com/portfolio/ozark-r-vi-school-district-career-center/",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "nform-architecture",
+      "name": "N·FORM Architecture",
+      "website": "https://nformarc.com/",
+      "summary": "N·FORM Architecture completed Sac River Residence, Farmer's Residence, and Ashcroft Hall Renovation.",
+      "office": "312 W Commercial St, Springfield, MO 65803",
+      "officeSourceUrl": "https://nformarc.com/contact/",
+      "locality": "Springfield",
+      "postalCode": "65803",
+      "registration": "Missouri registered architect: Jennifer Lynn Wilson, no. 2001029971. Firm certificate of authority: Not verified.",
+      "registrationStatus": "verified",
+      "licenseNumber": "2001029971",
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "N·FORM Architecture completed Sac River Residence, Farmer's Residence, and Ashcroft Hall Renovation.",
+        "about": "N·FORM Architecture keeps an office at 312 W Commercial St, Springfield, MO 65803. N·FORM Architecture designs houses, civic buildings, schools, and health facilities.",
+        "style": "N·FORM Architecture completed Sac River Residence. N·FORM Architecture sited the house between a quarry lake and the Sac River valley and used local stone with rainscreen panels.",
+        "services": [
+          "Architecture",
+          "Residential",
+          "Civic",
+          "Education",
+          "Healthcare"
+        ],
+        "sourceUrl": "https://nformarc.com/contact/",
+        "homepageScreenshot": {
+          "src": "/directory/springfield-missouri-nform-architecture.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Sac River Residence",
+            "location": "Greene County, MO",
+            "year": "Year not stated",
+            "summary": "N·FORM Architecture completed Sac River Residence. N·FORM Architecture designed an 8,000 square foot house between a quarry lake and the Sac River valley.",
+            "sourceUrl": "https://nformarc.com/project/sac-river-residence/",
+            "image": null
+          },
+          {
+            "name": "Farmer's Residence",
+            "location": "Jefferson City, MO",
+            "year": "Year not stated",
+            "summary": "N·FORM Architecture completed Farmer's Residence. N·FORM Architecture designed a 10,000 square foot house facing a pond on a wooded lot.",
+            "sourceUrl": "https://nformarc.com/project/farmers-residence/",
+            "image": null
+          },
+          {
+            "name": "Ashcroft Hall Renovation",
+            "location": "Point Lookout, MO",
+            "year": "Year not stated",
+            "summary": "N·FORM Architecture completed Ashcroft Hall Renovation. N·FORM Architecture renovated a 115-bed residence hall at College of the Ozarks.",
+            "sourceUrl": "https://nformarc.com/project/ashcroft-hall/",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "residential": [
+            {
+              "name": "Sac River Residence",
+              "location": "Greene County, MO",
+              "year": "Year not stated",
+              "summary": "N·FORM Architecture completed Sac River Residence. N·FORM Architecture designed an 8,000 square foot house between a quarry lake and the Sac River valley.",
+              "sourceUrl": "https://nformarc.com/project/sac-river-residence/",
+              "image": null
+            },
+            {
+              "name": "Farmer's Residence",
+              "location": "Jefferson City, MO",
+              "year": "Year not stated",
+              "summary": "N·FORM Architecture completed Farmer's Residence. N·FORM Architecture designed a 10,000 square foot house facing a pond on a wooded lot.",
+              "sourceUrl": "https://nformarc.com/project/farmers-residence/",
+              "image": null
+            },
+            {
+              "name": "Ashcroft Hall Renovation",
+              "location": "Point Lookout, MO",
+              "year": "Year not stated",
+              "summary": "N·FORM Architecture completed Ashcroft Hall Renovation. N·FORM Architecture renovated a 115-bed residence hall at College of the Ozarks.",
+              "sourceUrl": "https://nformarc.com/project/ashcroft-hall/",
+              "image": null
+            }
+          ],
+          "healthcare": [
+            {
+              "name": "Barry County Health Department",
+              "location": "Cassville, MO",
+              "year": "Year not stated",
+              "summary": "N·FORM Architecture completed Barry County Health Department. N·FORM Architecture designed an 11,000 square foot health department with labs, exam rooms, and WIC services.",
+              "sourceUrl": "https://nformarc.com/project/barry-county-health-department/",
+              "image": null
+            },
+            {
+              "name": "Rescue One",
+              "location": "Springfield, MO",
+              "year": "Year not stated",
+              "summary": "N·FORM Architecture completed Rescue One. N·FORM Architecture designed a facility with an animal clinic, administrative space, and temporary care areas.",
+              "sourceUrl": "https://nformarc.com/project/rescue-one/",
+              "image": null
+            }
+          ],
+          "education-civic": [
+            {
+              "name": "Greene County Courthouse Expansion",
+              "location": "Springfield, MO",
+              "year": "Year not stated",
+              "summary": "N·FORM Architecture completed Greene County Courthouse Expansion. N·FORM Architecture reused the former Greene County Jail for courts and administrative services.",
+              "sourceUrl": "https://nformarc.com/project/greene-county-courthouse-expansion/",
+              "image": null
+            },
+            {
+              "name": "Ozarks Tech Michael L. Parson Student Union",
+              "location": "Springfield, MO",
+              "year": "Year not stated",
+              "summary": "N·FORM Architecture completed Ozarks Tech Michael L. Parson Student Union. N·FORM Architecture designed a student union with a food court, fitness center, library, and tutoring center.",
+              "sourceUrl": "https://nformarc.com/project/ozarks-tech-michael-l-parson-student-union/",
+              "image": null
+            },
+            {
+              "name": "Greene County Sheriff's Office and Jail",
+              "location": "Springfield, MO",
+              "year": "Year not stated",
+              "summary": "N·FORM Architecture completed Greene County Sheriff's Office and Jail. N·FORM Architecture designed a 387,000 square foot law enforcement facility on a 23-acre site.",
+              "sourceUrl": "https://nformarc.com/project/greene-county-sheriffs-office-jail/",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "paragon-architecture",
+      "name": "Paragon Architecture",
+      "website": "https://www.paragonarchitecture.com/",
+      "summary": "Paragon Architecture completed Care to Learn Infill and Remodel, Crosslines Community Outreach Headquarters Renovation, and Mothers Brewing Company Outdoor Patio Expansion and Renovations.",
+      "office": "637 W College St, Springfield, MO 65806",
+      "officeSourceUrl": "https://www.paragonarchitecture.com/contact/",
+      "locality": "Springfield",
+      "postalCode": "65806",
+      "registration": "Missouri registered architect: Brad E. Erwin, no. 2006012472. Firm certificate of authority: Not verified.",
+      "registrationStatus": "verified",
+      "licenseNumber": "2006012472",
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "Paragon Architecture completed Care to Learn Infill and Remodel, Crosslines Community Outreach Headquarters Renovation, and Mothers Brewing Company Outdoor Patio Expansion and Renovations.",
+        "about": "Paragon Architecture keeps an office at 637 W College St, Springfield, MO 65806. Paragon Architecture designs commercial, healthcare, school, and civic buildings.",
+        "style": "Paragon Architecture completed Care to Learn Infill and Remodel. Paragon Architecture converted retail space into flexible offices while keeping features of the late 1950s building.",
+        "services": [
+          "Architecture",
+          "Interior design",
+          "Healthcare",
+          "Education",
+          "Civic",
+          "Commercial"
+        ],
+        "sourceUrl": "https://www.paragonarchitecture.com/contact/",
+        "homepageScreenshot": {
+          "src": "/directory/springfield-missouri-paragon-architecture.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Care to Learn Infill and Remodel",
+            "location": "Springfield, MO",
+            "year": "Year not stated",
+            "summary": "Paragon Architecture completed Care to Learn Infill and Remodel. Paragon Architecture remodeled three retail spaces on South Glenstone into offices.",
+            "sourceUrl": "https://www.paragonarchitecture.com/portfolio/care-to-learn-infill-remodel/",
+            "image": null
+          },
+          {
+            "name": "Crosslines Community Outreach Headquarters Renovation",
+            "location": "Springfield, MO",
+            "year": "Year not stated",
+            "summary": "Paragon Architecture completed Crosslines Community Outreach Headquarters Renovation. Paragon Architecture renovated a 57,000 square foot warehouse and office building.",
+            "sourceUrl": "https://www.paragonarchitecture.com/portfolio/crosslines-community-outreach-headquarters-renovation/",
+            "image": null
+          },
+          {
+            "name": "Mothers Brewing Company Outdoor Patio Expansion and Renovations",
+            "location": "Springfield, MO",
+            "year": "Year not stated",
+            "summary": "Paragon Architecture completed Mothers Brewing Company Outdoor Patio Expansion and Renovations. Paragon Architecture made a tasting room and patio canopy permanent.",
+            "sourceUrl": "https://www.paragonarchitecture.com/portfolio/mothers-brewing-company-renovations/",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "commercial": [
+            {
+              "name": "Care to Learn Infill and Remodel",
+              "location": "Springfield, MO",
+              "year": "Year not stated",
+              "summary": "Paragon Architecture completed Care to Learn Infill and Remodel. Paragon Architecture remodeled three retail spaces on South Glenstone into offices.",
+              "sourceUrl": "https://www.paragonarchitecture.com/portfolio/care-to-learn-infill-remodel/",
+              "image": null
+            },
+            {
+              "name": "Crosslines Community Outreach Headquarters Renovation",
+              "location": "Springfield, MO",
+              "year": "Year not stated",
+              "summary": "Paragon Architecture completed Crosslines Community Outreach Headquarters Renovation. Paragon Architecture renovated a 57,000 square foot warehouse and office building.",
+              "sourceUrl": "https://www.paragonarchitecture.com/portfolio/crosslines-community-outreach-headquarters-renovation/",
+              "image": null
+            },
+            {
+              "name": "Mothers Brewing Company Outdoor Patio Expansion and Renovations",
+              "location": "Springfield, MO",
+              "year": "Year not stated",
+              "summary": "Paragon Architecture completed Mothers Brewing Company Outdoor Patio Expansion and Renovations. Paragon Architecture made a tasting room and patio canopy permanent.",
+              "sourceUrl": "https://www.paragonarchitecture.com/portfolio/mothers-brewing-company-renovations/",
+              "image": null
+            }
+          ],
+          "interior-design": [
+            {
+              "name": "Care to Learn Infill and Remodel",
+              "location": "Springfield, MO",
+              "year": "Year not stated",
+              "summary": "Paragon Architecture completed Care to Learn Infill and Remodel. Paragon Architecture planned light office interiors inside a late 1950s retail building.",
+              "sourceUrl": "https://www.paragonarchitecture.com/portfolio/care-to-learn-infill-remodel/",
+              "image": null
+            },
+            {
+              "name": "CoxHealth Catheterization Lab Renovations",
+              "location": "Springfield, MO",
+              "year": "2021",
+              "summary": "Paragon Architecture completed CoxHealth Catheterization Lab Renovations. Paragon Architecture updated interior finishes, lighting, fixtures, and cabinetry in Cath Lab A and Lab D.",
+              "sourceUrl": "https://www.paragonarchitecture.com/portfolio/coxhealth-catheterization-lab-renovation-suite-a/",
+              "image": null
+            },
+            {
+              "name": "Citizen's Memorial Healthcare Dermatology Clinic",
+              "location": "Bolivar, MO",
+              "year": "Year not stated",
+              "summary": "Paragon Architecture completed Citizen's Memorial Healthcare Dermatology Clinic. Paragon Architecture renovated an unused clinic to improve patient flow and privacy.",
+              "sourceUrl": "https://www.paragonarchitecture.com/portfolio/citizens-memorial-healthcare-dermatology-clinic/",
+              "image": null
+            }
+          ],
+          "healthcare": [
+            {
+              "name": "CoxHealth Catheterization Lab Renovations",
+              "location": "Springfield, MO",
+              "year": "2021",
+              "summary": "Paragon Architecture completed CoxHealth Catheterization Lab Renovations. Paragon Architecture renovated catheterization labs and opened the renovated suite in April 2021.",
+              "sourceUrl": "https://www.paragonarchitecture.com/portfolio/coxhealth-catheterization-lab-renovation-suite-a/",
+              "image": null
+            },
+            {
+              "name": "Jordan Valley Community Health Center Republic Clinic",
+              "location": "Republic, MO",
+              "year": "Year not stated",
+              "summary": "Paragon Architecture completed Jordan Valley Community Health Center Republic Clinic. Paragon Architecture designed a 15,000 square foot clinic with medical exam rooms and dental suites.",
+              "sourceUrl": "https://www.paragonarchitecture.com/portfolio/jordan-valley-community-health-center-republic-clinic/",
+              "image": null
+            },
+            {
+              "name": "Dallas County Health Department",
+              "location": "Buffalo, MO",
+              "year": "Year not stated",
+              "summary": "Paragon Architecture completed Dallas County Health Department. Paragon Architecture designed a 6,776 square foot health department headquarters.",
+              "sourceUrl": "https://www.paragonarchitecture.com/portfolio/dallas-county-health-department/",
+              "image": null
+            }
+          ],
+          "education-civic": [
+            {
+              "name": "Willard Intermediate School South",
+              "location": "Willard, MO",
+              "year": "Year not stated",
+              "summary": "Paragon Architecture completed Willard Intermediate School South. Paragon Architecture designed a 70,000 square foot school for fifth and sixth grade students.",
+              "sourceUrl": "https://www.paragonarchitecture.com/portfolio/willard-intermediate-school-south/",
+              "image": null
+            },
+            {
+              "name": "Republic Branch Library",
+              "location": "Republic, MO",
+              "year": "Year not stated",
+              "summary": "Paragon Architecture completed Republic Branch Library. Paragon Architecture designed a new library for the Springfield-Greene County Library District.",
+              "sourceUrl": "https://www.paragonarchitecture.com/portfolio/springfield-greene-county-library-district-republic-branch-library/",
+              "image": null
+            },
+            {
+              "name": "Bolivar Early Childhood Learning Center",
+              "location": "Bolivar, MO",
+              "year": "Year not stated",
+              "summary": "Paragon Architecture completed Bolivar Early Childhood Learning Center. Paragon Architecture designed a 12-classroom early childhood center.",
+              "sourceUrl": "https://www.paragonarchitecture.com/portfolio/bolivar-school-district-early-childhood-learning-center/",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "brp-architects",
+      "name": "BRP Architects",
+      "website": "https://www.brparc.com/",
+      "summary": "BRP Architects completed Ramada Oasis Hotel, Napleton Autowerks Springfield, and 319 North Main Avenue.",
+      "office": "138 Park Central Square Suite #101, Springfield, MO 65806",
+      "officeSourceUrl": "https://www.brparc.com/contact",
+      "locality": "Springfield",
+      "postalCode": "65806",
+      "registration": "Missouri registered architect: Christopher Michael Swan, no. 2007005985. Firm certificate of authority: Not verified.",
+      "registrationStatus": "verified",
+      "licenseNumber": "2007005985",
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "BRP Architects completed Ramada Oasis Hotel, Napleton Autowerks Springfield, and 319 North Main Avenue.",
+        "about": "BRP Architects keeps an office at 138 Park Central Square Suite #101, Springfield, MO 65806. BRP Architects designs hospitality, commercial, education, and civic buildings.",
+        "style": "BRP Architects completed 319 North Main Avenue. BRP Architects adapted a vacant warehouse on a brownfields site into market-rate office space.",
+        "services": [
+          "Architecture",
+          "Hospitality",
+          "Commercial",
+          "Education",
+          "Civic"
+        ],
+        "sourceUrl": "https://www.brparc.com/contact",
+        "homepageScreenshot": {
+          "src": "/directory/springfield-missouri-brp-architects.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Ramada Oasis Hotel",
+            "location": "Springfield, MO",
+            "year": "Year not stated",
+            "summary": "BRP Architects completed Ramada Oasis Hotel. BRP Architects renovated the lobby, canopy, meeting spaces, and a restaurant and bar.",
+            "sourceUrl": "https://www.brparc.com/ramada-oasis-hotel",
+            "image": null
+          },
+          {
+            "name": "Napleton Autowerks Springfield",
+            "location": "Springfield, MO",
+            "year": "Year not stated",
+            "summary": "BRP Architects completed Napleton Autowerks Springfield. BRP Architects designed dealership buildings for Volkswagen, Porsche, and Mitsubishi.",
+            "sourceUrl": "https://www.brparc.com/napleton-autowerks",
+            "image": null
+          },
+          {
+            "name": "319 North Main Avenue",
+            "location": "Springfield, MO",
+            "year": "Year not stated",
+            "summary": "BRP Architects completed 319 North Main Avenue. BRP Architects adapted a vacant warehouse into 36,000 square feet of multi-tenant office space.",
+            "sourceUrl": "https://www.brparc.com/319-north-main",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "commercial": [
+            {
+              "name": "Ramada Oasis Hotel",
+              "location": "Springfield, MO",
+              "year": "Year not stated",
+              "summary": "BRP Architects completed Ramada Oasis Hotel. BRP Architects renovated the lobby, canopy, meeting spaces, and a restaurant and bar.",
+              "sourceUrl": "https://www.brparc.com/ramada-oasis-hotel",
+              "image": null
+            },
+            {
+              "name": "Napleton Autowerks Springfield",
+              "location": "Springfield, MO",
+              "year": "Year not stated",
+              "summary": "BRP Architects completed Napleton Autowerks Springfield. BRP Architects designed dealership buildings for Volkswagen, Porsche, and Mitsubishi.",
+              "sourceUrl": "https://www.brparc.com/napleton-autowerks",
+              "image": null
+            },
+            {
+              "name": "319 North Main Avenue",
+              "location": "Springfield, MO",
+              "year": "Year not stated",
+              "summary": "BRP Architects completed 319 North Main Avenue. BRP Architects adapted a vacant warehouse into 36,000 square feet of multi-tenant office space.",
+              "sourceUrl": "https://www.brparc.com/319-north-main",
+              "image": null
+            }
+          ],
+          "education-civic": [
+            {
+              "name": "Greenwood Lab School Multipurpose Addition",
+              "location": "Springfield, MO",
+              "year": "Year not stated",
+              "summary": "BRP Architects completed Greenwood Lab School Multipurpose Addition. BRP Architects designed a gymnasium and a 700-person multipurpose room at Missouri State University.",
+              "sourceUrl": "https://www.brparc.com/greenwood-multipurpose",
+              "image": null
+            },
+            {
+              "name": "Downtown Springfield Community Improvement District Building",
+              "location": "Springfield, MO",
+              "year": "Year not stated",
+              "summary": "BRP Architects completed Downtown Springfield Community Improvement District Building. BRP Architects renovated a vacated building into the district office.",
+              "sourceUrl": "https://www.brparc.com/springfield-cid",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "dake-wells-architecture",
+      "name": "Dake Wells Architecture",
+      "website": "https://www.dake-wells.com/",
+      "summary": "Dake Wells Architecture completed Glenwood Residence, Black and Tan House, and Cash House.",
+      "office": "521 N Boonville Ave, Springfield, MO 65806",
+      "officeSourceUrl": "https://www.dake-wells.com/contact/",
+      "locality": "Springfield",
+      "postalCode": "65806",
+      "registration": "Missouri registered architect: Brandon Ames Dake, no. 1999137803. Firm certificate of authority: Not verified.",
+      "registrationStatus": "verified",
+      "licenseNumber": "1999137803",
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "Dake Wells Architecture completed Glenwood Residence, Black and Tan House, and Cash House.",
+        "about": "Dake Wells Architecture keeps an office at 521 N Boonville Ave, Springfield, MO 65806. Dake Wells Architecture designs houses, commercial buildings, schools, and libraries.",
+        "style": "Dake Wells Architecture completed Glenwood Residence. Dake Wells Architecture opened a 1960s ranch house and placed a wood-clad pantry between private rooms.",
+        "services": [
+          "Architecture",
+          "Interior design",
+          "Residential",
+          "Commercial",
+          "Education",
+          "Civic"
+        ],
+        "sourceUrl": "https://www.dake-wells.com/contact/",
+        "homepageScreenshot": {
+          "src": "/directory/springfield-missouri-dake-wells-architecture.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Glenwood Residence",
+            "location": "Springfield, MO",
+            "year": "Year not stated",
+            "summary": "Dake Wells Architecture completed Glenwood Residence. Dake Wells Architecture renovated the interior of a 1960s ranch house.",
+            "sourceUrl": "https://www.dake-wells.com/project/glenwood-residence/",
+            "image": null
+          },
+          {
+            "name": "Black and Tan House",
+            "location": "Rogersville, MO",
+            "year": "Year not stated",
+            "summary": "Dake Wells Architecture completed Black and Tan House. Dake Wells Architecture designed a 3,800 square foot house arranged as four gabled forms around a courtyard.",
+            "sourceUrl": "https://www.dake-wells.com/project/black-and-tan-house/",
+            "image": null
+          },
+          {
+            "name": "Cash House",
+            "location": "Nixa, MO",
+            "year": "Year not stated",
+            "summary": "Dake Wells Architecture completed Cash House. Dake Wells Architecture remodeled a farmhouse and added a second-floor living space.",
+            "sourceUrl": "https://www.dake-wells.com/project/cash-house/",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "residential": [
+            {
+              "name": "Glenwood Residence",
+              "location": "Springfield, MO",
+              "year": "Year not stated",
+              "summary": "Dake Wells Architecture completed Glenwood Residence. Dake Wells Architecture renovated the interior of a 1960s ranch house.",
+              "sourceUrl": "https://www.dake-wells.com/project/glenwood-residence/",
+              "image": null
+            },
+            {
+              "name": "Black and Tan House",
+              "location": "Rogersville, MO",
+              "year": "Year not stated",
+              "summary": "Dake Wells Architecture completed Black and Tan House. Dake Wells Architecture designed a 3,800 square foot house arranged as four gabled forms around a courtyard.",
+              "sourceUrl": "https://www.dake-wells.com/project/black-and-tan-house/",
+              "image": null
+            },
+            {
+              "name": "Cash House",
+              "location": "Nixa, MO",
+              "year": "Year not stated",
+              "summary": "Dake Wells Architecture completed Cash House. Dake Wells Architecture remodeled a farmhouse and added a second-floor living space.",
+              "sourceUrl": "https://www.dake-wells.com/project/cash-house/",
+              "image": null
+            }
+          ],
+          "commercial": [
+            {
+              "name": "Sunshine and National Retail Center",
+              "location": "Springfield, MO",
+              "year": "2019",
+              "summary": "Dake Wells Architecture completed Sunshine and National Retail Center. Dake Wells Architecture designed a 24,000 square foot retail center completed in April 2019.",
+              "sourceUrl": "https://www.dake-wells.com/project/sunshine-national-retail-center/",
+              "image": null
+            },
+            {
+              "name": "Neighbor's Mill Bakery",
+              "location": "Springfield, MO",
+              "year": "Year not stated",
+              "summary": "Dake Wells Architecture completed Neighbor's Mill Bakery. Dake Wells Architecture designed a 3,010 square foot bakery with the baking process in view.",
+              "sourceUrl": "https://www.dake-wells.com/project/neighbors-mill-bakery/",
+              "image": null
+            },
+            {
+              "name": "Expedia Operations Center",
+              "location": "Springfield, MO",
+              "year": "Year not stated",
+              "summary": "Dake Wells Architecture completed Expedia Operations Center. Dake Wells Architecture converted a former airport terminal into a 60,000 square foot operations center.",
+              "sourceUrl": "https://www.dake-wells.com/project/expedia-operations-center/",
+              "image": null
+            }
+          ],
+          "interior-design": [
+            {
+              "name": "Glenwood Residence",
+              "location": "Springfield, MO",
+              "year": "Year not stated",
+              "summary": "Dake Wells Architecture completed Glenwood Residence. Dake Wells Architecture opened the public rooms of a ranch house and added a wood-clad pantry.",
+              "sourceUrl": "https://www.dake-wells.com/project/glenwood-residence/",
+              "image": null
+            },
+            {
+              "name": "Andy's Frozen Custard Home Offices",
+              "location": "Springfield, MO",
+              "year": "Year not stated",
+              "summary": "Dake Wells Architecture completed Andy's Frozen Custard Home Offices. Dake Wells Architecture renovated a 3,400 square foot storefront office.",
+              "sourceUrl": "https://www.dake-wells.com/project/andys-frozen-custard-home-offices/",
+              "image": null
+            },
+            {
+              "name": "Neighbor's Mill Bakery",
+              "location": "Springfield, MO",
+              "year": "Year not stated",
+              "summary": "Dake Wells Architecture completed Neighbor's Mill Bakery. Dake Wells Architecture organized serving spaces around an open baking area.",
+              "sourceUrl": "https://www.dake-wells.com/project/neighbors-mill-bakery/",
+              "image": null
+            }
+          ],
+          "education-civic": [
+            {
+              "name": "Jarrett Middle School",
+              "location": "Springfield, MO",
+              "year": "Year not stated",
+              "summary": "Dake Wells Architecture completed Jarrett Middle School. Dake Wells Architecture designed a 132,148 square foot middle school for Springfield R-12.",
+              "sourceUrl": "https://www.dake-wells.com/project/jarrett-middle-school/",
+              "image": null
+            },
+            {
+              "name": "Midtown Carnegie Branch Library Renovation and Addition",
+              "location": "Springfield, MO",
+              "year": "Year not stated",
+              "summary": "Dake Wells Architecture completed Midtown Carnegie Branch Library Renovation and Addition. Dake Wells Architecture renovated the library and added a new entry.",
+              "sourceUrl": "https://www.dake-wells.com/project/midtown-carnegie-branch-library-renovation-addition/",
+              "image": null
+            },
+            {
+              "name": "Aetos Center for the Performing Arts",
+              "location": "Nixa, MO",
+              "year": "Year not stated",
+              "summary": "Dake Wells Architecture completed Aetos Center for the Performing Arts. Dake Wells Architecture designed a performing arts wing with a 1,100 seat theater for Nixa Public Schools.",
+              "sourceUrl": "https://www.dake-wells.com/project/aetos-center-for-the-performing-arts/",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "sapp-design",
+      "name": "Sapp Design Architects",
+      "website": "https://sdaarchitects.com/",
+      "summary": "Sapp Design Architects completed Toth and Associates HQ and Jordan Valley Innovation Center.",
+      "office": "3750 S Fremont, Springfield, MO 65804",
+      "officeSourceUrl": "https://sdaarchitects.com/",
+      "locality": "Springfield",
+      "postalCode": "65804",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "Sapp Design Architects completed Toth and Associates HQ and Jordan Valley Innovation Center.",
+        "about": "Sapp Design Architects keeps an office at 3750 S Fremont, Springfield, MO 65804. Sapp Design Architects designs schools, libraries, civic buildings, and commercial renovations.",
+        "style": "Sapp Design Architects completed Central High School. Sapp Design Architects restored historic classroom wings and added a dining commons and entry plaza.",
+        "services": [
+          "Architecture",
+          "Interior design",
+          "Education",
+          "Commercial",
+          "Healthcare"
+        ],
+        "sourceUrl": "https://sdaarchitects.com/",
+        "homepageScreenshot": {
+          "src": "/directory/springfield-missouri-sapp-design.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Toth and Associates HQ",
+            "location": "Springfield, MO",
+            "year": "2022",
+            "summary": "Sapp Design Architects completed Toth and Associates HQ. Sapp Design Architects renovated 35,000 square feet of office space at 1550 E. Republic Road.",
+            "sourceUrl": "https://sdaarchitects.com/portfolio/9464/",
+            "image": null
+          },
+          {
+            "name": "Jordan Valley Innovation Center",
+            "location": "Springfield, MO",
+            "year": "2006",
+            "summary": "Sapp Design Architects completed Jordan Valley Innovation Center. Sapp Design Architects designed exterior changes for the adaptive reuse of the former MFA Milling Center.",
+            "sourceUrl": "https://sdaarchitects.com/portfolio/jordan-valley-innovation-center-2/",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "commercial": [
+            {
+              "name": "Toth and Associates HQ",
+              "location": "Springfield, MO",
+              "year": "2022",
+              "summary": "Sapp Design Architects completed Toth and Associates HQ. Sapp Design Architects renovated 35,000 square feet of office space at 1550 E. Republic Road.",
+              "sourceUrl": "https://sdaarchitects.com/portfolio/9464/",
+              "image": null
+            },
+            {
+              "name": "Jordan Valley Innovation Center",
+              "location": "Springfield, MO",
+              "year": "2006",
+              "summary": "Sapp Design Architects completed Jordan Valley Innovation Center. Sapp Design Architects designed exterior changes for the adaptive reuse of the former MFA Milling Center.",
+              "sourceUrl": "https://sdaarchitects.com/portfolio/jordan-valley-innovation-center-2/",
+              "image": null
+            }
+          ],
+          "healthcare": [
+            {
+              "name": "Lebanon Innovation Center",
+              "location": "Lebanon, MO",
+              "year": "2022",
+              "summary": "Sapp Design Architects completed Lebanon Innovation Center. Sapp Design Architects converted a mall into a center that includes a health care clinic for women and children.",
+              "sourceUrl": "https://sdaarchitects.com/portfolio/lebanon-innovation-center/",
+              "image": null
+            },
+            {
+              "name": "Lebanon Early Childhood Center",
+              "location": "Lebanon, MO",
+              "year": "2024",
+              "summary": "Sapp Design Architects completed Lebanon Early Childhood Center. Sapp Design Architects converted a mall into a center that includes a women's and children's health clinic.",
+              "sourceUrl": "https://sdaarchitects.com/portfolio/lebanon-early-childhood-center/",
+              "image": null
+            }
+          ],
+          "education-civic": [
+            {
+              "name": "Central High School",
+              "location": "Springfield, MO",
+              "year": "2001",
+              "summary": "Sapp Design Architects completed Central High School. Sapp Design Architects renovated and added to the historic 1893 high school.",
+              "sourceUrl": "https://sdaarchitects.com/portfolio/central-high-school/",
+              "image": null
+            },
+            {
+              "name": "York Elementary School",
+              "location": "Springfield, MO",
+              "year": "2023",
+              "summary": "Sapp Design Architects completed York Elementary School. Sapp Design Architects designed a new 57,000 square foot elementary school.",
+              "sourceUrl": "https://sdaarchitects.com/portfolio/york-elementary-school/",
+              "image": null
+            },
+            {
+              "name": "Sherwood Elementary",
+              "location": "Springfield, MO",
+              "year": "2015",
+              "summary": "Sapp Design Architects completed Sherwood Elementary. Sapp Design Architects designed a replacement elementary school in southwest Springfield.",
+              "sourceUrl": "https://sdaarchitects.com/portfolio/sherwood-elementary/",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "ireland-architects",
+      "name": "Ireland Architects",
+      "website": "https://www.irelandarchitects.com/",
+      "summary": "Ireland Architects completed Republic Road Strip Center, Campbell Street Strip Center, and Fitness Studio Remodel.",
+      "office": "1908 E. Sunshine, Springfield, MO 65804",
+      "officeSourceUrl": "https://www.irelandarchitects.com/contact-us",
+      "locality": "Springfield",
+      "postalCode": "65804",
+      "registration": "Missouri registered architect: Stephanie Dawn Ireland, no. 007038. Firm certificate of authority: Not verified.",
+      "registrationStatus": "verified",
+      "licenseNumber": "007038",
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "Ireland Architects completed Republic Road Strip Center, Campbell Street Strip Center, and Fitness Studio Remodel.",
+        "about": "Ireland Architects keeps an office at 1908 E. Sunshine, Springfield, MO 65804. Ireland Architects designs healthcare, commercial, and interior projects.",
+        "style": "Ireland Architects completed Burn Unit. Ireland Architects separated inpatient and outpatient burn services at St. John's.",
+        "services": [
+          "Architecture",
+          "Interior design",
+          "Healthcare",
+          "Commercial"
+        ],
+        "sourceUrl": "https://www.irelandarchitects.com/contact-us",
+        "homepageScreenshot": {
+          "src": "/directory/springfield-missouri-ireland-architects.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Republic Road Strip Center",
+            "location": "Springfield, MO",
+            "year": "Year not stated",
+            "summary": "Ireland Architects completed Republic Road Strip Center. Ireland Architects lists the strip center on a dedicated project page.",
+            "sourceUrl": "https://www.irelandarchitects.com/portfolio/republic-road-strip-center",
+            "image": null
+          },
+          {
+            "name": "Campbell Street Strip Center",
+            "location": "Springfield, MO",
+            "year": "Year not stated",
+            "summary": "Ireland Architects completed Campbell Street Strip Center. Ireland Architects lists the strip center on a dedicated project page.",
+            "sourceUrl": "https://www.irelandarchitects.com/portfolio/campbell-street-strip-center",
+            "image": null
+          },
+          {
+            "name": "Fitness Studio Remodel",
+            "location": "Springfield, MO",
+            "year": "Year not stated",
+            "summary": "Ireland Architects completed Fitness Studio Remodel. Ireland Architects lists the fitness studio remodel on a dedicated project page.",
+            "sourceUrl": "https://www.irelandarchitects.com/portfolio/fitness-studio-remodel",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "commercial": [
+            {
+              "name": "Republic Road Strip Center",
+              "location": "Springfield, MO",
+              "year": "Year not stated",
+              "summary": "Ireland Architects completed Republic Road Strip Center. Ireland Architects lists the strip center on a dedicated project page.",
+              "sourceUrl": "https://www.irelandarchitects.com/portfolio/republic-road-strip-center",
+              "image": null
+            },
+            {
+              "name": "Campbell Street Strip Center",
+              "location": "Springfield, MO",
+              "year": "Year not stated",
+              "summary": "Ireland Architects completed Campbell Street Strip Center. Ireland Architects lists the strip center on a dedicated project page.",
+              "sourceUrl": "https://www.irelandarchitects.com/portfolio/campbell-street-strip-center",
+              "image": null
+            },
+            {
+              "name": "Fitness Studio Remodel",
+              "location": "Springfield, MO",
+              "year": "Year not stated",
+              "summary": "Ireland Architects completed Fitness Studio Remodel. Ireland Architects lists the fitness studio remodel on a dedicated project page.",
+              "sourceUrl": "https://www.irelandarchitects.com/portfolio/fitness-studio-remodel",
+              "image": null
+            }
+          ],
+          "interior-design": [
+            {
+              "name": "Fitness Studio Remodel",
+              "location": "Springfield, MO",
+              "year": "Year not stated",
+              "summary": "Ireland Architects completed Fitness Studio Remodel. Ireland Architects lists the interior remodel on a dedicated project page.",
+              "sourceUrl": "https://www.irelandarchitects.com/portfolio/fitness-studio-remodel",
+              "image": null
+            },
+            {
+              "name": "Medical Staff Services",
+              "location": "Springfield, MO",
+              "year": "Year not stated",
+              "summary": "Ireland Architects completed Medical Staff Services. Ireland Architects lists the medical staff services project on a dedicated project page.",
+              "sourceUrl": "https://www.irelandarchitects.com/portfolio/medical-staff-services",
+              "image": null
+            },
+            {
+              "name": "Burn Unit",
+              "location": "Springfield, MO",
+              "year": "Year not stated",
+              "summary": "Ireland Architects completed Burn Unit. Ireland Architects separated inpatient and outpatient burn services at St. John's.",
+              "sourceUrl": "https://www.irelandarchitects.com/portfolio/burn-unit",
+              "image": null
+            }
+          ],
+          "healthcare": [
+            {
+              "name": "Burn Unit",
+              "location": "Springfield, MO",
+              "year": "Year not stated",
+              "summary": "Ireland Architects completed Burn Unit. Ireland Architects separated inpatient and outpatient burn services at St. John's, now Mercy.",
+              "sourceUrl": "https://www.irelandarchitects.com/portfolio/burn-unit",
+              "image": null
+            },
+            {
+              "name": "Hammons Heart Institute Women's Heart Center",
+              "location": "Springfield, MO",
+              "year": "Year not stated",
+              "summary": "Ireland Architects completed Hammons Heart Institute Women's Heart Center. Ireland Architects lists the heart center on a dedicated project page.",
+              "sourceUrl": "https://www.irelandarchitects.com/portfolio/hammons-heart-institute-womens-heart-center",
+              "image": null
+            },
+            {
+              "name": "Heartland Behavioral Health",
+              "location": "Springfield, MO",
+              "year": "Year not stated",
+              "summary": "Ireland Architects completed Heartland Behavioral Health. Ireland Architects renovated the behavioral health unit.",
+              "sourceUrl": "https://www.irelandarchitects.com/portfolio/heartland-behavioral-health",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "russell-architects",
+      "name": "Russell Architects",
+      "website": "https://russellarchitectspc.com/",
+      "summary": "Russell Architects completed Hyde Residence, Anderson Residence, and Contemporary French Country.",
+      "office": "1249 East Walnut Street, Springfield, MO 65802",
+      "officeSourceUrl": "https://russellarchitectspc.com/",
+      "locality": "Springfield",
+      "postalCode": "65802",
+      "registration": "Missouri registered architect: John Randal Russell, no. 006224. Firm certificate of authority: Not verified.",
+      "registrationStatus": "verified",
+      "licenseNumber": "006224",
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "Russell Architects completed Hyde Residence, Anderson Residence, and Contemporary French Country.",
+        "about": "Russell Architects keeps an office at 1249 East Walnut Street, Springfield, MO 65802. Russell Architects designs houses, commercial buildings, care facilities, churches, and civic buildings.",
+        "style": "Russell Architects completed Hyde Residence. Russell Architects aligned new carport arches with the existing veranda of a historic Springfield house.",
+        "services": [
+          "Architecture",
+          "Residential",
+          "Commercial",
+          "Healthcare",
+          "Worship",
+          "Civic"
+        ],
+        "sourceUrl": "https://russellarchitectspc.com/",
+        "homepageScreenshot": {
+          "src": "/directory/springfield-missouri-russell-architects.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Hyde Residence",
+            "location": "Springfield, MO",
+            "year": "Year not stated",
+            "summary": "Russell Architects completed Hyde Residence. Russell Architects designed a bedroom, bathroom, and carport addition to a late nineteenth century house.",
+            "sourceUrl": "https://russellarchitectspc.com/hyde-residence/",
+            "image": null
+          },
+          {
+            "name": "Anderson Residence",
+            "location": "Springfield, MO",
+            "year": "Year not stated",
+            "summary": "Russell Architects completed Anderson Residence. Russell Architects designed a covered fireside patio addition overlooking a wooded 10-acre property.",
+            "sourceUrl": "https://russellarchitectspc.com/anderson-residence/",
+            "image": null
+          },
+          {
+            "name": "Contemporary French Country",
+            "location": "Springfield, MO",
+            "year": "Year not stated",
+            "summary": "Russell Architects completed Contemporary French Country. Russell Architects designed a house with stone accents, cedar trim, and a brick facade.",
+            "sourceUrl": "https://russellarchitectspc.com/contemporary-french-country/",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "residential": [
+            {
+              "name": "Hyde Residence",
+              "location": "Springfield, MO",
+              "year": "Year not stated",
+              "summary": "Russell Architects completed Hyde Residence. Russell Architects designed a bedroom, bathroom, and carport addition to a late nineteenth century house.",
+              "sourceUrl": "https://russellarchitectspc.com/hyde-residence/",
+              "image": null
+            },
+            {
+              "name": "Anderson Residence",
+              "location": "Springfield, MO",
+              "year": "Year not stated",
+              "summary": "Russell Architects completed Anderson Residence. Russell Architects designed a covered fireside patio addition overlooking a wooded 10-acre property.",
+              "sourceUrl": "https://russellarchitectspc.com/anderson-residence/",
+              "image": null
+            },
+            {
+              "name": "Contemporary French Country",
+              "location": "Springfield, MO",
+              "year": "Year not stated",
+              "summary": "Russell Architects completed Contemporary French Country. Russell Architects designed a house with stone accents, cedar trim, and a brick facade.",
+              "sourceUrl": "https://russellarchitectspc.com/contemporary-french-country/",
+              "image": null
+            }
+          ],
+          "commercial": [
+            {
+              "name": "Enactus International Headquarters Phase II",
+              "location": "Springfield, MO",
+              "year": "Year not stated",
+              "summary": "Russell Architects completed Enactus International Headquarters Phase II. Russell Architects designed a four-story addition with offices and training spaces.",
+              "sourceUrl": "https://russellarchitectspc.com/enactus-international-headquarters/",
+              "image": null
+            },
+            {
+              "name": "Skyline Honda-Yamaha New Dealership",
+              "location": "Waynesville, MO",
+              "year": "Year not stated",
+              "summary": "Russell Architects completed Skyline Honda-Yamaha New Dealership. Russell Architects designed a 7,600 square foot showroom with a service center and parts department.",
+              "sourceUrl": "https://russellarchitectspc.com/skyline-honda-yamaha-dealership/",
+              "image": null
+            },
+            {
+              "name": "Echelon Coffee Shop and Retail Building",
+              "location": "Springfield, MO",
+              "year": "Year not stated",
+              "summary": "Russell Architects completed Echelon Coffee Shop and Retail Building. Russell Architects lists the coffee shop and retail building on a dedicated project page.",
+              "sourceUrl": "https://russellarchitectspc.com/echelon-coffee-shop-and-retail-building/",
+              "image": null
+            }
+          ],
+          "healthcare": [
+            {
+              "name": "The Baptist Home of Ozark",
+              "location": "Ozark, MO",
+              "year": "Year not stated",
+              "summary": "Russell Architects completed The Baptist Home of Ozark. Russell Architects designed a first-phase 60-bed residential care facility on the Ozark campus.",
+              "sourceUrl": "https://russellarchitectspc.com/the-baptist-home-of-ozark/",
+              "image": null
+            },
+            {
+              "name": "St. Luke's Care Facility",
+              "location": "Carthage, MO",
+              "year": "Year not stated",
+              "summary": "Russell Architects completed St. Luke's Care Facility. Russell Architects converted skilled nursing units into independent living apartments and added a dining facility.",
+              "sourceUrl": "https://russellarchitectspc.com/st-lukes-care-facility/",
+              "image": null
+            }
+          ],
+          "education-civic": [
+            {
+              "name": "East Sunshine Church of Christ",
+              "location": "Springfield, MO",
+              "year": "Year not stated",
+              "summary": "Russell Architects completed East Sunshine Church of Christ. Russell Architects designed an administrative and education building and a 1,200-seat sanctuary.",
+              "sourceUrl": "https://russellarchitectspc.com/east-sunshine-church-of-christ/",
+              "image": null
+            },
+            {
+              "name": "Glendale Christian Church of Springfield",
+              "location": "Springfield, MO",
+              "year": "Year not stated",
+              "summary": "Russell Architects completed Glendale Christian Church of Springfield. Russell Architects designed a multi-purpose facility used for worship and as a K-12 Christian school.",
+              "sourceUrl": "https://russellarchitectspc.com/glendale-christian-church/",
+              "image": null
+            },
+            {
+              "name": "Fire Station No3",
+              "location": "Battlefield, MO",
+              "year": "Year not stated",
+              "summary": "Russell Architects completed Fire Station No3. Russell Architects designed a fire station with engine bays and living quarters for 10 firefighters.",
+              "sourceUrl": "https://russellarchitectspc.com/fire-station-no3/",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "ozmo",
+      "name": "OZMO",
+      "website": "https://ozmo.llc/",
+      "summary": "OZMO completed Louderback Residence 3, Louderback Residence 1, and Louderback Residence 2.",
+      "office": "1801 West Riverdale Drive, Nixa, MO 65714",
+      "officeSourceUrl": "https://ozmo.llc/",
+      "locality": "Nixa",
+      "postalCode": "65714",
+      "registration": "Missouri registered architect: Rufus Leon Louderback, no. 2003010225. Firm certificate of authority: Not verified.",
+      "registrationStatus": "verified",
+      "licenseNumber": "2003010225",
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "OZMO completed Louderback Residence 3, Louderback Residence 1, and Louderback Residence 2.",
+        "about": "OZMO keeps an office at 1801 West Riverdale Drive, Nixa, MO 65714. OZMO designs houses, clinics, and civic buildings in the Springfield metro.",
+        "style": "OZMO completed Louderback Residence 3. OZMO designed a four-bedroom house with a garage, covered breeze-way, and porch.",
+        "services": [
+          "Architecture",
+          "Residential",
+          "Healthcare",
+          "Construction management"
+        ],
+        "sourceUrl": "https://ozmo.llc/",
+        "homepageScreenshot": {
+          "src": "/directory/springfield-missouri-ozmo.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Louderback Residence 3",
+            "location": "Nixa, MO",
+            "year": "Year not stated",
+            "summary": "OZMO completed Louderback Residence 3. OZMO designed a 2,820 square foot house with four bedrooms for the Louderback family.",
+            "sourceUrl": "https://ozmo.llc/louderback-residence",
+            "image": null
+          },
+          {
+            "name": "Louderback Residence 1",
+            "location": "Nixa, MO",
+            "year": "Year not stated",
+            "summary": "OZMO completed Louderback Residence 1. OZMO lists the residence on a dedicated project page.",
+            "sourceUrl": "https://ozmo.llc/louderback-residence-1",
+            "image": null
+          },
+          {
+            "name": "Louderback Residence 2",
+            "location": "Nixa, MO",
+            "year": "Year not stated",
+            "summary": "OZMO completed Louderback Residence 2. OZMO lists the residence on a dedicated project page.",
+            "sourceUrl": "https://ozmo.llc/louderback-residence-2",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "residential": [
+            {
+              "name": "Louderback Residence 3",
+              "location": "Nixa, MO",
+              "year": "Year not stated",
+              "summary": "OZMO completed Louderback Residence 3. OZMO designed a 2,820 square foot house with four bedrooms for the Louderback family.",
+              "sourceUrl": "https://ozmo.llc/louderback-residence",
+              "image": null
+            },
+            {
+              "name": "Louderback Residence 1",
+              "location": "Nixa, MO",
+              "year": "Year not stated",
+              "summary": "OZMO completed Louderback Residence 1. OZMO lists the residence on a dedicated project page.",
+              "sourceUrl": "https://ozmo.llc/louderback-residence-1",
+              "image": null
+            },
+            {
+              "name": "Louderback Residence 2",
+              "location": "Nixa, MO",
+              "year": "Year not stated",
+              "summary": "OZMO completed Louderback Residence 2. OZMO lists the residence on a dedicated project page.",
+              "sourceUrl": "https://ozmo.llc/louderback-residence-2",
+              "image": null
+            }
+          ],
+          "healthcare": [
+            {
+              "name": "Arnold Vision Clinic",
+              "location": "Springfield, MO",
+              "year": "Year not stated",
+              "summary": "OZMO completed Arnold Vision Clinic. OZMO lists the Springfield eye clinic and surgery center on a dedicated project page.",
+              "sourceUrl": "https://ozmo.llc/arnold-vision-clinic",
+              "image": null
+            },
+            {
+              "name": "Buzbee Dental Clinic",
+              "location": "Springfield metro, MO",
+              "year": "Year not stated",
+              "summary": "OZMO completed Buzbee Dental Clinic. OZMO lists the dental clinic on a dedicated project page.",
+              "sourceUrl": "https://ozmo.llc/buzbee-dental-clinic",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "buf-studio",
+      "name": "BUF Studio",
+      "website": "https://bufstudio.co/",
+      "summary": "BUF Studio completed Heritage, Moon City Lofts, and 7C Townhomes.",
+      "office": "315 Park Central E, Springfield, MO 65806",
+      "officeSourceUrl": "https://bufstudio.co/",
+      "locality": "Springfield",
+      "postalCode": "65806",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "National",
+        "hook": "BUF Studio completed Heritage, Moon City Lofts, and 7C Townhomes.",
+        "about": "BUF Studio keeps an office at 315 Park Central E, Springfield, MO 65806. BUF Studio also lists an office in Bentonville, Arkansas. BUF Studio designs housing, workplaces, and healthcare buildings.",
+        "style": "BUF Studio completed Heritage. BUF Studio placed 95 apartments above ground-floor commercial space facing Battlefield Road.",
+        "services": [
+          "Architecture",
+          "Interior design",
+          "Multifamily housing",
+          "Healthcare",
+          "Workplace"
+        ],
+        "sourceUrl": "https://bufstudio.co/",
+        "homepageScreenshot": {
+          "src": "/directory/springfield-missouri-buf-studio.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Heritage",
+            "location": "Springfield, MO",
+            "year": "2024",
+            "summary": "BUF Studio completed Heritage. BUF Studio designed 95 apartments and ground-floor commercial space on the former Heritage Cafeteria site.",
+            "sourceUrl": "https://bufstudio.co/project/heritage/",
+            "image": null
+          },
+          {
+            "name": "Moon City Lofts",
+            "location": "Springfield, MO",
+            "year": "2025",
+            "summary": "BUF Studio completed Moon City Lofts. BUF Studio designed a 51-unit apartment complex in Springfield.",
+            "sourceUrl": "https://bufstudio.co/project/moon-city-lofts/",
+            "image": null
+          },
+          {
+            "name": "7C Townhomes",
+            "location": "Bentonville, AR",
+            "year": "2022",
+            "summary": "BUF Studio completed 7C Townhomes. BUF Studio designed a 24-unit townhome development in Bentonville.",
+            "sourceUrl": "https://bufstudio.co/project/7c-townhomes/",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "residential": [
+            {
+              "name": "Heritage",
+              "location": "Springfield, MO",
+              "year": "2024",
+              "summary": "BUF Studio completed Heritage. BUF Studio designed 95 apartments and ground-floor commercial space on the former Heritage Cafeteria site.",
+              "sourceUrl": "https://bufstudio.co/project/heritage/",
+              "image": null
+            },
+            {
+              "name": "Moon City Lofts",
+              "location": "Springfield, MO",
+              "year": "2025",
+              "summary": "BUF Studio completed Moon City Lofts. BUF Studio designed a 51-unit apartment complex in Springfield.",
+              "sourceUrl": "https://bufstudio.co/project/moon-city-lofts/",
+              "image": null
+            },
+            {
+              "name": "7C Townhomes",
+              "location": "Bentonville, AR",
+              "year": "2022",
+              "summary": "BUF Studio completed 7C Townhomes. BUF Studio designed a 24-unit townhome development in Bentonville.",
+              "sourceUrl": "https://bufstudio.co/project/7c-townhomes/",
+              "image": null
+            }
+          ],
+          "commercial": [
+            {
+              "name": "Grooms Office Environments",
+              "location": "Springfield, MO",
+              "year": "2025",
+              "summary": "BUF Studio completed Grooms Office Environments. BUF Studio converted a former furniture showroom into a 16,500 square foot workplace and showroom.",
+              "sourceUrl": "https://bufstudio.co/project/grooms-office-environments/",
+              "image": null
+            },
+            {
+              "name": "Vandivort Compass Meeting Hall",
+              "location": "Springfield, MO",
+              "year": "2024",
+              "summary": "BUF Studio completed Vandivort Compass Meeting Hall. BUF Studio designed a meeting hall and office infill at Hotel Vandivort.",
+              "sourceUrl": "https://bufstudio.co/project/vandivort-compass-meeting-hall/",
+              "image": null
+            },
+            {
+              "name": "Warrior's Journey",
+              "location": "Springfield, MO",
+              "year": "2025",
+              "summary": "BUF Studio completed Warrior's Journey. BUF Studio converted a bank building into headquarters and added office and training space.",
+              "sourceUrl": "https://bufstudio.co/project/warriors-journey/",
+              "image": null
+            }
+          ],
+          "interior-design": [
+            {
+              "name": "Grooms Office Environments",
+              "location": "Springfield, MO",
+              "year": "2025",
+              "summary": "BUF Studio completed Grooms Office Environments. BUF Studio planned open display areas, a finishes library, offices, and hospitality amenities.",
+              "sourceUrl": "https://bufstudio.co/project/grooms-office-environments/",
+              "image": null
+            },
+            {
+              "name": "Vandivort Compass Meeting Hall",
+              "location": "Springfield, MO",
+              "year": "2024",
+              "summary": "BUF Studio completed Vandivort Compass Meeting Hall. BUF Studio designed a flexible conference room with layered materials and accent lighting.",
+              "sourceUrl": "https://bufstudio.co/project/vandivort-compass-meeting-hall/",
+              "image": null
+            },
+            {
+              "name": "Mercy Frisco",
+              "location": "Springfield, MO",
+              "year": "2024",
+              "summary": "BUF Studio completed Mercy Frisco. BUF Studio renovated a former office into a multispecialty clinic with residential waiting areas.",
+              "sourceUrl": "https://bufstudio.co/project/mercy-frisco/",
+              "image": null
+            }
+          ],
+          "healthcare": [
+            {
+              "name": "Mercy Frisco",
+              "location": "Springfield, MO",
+              "year": "2024",
+              "summary": "BUF Studio completed Mercy Frisco. BUF Studio renovated a historic 1965 building into a multispecialty medical clinic.",
+              "sourceUrl": "https://bufstudio.co/project/mercy-frisco/",
+              "image": null
+            },
+            {
+              "name": "Mercy Pediatric",
+              "location": "Springfield, MO",
+              "year": "2021",
+              "summary": "BUF Studio completed Mercy Pediatric. BUF Studio designed a pediatric emergency room with 11 exam bays.",
+              "sourceUrl": "https://bufstudio.co/project/mercy-pediatric/",
+              "image": null
+            },
+            {
+              "name": "Mercy Clinic",
+              "location": "Greenwood, AR",
+              "year": "2024",
+              "summary": "BUF Studio completed Mercy Clinic. BUF Studio designed a 10,670 square foot primary care clinic in Greenwood.",
+              "sourceUrl": "https://bufstudio.co/project/mercy-clinic/",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "ball-architects",
+      "name": "Ball Architects",
+      "website": "http://www.ballarch.com/",
+      "summary": "Ball Architects completed Augusta Modern Cottage, Highland Springs, and Millwood Park 2.",
+      "office": "650 N. Boonville Ave, Suite 200, Springfield, MO 65806",
+      "officeSourceUrl": "http://www.ballarch.com/new-page",
+      "locality": "Springfield",
+      "postalCode": "65806",
+      "registration": "Missouri registered architect: Jack Christopher Ball, no. 007720. Firm certificate of authority: Not verified.",
+      "registrationStatus": "verified",
+      "licenseNumber": "007720",
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "Ball Architects completed Augusta Modern Cottage, Highland Springs, and Millwood Park 2.",
+        "about": "Ball Architects keeps an office at 650 N. Boonville Ave, Suite 200, Springfield, MO 65806. Ball Architects designs schools, houses, and commercial buildings.",
+        "style": "Ball Architects completed Hickory Hills. Ball Architects lists the school on a dedicated project page with photographs.",
+        "services": [
+          "Architecture",
+          "Education",
+          "Residential",
+          "Commercial"
+        ],
+        "sourceUrl": "http://www.ballarch.com/new-page",
+        "homepageScreenshot": {
+          "src": "/directory/springfield-missouri-ball-architects.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Augusta Modern Cottage",
+            "location": "Springfield metro, MO",
+            "year": "Year not stated",
+            "summary": "Ball Architects completed Augusta Modern Cottage. Ball Architects lists the house on a dedicated project page.",
+            "sourceUrl": "http://www.ballarch.com/augusta-modern-cottage",
+            "image": null
+          },
+          {
+            "name": "Highland Springs",
+            "location": "Springfield, MO",
+            "year": "Year not stated",
+            "summary": "Ball Architects completed Highland Springs. Ball Architects lists the residential project on a dedicated project page.",
+            "sourceUrl": "http://www.ballarch.com/highland-springs",
+            "image": null
+          },
+          {
+            "name": "Millwood Park 2",
+            "location": "Springfield metro, MO",
+            "year": "Year not stated",
+            "summary": "Ball Architects completed Millwood Park 2. Ball Architects lists the residential project on a dedicated project page.",
+            "sourceUrl": "http://www.ballarch.com/millwood-park-2",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "residential": [
+            {
+              "name": "Augusta Modern Cottage",
+              "location": "Springfield metro, MO",
+              "year": "Year not stated",
+              "summary": "Ball Architects completed Augusta Modern Cottage. Ball Architects lists the house on a dedicated project page.",
+              "sourceUrl": "http://www.ballarch.com/augusta-modern-cottage",
+              "image": null
+            },
+            {
+              "name": "Highland Springs",
+              "location": "Springfield, MO",
+              "year": "Year not stated",
+              "summary": "Ball Architects completed Highland Springs. Ball Architects lists the residential project on a dedicated project page.",
+              "sourceUrl": "http://www.ballarch.com/highland-springs",
+              "image": null
+            },
+            {
+              "name": "Millwood Park 2",
+              "location": "Springfield metro, MO",
+              "year": "Year not stated",
+              "summary": "Ball Architects completed Millwood Park 2. Ball Architects lists the residential project on a dedicated project page.",
+              "sourceUrl": "http://www.ballarch.com/millwood-park-2",
+              "image": null
+            }
+          ],
+          "commercial": [
+            {
+              "name": "Community Bank and Trust",
+              "location": "Springfield metro, MO",
+              "year": "Year not stated",
+              "summary": "Ball Architects completed Community Bank and Trust. Ball Architects lists the bank on a dedicated project page.",
+              "sourceUrl": "http://www.ballarch.com/community-bank-trust",
+              "image": null
+            },
+            {
+              "name": "Malkmus Law Firm",
+              "location": "Springfield metro, MO",
+              "year": "Year not stated",
+              "summary": "Ball Architects completed Malkmus Law Firm. Ball Architects lists the law office on a dedicated project page.",
+              "sourceUrl": "http://www.ballarch.com/malkmus",
+              "image": null
+            },
+            {
+              "name": "Big Whiskey's",
+              "location": "Springfield metro, MO",
+              "year": "Year not stated",
+              "summary": "Ball Architects completed Big Whiskey's. Ball Architects lists the restaurant on a dedicated project page.",
+              "sourceUrl": "http://www.ballarch.com/big-whiskeys",
+              "image": null
+            }
+          ],
+          "education-civic": [
+            {
+              "name": "Hickory Hills",
+              "location": "Springfield metro, MO",
+              "year": "Year not stated",
+              "summary": "Ball Architects completed Hickory Hills. Ball Architects lists the school on a dedicated project page.",
+              "sourceUrl": "http://www.ballarch.com/hickory-hills",
+              "image": null
+            },
+            {
+              "name": "Republic High School",
+              "location": "Republic, MO",
+              "year": "Year not stated",
+              "summary": "Ball Architects completed Republic High School. Ball Architects lists the high school on a dedicated project page.",
+              "sourceUrl": "http://www.ballarch.com/republic-high-school",
+              "image": null
+            },
+            {
+              "name": "Logan-Rogersville Elementary School",
+              "location": "Rogersville, MO",
+              "year": "Year not stated",
+              "summary": "Ball Architects completed Logan-Rogersville Elementary School. Ball Architects lists the elementary school on a dedicated project page.",
+              "sourceUrl": "http://www.ballarch.com/loganrogersville-elementary-school",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "andrea-nesbitt-designs",
+      "name": "Andrea Nesbitt Designs",
+      "website": "https://anesbittdesigns.com/",
+      "summary": "Andrea Nesbitt Designs completed Neale and Newman, KEEP Supply, and Davis Properties.",
+      "office": "1727 South Chapel Drive, Springfield, MO 65809",
+      "officeSourceUrl": "https://anesbittdesigns.com/contact",
+      "locality": "Springfield",
+      "postalCode": "65809",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "Andrea Nesbitt Designs completed Neale and Newman, KEEP Supply, and Davis Properties.",
+        "about": "Andrea Nesbitt Designs keeps an office at 1727 South Chapel Drive, Springfield, MO 65809. Andrea Nesbitt Designs designs residential and commercial interiors.",
+        "style": "Andrea Nesbitt Designs completed Neale and Newman. Andrea Nesbitt Designs used brick tile, exposed structure, and frosted glass in the law office.",
+        "services": [
+          "Interior design",
+          "Commercial interiors",
+          "Residential interiors",
+          "Healthcare interiors"
+        ],
+        "sourceUrl": "https://anesbittdesigns.com/contact",
+        "homepageScreenshot": {
+          "src": "/directory/springfield-missouri-andrea-nesbitt-designs.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Neale and Newman",
+            "location": "Springfield, MO",
+            "year": "Year not stated",
+            "summary": "Andrea Nesbitt Designs completed Neale and Newman. Andrea Nesbitt Designs designed a two-floor law office with brick tile, exposed structure, and frosted glass.",
+            "sourceUrl": "https://anesbittdesigns.com/our-portfolio/neale-newman",
+            "image": null
+          },
+          {
+            "name": "KEEP Supply",
+            "location": "Springfield, MO",
+            "year": "Year not stated",
+            "summary": "Andrea Nesbitt Designs completed KEEP Supply. Andrea Nesbitt Designs designed an industrial office with exposed ceilings and a cafe.",
+            "sourceUrl": "https://anesbittdesigns.com/our-portfolio/keep-supply",
+            "image": null
+          },
+          {
+            "name": "Davis Properties",
+            "location": "Springfield, MO",
+            "year": "Year not stated",
+            "summary": "Andrea Nesbitt Designs completed Davis Properties. Andrea Nesbitt Designs designed a corporate office with a backlit reception desk and herringbone flooring.",
+            "sourceUrl": "https://anesbittdesigns.com/our-portfolio/davis-properties",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "interior-design": [
+            {
+              "name": "Neale and Newman",
+              "location": "Springfield, MO",
+              "year": "Year not stated",
+              "summary": "Andrea Nesbitt Designs completed Neale and Newman. Andrea Nesbitt Designs designed a two-floor law office with brick tile, exposed structure, and frosted glass.",
+              "sourceUrl": "https://anesbittdesigns.com/our-portfolio/neale-newman",
+              "image": null
+            },
+            {
+              "name": "KEEP Supply",
+              "location": "Springfield, MO",
+              "year": "Year not stated",
+              "summary": "Andrea Nesbitt Designs completed KEEP Supply. Andrea Nesbitt Designs designed an industrial office with exposed ceilings and a cafe.",
+              "sourceUrl": "https://anesbittdesigns.com/our-portfolio/keep-supply",
+              "image": null
+            },
+            {
+              "name": "Davis Properties",
+              "location": "Springfield, MO",
+              "year": "Year not stated",
+              "summary": "Andrea Nesbitt Designs completed Davis Properties. Andrea Nesbitt Designs designed a corporate office with a backlit reception desk and herringbone flooring.",
+              "sourceUrl": "https://anesbittdesigns.com/our-portfolio/davis-properties",
+              "image": null
+            }
+          ],
+          "healthcare": [
+            {
+              "name": "Merica Family Dental",
+              "location": "Springfield, MO",
+              "year": "Year not stated",
+              "summary": "Andrea Nesbitt Designs completed Merica Family Dental. Andrea Nesbitt Designs designed a dental office with a stone fireplace wall and treatment rooms.",
+              "sourceUrl": "https://anesbittdesigns.com/our-portfolio/merica-family-dental",
+              "image": null
+            },
+            {
+              "name": "Sunshine Eye Clinic",
+              "location": "Springfield, MO",
+              "year": "Year not stated",
+              "summary": "Andrea Nesbitt Designs completed Sunshine Eye Clinic. Andrea Nesbitt Designs renovated an optical shop into a modern eye clinic.",
+              "sourceUrl": "https://anesbittdesigns.com/our-portfolio/sunshine-eye-clinic",
+              "image": null
+            }
+          ]
+        }
+      },
+      "credentialsNote": "None found"
+    },
+    {
+      "slug": "ellecor-design",
+      "name": "Ellecor Design",
+      "website": "https://ellecordesign.com/",
+      "summary": "Ellecor Design completed Casa Roble, Stone Springs, and Stonewood Retreat.",
+      "office": "1951 E McDaniel St, Springfield, MO 65802",
+      "officeSourceUrl": "https://ellecordesign.com/contact/",
+      "locality": "Springfield",
+      "postalCode": "65802",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "Ellecor Design completed Casa Roble, Stone Springs, and Stonewood Retreat.",
+        "about": "Ellecor Design keeps an office at 1951 E McDaniel St, Springfield, MO 65802. Ellecor Design designs residential interiors for new builds and remodels.",
+        "style": "Ellecor Design completed Stone Springs. Ellecor Design used black cabinetry, warm wood accents, and clean finishes in the remodel.",
+        "services": [
+          "Interior design",
+          "Residential interiors",
+          "New builds",
+          "Remodels"
+        ],
+        "sourceUrl": "https://ellecordesign.com/contact/",
+        "homepageScreenshot": {
+          "src": "/directory/springfield-missouri-ellecor-design.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Casa Roble",
+            "location": "Springfield metro, MO",
+            "year": "Year not stated",
+            "summary": "Ellecor Design completed Casa Roble. Ellecor Design designed interiors for a custom Mediterranean modern house.",
+            "sourceUrl": "https://ellecordesign.com/portfolio/casa-roble/",
+            "image": null
+          },
+          {
+            "name": "Stone Springs",
+            "location": "Springfield metro, MO",
+            "year": "Year not stated",
+            "summary": "Ellecor Design completed Stone Springs. Ellecor Design remodeled a house with black cabinetry, warm wood, and tailored finishes.",
+            "sourceUrl": "https://ellecordesign.com/portfolio/stone-springs/",
+            "image": null
+          },
+          {
+            "name": "Stonewood Retreat",
+            "location": "Springfield metro, MO",
+            "year": "Year not stated",
+            "summary": "Ellecor Design completed Stonewood Retreat. Ellecor Design designed interiors with wood cabinetry, natural stone, and earthy tile.",
+            "sourceUrl": "https://ellecordesign.com/portfolio/stonewood-retreat/",
+            "image": null
+          }
+        ]
+      },
+      "credentialsNote": "None found"
+    },
+    {
+      "slug": "lindsay-lattner-interiors",
+      "name": "Lindsay Lattner Interiors",
+      "website": "https://www.lindsaylattnerinteriors.com/",
+      "summary": "Lindsay Lattner Interiors completed Transitional Nantucket, Mountain Bluff, and Rustic Elegance.",
+      "office": "1860 W Arbor St, Suite 104, Springfield, MO 65807",
+      "officeSourceUrl": "https://www.lindsaylattnerinteriors.com/",
+      "locality": "Springfield",
+      "postalCode": "65807",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "Lindsay Lattner Interiors completed Transitional Nantucket, Mountain Bluff, and Rustic Elegance.",
+        "about": "Lindsay Lattner Interiors keeps an office at 1860 W Arbor St, Suite 104, Springfield, MO 65807. Lindsay Lattner Interiors designs residential interiors for new houses and remodels.",
+        "style": "Lindsay Lattner Interiors completed Transitional Nantucket. Lindsay Lattner Interiors used a coastal palette and custom millwork throughout the new house.",
+        "services": [
+          "Interior design",
+          "Residential interiors",
+          "New construction",
+          "Remodels"
+        ],
+        "sourceUrl": "https://www.lindsaylattnerinteriors.com/",
+        "homepageScreenshot": {
+          "src": "/directory/springfield-missouri-lindsay-lattner-interiors.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Transitional Nantucket",
+            "location": "Springfield metro, MO",
+            "year": "Year not stated",
+            "summary": "Lindsay Lattner Interiors completed Transitional Nantucket. Lindsay Lattner Interiors designed a new-construction house over three years with custom doors, lighting, and cabinets.",
+            "sourceUrl": "https://www.lindsaylattnerinteriors.com/portfolio/transitional-nantucket",
+            "image": null
+          },
+          {
+            "name": "Mountain Bluff",
+            "location": "Springfield metro, MO",
+            "year": "Year not stated",
+            "summary": "Lindsay Lattner Interiors completed Mountain Bluff. Lindsay Lattner Interiors designed a new house with mountain and industrial modern finishes.",
+            "sourceUrl": "https://www.lindsaylattnerinteriors.com/portfolio/mountain-bluff",
+            "image": null
+          },
+          {
+            "name": "Rustic Elegance",
+            "location": "Springfield metro, MO",
+            "year": "Year not stated",
+            "summary": "Lindsay Lattner Interiors completed Rustic Elegance. Lindsay Lattner Interiors designed a new-construction house from architectural plans through furnishings.",
+            "sourceUrl": "https://www.lindsaylattnerinteriors.com/portfolio/rustic-elegance",
+            "image": null
+          }
+        ]
+      },
+      "credentialsNote": "None found"
+    },
+    {
+      "slug": "chelsee-sowder-interior-design",
+      "name": "Chelsee Sowder Interior Design",
+      "website": "https://www.chelseesowder.com/",
+      "summary": "Chelsee Sowder Interior Design completed Dollison Ave, Oak Mont, and Vintage Pointe.",
+      "office": "420 W Walnut Lawn St Ste C, Springfield, MO 65807",
+      "officeSourceUrl": "https://www.chelseesowder.com/contact",
+      "locality": "Springfield",
+      "postalCode": "65807",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "Chelsee Sowder Interior Design completed Dollison Ave, Oak Mont, and Vintage Pointe.",
+        "about": "Chelsee Sowder Interior Design keeps an office at 420 W Walnut Lawn St Ste C, Springfield, MO 65807. Chelsee Sowder Interior Design designs residential interiors for new houses and remodels.",
+        "style": "Chelsee Sowder Interior Design completed Dollison Ave. Chelsee Sowder Interior Design planned arched built-ins, a primary suite, and a second kitchen for a growing family.",
+        "services": [
+          "Interior design",
+          "Residential interiors",
+          "New construction",
+          "Remodels"
+        ],
+        "sourceUrl": "https://www.chelseesowder.com/contact",
+        "homepageScreenshot": {
+          "src": "/directory/springfield-missouri-chelsee-sowder-interior-design.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Dollison Ave",
+            "location": "Springfield, MO",
+            "year": "Year not stated",
+            "summary": "Chelsee Sowder Interior Design completed Dollison Ave. Chelsee Sowder Interior Design designed a six-bedroom new house with two kitchens and multiple living spaces.",
+            "sourceUrl": "https://www.chelseesowder.com/projects-new/dollison-ave",
+            "image": null
+          },
+          {
+            "name": "Oak Mont",
+            "location": "Springfield, MO",
+            "year": "Year not stated",
+            "summary": "Chelsee Sowder Interior Design completed Oak Mont. Chelsee Sowder Interior Design remodeled a house with a new kitchen island, dining room, and primary bath.",
+            "sourceUrl": "https://www.chelseesowder.com/projects-new/oak-mont",
+            "image": null
+          },
+          {
+            "name": "Vintage Pointe",
+            "location": "Springfield, MO",
+            "year": "Year not stated",
+            "summary": "Chelsee Sowder Interior Design completed Vintage Pointe. Chelsee Sowder Interior Design designed interiors for new houses outside Highland Springs Country Club.",
+            "sourceUrl": "https://www.chelseesowder.com/projects-new/vintage-pointe",
+            "image": null
+          }
+        ]
+      },
+      "credentialsNote": "None found"
+    },
+    {
+      "slug": "obelisk-home",
+      "name": "Obelisk Home",
+      "website": "https://www.obeliskhome.com/",
+      "summary": "Obelisk Home completed Natural Bridge, Timberwood, and Republic.",
+      "office": "214 W Phelps St. STE 101, Springfield, MO 65806",
+      "officeSourceUrl": "https://www.obeliskhome.com/contact",
+      "locality": "Springfield",
+      "postalCode": "65806",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "Obelisk Home completed Natural Bridge, Timberwood, and Republic.",
+        "about": "Obelisk Home keeps an office at 214 W Phelps St. STE 101, Springfield, MO 65806. Obelisk Home designs residential interiors and furnishings.",
+        "style": "Obelisk Home completed Timberwood. Obelisk Home renovated a mid-century house with vaulted wood ceilings, flagstone floors, and a stone fireplace.",
+        "services": [
+          "Interior design",
+          "Residential interiors",
+          "Furnishings"
+        ],
+        "sourceUrl": "https://www.obeliskhome.com/contact",
+        "homepageScreenshot": {
+          "src": "/directory/springfield-missouri-obelisk-home.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Natural Bridge",
+            "location": "Springfield, MO",
+            "year": "Year not stated",
+            "summary": "Obelisk Home completed Natural Bridge. Obelisk Home lists the residential interior on a dedicated project page.",
+            "sourceUrl": "https://www.obeliskhome.com/portfolio/natural-bridge",
+            "image": null
+          },
+          {
+            "name": "Timberwood",
+            "location": "Springfield, MO",
+            "year": "Year not stated",
+            "summary": "Obelisk Home completed Timberwood. Obelisk Home renovated a mid-century house with wood-clad vaulted ceilings and flagstone floors.",
+            "sourceUrl": "https://www.obeliskhome.com/portfolio/timberwood",
+            "image": null
+          },
+          {
+            "name": "Republic",
+            "location": "Republic, MO",
+            "year": "Year not stated",
+            "summary": "Obelisk Home completed Republic. Obelisk Home designed interiors for a French Contemporary new house.",
+            "sourceUrl": "https://www.obeliskhome.com/portfolio/republic",
+            "image": null
+          }
+        ]
+      },
+      "credentialsNote": "None found"
+    }
   ],
   "categories": [
     {
@@ -61,37 +2704,165 @@
       "crumb": "Residential",
       "title": "Best residential architects in Springfield, Missouri",
       "card": "Houses, apartments, and senior housing.",
-      "summary": "The Preston is senior independent living in Springfield. Township 28 is an apartment community in Galloway Village. Other recorded houses and apartments include Finley River House in Nixa, Lineage in Republic, and Heritage in Springfield.",
+      "summary": "Recorded work includes The Preston, Finley River House, Township 28, Sac River Residence, East Cherry Flats, Heritage, and Glenwood Residence. A firm is listed only with a named completed project in this category.",
+      "intro": "This page lists firms with a recorded office and a named completed residential project. The work includes houses, apartments, and senior housing. Local and boutique firms are listed first, then national firms with a Springfield metro office.",
+      "methodology": "A firm is listed only with a street address on that homepage or another checked office record, and with two or three named completed residential projects on project pages. National firms stay on the list only when they publish a Springfield metro office. Boutique means a small Springfield metro office. Local means headquarters in the Springfield metro. The order is editorial, not a score. Registration is marked not verified unless a license record was already checked. Project photographs are not shown.",
       "firms": [
-        { "slug": "baron-design-associates", "evidence": "The Preston, senior independent living in Springfield.", "projectName": "The Preston", "projectUrl": "https://baron-design.com/portfolio/the-preston-springfield-mo" },
-        { "slug": "arkifex-studios", "evidence": "Finley River House in Nixa, and a designed remodel of Casey House in Springfield.", "projectName": "Finley River House", "projectUrl": "https://www.arkifexstudios.com/" },
-        { "slug": "hdesigngroup", "evidence": "Township 28, apartments in Galloway Village.", "projectName": "Township 28", "projectUrl": "https://hdesigngroup.com/" },
-        { "slug": "nform-architecture", "evidence": "Sac River Residence, a house in the Sac River valley.", "projectName": "Sac River Residence", "projectUrl": "https://nformarc.com/" },
-        { "slug": "bkd-design-collective", "evidence": "East Cherry Flats, apartments in Springfield.", "projectName": "East Cherry Flats", "projectUrl": "https://bkddc.com/maximizing-roi-in-missouri-multi-family-development/" },
-        { "slug": "burkholder-architecture", "evidence": "Lineage, a house in Republic.", "projectName": "Lineage", "projectUrl": "https://www.burkholderarchitecture.com/residential-portfolio/lineage" },
-        { "slug": "ozmo", "evidence": "Louderback Residence 3, a house in Nixa.", "projectName": "Louderback Residence 3", "projectUrl": "https://ozmo.llc/louderback-residence" },
-        { "slug": "buf-studio", "evidence": "Heritage, 95 apartments in Springfield.", "projectName": "Heritage", "projectUrl": "https://bufstudio.co/project/heritage/" },
-        { "slug": "russell-architects", "evidence": "Hyde Residence, a house addition in Springfield.", "projectName": "Hyde Residence", "projectUrl": "https://russellarchitectspc.com/hyde-residence/" },
-        { "slug": "dake-wells-architecture", "evidence": "Glenwood Residence, a house renovation in Springfield.", "projectName": "Glenwood Residence", "projectUrl": "https://www.dake-wells.com/project/glenwood-residence/" }
+        {
+          "slug": "arkifex-studios",
+          "evidence": "Finley River House, a completed project by Arkifex Studios.",
+          "projectName": "Finley River House",
+          "projectUrl": "https://www.arkifexstudios.com/work/finleyriverhouse"
+        },
+        {
+          "slug": "nform-architecture",
+          "evidence": "Sac River Residence, a completed project by N·FORM Architecture.",
+          "projectName": "Sac River Residence",
+          "projectUrl": "https://nformarc.com/project/sac-river-residence/"
+        },
+        {
+          "slug": "ozmo",
+          "evidence": "Louderback Residence 3, a completed project by OZMO.",
+          "projectName": "Louderback Residence 3",
+          "projectUrl": "https://ozmo.llc/louderback-residence"
+        },
+        {
+          "slug": "baron-design-associates",
+          "evidence": "The Preston, a completed project by Baron Design & Associates.",
+          "projectName": "The Preston",
+          "projectUrl": "https://www.baron-design.com/portfolio/the-preston-springfield-mo"
+        },
+        {
+          "slug": "bkd-design-collective",
+          "evidence": "East Cherry Flats, a completed project by Buxton Kubik Dodd Design Collective.",
+          "projectName": "East Cherry Flats",
+          "projectUrl": "https://bkddc.com/project/east-cherry-flats/"
+        },
+        {
+          "slug": "hdesigngroup",
+          "evidence": "Township 28, a completed project by hdesigngroup.",
+          "projectName": "Township 28",
+          "projectUrl": "https://hdesigngroup.com/project/township-28"
+        },
+        {
+          "slug": "dake-wells-architecture",
+          "evidence": "Glenwood Residence, a completed project by Dake Wells Architecture.",
+          "projectName": "Glenwood Residence",
+          "projectUrl": "https://www.dake-wells.com/project/glenwood-residence/"
+        },
+        {
+          "slug": "russell-architects",
+          "evidence": "Hyde Residence, a completed project by Russell Architects.",
+          "projectName": "Hyde Residence",
+          "projectUrl": "https://russellarchitectspc.com/hyde-residence/"
+        },
+        {
+          "slug": "ball-architects",
+          "evidence": "Augusta Modern Cottage, a completed project by Ball Architects.",
+          "projectName": "Augusta Modern Cottage",
+          "projectUrl": "http://www.ballarch.com/augusta-modern-cottage"
+        },
+        {
+          "slug": "buf-studio",
+          "evidence": "Heritage, a completed project by BUF Studio.",
+          "projectName": "Heritage",
+          "projectUrl": "https://bufstudio.co/project/heritage/"
+        }
       ]
     },
     {
       "id": "commercial",
       "crumb": "Commercial",
       "title": "Best commercial architects in Springfield, Missouri",
-      "card": "Hotels, clinics, offices, restaurants, and remodels.",
-      "summary": "Baron Design completed hotels, a clinic, and offices in Springfield. Lost Signal Brewing occupies a former radio station. Other recorded work includes a downtown hotel, a law office, and a workplace showroom.",
+      "card": "Hotels, offices, restaurants, and remodels.",
+      "summary": "Recorded work includes 3810 East Sunshine, Lost Signal Brewing, Tru by Hilton, Care to Learn, Ramada Oasis Hotel, and Grooms Office Environments. A firm is listed only with a named completed project in this category.",
+      "intro": "This page lists firms with a recorded office and a named completed commercial project. The work includes offices, hotels, restaurants, banks, and retail buildings. Local and boutique firms are listed first, then national firms with a Springfield metro office.",
+      "methodology": "A firm is listed only with a street address on that homepage or another checked office record, and with two or three named completed commercial projects on project pages. National firms stay on the list only when they publish a Springfield metro office. Boutique means a small Springfield metro office. Local means headquarters in the Springfield metro. The order is editorial, not a score. Registration is marked not verified unless a license record was already checked. Project photographs are not shown.",
       "firms": [
-        { "slug": "baron-design-associates", "evidence": "Hilton Garden Inn, Towneplace Suites, Baron Cardiology, and 3810 East Sunshine.", "projectName": "3810 East Sunshine", "projectUrl": "https://www.baron-design.com/portfolio/3810-east-sunshine-springfield-mo" },
-        { "slug": "arkifex-studios", "evidence": "Lost Signal Brewing, a brewery restaurant in a former radio station.", "projectName": "Lost Signal Brewing", "projectUrl": "https://www.arkifexstudios.com/" },
-        { "slug": "bkd-design-collective", "evidence": "St. Jude Mercy Clinic, interior design at Moxy Springfield Downtown, and Chateau on the Lake in Branson.", "projectName": "St. Jude Mercy Clinic", "projectUrl": "https://bkddc.com/project/st-jude-mercy-clinic/" },
-        { "slug": "hood-rich", "evidence": "Centerstone Building A in Springfield, a Burrell administrative campus, and Embassy Suites public spaces in Montgomery.", "projectName": "Centerstone Building A", "projectUrl": "https://www.hoodrich.com/projects/centerstone-building-a-renovation-addition" },
-        { "slug": "hdesigngroup", "evidence": "Tru by Hilton, a downtown hotel in Springfield.", "projectName": "Tru by Hilton", "projectUrl": "https://hdesigngroup.com/" },
-        { "slug": "esterly-schneider", "evidence": "O'Reilly Auto Parts nationwide, Wire Road Brewery in Battlefield, and City of Springfield Fire Station #13.", "projectName": "Wire Road Brewery", "projectUrl": "https://esterlyschneider.com/" },
-        { "slug": "paragon-architecture", "evidence": "Care to Learn, a remodel of retail space into offices on South Glenstone.", "projectName": "Care to Learn", "projectUrl": "https://www.paragonarchitecture.com/" },
-        { "slug": "brp-architects", "evidence": "Caesars Republic Scottsdale, an 11-story hotel.", "projectName": "Caesars Republic Scottsdale", "projectUrl": "https://www.brparc.com/post/2025-red-awards-hospitality-project-of-the-year-caesar-republic-scottsdale" },
-        { "slug": "slone-architects", "evidence": "Law Office of Dee Wampler and Joseph Passanise in Springfield.", "projectName": "Law Office of Dee Wampler and Joseph Passanise", "projectUrl": "http://www.slonearchitects.com/office" },
-        { "slug": "buf-studio", "evidence": "Grooms Office Environments, a workplace and showroom in Springfield.", "projectName": "Grooms Office Environments", "projectUrl": "https://bufstudio.co/project/grooms-office-environments/" }
+        {
+          "slug": "arkifex-studios",
+          "evidence": "Lost Signal Brewing, a completed project by Arkifex Studios.",
+          "projectName": "Lost Signal Brewing",
+          "projectUrl": "https://www.arkifexstudios.com/work/lostsignal"
+        },
+        {
+          "slug": "baron-design-associates",
+          "evidence": "3810 East Sunshine, a completed project by Baron Design & Associates.",
+          "projectName": "3810 East Sunshine",
+          "projectUrl": "https://www.baron-design.com/portfolio/3810-east-sunshine-springfield-mo"
+        },
+        {
+          "slug": "bkd-design-collective",
+          "evidence": "Arlo Bank, a completed project by Buxton Kubik Dodd Design Collective.",
+          "projectName": "Arlo Bank",
+          "projectUrl": "https://bkddc.com/project/arlo-bank/"
+        },
+        {
+          "slug": "hood-rich",
+          "evidence": "TelComm Credit Union Operations Center, a completed project by Hood-Rich Architecture.",
+          "projectName": "TelComm Credit Union Operations Center",
+          "projectUrl": "https://www.hoodrich.com/projects/telcomm-credit-union-operations-center"
+        },
+        {
+          "slug": "hdesigngroup",
+          "evidence": "Tru by Hilton, a completed project by hdesigngroup.",
+          "projectName": "Tru by Hilton",
+          "projectUrl": "https://hdesigngroup.com/project/tru-by-hilton"
+        },
+        {
+          "slug": "esterly-schneider",
+          "evidence": "Wire Road Brewery, a completed project by Esterly, Schneider & Associates.",
+          "projectName": "Wire Road Brewery",
+          "projectUrl": "https://esterlyschneider.com/portfolio/https-www-esterlyschneider-com-wp-content-uploads-2024-02-wireroadfinal-scaled-jpg/"
+        },
+        {
+          "slug": "paragon-architecture",
+          "evidence": "Care to Learn Infill and Remodel, a completed project by Paragon Architecture.",
+          "projectName": "Care to Learn Infill and Remodel",
+          "projectUrl": "https://www.paragonarchitecture.com/portfolio/care-to-learn-infill-remodel/"
+        },
+        {
+          "slug": "brp-architects",
+          "evidence": "Ramada Oasis Hotel, a completed project by BRP Architects.",
+          "projectName": "Ramada Oasis Hotel",
+          "projectUrl": "https://www.brparc.com/ramada-oasis-hotel"
+        },
+        {
+          "slug": "dake-wells-architecture",
+          "evidence": "Sunshine and National Retail Center, a completed project by Dake Wells Architecture.",
+          "projectName": "Sunshine and National Retail Center",
+          "projectUrl": "https://www.dake-wells.com/project/sunshine-national-retail-center/"
+        },
+        {
+          "slug": "russell-architects",
+          "evidence": "Enactus International Headquarters Phase II, a completed project by Russell Architects.",
+          "projectName": "Enactus International Headquarters Phase II",
+          "projectUrl": "https://russellarchitectspc.com/enactus-international-headquarters/"
+        },
+        {
+          "slug": "sapp-design",
+          "evidence": "Toth and Associates HQ, a completed project by Sapp Design Architects.",
+          "projectName": "Toth and Associates HQ",
+          "projectUrl": "https://sdaarchitects.com/portfolio/9464/"
+        },
+        {
+          "slug": "ireland-architects",
+          "evidence": "Republic Road Strip Center, a completed project by Ireland Architects.",
+          "projectName": "Republic Road Strip Center",
+          "projectUrl": "https://www.irelandarchitects.com/portfolio/republic-road-strip-center"
+        },
+        {
+          "slug": "ball-architects",
+          "evidence": "Community Bank and Trust, a completed project by Ball Architects.",
+          "projectName": "Community Bank and Trust",
+          "projectUrl": "http://www.ballarch.com/community-bank-trust"
+        },
+        {
+          "slug": "buf-studio",
+          "evidence": "Grooms Office Environments, a completed project by BUF Studio.",
+          "projectName": "Grooms Office Environments",
+          "projectUrl": "https://bufstudio.co/project/grooms-office-environments/"
+        }
       ]
     },
     {
@@ -99,18 +2870,82 @@
       "crumb": "Interior design",
       "title": "Best interior designers in Springfield, Missouri",
       "card": "Practices with a named completed interior project.",
-      "summary": "Baron Design names architecture and interior design on Springfield projects. Other recorded interiors include a law office, a credit union renovation, a kitchen remodel, and a house interior.",
+      "summary": "Recorded work includes 3810 East Sunshine, Moxy Springfield Downtown, Metro Credit Union, Neale and Newman, Casa Roble, Transitional Nantucket, and Dollison Ave. A firm is listed only with a named completed project in this category.",
+      "intro": "This page lists firms with a recorded office and a named completed interior project. The work includes houses, offices, hotels, clinics, and workplace interiors. Local and boutique firms are listed first, then national firms with a Springfield metro office.",
+      "methodology": "A firm is listed only with a street address on that homepage or another checked office record, and with two or three named completed interior projects on project pages. National firms stay on the list only when they publish a Springfield metro office. Boutique means a small Springfield metro office. Local means headquarters in the Springfield metro. The order is editorial, not a score. Registration is marked not verified unless a license record was already checked. Project photographs are not shown.",
       "firms": [
-        { "slug": "baron-design-associates", "evidence": "Architecture and interior design for The Preston, Towneplace Suites, Hilton Garden Inn, Baron Cardiology, and 3810 East Sunshine.", "projectName": "3810 East Sunshine", "projectUrl": "https://www.baron-design.com/portfolio/3810-east-sunshine-springfield-mo" },
-        { "slug": "bkd-design-collective", "evidence": "Interior design at Moxy Springfield Downtown.", "projectName": "Moxy Springfield Downtown", "projectUrl": "https://bkddc.com/" },
-        { "slug": "hood-rich", "evidence": "Metro Credit Union interior renovation, completed in 2020.", "projectName": "Metro Credit Union", "projectUrl": "https://www.hoodrich.com/projects/metro-credit-union" },
-        { "slug": "paragon-architecture", "evidence": "CoxHealth catheterization lab renovations, with interior finishes, lighting, and cabinetry.", "projectName": "CoxHealth Catheterization Lab Renovations", "projectUrl": "https://www.paragonarchitecture.com/portfolio/coxhealth-catheterization-lab-renovation-suite-a/" },
-        { "slug": "buf-studio", "evidence": "Grooms Office Environments, a workplace and showroom interior completed in 2025.", "projectName": "Grooms Office Environments", "projectUrl": "https://bufstudio.co/project/grooms-office-environments/" },
-        { "slug": "dake-wells-architecture", "evidence": "Glenwood Residence, an interior renovation of a Springfield house.", "projectName": "Glenwood Residence", "projectUrl": "https://www.dake-wells.com/project/glenwood-residence/" },
-        { "slug": "andrea-nesbitt-designs", "evidence": "Neale and Newman office interior, and the Keep Supply headquarters.", "projectName": "Neale and Newman", "projectUrl": "https://anesbittdesigns.com/" },
-        { "slug": "ellecor-design", "evidence": "A kitchen and pantry remodel described on the practice site.", "projectName": "Kitchen remodel", "projectUrl": "https://ellecordesign.com/before-and-after-kitchen-remodel/" },
-        { "slug": "lindsay-lattner-interiors", "evidence": "Transitional Nantucket, a new-construction house interior.", "projectName": "Transitional Nantucket", "projectUrl": "https://www.lindsaylattnerinteriors.com/portfolio/transitional-nantucket" },
-        { "slug": "ella-belle-designs", "evidence": "A completed conversion of an office into a playroom, described on the practice site.", "projectName": "Playroom conversion", "projectUrl": "https://www.ellabelledesigns.us/" }
+        {
+          "slug": "andrea-nesbitt-designs",
+          "evidence": "Neale and Newman, a completed project by Andrea Nesbitt Designs.",
+          "projectName": "Neale and Newman",
+          "projectUrl": "https://anesbittdesigns.com/our-portfolio/neale-newman"
+        },
+        {
+          "slug": "ellecor-design",
+          "evidence": "Casa Roble, a completed project by Ellecor Design.",
+          "projectName": "Casa Roble",
+          "projectUrl": "https://ellecordesign.com/portfolio/casa-roble/"
+        },
+        {
+          "slug": "lindsay-lattner-interiors",
+          "evidence": "Transitional Nantucket, a completed project by Lindsay Lattner Interiors.",
+          "projectName": "Transitional Nantucket",
+          "projectUrl": "https://www.lindsaylattnerinteriors.com/portfolio/transitional-nantucket"
+        },
+        {
+          "slug": "chelsee-sowder-interior-design",
+          "evidence": "Dollison Ave, a completed project by Chelsee Sowder Interior Design.",
+          "projectName": "Dollison Ave",
+          "projectUrl": "https://www.chelseesowder.com/projects-new/dollison-ave"
+        },
+        {
+          "slug": "obelisk-home",
+          "evidence": "Timberwood, a completed project by Obelisk Home.",
+          "projectName": "Timberwood",
+          "projectUrl": "https://www.obeliskhome.com/portfolio/timberwood"
+        },
+        {
+          "slug": "baron-design-associates",
+          "evidence": "3810 East Sunshine, a completed project by Baron Design & Associates.",
+          "projectName": "3810 East Sunshine",
+          "projectUrl": "https://www.baron-design.com/portfolio/3810-east-sunshine-springfield-mo"
+        },
+        {
+          "slug": "bkd-design-collective",
+          "evidence": "Moxy Springfield Downtown, a completed project by Buxton Kubik Dodd Design Collective.",
+          "projectName": "Moxy Springfield Downtown",
+          "projectUrl": "https://bkddc.com/project/moxy-springfield-downtown/"
+        },
+        {
+          "slug": "hood-rich",
+          "evidence": "Metro Credit Union, a completed project by Hood-Rich Architecture.",
+          "projectName": "Metro Credit Union",
+          "projectUrl": "https://www.hoodrich.com/projects/metro-credit-union"
+        },
+        {
+          "slug": "paragon-architecture",
+          "evidence": "CoxHealth Catheterization Lab Renovations, a completed project by Paragon Architecture.",
+          "projectName": "CoxHealth Catheterization Lab Renovations",
+          "projectUrl": "https://www.paragonarchitecture.com/portfolio/coxhealth-catheterization-lab-renovation-suite-a/"
+        },
+        {
+          "slug": "dake-wells-architecture",
+          "evidence": "Glenwood Residence, a completed project by Dake Wells Architecture.",
+          "projectName": "Glenwood Residence",
+          "projectUrl": "https://www.dake-wells.com/project/glenwood-residence/"
+        },
+        {
+          "slug": "ireland-architects",
+          "evidence": "Fitness Studio Remodel, a completed project by Ireland Architects.",
+          "projectName": "Fitness Studio Remodel",
+          "projectUrl": "https://www.irelandarchitects.com/portfolio/fitness-studio-remodel"
+        },
+        {
+          "slug": "buf-studio",
+          "evidence": "Grooms Office Environments, a completed project by BUF Studio.",
+          "projectName": "Grooms Office Environments",
+          "projectUrl": "https://bufstudio.co/project/grooms-office-environments/"
+        }
       ]
     },
     {
@@ -118,37 +2953,165 @@
       "crumb": "Healthcare",
       "title": "Best healthcare architects in Springfield, Missouri",
       "card": "Clinics and healthcare buildings.",
-      "summary": "Baron Cardiology is a clinic in Springfield. St. Jude Mercy Clinic is also in Springfield. Other recorded work includes Centerstone Building A, a CoxHealth clinic, a burn unit, and a long-term care campus in Ozark.",
+      "summary": "Recorded work includes Baron Cardiology, St. Jude Mercy Clinic, Centerstone Building A, Sunshine Eye Clinic, Mercy Frisco, Burn Unit, and CoxHealth Catheterization Lab Renovations. A firm is listed only with a named completed project in this category.",
+      "intro": "This page lists firms with a recorded office and a named completed healthcare project. The work includes clinics, dental offices, hospitals, and care facilities. Local and boutique firms are listed first, then national firms with a Springfield metro office.",
+      "methodology": "A firm is listed only with a street address on that homepage or another checked office record, and with two or three named completed healthcare projects on project pages. National firms stay on the list only when they publish a Springfield metro office. Boutique means a small Springfield metro office. Local means headquarters in the Springfield metro. The order is editorial, not a score. Registration is marked not verified unless a license record was already checked. Project photographs are not shown.",
       "firms": [
-        { "slug": "baron-design-associates", "evidence": "Baron Cardiology, a two-story cardiology clinic in Springfield.", "projectName": "Baron Cardiology", "projectUrl": "https://www.baron-design.com/" },
-        { "slug": "bkd-design-collective", "evidence": "St. Jude Mercy Clinic in Springfield.", "projectName": "St. Jude Mercy Clinic", "projectUrl": "https://bkddc.com/project/st-jude-mercy-clinic/" },
-        { "slug": "hood-rich", "evidence": "Centerstone Building A, a renovation and addition for integrated physical and behavioral healthcare in Springfield.", "projectName": "Centerstone Building A", "projectUrl": "https://www.hoodrich.com/projects/centerstone-building-a-renovation-addition" },
-        { "slug": "hdesigngroup", "evidence": "CoxHealth work in Springfield, including the Hamra Center.", "projectName": "Hamra Center", "projectUrl": "https://hdesigngroup.com/project/cox-health" },
-        { "slug": "esterly-schneider", "evidence": "Sunshine Eye Clinic renovation in Springfield.", "projectName": "Sunshine Eye Clinic", "projectUrl": "https://esterlyschneider.com/portfolio-category/medical/" },
-        { "slug": "buf-studio", "evidence": "Mercy Frisco, a clinic renovation in Springfield, completed in 2024.", "projectName": "Mercy Frisco", "projectUrl": "https://bufstudio.co/project/mercy-frisco/" },
-        { "slug": "ireland-architects", "evidence": "Burn unit at St. John's, now Mercy, in Springfield.", "projectName": "Burn Unit", "projectUrl": "https://www.irelandarchitects.com/portfolio/burn-unit" },
-        { "slug": "paragon-architecture", "evidence": "CoxHealth catheterization lab renovations in Springfield, opened in 2021.", "projectName": "CoxHealth Catheterization Lab Renovations", "projectUrl": "https://www.paragonarchitecture.com/portfolio/coxhealth-catheterization-lab-renovation-suite-a/" },
-        { "slug": "russell-architects", "evidence": "The Baptist Home of Ozark, a residential care facility in the Springfield metro.", "projectName": "The Baptist Home of Ozark", "projectUrl": "https://russellarchitectspc.com/the-baptist-home-of-ozark/" },
-        { "slug": "sapp-design", "evidence": "Jordan Valley Community Health Training Center in Springfield, listed as a 2024 project.", "projectName": "Jordan Valley Community Health Training Center", "projectUrl": "https://sdaarchitects.com/portfolio/9271/" }
+        {
+          "slug": "arkifex-studios",
+          "evidence": "Children's Smile Center, a completed project by Arkifex Studios.",
+          "projectName": "Children's Smile Center",
+          "projectUrl": "https://www.arkifexstudios.com/work/childrens-dentistry"
+        },
+        {
+          "slug": "nform-architecture",
+          "evidence": "Barry County Health Department, a completed project by N·FORM Architecture.",
+          "projectName": "Barry County Health Department",
+          "projectUrl": "https://nformarc.com/project/barry-county-health-department/"
+        },
+        {
+          "slug": "ozmo",
+          "evidence": "Arnold Vision Clinic, a completed project by OZMO.",
+          "projectName": "Arnold Vision Clinic",
+          "projectUrl": "https://ozmo.llc/arnold-vision-clinic"
+        },
+        {
+          "slug": "andrea-nesbitt-designs",
+          "evidence": "Merica Family Dental, a completed project by Andrea Nesbitt Designs.",
+          "projectName": "Merica Family Dental",
+          "projectUrl": "https://anesbittdesigns.com/our-portfolio/merica-family-dental"
+        },
+        {
+          "slug": "baron-design-associates",
+          "evidence": "Baron Cardiology, a completed project by Baron Design & Associates.",
+          "projectName": "Baron Cardiology",
+          "projectUrl": "https://www.baron-design.com/portfolio/baron-cardiology-springfield-mo"
+        },
+        {
+          "slug": "bkd-design-collective",
+          "evidence": "St. Jude Mercy Clinic, a completed project by Buxton Kubik Dodd Design Collective.",
+          "projectName": "St. Jude Mercy Clinic",
+          "projectUrl": "https://bkddc.com/project/st-jude-mercy-clinic/"
+        },
+        {
+          "slug": "hood-rich",
+          "evidence": "Centerstone Building A Renovation + Addition, a completed project by Hood-Rich Architecture.",
+          "projectName": "Centerstone Building A Renovation + Addition",
+          "projectUrl": "https://www.hoodrich.com/projects/centerstone-building-a-renovation-addition"
+        },
+        {
+          "slug": "esterly-schneider",
+          "evidence": "Sunshine Eye Clinic, a completed project by Esterly, Schneider & Associates.",
+          "projectName": "Sunshine Eye Clinic",
+          "projectUrl": "https://esterlyschneider.com/portfolio/https-www-esterlyschneider-com-wp-content-uploads-2024-02-20210909_082058-150x150-jpg/"
+        },
+        {
+          "slug": "paragon-architecture",
+          "evidence": "CoxHealth Catheterization Lab Renovations, a completed project by Paragon Architecture.",
+          "projectName": "CoxHealth Catheterization Lab Renovations",
+          "projectUrl": "https://www.paragonarchitecture.com/portfolio/coxhealth-catheterization-lab-renovation-suite-a/"
+        },
+        {
+          "slug": "ireland-architects",
+          "evidence": "Burn Unit, a completed project by Ireland Architects.",
+          "projectName": "Burn Unit",
+          "projectUrl": "https://www.irelandarchitects.com/portfolio/burn-unit"
+        },
+        {
+          "slug": "russell-architects",
+          "evidence": "The Baptist Home of Ozark, a completed project by Russell Architects.",
+          "projectName": "The Baptist Home of Ozark",
+          "projectUrl": "https://russellarchitectspc.com/the-baptist-home-of-ozark/"
+        },
+        {
+          "slug": "sapp-design",
+          "evidence": "Lebanon Innovation Center, a completed project by Sapp Design Architects.",
+          "projectName": "Lebanon Innovation Center",
+          "projectUrl": "https://sdaarchitects.com/portfolio/lebanon-innovation-center/"
+        },
+        {
+          "slug": "buf-studio",
+          "evidence": "Mercy Frisco, a completed project by BUF Studio.",
+          "projectName": "Mercy Frisco",
+          "projectUrl": "https://bufstudio.co/project/mercy-frisco/"
+        }
       ]
     },
     {
       "id": "education-civic",
       "crumb": "Education and civic",
       "title": "Best education and civic architects in Springfield, Missouri",
-      "card": "Schools, universities, churches, and public buildings.",
-      "summary": "Recorded work includes Fire Station 13, Jarrett Middle School, Kickapoo High School, Parkview High School, Central High School, churches, and the Greene County Courthouse expansion.",
+      "card": "Schools, churches, and public buildings.",
+      "summary": "Recorded work includes Greene County Courthouse Expansion, Kickapoo High School Renovation Phase II, Parkview High School, Jarrett Middle School, Willard Intermediate School South, Central High School, and City of Springfield Fire Station #13. A firm is listed only with a named completed project in this category.",
+      "intro": "This page lists firms with a recorded office and a named completed education and civic project. The work includes schools, libraries, churches, fire stations, and civic buildings. Local and boutique firms are listed first, then national firms with a Springfield metro office.",
+      "methodology": "A firm is listed only with a street address on that homepage or another checked office record, and with two or three named completed education and civic projects on project pages. National firms stay on the list only when they publish a Springfield metro office. Boutique means a small Springfield metro office. Local means headquarters in the Springfield metro. The order is editorial, not a score. Registration is marked not verified unless a license record was already checked. Project photographs are not shown.",
       "firms": [
-        { "slug": "esterly-schneider", "evidence": "City of Springfield Fire Station #13.", "projectName": "City of Springfield Fire Station #13", "projectUrl": "https://esterlyschneider.com/" },
-        { "slug": "nform-architecture", "evidence": "Greene County Courthouse expansion in Springfield.", "projectName": "Greene County Courthouse Expansion", "projectUrl": "https://nformarc.com/project/greene-county-courthouse-expansion/" },
-        { "slug": "bkd-design-collective", "evidence": "Kickapoo High School Renovation Phase II in Springfield.", "projectName": "Kickapoo High School Renovation Phase II", "projectUrl": "https://bkddc.com/project/kickapoo-high-school-renovation-phase-ii/" },
-        { "slug": "hood-rich", "evidence": "Parkview High School renovation and addition, completed in 2008.", "projectName": "Parkview High School", "projectUrl": "https://www.hoodrich.com/projects/parkview-high-school" },
-        { "slug": "dake-wells-architecture", "evidence": "Jarrett Middle School for Springfield R-12.", "projectName": "Jarrett Middle School", "projectUrl": "https://www.dake-wells.com/project/jarrett-middle-school/" },
-        { "slug": "paragon-architecture", "evidence": "Willard Intermediate School South, in the Springfield metro.", "projectName": "Willard Intermediate School South", "projectUrl": "https://www.paragonarchitecture.com/portfolio/willard-intermediate-school-south/" },
-        { "slug": "marshall-waters-woody", "evidence": "All Saints Anglican Church and School in Springfield.", "projectName": "All Saints Anglican Church and School", "projectUrl": "https://mwwarch.com/project-category/religious/" },
-        { "slug": "sapp-design", "evidence": "Central High School renovation and additions for Springfield Public Schools.", "projectName": "Central High School", "projectUrl": "https://sdaarchitects.com/portfolio/central-high-school/" },
-        { "slug": "russell-architects", "evidence": "East Sunshine Church of Christ in Springfield.", "projectName": "East Sunshine Church of Christ", "projectUrl": "https://russellarchitectspc.com/east-sunshine-church-of-christ/" },
-        { "slug": "ball-architects", "evidence": "Hickory Hills school, listed on the practice education page.", "projectName": "Hickory Hills", "projectUrl": "http://www.ballarch.com/education-1" }
+        {
+          "slug": "nform-architecture",
+          "evidence": "Greene County Courthouse Expansion, a completed project by N·FORM Architecture.",
+          "projectName": "Greene County Courthouse Expansion",
+          "projectUrl": "https://nformarc.com/project/greene-county-courthouse-expansion/"
+        },
+        {
+          "slug": "bkd-design-collective",
+          "evidence": "Kickapoo High School Renovation Phase II, a completed project by Buxton Kubik Dodd Design Collective.",
+          "projectName": "Kickapoo High School Renovation Phase II",
+          "projectUrl": "https://bkddc.com/project/kickapoo-high-school-renovation-phase-ii/"
+        },
+        {
+          "slug": "hood-rich",
+          "evidence": "Parkview High School, a completed project by Hood-Rich Architecture.",
+          "projectName": "Parkview High School",
+          "projectUrl": "https://www.hoodrich.com/projects/parkview-high-school"
+        },
+        {
+          "slug": "hdesigngroup",
+          "evidence": "Boyd Elementary, a completed project by hdesigngroup.",
+          "projectName": "Boyd Elementary",
+          "projectUrl": "https://hdesigngroup.com/project/boyd-elementary"
+        },
+        {
+          "slug": "esterly-schneider",
+          "evidence": "City of Springfield Fire Station #13, a completed project by Esterly, Schneider & Associates.",
+          "projectName": "City of Springfield Fire Station #13",
+          "projectUrl": "https://esterlyschneider.com/portfolio/city-of-springfield-fire-station-13/"
+        },
+        {
+          "slug": "paragon-architecture",
+          "evidence": "Willard Intermediate School South, a completed project by Paragon Architecture.",
+          "projectName": "Willard Intermediate School South",
+          "projectUrl": "https://www.paragonarchitecture.com/portfolio/willard-intermediate-school-south/"
+        },
+        {
+          "slug": "brp-architects",
+          "evidence": "Greenwood Lab School Multipurpose Addition, a completed project by BRP Architects.",
+          "projectName": "Greenwood Lab School Multipurpose Addition",
+          "projectUrl": "https://www.brparc.com/greenwood-multipurpose"
+        },
+        {
+          "slug": "dake-wells-architecture",
+          "evidence": "Jarrett Middle School, a completed project by Dake Wells Architecture.",
+          "projectName": "Jarrett Middle School",
+          "projectUrl": "https://www.dake-wells.com/project/jarrett-middle-school/"
+        },
+        {
+          "slug": "sapp-design",
+          "evidence": "Central High School, a completed project by Sapp Design Architects.",
+          "projectName": "Central High School",
+          "projectUrl": "https://sdaarchitects.com/portfolio/central-high-school/"
+        },
+        {
+          "slug": "russell-architects",
+          "evidence": "East Sunshine Church of Christ, a completed project by Russell Architects.",
+          "projectName": "East Sunshine Church of Christ",
+          "projectUrl": "https://russellarchitectspc.com/east-sunshine-church-of-christ/"
+        },
+        {
+          "slug": "ball-architects",
+          "evidence": "Hickory Hills, a completed project by Ball Architects.",
+          "projectName": "Hickory Hills",
+          "projectUrl": "http://www.ballarch.com/hickory-hills"
+        }
       ]
     }
   ]

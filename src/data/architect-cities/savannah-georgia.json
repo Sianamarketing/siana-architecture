@@ -3,23 +3,25 @@
   "city": "Savannah",
   "region": "Georgia",
   "regionCode": "GA",
+  "listed": true,
   "edition": "2026",
   "checked": "29 December 2026",
   "title": "Best architects in Savannah, Georgia",
-  "summary": "7 practices with a recorded office for Savannah, Georgia are on this guide. Category pages list firms with a named completed project in that kind of work.",
+  "summary": "19 firms with a recorded office for Savannah, Georgia are on this guide. Category pages list firms with named completed projects in that kind of work.",
   "placeLine": "Savannah, Georgia, with houses, workplaces, clinics, schools, and interiors among the recorded work.",
-  "sourcesNote": "Firms were checked on 29 December 2026. A practice is listed only with a street or office address, a named principal or practice lead, and a named completed project on a project page. Registration is marked not verified unless a license record was checked. A category is listed only with a named completed project. License records can be searched at the Georgia Secretary of State license verification. Project photographs are not shown.",
+  "sourcesNote": "Firms were checked on 29 December 2026. A firm is listed only with a street or office address and named completed projects on project pages. Registration is marked not verified unless a license record was checked. License records can be searched at the Georgia Secretary of State license verification. Project photographs are not shown.",
   "licenseSearchUrl": "https://verify.sos.ga.gov/verification/",
   "licenseSearchLabel": "Georgia Secretary of State license verification",
-  "listed": true,
   "shortlist": [
-    "ls3p-savannah",
-    "cogdell-mendrala-architects",
-    "greenline-architecture",
-    "gunn-meyerhoff-shay-architects",
-    "felder-and-associates",
+    "homeline-architecture",
     "hansen-architects",
-    "lynch-associates-architects"
+    "lynch-associates-architects",
+    "gunn-meyerhoff-shay-architects",
+    "greenline-architecture",
+    "cogdell-mendrala-architects",
+    "felder-and-associates",
+    "rose-architects",
+    "hussey-gay-bell"
   ],
   "hashRedirects": {
     "residential": "residential",
@@ -29,66 +31,122 @@
   },
   "firms": [
     {
-      "slug": "ls3p-savannah",
-      "name": "LS3P",
-      "website": "https://www.ls3p.com/ls3p-savannah/",
-      "summary": "The Savannah office is named on the practice pages. Office recorded at 321 West Congress Street, Suite 301, Savannah, GA 31401.",
-      "office": "321 West Congress Street, Suite 301, Savannah, GA 31401",
-      "officeSourceUrl": "https://www.ls3p.com/ls3p-savannah/",
-      "locality": "Savannah",
-      "postalCode": "31401",
-      "registration": "Architect registration: Not verified.",
-      "registrationStatus": "unverified",
-      "licenseNumber": null,
-      "checked": "29 December 2026"
-    },
-    {
-      "slug": "cogdell-mendrala-architects",
-      "name": "Cogdell & Mendrala Architects",
-      "website": "https://cogdellmendrala.com/",
-      "summary": "Donald Cogdell, AIA and Thomas Mendrala, AIA is named on the practice pages. Office recorded at 517 East Congress Street, Savannah, GA 31401.",
-      "office": "517 East Congress Street, Savannah, GA 31401",
-      "officeSourceUrl": "https://cogdellmendrala.com/about/",
-      "locality": "Savannah",
-      "postalCode": "31401",
-      "registration": "Architect registration: Not verified.",
-      "registrationStatus": "unverified",
-      "licenseNumber": null,
-      "checked": "29 December 2026"
-    },
-    {
-      "slug": "greenline-architecture",
-      "name": "Greenline Architecture",
-      "website": "https://www.greenlinearch.com/",
-      "summary": "Greenline Architecture Principals is named on the practice pages. Office recorded at 611 East Bay Street, Savannah, GA 31401.",
+      "slug": "homeline-architecture",
+      "name": "Homeline Architecture",
+      "website": "https://www.homelinearch.com/",
+      "summary": "Homeline Architecture completed Gordon Row, Bluff Drive Cottage, and West Jones Street.",
       "office": "611 East Bay Street, Savannah, GA 31401",
-      "officeSourceUrl": "https://www.greenlinearch.com/contact",
+      "officeSourceUrl": "https://www.homelinearch.com/contact",
       "locality": "Savannah",
       "postalCode": "31401",
       "registration": "Architect registration: Not verified.",
       "registrationStatus": "unverified",
       "licenseNumber": null,
-      "checked": "29 December 2026"
-    },
-    {
-      "slug": "gunn-meyerhoff-shay-architects",
-      "name": "Gunn Meyerhoff Shay Architects (GMSHAY)",
-      "website": "https://www.savannaharchitects.com/",
-      "summary": "Patrick Shay, FAIA (Principal) is named on the practice pages. Office recorded at 1923 Bull Street, Savannah, GA 31401.",
-      "office": "1923 Bull Street, Savannah, GA 31401",
-      "officeSourceUrl": "https://www.savannaharchitects.com/about",
-      "locality": "Savannah",
-      "postalCode": "31401",
-      "registration": "Architect registration: Not verified.",
-      "registrationStatus": "unverified",
-      "licenseNumber": null,
-      "checked": "29 December 2026"
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "Homeline Architecture completed Gordon Row, Bluff Drive Cottage, and West Jones Street.",
+        "about": "Homeline Architecture keeps an office at 611 East Bay Street, Savannah, GA 31401. Homeline Architecture designs houses in Savannah and the Lowcountry.",
+        "style": "Homeline Architecture completed Bluff Drive Cottage. Homeline Architecture restored the center hall plan of the Isle of Hope cottage.",
+        "services": [
+          "Residential architecture",
+          "Historic renovation",
+          "Interior design"
+        ],
+        "sourceUrl": "https://www.homelinearch.com/contact",
+        "homepageScreenshot": {
+          "src": "/directory/savannah-georgia-homeline-architecture.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Gordon Row",
+            "location": "Savannah, GA",
+            "year": "Year not stated",
+            "summary": "Homeline Architecture completed Gordon Row. Homeline Architecture renovated an 1854 rowhouse on Gordon Street and added a three story rear addition.",
+            "sourceUrl": "https://www.homelinearch.com/gordonrow",
+            "image": null
+          },
+          {
+            "name": "Bluff Drive Cottage",
+            "location": "Isle of Hope, GA",
+            "year": "Year not stated",
+            "summary": "Homeline Architecture completed Bluff Drive Cottage. Homeline Architecture renovated 31 West Bluff Drive and received a 2025 Philip Trammell Shutze Award.",
+            "sourceUrl": "https://www.homelinearch.com/bluffdrivecottage",
+            "image": null
+          },
+          {
+            "name": "West Jones Street",
+            "location": "Savannah, GA",
+            "year": "Year not stated",
+            "summary": "Homeline Architecture completed West Jones Street. Homeline Architecture renovated the circa 1849 Greek Revival townhouse and increased it from 6,500 to more than 9,500 square feet.",
+            "sourceUrl": "https://www.homelinearch.com/westjones",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "residential": [
+            {
+              "name": "Gordon Row",
+              "location": "Savannah, GA",
+              "year": "Year not stated",
+              "summary": "Homeline Architecture completed Gordon Row. Homeline Architecture renovated an 1854 rowhouse on Gordon Street and added a three story rear addition.",
+              "sourceUrl": "https://www.homelinearch.com/gordonrow",
+              "image": null
+            },
+            {
+              "name": "Bluff Drive Cottage",
+              "location": "Isle of Hope, GA",
+              "year": "Year not stated",
+              "summary": "Homeline Architecture completed Bluff Drive Cottage. Homeline Architecture renovated 31 West Bluff Drive and received a 2025 Philip Trammell Shutze Award.",
+              "sourceUrl": "https://www.homelinearch.com/bluffdrivecottage",
+              "image": null
+            },
+            {
+              "name": "West Jones Street",
+              "location": "Savannah, GA",
+              "year": "Year not stated",
+              "summary": "Homeline Architecture completed West Jones Street. Homeline Architecture renovated the circa 1849 Greek Revival townhouse and increased it from 6,500 to more than 9,500 square feet.",
+              "sourceUrl": "https://www.homelinearch.com/westjones",
+              "image": null
+            }
+          ],
+          "interior-design": [
+            {
+              "name": "Gordon Row",
+              "location": "Savannah, GA",
+              "year": "Year not stated",
+              "summary": "Homeline Architecture completed Gordon Row. Homeline Architecture kept the coal burning fireplaces and designed a kitchen with a recessed hood.",
+              "sourceUrl": "https://www.homelinearch.com/gordonrow",
+              "image": null
+            },
+            {
+              "name": "Chatham Square",
+              "location": "Savannah, GA",
+              "year": "Year not stated",
+              "summary": "Homeline Architecture completed Chatham Square. Homeline Architecture opened the floor plan of an 1859 Greek Revival townhouse and added a rear porch structure.",
+              "sourceUrl": "https://www.homelinearch.com/chathamsquare",
+              "image": null
+            },
+            {
+              "name": "Wilmington River",
+              "location": "Savannah, GA",
+              "year": "Year not stated",
+              "summary": "Homeline Architecture completed Wilmington River. Homeline Architecture organized the estate interiors around one large gathering room with exposed rafters and wood ceilings.",
+              "sourceUrl": "https://www.homelinearch.com/wilmingtonriver",
+              "image": null
+            }
+          ]
+        }
+      }
     },
     {
       "slug": "felder-and-associates",
       "name": "Felder & Associates",
       "website": "https://felderassociates.net/",
-      "summary": "Brian Felder, AIA (Principal) is named on the practice pages. Office recorded at 1020 Drayton Street, Suite 200, Savannah, GA 31401.",
+      "summary": "Felder & Associates completed Gentes Residence, The Grey, and Vision Center at Seaside Farms.",
       "office": "1020 Drayton Street, Suite 200, Savannah, GA 31401",
       "officeSourceUrl": "https://felderassociates.net/about-us/",
       "locality": "Savannah",
@@ -96,13 +154,175 @@
       "registration": "Architect registration: Not verified.",
       "registrationStatus": "unverified",
       "licenseNumber": null,
-      "checked": "29 December 2026"
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "Felder & Associates completed Gentes Residence, The Grey, and Vision Center at Seaside Farms.",
+        "about": "Felder & Associates keeps an office at 1020 Drayton Street, Suite 200, Savannah, GA 31401. Brian Felder founded Felder & Associates in Savannah in 2012.",
+        "style": "Felder & Associates completed The Grey. Felder & Associates preserved distinctive features and matched new work to the old fabric.",
+        "services": [
+          "Architecture",
+          "Historic preservation",
+          "Residential",
+          "Commercial",
+          "Healthcare"
+        ],
+        "sourceUrl": "https://felderassociates.net/about-us/",
+        "projects": [
+          {
+            "name": "Gentes Residence",
+            "location": "Isle of Hope, GA",
+            "year": "Year not stated",
+            "summary": "Felder & Associates completed Gentes Residence. Felder & Associates placed the main living area and primary suite on the second floor to face the marsh and the Intracoastal Waterway.",
+            "sourceUrl": "https://felderassociates.net/portfolio-item/gentes-residence/",
+            "image": null
+          },
+          {
+            "name": "Historic Savannah Home Renovation",
+            "location": "Savannah, GA",
+            "year": "Year not stated",
+            "summary": "Felder & Associates completed Historic Savannah Home Renovation. Felder & Associates renovated a 600 square foot elevated cottage and received a 2016 Historic Savannah Foundation Preservation Award.",
+            "sourceUrl": "https://felderassociates.net/portfolio-item/historic-savannah-home-renovation/",
+            "image": null
+          },
+          {
+            "name": "Private Lakefront Residence",
+            "location": "Richmond Hill, GA",
+            "year": "Year not stated",
+            "summary": "Felder & Associates completed Private Lakefront Residence. The project page names Brian Felder as principal and Gretchen Callejas as project architect.",
+            "sourceUrl": "https://felderassociates.net/portfolio-item/private-lakefront-residence/",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "residential": [
+            {
+              "name": "Gentes Residence",
+              "location": "Isle of Hope, GA",
+              "year": "Year not stated",
+              "summary": "Felder & Associates completed Gentes Residence. Felder & Associates placed the main living area and primary suite on the second floor to face the marsh and the Intracoastal Waterway.",
+              "sourceUrl": "https://felderassociates.net/portfolio-item/gentes-residence/",
+              "image": null
+            },
+            {
+              "name": "Historic Savannah Home Renovation",
+              "location": "Savannah, GA",
+              "year": "Year not stated",
+              "summary": "Felder & Associates completed Historic Savannah Home Renovation. Felder & Associates renovated a 600 square foot elevated cottage and received a 2016 Historic Savannah Foundation Preservation Award.",
+              "sourceUrl": "https://felderassociates.net/portfolio-item/historic-savannah-home-renovation/",
+              "image": null
+            },
+            {
+              "name": "Private Lakefront Residence",
+              "location": "Richmond Hill, GA",
+              "year": "Year not stated",
+              "summary": "Felder & Associates completed Private Lakefront Residence. The project page names Brian Felder as principal and Gretchen Callejas as project architect.",
+              "sourceUrl": "https://felderassociates.net/portfolio-item/private-lakefront-residence/",
+              "image": null
+            }
+          ],
+          "commercial": [
+            {
+              "name": "The Grey",
+              "location": "Savannah, GA",
+              "year": "Year not stated",
+              "summary": "Felder & Associates completed The Grey. Felder & Associates preserved distinctive features of the Savannah building and received a 2015 Historic Savannah Foundation Preservation Award.",
+              "sourceUrl": "https://felderassociates.net/portfolio-item/the-grey/",
+              "image": null
+            },
+            {
+              "name": "Bouhan Falligant",
+              "location": "Savannah, GA",
+              "year": "Year not stated",
+              "summary": "Felder & Associates completed Bouhan Falligant. Felder & Associates built a masonry exterior of brick and cast stone and received a 2018 Brick Industry Association Silver Award.",
+              "sourceUrl": "https://felderassociates.net/portfolio-item/bouhan-falligant/",
+              "image": null
+            },
+            {
+              "name": "Ghost Coast Distillery",
+              "location": "Savannah, GA",
+              "year": "Year not stated",
+              "summary": "Felder & Associates completed Ghost Coast Distillery. Felder & Associates renovated a 1958 warehouse at 641 Indian Street into a bourbon distillery.",
+              "sourceUrl": "https://felderassociates.net/portfolio-item/ghost-coast-distillery/",
+              "image": null
+            }
+          ],
+          "interior-design": [
+            {
+              "name": "The Grey",
+              "location": "Savannah, GA",
+              "year": "Year not stated",
+              "summary": "Felder & Associates completed The Grey. Felder & Associates matched new interior features to the old finishes and followed the Secretary of the Interior Standards for Rehabilitation.",
+              "sourceUrl": "https://felderassociates.net/portfolio-item/the-grey/",
+              "image": null
+            },
+            {
+              "name": "Historic Savannah Home Renovation",
+              "location": "Savannah, GA",
+              "year": "Year not stated",
+              "summary": "Felder & Associates completed Historic Savannah Home Renovation. Felder & Associates fitted a galley kitchen and storage furniture into the 600 square foot cottage.",
+              "sourceUrl": "https://felderassociates.net/portfolio-item/historic-savannah-home-renovation/",
+              "image": null
+            },
+            {
+              "name": "Bouhan Falligant",
+              "location": "Savannah, GA",
+              "year": "Year not stated",
+              "summary": "Felder & Associates completed Bouhan Falligant. Felder & Associates specified energy efficient HVAC, LED lighting, and an impact rated stainless steel entry door.",
+              "sourceUrl": "https://felderassociates.net/portfolio-item/bouhan-falligant/",
+              "image": null
+            }
+          ],
+          "healthcare": [
+            {
+              "name": "Vision Center at Seaside Farms",
+              "location": "Mount Pleasant, SC",
+              "year": "Year not stated",
+              "summary": "Felder & Associates completed Vision Center at Seaside Farms. Felder & Associates designed a facility of more than 5,000 square feet with six exam lanes and optical space.",
+              "sourceUrl": "https://felderassociates.net/portfolio-item/vision-center-at-seaside-farms/",
+              "image": null
+            },
+            {
+              "name": "Thurston Ford",
+              "location": "Richmond Hill, GA",
+              "year": "Year not stated",
+              "summary": "Felder & Associates completed Thurston Ford. Felder & Associates designed a dental office building at Ford Field and River Club with Greek revival columns.",
+              "sourceUrl": "https://felderassociates.net/portfolio-item/thurston-ford/",
+              "image": null
+            }
+          ],
+          "education-civic": [
+            {
+              "name": "St. Francis Xavier Catholic School",
+              "location": "Brunswick, GA",
+              "year": "Year not stated",
+              "summary": "Felder & Associates completed St. Francis Xavier Catholic School. Felder & Associates placed music and computer labs around a landmark oak tree.",
+              "sourceUrl": "https://felderassociates.net/portfolio-item/st-francis-xavier-catholic-school/",
+              "image": null
+            },
+            {
+              "name": "HSF Kennedy Pharmacy and Davenport House Museum",
+              "location": "Savannah, GA",
+              "year": "Year not stated",
+              "summary": "Felder & Associates completed HSF Kennedy Pharmacy and Davenport House Museum. Felder & Associates restored the 1890 Kennedy Pharmacy as offices, a gift shop, and a public gathering space.",
+              "sourceUrl": "https://felderassociates.net/portfolio-item/hsf-kennedy-pharmacy/",
+              "image": null
+            }
+          ]
+        },
+        "homepageScreenshot": {
+          "src": "/directory/savannah-georgia-felder-and-associates.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        }
+      }
     },
     {
       "slug": "hansen-architects",
       "name": "Hansen Architects",
       "website": "https://www.hansensavannah.com/",
-      "summary": "The Savannah office is named on the practice pages. Office recorded at 347 Abercorn Street, Savannah, GA 31401.",
+      "summary": "Hansen Architects completed Private Residence in Historic Landmark District, The Marshall House Hotel, and Savannah Culinary Institute.",
       "office": "347 Abercorn Street, Savannah, GA 31401",
       "officeSourceUrl": "https://www.hansensavannah.com/firm-profile",
       "locality": "Savannah",
@@ -110,13 +330,165 @@
       "registration": "Architect registration: Not verified.",
       "registrationStatus": "unverified",
       "licenseNumber": null,
-      "checked": "29 December 2026"
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "Hansen Architects completed Private Residence in Historic Landmark District, The Marshall House Hotel, and Savannah Culinary Institute.",
+        "about": "Hansen Architects keeps an office at 347 Abercorn Street, Savannah, GA 31401. Hansen Architects has practiced in Savannah since 1945.",
+        "style": "Hansen Architects completed The Marshall House Hotel. Hansen Architects restored the 1851 Greek Revival hotel on Broughton Street.",
+        "services": [
+          "Architecture",
+          "Historic preservation",
+          "Interior design",
+          "Residential",
+          "Commercial"
+        ],
+        "sourceUrl": "https://www.hansensavannah.com/firm-profile",
+        "homepageScreenshot": {
+          "src": "/directory/savannah-georgia-hansen-architects.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Private Residence in Historic Landmark District",
+            "location": "Savannah, GA",
+            "year": "2024",
+            "summary": "Hansen Architects completed Private Residence in Historic Landmark District. Hansen Architects renovated an 1886 Italianate townhome and completed the renovation in 2024.",
+            "sourceUrl": "https://www.hansensavannah.com/habersham-savannah",
+            "image": null
+          },
+          {
+            "name": "Landmark District Residence",
+            "location": "Savannah, GA",
+            "year": "Year not stated",
+            "summary": "Hansen Architects completed Landmark District Residence. Hansen Architects renovated and added to an 1826 house in Savannah's Historic Landmark District.",
+            "sourceUrl": "https://www.hansensavannah.com/landmark-district-residence",
+            "image": null
+          },
+          {
+            "name": "Private Residence, Savannah",
+            "location": "Savannah, GA",
+            "year": "Year not stated",
+            "summary": "Hansen Architects completed Private Residence, Savannah. Hansen Architects designed an 8,900 square foot house with a guest suite above a four car garage.",
+            "sourceUrl": "https://www.hansensavannah.com/savannah-ga-residence",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "residential": [
+            {
+              "name": "Private Residence in Historic Landmark District",
+              "location": "Savannah, GA",
+              "year": "2024",
+              "summary": "Hansen Architects completed Private Residence in Historic Landmark District. Hansen Architects renovated an 1886 Italianate townhome and completed the renovation in 2024.",
+              "sourceUrl": "https://www.hansensavannah.com/habersham-savannah",
+              "image": null
+            },
+            {
+              "name": "Landmark District Residence",
+              "location": "Savannah, GA",
+              "year": "Year not stated",
+              "summary": "Hansen Architects completed Landmark District Residence. Hansen Architects renovated and added to an 1826 house in Savannah's Historic Landmark District.",
+              "sourceUrl": "https://www.hansensavannah.com/landmark-district-residence",
+              "image": null
+            },
+            {
+              "name": "Private Residence, Savannah",
+              "location": "Savannah, GA",
+              "year": "Year not stated",
+              "summary": "Hansen Architects completed Private Residence, Savannah. Hansen Architects designed an 8,900 square foot house with a guest suite above a four car garage.",
+              "sourceUrl": "https://www.hansensavannah.com/savannah-ga-residence",
+              "image": null
+            }
+          ],
+          "commercial": [
+            {
+              "name": "The Marshall House Hotel",
+              "location": "Savannah, GA",
+              "year": "1999",
+              "summary": "Hansen Architects completed The Marshall House Hotel. Hansen Architects restored the 1851 Greek Revival building as a 68 room hotel.",
+              "sourceUrl": "https://www.hansensavannah.com/marshall-house",
+              "image": null
+            },
+            {
+              "name": "Perry Lane Hotel",
+              "location": "Savannah, GA",
+              "year": "Year not stated",
+              "summary": "Hansen Architects completed Perry Lane Hotel. Hansen Architects designed a new boutique hotel of two five story buildings with 164 rooms.",
+              "sourceUrl": "https://www.hansensavannah.com/comm-perry-lane-hotel",
+              "image": null
+            },
+            {
+              "name": "Hilton Tempo Hotel",
+              "location": "Savannah, GA",
+              "year": "Year not stated",
+              "summary": "Hansen Architects completed Hilton Tempo Hotel. Hansen Architects served as associate architect for the exterior facade of the 148 room hotel.",
+              "sourceUrl": "https://www.hansensavannah.com/hilton-tempo-hotel",
+              "image": null
+            }
+          ],
+          "interior-design": [
+            {
+              "name": "Private Residence, Savannah",
+              "location": "Savannah, GA",
+              "year": "Year not stated",
+              "summary": "Hansen Architects completed Private Residence, Savannah. Hansen Architects designed the interiors of an 8,900 square foot house with a screened porch off the kitchen.",
+              "sourceUrl": "https://www.hansensavannah.com/int-private-residence-savannah",
+              "image": null
+            },
+            {
+              "name": "Private Residence, Wilmington Island",
+              "location": "Wilmington Island, GA",
+              "year": "Year not stated",
+              "summary": "Hansen Architects completed Private Residence, Wilmington Island. Hansen Architects designed an open living area that opens to a screened porch facing the Wilmington River.",
+              "sourceUrl": "https://www.hansensavannah.com/int-wilmington-island",
+              "image": null
+            },
+            {
+              "name": "Private Residence, Ford Field and River Club",
+              "location": "Richmond Hill, GA",
+              "year": "Year not stated",
+              "summary": "Hansen Architects completed Private Residence, Ford Field and River Club. Hansen Architects designed a 5,450 square foot house with 2,600 square feet of porches.",
+              "sourceUrl": "https://www.hansensavannah.com/int-lowcountry",
+              "image": null
+            }
+          ],
+          "education-civic": [
+            {
+              "name": "Savannah Culinary Institute",
+              "location": "Savannah, GA",
+              "year": "2023",
+              "summary": "Hansen Architects completed Savannah Culinary Institute. Hansen Architects expanded the Savannah Technical College culinary program by 14,456 square feet.",
+              "sourceUrl": "https://www.hansensavannah.com/savannah-culinary-institute",
+              "image": null
+            },
+            {
+              "name": "Jepson Center for the Arts",
+              "location": "Savannah, GA",
+              "year": "2006",
+              "summary": "Hansen Architects completed Jepson Center for the Arts. Hansen Architects served as architect of record for the 64,000 square foot museum designed with Moshe Safdie and Associates.",
+              "sourceUrl": "https://www.hansensavannah.com/jepson-center-for-the-arts",
+              "image": null
+            },
+            {
+              "name": "Savannah Technical College",
+              "location": "Savannah, GA",
+              "year": "Year not stated",
+              "summary": "Hansen Architects completed Savannah Technical College. Hansen Architects designed the Student Enrichment Center, Academic Commons, and Goodman Hall on the Savannah campus.",
+              "sourceUrl": "https://www.hansensavannah.com/savannah-technical-college",
+              "image": null
+            }
+          ]
+        }
+      }
     },
     {
       "slug": "lynch-associates-architects",
       "name": "Lynch Associates Architects",
       "website": "https://www.lyncharch.com/",
-      "summary": "Andrew Lynch, AIA (Principal) is named on the practice pages. Office recorded at 200 East 31st Street, Savannah, GA 31401.",
+      "summary": "Lynch Associates Architects completed Victory House, Service Brewing Co., and Shrink Savannah.",
       "office": "200 East 31st Street, Savannah, GA 31401",
       "officeSourceUrl": "https://www.lyncharch.com/contact",
       "locality": "Savannah",
@@ -124,7 +496,1888 @@
       "registration": "Architect registration: Not verified.",
       "registrationStatus": "unverified",
       "licenseNumber": null,
-      "checked": "29 December 2026"
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "Lynch Associates Architects completed Victory House, Service Brewing Co., and Shrink Savannah.",
+        "about": "Lynch Associates Architects keeps an office at 200 East 31st Street, Savannah, GA 31401. Lynch Associates Architects designs houses, restaurants, clinics, and civic buildings.",
+        "style": "Lynch Associates Architects completed Victory House. Lynch Associates Architects matched the scale of early twentieth century houses on Victory Drive.",
+        "services": [
+          "Architecture",
+          "Residential",
+          "Commercial",
+          "Healthcare",
+          "Education"
+        ],
+        "sourceUrl": "https://www.lyncharch.com/contact",
+        "homepageScreenshot": {
+          "src": "/directory/savannah-georgia-lynch-associates-architects.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Victory House",
+            "location": "Savannah, GA",
+            "year": "2015",
+            "summary": "Lynch Associates Architects completed Victory House. Lynch Associates Architects designed a 4,500 square foot contemporary house on Victory Drive.",
+            "sourceUrl": "https://www.lyncharch.com/projects/victory-house",
+            "image": null
+          },
+          {
+            "name": "Ford Plantation Residence",
+            "location": "Richmond Hill, GA",
+            "year": "2018",
+            "summary": "Lynch Associates Architects completed Ford Plantation Residence. Lynch Associates Architects designed a 6,000 square foot house with a Savannah Grey brick gallery.",
+            "sourceUrl": "https://www.lyncharch.com/projects/ford-plantation-residence",
+            "image": null
+          },
+          {
+            "name": "Gordon Residence",
+            "location": "Savannah, GA",
+            "year": "2011",
+            "summary": "Lynch Associates Architects completed Gordon Residence. Lynch Associates Architects renovated a 6,000 square foot historic house on Monterey Square.",
+            "sourceUrl": "https://www.lyncharch.com/projects/gordon-residence",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "residential": [
+            {
+              "name": "Victory House",
+              "location": "Savannah, GA",
+              "year": "2015",
+              "summary": "Lynch Associates Architects completed Victory House. Lynch Associates Architects designed a 4,500 square foot contemporary house on Victory Drive.",
+              "sourceUrl": "https://www.lyncharch.com/projects/victory-house",
+              "image": null
+            },
+            {
+              "name": "Ford Plantation Residence",
+              "location": "Richmond Hill, GA",
+              "year": "2018",
+              "summary": "Lynch Associates Architects completed Ford Plantation Residence. Lynch Associates Architects designed a 6,000 square foot house with a Savannah Grey brick gallery.",
+              "sourceUrl": "https://www.lyncharch.com/projects/ford-plantation-residence",
+              "image": null
+            },
+            {
+              "name": "Gordon Residence",
+              "location": "Savannah, GA",
+              "year": "2011",
+              "summary": "Lynch Associates Architects completed Gordon Residence. Lynch Associates Architects renovated a 6,000 square foot historic house on Monterey Square.",
+              "sourceUrl": "https://www.lyncharch.com/projects/gordon-residence",
+              "image": null
+            }
+          ],
+          "commercial": [
+            {
+              "name": "Service Brewing Co.",
+              "location": "Savannah, GA",
+              "year": "2014",
+              "summary": "Lynch Associates Architects completed Service Brewing Co. Lynch Associates Architects rehabilitated a circa 1900 warehouse on the Savannah River as a brewery.",
+              "sourceUrl": "https://www.lyncharch.com/projects/service-brewing-co",
+              "image": null
+            },
+            {
+              "name": "Cotton and Rye",
+              "location": "Savannah, GA",
+              "year": "2016",
+              "summary": "Lynch Associates Architects completed Cotton and Rye. Lynch Associates Architects renovated a mid century bank building and added a kitchen.",
+              "sourceUrl": "https://www.lyncharch.com/projects/cotton-and-rye",
+              "image": null
+            }
+          ],
+          "healthcare": [
+            {
+              "name": "Shrink Savannah",
+              "location": "Savannah, GA",
+              "year": "2018",
+              "summary": "Lynch Associates Architects completed Shrink Savannah. Lynch Associates Architects converted a mid century commercial building into a 3,000 square foot medical office.",
+              "sourceUrl": "https://www.lyncharch.com/projects/shrink-savannah",
+              "image": null
+            },
+            {
+              "name": "Low Country Dermatology",
+              "location": "Savannah, GA",
+              "year": "2019",
+              "summary": "Lynch Associates Architects completed Low Country Dermatology. Lynch Associates Architects designed a 5,750 square foot medical office with eight patient rooms.",
+              "sourceUrl": "https://www.lyncharch.com/projects/low-country-dermatology",
+              "image": null
+            }
+          ],
+          "education-civic": [
+            {
+              "name": "Georgia Historical Society, Hodgson Hall",
+              "location": "Savannah, GA",
+              "year": "2021",
+              "summary": "Lynch Associates Architects completed Georgia Historical Society, Hodgson Hall. Lynch Associates Architects restored the library interior and added archival space.",
+              "sourceUrl": "https://www.lyncharch.com/projects/georgia-historical-society-hodgson-hall",
+              "image": null
+            },
+            {
+              "name": "Hancock Middle School",
+              "location": "Savannah, GA",
+              "year": "2013",
+              "summary": "Lynch Associates Architects completed Hancock Middle School. Lynch Associates Architects designed a 13,000 square foot middle school building at Hancock Day School.",
+              "sourceUrl": "https://www.lyncharch.com/projects/hancock-middle-school",
+              "image": null
+            },
+            {
+              "name": "Savannah Law School Library",
+              "location": "Savannah, GA",
+              "year": "2015",
+              "summary": "Lynch Associates Architects completed Savannah Law School Library. Lynch Associates Architects restored the 1819 hospital building as a law library.",
+              "sourceUrl": "https://www.lyncharch.com/projects/savannah-law-school-library",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "gunn-meyerhoff-shay-architects",
+      "name": "Gunn Meyerhoff Shay Architects",
+      "website": "https://www.savannaharchitects.com/",
+      "summary": "Gunn Meyerhoff Shay Architects completed Drayton Street Work Force Housing, AC Hotel Savannah Historic District, and Oglethorpe Library.",
+      "office": "1923 Bull Street, Savannah, GA 31401",
+      "officeSourceUrl": "https://www.savannaharchitects.com/about",
+      "locality": "Savannah",
+      "postalCode": "31401",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "Gunn Meyerhoff Shay Architects completed Drayton Street Work Force Housing, AC Hotel Savannah Historic District, and Oglethorpe Library.",
+        "about": "Gunn Meyerhoff Shay Architects keeps an office at 1923 Bull Street, Savannah, GA 31401. Gunn Meyerhoff Shay Architects designs housing, hotels, and civic buildings in Savannah.",
+        "style": "Gunn Meyerhoff Shay Architects completed AC Hotel Savannah Historic District. Gunn Meyerhoff Shay Architects designed a contemporary hotel that earned LEED Platinum.",
+        "services": [
+          "Architecture",
+          "Urban design",
+          "Historic preservation",
+          "Housing",
+          "Hospitality"
+        ],
+        "sourceUrl": "https://www.savannaharchitects.com/about",
+        "homepageScreenshot": {
+          "src": "/directory/savannah-georgia-gunn-meyerhoff-shay-architects.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Drayton Street Work Force Housing",
+            "location": "Savannah, GA",
+            "year": "Year not stated",
+            "summary": "Gunn Meyerhoff Shay Architects completed Drayton Street Work Force Housing. Gunn Meyerhoff Shay Architects designed 41 affordable apartments above ground floor retail at 1700 Drayton Street.",
+            "sourceUrl": "https://www.savannaharchitects.com/residential/drayton-street-work-force-housing",
+            "image": null
+          },
+          {
+            "name": "Broad Street Apartments",
+            "location": "Savannah, GA",
+            "year": "Year not stated",
+            "summary": "Gunn Meyerhoff Shay Architects completed Broad Street Apartments. Gunn Meyerhoff Shay Architects designed 38 market rate apartments at 601 East 39th Street.",
+            "sourceUrl": "https://www.savannaharchitects.com/residential/broad-street-apartments",
+            "image": null
+          },
+          {
+            "name": "Savannah Residence",
+            "location": "Savannah, GA",
+            "year": "Year not stated",
+            "summary": "Gunn Meyerhoff Shay Architects completed Savannah Residence. Gunn Meyerhoff Shay Architects designed an urban infill house in the Thomas Square Streetcar Neighborhood with an accessory dwelling unit.",
+            "sourceUrl": "https://www.savannaharchitects.com/residential/savannah-residence",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "residential": [
+            {
+              "name": "Drayton Street Work Force Housing",
+              "location": "Savannah, GA",
+              "year": "Year not stated",
+              "summary": "Gunn Meyerhoff Shay Architects completed Drayton Street Work Force Housing. Gunn Meyerhoff Shay Architects designed 41 affordable apartments above ground floor retail at 1700 Drayton Street.",
+              "sourceUrl": "https://www.savannaharchitects.com/residential/drayton-street-work-force-housing",
+              "image": null
+            },
+            {
+              "name": "Broad Street Apartments",
+              "location": "Savannah, GA",
+              "year": "Year not stated",
+              "summary": "Gunn Meyerhoff Shay Architects completed Broad Street Apartments. Gunn Meyerhoff Shay Architects designed 38 market rate apartments at 601 East 39th Street.",
+              "sourceUrl": "https://www.savannaharchitects.com/residential/broad-street-apartments",
+              "image": null
+            },
+            {
+              "name": "Savannah Residence",
+              "location": "Savannah, GA",
+              "year": "Year not stated",
+              "summary": "Gunn Meyerhoff Shay Architects completed Savannah Residence. Gunn Meyerhoff Shay Architects designed an urban infill house in the Thomas Square Streetcar Neighborhood with an accessory dwelling unit.",
+              "sourceUrl": "https://www.savannaharchitects.com/residential/savannah-residence",
+              "image": null
+            }
+          ],
+          "commercial": [
+            {
+              "name": "AC Hotel Savannah Historic District",
+              "location": "Savannah, GA",
+              "year": "Year not stated",
+              "summary": "Gunn Meyerhoff Shay Architects completed AC Hotel Savannah Historic District. Gunn Meyerhoff Shay Architects designed the hotel, which achieved LEED Platinum for New Construction.",
+              "sourceUrl": "https://www.savannaharchitects.com/hospitality/ac-hotel",
+              "image": null
+            },
+            {
+              "name": "Hotel Alida at 412 Williamson",
+              "location": "Savannah, GA",
+              "year": "Year not stated",
+              "summary": "Gunn Meyerhoff Shay Architects completed Hotel Alida at 412 Williamson. Gunn Meyerhoff Shay Architects designed the full service Marriott hotel and the Montgomery Street monumental stair.",
+              "sourceUrl": "https://www.savannaharchitects.com/hospitality/hotel-alida-at-412-williamson",
+              "image": null
+            },
+            {
+              "name": "GA Power Regional Headquarters",
+              "location": "Savannah, GA",
+              "year": "Year not stated",
+              "summary": "Gunn Meyerhoff Shay Architects completed GA Power Regional Headquarters. Gunn Meyerhoff Shay Architects adapted one of Savannah's first car dealerships and the project earned LEED Platinum.",
+              "sourceUrl": "https://www.savannaharchitects.com/working-commercial/ga-power-regional-headquarters",
+              "image": null
+            }
+          ],
+          "education-civic": [
+            {
+              "name": "Oglethorpe Library",
+              "location": "Savannah, GA",
+              "year": "Year not stated",
+              "summary": "Gunn Meyerhoff Shay Architects completed Oglethorpe Library. Gunn Meyerhoff Shay Architects designed the library with mass timber, daylight, and flexible interiors.",
+              "sourceUrl": "https://www.savannaharchitects.com/Religious-Educational/oglethorpe-library",
+              "image": null
+            },
+            {
+              "name": "Notre Dame Academy",
+              "location": "Savannah, GA",
+              "year": "Year not stated",
+              "summary": "Gunn Meyerhoff Shay Architects completed Notre Dame Academy. Gunn Meyerhoff Shay Architects restored the former Benedictine College buildings for a K-8 parochial school.",
+              "sourceUrl": "https://www.savannaharchitects.com/Religious-Educational/notre-dame-academy",
+              "image": null
+            },
+            {
+              "name": "SSU Adams and Morgan Hall",
+              "location": "Savannah, GA",
+              "year": "Year not stated",
+              "summary": "Gunn Meyerhoff Shay Architects completed SSU Adams and Morgan Hall. The project page records the work as a historic rehabilitation at Savannah State University.",
+              "sourceUrl": "https://www.savannaharchitects.com/Religious-Educational/ssu-adams-%26-morgan-hall",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "shah-architecture-interiors",
+      "name": "SHAH Architecture & Interiors",
+      "website": "https://www.shaharchitecture.com/",
+      "summary": "SHAH Architecture & Interiors completed Whitemarsh Island Residence, Palmetto Bluff Residence, and Alfred Haywood House.",
+      "office": "2217 Bull Street, Savannah, GA 31401",
+      "officeSourceUrl": "https://www.myhsf.org/what-we-do/green-pages/",
+      "locality": "Savannah",
+      "postalCode": "31401",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "SHAH Architecture & Interiors completed Whitemarsh Island Residence, Palmetto Bluff Residence, and Alfred Haywood House.",
+        "about": "SHAH Architecture & Interiors keeps an office at 2217 Bull Street, Savannah, GA 31401. SHAH Architecture & Interiors designs houses, interiors, and preservation work.",
+        "style": "SHAH Architecture & Interiors completed Alfred Haywood House. SHAH Architecture & Interiors removed later partitions from the 1861 Italianate residence.",
+        "services": [
+          "Architecture",
+          "Interior design",
+          "Historic preservation",
+          "Residential"
+        ],
+        "sourceUrl": "https://www.shaharchitecture.com/about",
+        "homepageScreenshot": {
+          "src": "/directory/savannah-georgia-shah-architecture-interiors.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Whitemarsh Island Residence",
+            "location": "Whitemarsh Island, GA",
+            "year": "2015",
+            "summary": "SHAH Architecture and Interiors completed Whitemarsh Island Residence. SHAH Architecture and Interiors finished the house in summer 2015 with Southern millwork and natural toned material.",
+            "sourceUrl": "https://www.shaharchitecture.com/portfolio-residential/whitemarsh-island-residence",
+            "image": null
+          },
+          {
+            "name": "Palmetto Bluff Residence",
+            "location": "Bluffton, SC",
+            "year": "2011",
+            "summary": "SHAH Architecture and Interiors completed Palmetto Bluff Residence. SHAH Architecture and Interiors added a garage and guesthouse in 2011.",
+            "sourceUrl": "https://www.shaharchitecture.com/portfolio-residential/palmetto-bluff-residence",
+            "image": null
+          },
+          {
+            "name": "Herb River Bend Residence",
+            "location": "Savannah, GA",
+            "year": "Year not stated",
+            "summary": "SHAH Architecture and Interiors completed Herb River Bend Residence. SHAH Architecture and Interiors designed a marsh front house with three bedrooms on the second floor.",
+            "sourceUrl": "https://www.shaharchitecture.com/portfolio-residential/herb-river-bend-residence",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "residential": [
+            {
+              "name": "Whitemarsh Island Residence",
+              "location": "Whitemarsh Island, GA",
+              "year": "2015",
+              "summary": "SHAH Architecture and Interiors completed Whitemarsh Island Residence. SHAH Architecture and Interiors finished the house in summer 2015 with Southern millwork and natural toned material.",
+              "sourceUrl": "https://www.shaharchitecture.com/portfolio-residential/whitemarsh-island-residence",
+              "image": null
+            },
+            {
+              "name": "Palmetto Bluff Residence",
+              "location": "Bluffton, SC",
+              "year": "2011",
+              "summary": "SHAH Architecture and Interiors completed Palmetto Bluff Residence. SHAH Architecture and Interiors added a garage and guesthouse in 2011.",
+              "sourceUrl": "https://www.shaharchitecture.com/portfolio-residential/palmetto-bluff-residence",
+              "image": null
+            },
+            {
+              "name": "Herb River Bend Residence",
+              "location": "Savannah, GA",
+              "year": "Year not stated",
+              "summary": "SHAH Architecture and Interiors completed Herb River Bend Residence. SHAH Architecture and Interiors designed a marsh front house with three bedrooms on the second floor.",
+              "sourceUrl": "https://www.shaharchitecture.com/portfolio-residential/herb-river-bend-residence",
+              "image": null
+            }
+          ],
+          "interior-design": [
+            {
+              "name": "Brays Island Residence",
+              "location": "Brays Island, SC",
+              "year": "Year not stated",
+              "summary": "SHAH Architecture and Interiors completed Brays Island Residence. SHAH Architecture and Interiors designed the interiors with layered material, millwork, and natural light.",
+              "sourceUrl": "https://www.shaharchitecture.com/portfolio-interiors/brays-island-residence",
+              "image": null
+            },
+            {
+              "name": "Brilliant Elegance",
+              "location": "Savannah, GA",
+              "year": "Year not stated",
+              "summary": "SHAH Architecture and Interiors completed Brilliant Elegance. SHAH Architecture and Interiors provided material selections, millwork, furnishings, and a turnkey installation.",
+              "sourceUrl": "https://www.shaharchitecture.com/portfolio-interiors/brilliant-elegance",
+              "image": null
+            },
+            {
+              "name": "Whitemarsh Island Residence",
+              "location": "Whitemarsh Island, GA",
+              "year": "2015",
+              "summary": "SHAH Architecture and Interiors completed Whitemarsh Island Residence. SHAH Architecture and Interiors specified millwork, textures, and finishes for the 2015 house.",
+              "sourceUrl": "https://www.shaharchitecture.com/portfolio-residential/whitemarsh-island-residence",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "rose-architects",
+      "name": "Rose Architects",
+      "website": "https://www.rosearch.co/",
+      "summary": "Rose Architects completed 708 Barnard Street, Origin Coffee, and Pin Point Heritage Museum.",
+      "office": "311 Maupas Avenue, Savannah, GA 31401",
+      "officeSourceUrl": "https://www.rosearch.co/contact",
+      "locality": "Savannah",
+      "postalCode": "31401",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "Rose Architects completed 708 Barnard Street, Origin Coffee, and Pin Point Heritage Museum.",
+        "about": "Rose Architects keeps an office at 311 Maupas Avenue, Savannah, GA 31401. Rose Architects designs houses, cafes, and preservation projects.",
+        "style": "Rose Architects completed 708 Barnard Street. Rose Architects renovated the historic district building and received a 2026 Georgia Trust award.",
+        "services": [
+          "Architecture",
+          "Historic preservation",
+          "Residential",
+          "Commercial"
+        ],
+        "sourceUrl": "https://www.rosearch.co/contact",
+        "homepageScreenshot": {
+          "src": "/directory/savannah-georgia-rose-architects.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "708 Barnard Street",
+            "location": "Savannah, GA",
+            "year": "Year not stated",
+            "summary": "Rose Architects completed 708 Barnard Street. Rose Architects renovated the historic district building and received a 2026 Georgia Trust Excellence in Rehabilitation Award.",
+            "sourceUrl": "https://www.rosearch.co/residential/708-barnard-street",
+            "image": null
+          },
+          {
+            "name": "112 W Taylor Street",
+            "location": "Savannah, GA",
+            "year": "Year not stated",
+            "summary": "Rose Architects completed 112 W Taylor Street. Rose Architects renovated the historic district house while keeping its streetscape character.",
+            "sourceUrl": "https://www.rosearch.co/residential/112-w-taylor-street",
+            "image": null
+          },
+          {
+            "name": "Fishing Cottage",
+            "location": "Savannah area, GA",
+            "year": "Year not stated",
+            "summary": "Rose Architects completed Fishing Cottage. Rose Architects designed the cottage with coastal vernacular detailing and durable materials.",
+            "sourceUrl": "https://www.rosearch.co/residential/fishing-cottage",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "residential": [
+            {
+              "name": "708 Barnard Street",
+              "location": "Savannah, GA",
+              "year": "Year not stated",
+              "summary": "Rose Architects completed 708 Barnard Street. Rose Architects renovated the historic district building and received a 2026 Georgia Trust Excellence in Rehabilitation Award.",
+              "sourceUrl": "https://www.rosearch.co/residential/708-barnard-street",
+              "image": null
+            },
+            {
+              "name": "112 W Taylor Street",
+              "location": "Savannah, GA",
+              "year": "Year not stated",
+              "summary": "Rose Architects completed 112 W Taylor Street. Rose Architects renovated the historic district house while keeping its streetscape character.",
+              "sourceUrl": "https://www.rosearch.co/residential/112-w-taylor-street",
+              "image": null
+            },
+            {
+              "name": "Fishing Cottage",
+              "location": "Savannah area, GA",
+              "year": "Year not stated",
+              "summary": "Rose Architects completed Fishing Cottage. Rose Architects designed the cottage with coastal vernacular detailing and durable materials.",
+              "sourceUrl": "https://www.rosearch.co/residential/fishing-cottage",
+              "image": null
+            }
+          ],
+          "commercial": [
+            {
+              "name": "Origin Coffee",
+              "location": "Savannah, GA",
+              "year": "Year not stated",
+              "summary": "Rose Architects completed Origin Coffee. Rose Architects adapted a historic Savannah storefront for a cafe.",
+              "sourceUrl": "https://www.rosearch.co/commercial/origin-coffee",
+              "image": null
+            },
+            {
+              "name": "Moon River Brewing Company",
+              "location": "Savannah, GA",
+              "year": "Year not stated",
+              "summary": "Rose Architects completed Moon River Brewing Company. Rose Architects designed the beer garden courtyard with brick piers and communal seating.",
+              "sourceUrl": "https://www.rosearch.co/commercial/moon-river-brewing-company",
+              "image": null
+            }
+          ],
+          "education-civic": [
+            {
+              "name": "Pin Point Heritage Museum",
+              "location": "Savannah, GA",
+              "year": "Year not stated",
+              "summary": "Rose Architects completed Pin Point Heritage Museum. Rose Architects restored the former A.S. Varn and Son oyster and crab factory as a museum.",
+              "sourceUrl": "https://www.rosearch.co/preservation/pin-point-heritage-museum",
+              "image": null
+            },
+            {
+              "name": "Porter Memorial",
+              "location": "Savannah, GA",
+              "year": "Year not stated",
+              "summary": "Rose Architects completed Porter Memorial. The project page records the preservation work on the Porter Memorial building.",
+              "sourceUrl": "https://www.rosearch.co/preservation/porter-memorial",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "barnard-architects",
+      "name": "Barnard Architects",
+      "website": "https://www.barnardarchitects.com/",
+      "summary": "Barnard Architects completed Whitemarsh Island Residence, Mid-Coast Regional Airport, and 8th Air Force Museum.",
+      "office": "220 East Hall Street, Savannah, GA 31401",
+      "officeSourceUrl": "https://www.barnardarchitects.com/contact",
+      "locality": "Savannah",
+      "postalCode": "31401",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "Barnard Architects completed Whitemarsh Island Residence, Mid-Coast Regional Airport, and 8th Air Force Museum.",
+        "about": "Barnard Architects keeps an office at 220 East Hall Street, Savannah, GA 31401. Barnard Architects has practiced in the Savannah area since 1982.",
+        "style": "Barnard Architects completed Whitemarsh Island Residence. The project page presents the completed Savannah residence.",
+        "services": [
+          "Architecture",
+          "Historic preservation",
+          "Residential",
+          "Commercial"
+        ],
+        "sourceUrl": "https://www.barnardarchitects.com/contact",
+        "homepageScreenshot": {
+          "src": "/directory/savannah-georgia-barnard-architects.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Whitemarsh Island Residence",
+            "location": "Savannah, GA",
+            "year": "Year not stated",
+            "summary": "Barnard Architects completed Whitemarsh Island Residence. The project page presents the completed residence with photographs.",
+            "sourceUrl": "https://www.barnardarchitects.com/whitemarshislanrdresidence",
+            "image": null
+          },
+          {
+            "name": "Historic District Residence",
+            "location": "Savannah, GA",
+            "year": "Year not stated",
+            "summary": "Barnard Architects completed Historic District Residence. The project page presents the completed Savannah residence with photographs.",
+            "sourceUrl": "https://www.barnardarchitects.com/historic-district-residence",
+            "image": null
+          },
+          {
+            "name": "Yellow Bluff Residence",
+            "location": "Liberty County, GA",
+            "year": "Year not stated",
+            "summary": "Barnard Architects completed Yellow Bluff Residence. The project page presents the completed residence with photographs.",
+            "sourceUrl": "https://www.barnardarchitects.com/yellow-bluff-residence",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "residential": [
+            {
+              "name": "Whitemarsh Island Residence",
+              "location": "Savannah, GA",
+              "year": "Year not stated",
+              "summary": "Barnard Architects completed Whitemarsh Island Residence. The project page presents the completed residence with photographs.",
+              "sourceUrl": "https://www.barnardarchitects.com/whitemarshislanrdresidence",
+              "image": null
+            },
+            {
+              "name": "Historic District Residence",
+              "location": "Savannah, GA",
+              "year": "Year not stated",
+              "summary": "Barnard Architects completed Historic District Residence. The project page presents the completed Savannah residence with photographs.",
+              "sourceUrl": "https://www.barnardarchitects.com/historic-district-residence",
+              "image": null
+            },
+            {
+              "name": "Yellow Bluff Residence",
+              "location": "Liberty County, GA",
+              "year": "Year not stated",
+              "summary": "Barnard Architects completed Yellow Bluff Residence. The project page presents the completed residence with photographs.",
+              "sourceUrl": "https://www.barnardarchitects.com/yellow-bluff-residence",
+              "image": null
+            }
+          ],
+          "commercial": [
+            {
+              "name": "Mid-Coast Regional Airport",
+              "location": "Hinesville, GA",
+              "year": "Year not stated",
+              "summary": "Barnard Architects completed Mid-Coast Regional Airport. The project page records a ribbon cutting for the airport.",
+              "sourceUrl": "https://www.barnardarchitects.com/mid-coast-regional-airport",
+              "image": null
+            },
+            {
+              "name": "8th Air Force Museum",
+              "location": "Savannah, GA",
+              "year": "Year not stated",
+              "summary": "Barnard Architects completed 8th Air Force Museum. The project page presents the completed Savannah museum with photographs.",
+              "sourceUrl": "https://www.barnardarchitects.com/8th-air-force-museum",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "greenline-architecture",
+      "name": "Greenline Architecture",
+      "website": "https://www.greenlinearch.com/",
+      "summary": "Greenline Architecture completed Hotel Indigo Savannah Historic District, The Philbrick-Eastman House, and Yamacraw Center for the Performing Arts.",
+      "office": "611 East Bay Street, Savannah, GA 31401",
+      "officeSourceUrl": "https://www.greenlinearch.com/contact",
+      "locality": "Savannah",
+      "postalCode": "31401",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "Greenline Architecture completed Hotel Indigo Savannah Historic District, The Philbrick-Eastman House, and Yamacraw Center for the Performing Arts.",
+        "about": "Greenline Architecture keeps an office at 611 East Bay Street, Savannah, GA 31401. Greenline Architecture designs hotels, offices, libraries, and schools.",
+        "style": "Greenline Architecture completed Hotel Indigo Savannah Historic District. Greenline Architecture renovated the Guckenheimer Building as a boutique hotel.",
+        "services": [
+          "Architecture",
+          "Interior design",
+          "Hospitality",
+          "Education",
+          "Civic"
+        ],
+        "sourceUrl": "https://www.greenlinearch.com/contact",
+        "homepageScreenshot": {
+          "src": "/directory/savannah-georgia-greenline-architecture.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Hotel Indigo Savannah Historic District",
+            "location": "Savannah, GA",
+            "year": "Year not stated",
+            "summary": "Greenline Architecture completed Hotel Indigo Savannah Historic District. Greenline Architecture renovated the Guckenheimer Building and 252 guest rooms.",
+            "sourceUrl": "https://www.greenlinearch.com/hotel-indigo-savannah",
+            "image": null
+          },
+          {
+            "name": "Enmarket Headquarters",
+            "location": "Savannah, GA",
+            "year": "Year not stated",
+            "summary": "Greenline Architecture completed Enmarket Headquarters. Greenline Architecture designed the 22,000 square foot office building at Chatham Parkway and Ogeechee Road.",
+            "sourceUrl": "https://www.greenlinearch.com/enmarket-headquarters",
+            "image": null
+          },
+          {
+            "name": "The Philbrick-Eastman House",
+            "location": "Savannah, GA",
+            "year": "Year not stated",
+            "summary": "Greenline Architecture completed The Philbrick-Eastman House. Greenline Architecture renovated the 12,000 square foot mansion on Chippewa Square for The Parker Companies.",
+            "sourceUrl": "https://www.greenlinearch.com/the-philbrick-eastman-house",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "commercial": [
+            {
+              "name": "Hotel Indigo Savannah Historic District",
+              "location": "Savannah, GA",
+              "year": "Year not stated",
+              "summary": "Greenline Architecture completed Hotel Indigo Savannah Historic District. Greenline Architecture renovated the Guckenheimer Building and 252 guest rooms.",
+              "sourceUrl": "https://www.greenlinearch.com/hotel-indigo-savannah",
+              "image": null
+            },
+            {
+              "name": "Enmarket Headquarters",
+              "location": "Savannah, GA",
+              "year": "Year not stated",
+              "summary": "Greenline Architecture completed Enmarket Headquarters. Greenline Architecture designed the 22,000 square foot office building at Chatham Parkway and Ogeechee Road.",
+              "sourceUrl": "https://www.greenlinearch.com/enmarket-headquarters",
+              "image": null
+            },
+            {
+              "name": "The Philbrick-Eastman House",
+              "location": "Savannah, GA",
+              "year": "Year not stated",
+              "summary": "Greenline Architecture completed The Philbrick-Eastman House. Greenline Architecture renovated the 12,000 square foot mansion on Chippewa Square for The Parker Companies.",
+              "sourceUrl": "https://www.greenlinearch.com/the-philbrick-eastman-house",
+              "image": null
+            }
+          ],
+          "interior-design": [
+            {
+              "name": "The Philbrick-Eastman House",
+              "location": "Savannah, GA",
+              "year": "Year not stated",
+              "summary": "Greenline Architecture completed The Philbrick-Eastman House. Greenline Architecture reconfigured the ground, third, and fourth floors as office space.",
+              "sourceUrl": "https://www.greenlinearch.com/the-philbrick-eastman-house",
+              "image": null
+            },
+            {
+              "name": "Hospice Savannah Interiors",
+              "location": "Savannah, GA",
+              "year": "Year not stated",
+              "summary": "Greenline Architecture completed Hospice Savannah Interiors. Greenline Architecture designed the 8,800 square foot Demere Center for Living with interior design and FF and E.",
+              "sourceUrl": "https://www.greenlinearch.com/hospice-savannah-interiors",
+              "image": null
+            },
+            {
+              "name": "Henderson Formey Early Learning Center",
+              "location": "Savannah, GA",
+              "year": "Year not stated",
+              "summary": "Greenline Architecture completed Henderson Formey Early Learning Center. Greenline Architecture renovated 140,000 square feet of interiors for pre K and early elementary students.",
+              "sourceUrl": "https://www.greenlinearch.com/hendersonformeyearlylearningcenter",
+              "image": null
+            }
+          ],
+          "education-civic": [
+            {
+              "name": "Yamacraw Center for the Performing Arts",
+              "location": "Savannah, GA",
+              "year": "2017",
+              "summary": "Greenline Architecture completed Yamacraw Center for the Performing Arts. Greenline Architecture completed the 600 seat addition to Esther F. Garrison School for the Arts in December 2017.",
+              "sourceUrl": "https://www.greenlinearch.com/yamacrawcenter",
+              "image": null
+            },
+            {
+              "name": "Live Oak Public Libraries Southwest Chatham Library",
+              "location": "Savannah, GA",
+              "year": "Year not stated",
+              "summary": "Greenline Architecture completed Live Oak Public Libraries Southwest Chatham Library. Greenline Architecture designed the 48,000 square foot LEED Silver library.",
+              "sourceUrl": "https://www.greenlinearch.com/live-oak-public-library-sw",
+              "image": null
+            },
+            {
+              "name": "Henderson Formey Early Learning Center",
+              "location": "Savannah, GA",
+              "year": "Year not stated",
+              "summary": "Greenline Architecture completed Henderson Formey Early Learning Center. Greenline Architecture renovated the early learning campus for Savannah Chatham County Public School System.",
+              "sourceUrl": "https://www.greenlinearch.com/hendersonformeyearlylearningcenter",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "cogdell-mendrala-architects",
+      "name": "Cogdell & Mendrala Architects",
+      "website": "https://cogdellmendrala.com/",
+      "summary": "Cogdell & Mendrala Architects completed Joe Murray Rivers, Jr. Intermodal Transit Center, Bull Street Library, and Godley Station K-8 School.",
+      "office": "517 East Congress Street, Savannah, GA 31401",
+      "officeSourceUrl": "https://cogdellmendrala.com/about/",
+      "locality": "Savannah",
+      "postalCode": "31401",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "Cogdell & Mendrala Architects completed Joe Murray Rivers, Jr. Intermodal Transit Center, Bull Street Library, and Godley Station K-8 School.",
+        "about": "Cogdell & Mendrala Architects keeps an office at 517 East Congress Street, Savannah, GA 31401. Cogdell & Mendrala Architects was founded in Savannah in 1983.",
+        "style": "Cogdell & Mendrala Architects completed Bull Street Library. Cogdell & Mendrala Architects renovated the Carnegie library and later additions.",
+        "services": [
+          "Architecture",
+          "Education",
+          "Civic",
+          "Libraries"
+        ],
+        "sourceUrl": "https://cogdellmendrala.com/about/",
+        "homepageScreenshot": {
+          "src": "/directory/savannah-georgia-cogdell-mendrala-architects.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Joe Murray Rivers, Jr. Intermodal Transit Center",
+            "location": "Savannah, GA",
+            "year": "2013",
+            "summary": "Cogdell and Mendrala Architects completed Joe Murray Rivers, Jr. Intermodal Transit Center. Cogdell and Mendrala Architects converted the former Greyhound terminal into an intermodal facility in 2013.",
+            "sourceUrl": "https://cogdellmendrala.com/project-portfolio/joe-murray-rivers-jr-intermodal-transit-center/",
+            "image": null
+          },
+          {
+            "name": "Bull Street Library",
+            "location": "Savannah, GA",
+            "year": "2004",
+            "summary": "Cogdell and Mendrala Architects completed Bull Street Library. Cogdell and Mendrala Architects renovated the Live Oak Public Libraries Bull Street Branch, a 66,000 square foot library, in 2004.",
+            "sourceUrl": "https://cogdellmendrala.com/project-portfolio/bull-street-library/",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "commercial": [
+            {
+              "name": "Joe Murray Rivers, Jr. Intermodal Transit Center",
+              "location": "Savannah, GA",
+              "year": "2013",
+              "summary": "Cogdell and Mendrala Architects completed Joe Murray Rivers, Jr. Intermodal Transit Center. Cogdell and Mendrala Architects converted the former Greyhound terminal into an intermodal facility in 2013.",
+              "sourceUrl": "https://cogdellmendrala.com/project-portfolio/joe-murray-rivers-jr-intermodal-transit-center/",
+              "image": null
+            },
+            {
+              "name": "Bull Street Library",
+              "location": "Savannah, GA",
+              "year": "2004",
+              "summary": "Cogdell and Mendrala Architects completed Bull Street Library. Cogdell and Mendrala Architects renovated the Live Oak Public Libraries Bull Street Branch, a 66,000 square foot library, in 2004.",
+              "sourceUrl": "https://cogdellmendrala.com/project-portfolio/bull-street-library/",
+              "image": null
+            }
+          ],
+          "education-civic": [
+            {
+              "name": "Bull Street Library",
+              "location": "Savannah, GA",
+              "year": "2004",
+              "summary": "Cogdell and Mendrala Architects completed Bull Street Library. Cogdell and Mendrala Architects renovated the Carnegie library and later additions in 2004.",
+              "sourceUrl": "https://cogdellmendrala.com/project-portfolio/bull-street-library/",
+              "image": null
+            },
+            {
+              "name": "Godley Station K-8 School",
+              "location": "Savannah, GA",
+              "year": "2010",
+              "summary": "Cogdell and Mendrala Architects completed Godley Station K-8 School. Cogdell and Mendrala Architects designed the 168,000 square foot school in 2010.",
+              "sourceUrl": "https://cogdellmendrala.com/project-portfolio/godley-station-k-8-school/",
+              "image": null
+            },
+            {
+              "name": "George W. DeRenne Middle School",
+              "location": "Savannah, GA",
+              "year": "1996",
+              "summary": "Cogdell and Mendrala Architects completed George W. DeRenne Middle School. Cogdell and Mendrala Architects designed the 124,751 square foot school in 1996.",
+              "sourceUrl": "https://cogdellmendrala.com/project-portfolio/george-w-derenne-middle-school/",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hussey-gay-bell",
+      "name": "Hussey Gay Bell",
+      "website": "https://husseygaybell.com/",
+      "summary": "Hussey Gay Bell completed Great Oaks Bank, Memorial Heart and Vascular ICU, and Herschel V. Jenkins High School.",
+      "office": "329 Commercial Drive, Suite 200, Savannah, GA 31406",
+      "officeSourceUrl": "https://husseygaybell.com/contact/",
+      "locality": "Savannah",
+      "postalCode": "31406",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "Hussey Gay Bell completed Great Oaks Bank, Memorial Heart and Vascular ICU, and Herschel V. Jenkins High School.",
+        "about": "Hussey Gay Bell keeps an office at 329 Commercial Drive, Suite 200, Savannah, GA 31406. Hussey Gay Bell designs commercial, healthcare, school, and civic buildings.",
+        "style": "Hussey Gay Bell completed Memorial Heart and Vascular ICU. Hussey Gay Bell designed a 25,000 square foot critical care build out at Memorial Health.",
+        "services": [
+          "Architecture",
+          "Engineering",
+          "Healthcare",
+          "Education",
+          "Commercial"
+        ],
+        "sourceUrl": "https://husseygaybell.com/contact/",
+        "homepageScreenshot": {
+          "src": "/directory/savannah-georgia-hussey-gay-bell.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Great Oaks Bank",
+            "location": "Richmond Hill, GA",
+            "year": "Year not stated",
+            "summary": "Hussey Gay Bell completed Great Oaks Bank. Hussey Gay Bell served as lead architect and engineer for the Richmond Hill branch in Plantation Village.",
+            "sourceUrl": "https://husseygaybell.com/portfolio/great-oaks-bank/",
+            "image": null
+          },
+          {
+            "name": "J.C. Lewis Ford Dealership Pooler",
+            "location": "Pooler, GA",
+            "year": "Year not stated",
+            "summary": "Hussey Gay Bell completed J.C. Lewis Ford Dealership Pooler. Hussey Gay Bell designed the 54,500 square foot dealership and Quick Lane Tire and Auto Center.",
+            "sourceUrl": "https://husseygaybell.com/portfolio/jc-lewis-ford-dealership-pooler/",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "commercial": [
+            {
+              "name": "Great Oaks Bank",
+              "location": "Richmond Hill, GA",
+              "year": "Year not stated",
+              "summary": "Hussey Gay Bell completed Great Oaks Bank. Hussey Gay Bell served as lead architect and engineer for the Richmond Hill branch in Plantation Village.",
+              "sourceUrl": "https://husseygaybell.com/portfolio/great-oaks-bank/",
+              "image": null
+            },
+            {
+              "name": "J.C. Lewis Ford Dealership Pooler",
+              "location": "Pooler, GA",
+              "year": "Year not stated",
+              "summary": "Hussey Gay Bell completed J.C. Lewis Ford Dealership Pooler. Hussey Gay Bell designed the 54,500 square foot dealership and Quick Lane Tire and Auto Center.",
+              "sourceUrl": "https://husseygaybell.com/portfolio/jc-lewis-ford-dealership-pooler/",
+              "image": null
+            }
+          ],
+          "healthcare": [
+            {
+              "name": "Memorial Heart and Vascular ICU",
+              "location": "Savannah, GA",
+              "year": "2014",
+              "summary": "Hussey Gay Bell completed Memorial Heart and Vascular ICU. Hussey Gay Bell designed the 25,000 square foot build out with 32 critical care beds, completed in 2014.",
+              "sourceUrl": "https://husseygaybell.com/portfolio/memorial-heart-vascular-icu/",
+              "image": null
+            },
+            {
+              "name": "VA Primary Care Center",
+              "location": "Hinesville, GA",
+              "year": "Year not stated",
+              "summary": "Hussey Gay Bell completed VA Primary Care Center. Hussey Gay Bell designed the 32,000 square foot outpatient clinic for the Department of Veterans Affairs.",
+              "sourceUrl": "https://husseygaybell.com/portfolio/va-primary-care-center/",
+              "image": null
+            },
+            {
+              "name": "Anderson VA Clinic",
+              "location": "Anderson, SC",
+              "year": "Year not stated",
+              "summary": "Hussey Gay Bell completed Anderson VA Clinic. Hussey Gay Bell served as architect of record for the 71,000 square foot outpatient clinic.",
+              "sourceUrl": "https://husseygaybell.com/portfolio/anderson-va-clinic/",
+              "image": null
+            }
+          ],
+          "education-civic": [
+            {
+              "name": "Herschel V. Jenkins High School",
+              "location": "Savannah, GA",
+              "year": "Year not stated",
+              "summary": "Hussey Gay Bell completed Herschel V. Jenkins High School. Hussey Gay Bell designed the 241,651 square foot replacement high school for Savannah Chatham County Public Schools.",
+              "sourceUrl": "https://husseygaybell.com/portfolio/sccpss-jenkins-high-school/",
+              "image": null
+            },
+            {
+              "name": "Otis Brock Elementary School",
+              "location": "Savannah, GA",
+              "year": "Year not stated",
+              "summary": "Hussey Gay Bell completed Otis Brock Elementary School. Hussey Gay Bell served as architect and engineer of record for the 96,000 square foot elementary school.",
+              "sourceUrl": "https://husseygaybell.com/portfolio/otis-brock-elementary-school/",
+              "image": null
+            },
+            {
+              "name": "Pooler Municipal Complex",
+              "location": "Pooler, GA",
+              "year": "Year not stated",
+              "summary": "Hussey Gay Bell completed Pooler Municipal Complex. Hussey Gay Bell designed the 51,500 square foot city hall with police, administrative offices, and council chambers.",
+              "sourceUrl": "https://husseygaybell.com/portfolio/pooler-municipal-complex/",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "lily-brown-interiors",
+      "name": "Lily Brown Interiors",
+      "website": "https://lilybrowninteriors.com/",
+      "summary": "Lily Brown Interiors completed Macon Street, Oglethorpe Street, and Modena Island.",
+      "office": "1820 Abercorn Street, Savannah, GA 31401",
+      "officeSourceUrl": "https://lilybrowninteriors.com/",
+      "locality": "Savannah",
+      "postalCode": "31401",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "Lily Brown Interiors completed Macon Street, Oglethorpe Street, and Modena Island.",
+        "about": "Lily Brown Interiors keeps an office at 1820 Abercorn Street, Savannah, GA 31401. Lily Brown Interiors designs residential interiors in Savannah.",
+        "style": "Lily Brown Interiors completed Macon Street. Lily Brown Interiors renovated the Savannah Historic District residence.",
+        "services": [
+          "Interior design",
+          "Residential interiors"
+        ],
+        "sourceUrl": "https://lilybrowninteriors.com/",
+        "homepageScreenshot": {
+          "src": "/directory/savannah-georgia-lily-brown-interiors.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Macon Street",
+            "location": "Savannah, GA",
+            "year": "Year not stated",
+            "summary": "Lily Brown Interiors completed Macon Street. Lily Brown Interiors renovated the Savannah Historic District residence.",
+            "sourceUrl": "https://lilybrowninteriors.com/residential/maconstreet",
+            "image": null
+          },
+          {
+            "name": "Oglethorpe Street",
+            "location": "Savannah, GA",
+            "year": "Year not stated",
+            "summary": "Lily Brown Interiors completed Oglethorpe Street. Lily Brown Interiors renovated the Savannah Historic District residence.",
+            "sourceUrl": "https://lilybrowninteriors.com/residential/oglethorpestreet",
+            "image": null
+          },
+          {
+            "name": "Modena Island",
+            "location": "Savannah, GA",
+            "year": "Year not stated",
+            "summary": "Lily Brown Interiors completed Modena Island. Lily Brown Interiors designed the new construction residence in Savannah.",
+            "sourceUrl": "https://lilybrowninteriors.com/residential/modenaisland",
+            "image": null
+          }
+        ]
+      }
+    },
+    {
+      "slug": "asher-and-rye-studio",
+      "name": "Asher + Rye Studio",
+      "website": "https://www.asherandrye.studio/",
+      "summary": "Asher + Rye Studio completed West Perry Street Residence, Mirabelle Cafe, and Origin Coffee Bar.",
+      "office": "406 West Jones Street, Studio B, Savannah, GA 31401",
+      "officeSourceUrl": "https://www.asherandrye.studio/contact",
+      "locality": "Savannah",
+      "postalCode": "31401",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "Asher + Rye Studio completed West Perry Street Residence, Mirabelle Cafe, and Origin Coffee Bar.",
+        "about": "Asher + Rye Studio keeps an office at 406 West Jones Street, Studio B, Savannah, GA 31401. Asher + Rye Studio designs residential and commercial interiors.",
+        "style": "Asher + Rye Studio completed West Perry Street Residence. Asher + Rye Studio renovated the four story downtown house.",
+        "services": [
+          "Interior design",
+          "Residential interiors",
+          "Commercial interiors"
+        ],
+        "sourceUrl": "https://www.asherandrye.studio/contact",
+        "homepageScreenshot": {
+          "src": "/directory/savannah-georgia-asher-and-rye-studio.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "West Perry Street Residence",
+            "location": "Savannah, GA",
+            "year": "Year not stated",
+            "summary": "Asher + Rye Studio completed West Perry Street Residence. Asher + Rye Studio renovated the four story downtown house from trim to tableware.",
+            "sourceUrl": "https://www.asherandrye.studio/west-perry-street",
+            "image": null
+          },
+          {
+            "name": "Mirabelle Cafe",
+            "location": "Savannah, GA",
+            "year": "Year not stated",
+            "summary": "Asher + Rye Studio completed Mirabelle Cafe. The project page records completion of Mirabelle Suites and Cafe.",
+            "sourceUrl": "https://www.asherandrye.studio/mirabelle-cafe",
+            "image": null
+          },
+          {
+            "name": "Origin Coffee Bar",
+            "location": "Savannah, GA",
+            "year": "Year not stated",
+            "summary": "Asher + Rye Studio completed Origin Coffee Bar. Asher + Rye Studio designed custom cabinetry for the coffee bar.",
+            "sourceUrl": "https://www.asherandrye.studio/origin-coffee-bar",
+            "image": null
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kaitlyn-koehn-interiors",
+      "name": "Kaitlyn Koehn Interiors",
+      "website": "https://kaitlynkoehninteriors.com/",
+      "summary": "Kaitlyn Koehn Interiors completed Drayton Tower, The Landings, and Carriage House.",
+      "office": "349 Abercorn Street, Savannah, GA 31401",
+      "officeSourceUrl": "https://kaitlynkoehninteriors.com/downtown-studio",
+      "locality": "Savannah",
+      "postalCode": "31401",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "Kaitlyn Koehn Interiors completed Drayton Tower, The Landings, and Carriage House.",
+        "about": "Kaitlyn Koehn Interiors keeps an office at 349 Abercorn Street, Savannah, GA 31401. Kaitlyn Koehn Interiors designs residential and boutique commercial interiors.",
+        "style": "Kaitlyn Koehn Interiors completed Drayton Tower. The project page presents the completed Drayton Tower interior.",
+        "services": [
+          "Interior design",
+          "Residential interiors"
+        ],
+        "sourceUrl": "https://kaitlynkoehninteriors.com/downtown-studio",
+        "homepageScreenshot": {
+          "src": "/directory/savannah-georgia-kaitlyn-koehn-interiors.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Drayton Tower",
+            "location": "Savannah, GA",
+            "year": "Year not stated",
+            "summary": "Kaitlyn Koehn Interiors completed Drayton Tower. The project page presents the completed Drayton Tower interior.",
+            "sourceUrl": "https://kaitlynkoehninteriors.com/drayton-tower",
+            "image": null
+          },
+          {
+            "name": "The Landings",
+            "location": "Savannah, GA",
+            "year": "Year not stated",
+            "summary": "Kaitlyn Koehn Interiors completed The Landings. The project page presents the completed Landings interior.",
+            "sourceUrl": "https://kaitlynkoehninteriors.com/the-landings",
+            "image": null
+          },
+          {
+            "name": "Carriage House",
+            "location": "Savannah, GA",
+            "year": "Year not stated",
+            "summary": "Kaitlyn Koehn Interiors completed Carriage House. The project page presents the completed carriage house interior.",
+            "sourceUrl": "https://kaitlynkoehninteriors.com/carriage-house",
+            "image": null
+          }
+        ]
+      }
+    },
+    {
+      "slug": "ls3p-savannah",
+      "name": "LS3P",
+      "website": "https://www.ls3p.com/ls3p-savannah/",
+      "summary": "LS3P completed The Baxly, Hotel Bardo, and Davis-Edwards-Harris Educational Complex.",
+      "office": "321 West Congress Street, Suite 301, Savannah, GA 31401",
+      "officeSourceUrl": "https://www.ls3p.com/ls3p-savannah/",
+      "locality": "Savannah",
+      "postalCode": "31401",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "National",
+        "hook": "LS3P completed The Baxly, Hotel Bardo, and Davis-Edwards-Harris Educational Complex.",
+        "about": "LS3P keeps an office at 321 West Congress Street, Suite 301, Savannah, GA 31401. LS3P designs housing, hotels, hospitals, and schools.",
+        "style": "LS3P completed Hotel Bardo. LS3P renovated the circa 1888 mansion overlooking Forsyth Park.",
+        "services": [
+          "Architecture",
+          "Interior design",
+          "Residential",
+          "Hospitality",
+          "Healthcare",
+          "Education"
+        ],
+        "sourceUrl": "https://www.ls3p.com/ls3p-savannah/",
+        "homepageScreenshot": {
+          "src": "/directory/savannah-georgia-ls3p-savannah.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "The Baxly",
+            "location": "Savannah, GA",
+            "year": "2020",
+            "summary": "LS3P completed The Baxly. LS3P designed the 360,000 square foot mixed use community with 275 apartments, completed in 2020.",
+            "sourceUrl": "https://www.ls3p.com/portfolio/the-baxly/",
+            "image": null
+          },
+          {
+            "name": "38th Street Apartments",
+            "location": "Savannah, GA",
+            "year": "2022",
+            "summary": "LS3P completed 38th Street Apartments. LS3P converted the former 38th Street School into apartments for 27 tenants, completed in 2022.",
+            "sourceUrl": "https://www.ls3p.com/portfolio/38th-street-apartments/",
+            "image": null
+          },
+          {
+            "name": "Simmons Park",
+            "location": "Charleston, SC",
+            "year": "2016",
+            "summary": "LS3P completed Simmons Park. LS3P designed the 269 unit residential building, completed in 2016.",
+            "sourceUrl": "https://www.ls3p.com/portfolio/the-residence-at-simmons-park/",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "residential": [
+            {
+              "name": "The Baxly",
+              "location": "Savannah, GA",
+              "year": "2020",
+              "summary": "LS3P completed The Baxly. LS3P designed the 360,000 square foot mixed use community with 275 apartments, completed in 2020.",
+              "sourceUrl": "https://www.ls3p.com/portfolio/the-baxly/",
+              "image": null
+            },
+            {
+              "name": "38th Street Apartments",
+              "location": "Savannah, GA",
+              "year": "2022",
+              "summary": "LS3P completed 38th Street Apartments. LS3P converted the former 38th Street School into apartments for 27 tenants, completed in 2022.",
+              "sourceUrl": "https://www.ls3p.com/portfolio/38th-street-apartments/",
+              "image": null
+            },
+            {
+              "name": "Simmons Park",
+              "location": "Charleston, SC",
+              "year": "2016",
+              "summary": "LS3P completed Simmons Park. LS3P designed the 269 unit residential building, completed in 2016.",
+              "sourceUrl": "https://www.ls3p.com/portfolio/the-residence-at-simmons-park/",
+              "image": null
+            }
+          ],
+          "commercial": [
+            {
+              "name": "Hotel Bardo",
+              "location": "Savannah, GA",
+              "year": "2024",
+              "summary": "LS3P completed Hotel Bardo. LS3P renovated the circa 1888 mansion overlooking Forsyth Park, completed in 2024.",
+              "sourceUrl": "https://www.ls3p.com/portfolio/hotel-bardo/",
+              "image": null
+            },
+            {
+              "name": "Cotton Sail Hotel",
+              "location": "Savannah, GA",
+              "year": "2014",
+              "summary": "LS3P completed Cotton Sail Hotel. LS3P renovated the 1852 cotton warehouse as a 56 room hotel, completed in 2014.",
+              "sourceUrl": "https://www.ls3p.com/portfolio/cotton-sail-hotel/",
+              "image": null
+            },
+            {
+              "name": "The DeSoto",
+              "location": "Savannah, GA",
+              "year": "2017",
+              "summary": "LS3P completed The DeSoto. LS3P renovated the Hilton DeSoto pool, bar, and restaurant, completed in 2017.",
+              "sourceUrl": "https://www.ls3p.com/portfolio/desoto-hotel/",
+              "image": null
+            }
+          ],
+          "interior-design": [
+            {
+              "name": "SkyGarden Apartments",
+              "location": "Charleston, SC",
+              "year": "2017",
+              "summary": "LS3P completed SkyGarden Apartments. LS3P designed the student apartment interiors with tile, carpet, and a backlit onyx concierge desk, completed in 2017.",
+              "sourceUrl": "https://www.ls3p.com/portfolio/skygarden-apartments/",
+              "image": null
+            },
+            {
+              "name": "Hotel Bardo",
+              "location": "Savannah, GA",
+              "year": "2024",
+              "summary": "LS3P completed Hotel Bardo. LS3P renovated guest rooms, restaurants, spa rooms, and public areas, completed in 2024.",
+              "sourceUrl": "https://www.ls3p.com/portfolio/hotel-bardo/",
+              "image": null
+            },
+            {
+              "name": "38th Street Apartments",
+              "location": "Savannah, GA",
+              "year": "2022",
+              "summary": "LS3P completed 38th Street Apartments. LS3P kept chalkboards, drinking fountains, and pendant lights in the converted school, completed in 2022.",
+              "sourceUrl": "https://www.ls3p.com/portfolio/38th-street-apartments/",
+              "image": null
+            }
+          ],
+          "healthcare": [
+            {
+              "name": "Self Regional Healthcare Main Hospital",
+              "location": "Greenwood, SC",
+              "year": "2014",
+              "summary": "LS3P completed Self Regional Healthcare Main Hospital. LS3P renovated 63,000 square feet and built a 65,000 square foot support service center, completed in 2014.",
+              "sourceUrl": "https://www.ls3p.com/portfolio/self-regional-healthcare-main-hospital/",
+              "image": null
+            },
+            {
+              "name": "Hampton Regional Medical Center Replacement Hospital",
+              "location": "Varnville, SC",
+              "year": "2008",
+              "summary": "LS3P completed Hampton Regional Medical Center Replacement Hospital. LS3P designed the 85,000 square foot replacement hospital, completed in 2008.",
+              "sourceUrl": "https://www.ls3p.com/portfolio/hampton-regional-medical-center-replacement-hospital/",
+              "image": null
+            },
+            {
+              "name": "Duke Health Center South Durham",
+              "location": "Durham, NC",
+              "year": "2017",
+              "summary": "LS3P completed Duke Health Center South Durham. LS3P designed the five story, 125,000 square foot medical office building, completed in 2017.",
+              "sourceUrl": "https://www.ls3p.com/portfolio/duke-health-center-south-durham/",
+              "image": null
+            }
+          ],
+          "education-civic": [
+            {
+              "name": "Davis-Edwards-Harris Educational Complex",
+              "location": "Garden City, GA",
+              "year": "2023",
+              "summary": "LS3P completed Davis-Edwards-Harris Educational Complex. LS3P designed the 435,000 square foot campus for more than 2,400 students, completed in 2023.",
+              "sourceUrl": "https://www.ls3p.com/portfolio/groves-k-12-school/",
+              "image": null
+            },
+            {
+              "name": "Savannah College of Art and Design Kiah Hall",
+              "location": "Savannah, GA",
+              "year": "2012",
+              "summary": "LS3P completed Savannah College of Art and Design Kiah Hall. LS3P renovated the 1850s building as classrooms and studios, completed in 2012.",
+              "sourceUrl": "https://www.ls3p.com/portfolio/savannah-college-of-art-design-kiah-hall/",
+              "image": null
+            },
+            {
+              "name": "Savannah State University Herty Hall Renovation",
+              "location": "Savannah, GA",
+              "year": "2021",
+              "summary": "LS3P completed Savannah State University Herty Hall Renovation. LS3P renovated the mathematics building, completed in 2021.",
+              "sourceUrl": "https://www.ls3p.com/portfolio/savannah-state-university-herty-hall-renovation/",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "cdh-partners-savannah",
+      "name": "CDH Partners",
+      "website": "https://cdhpartners.com/",
+      "summary": "CDH Partners completed Renaissance on Henderson, Wellstar Paulding Hospital Replacement, and Humphries Elementary School.",
+      "office": "119 Martin Luther King Jr Boulevard, Savannah, GA 31401",
+      "officeSourceUrl": "https://cdhpartners.com/",
+      "locality": "Savannah",
+      "postalCode": "31401",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "National",
+        "hook": "CDH Partners completed Renaissance on Henderson, Wellstar Paulding Hospital Replacement, and Humphries Elementary School.",
+        "about": "CDH Partners keeps an office at 119 Martin Luther King Jr Boulevard, Savannah, GA 31401. CDH Partners designs housing, hospitals, schools, and offices.",
+        "style": "CDH Partners completed Wellstar Paulding Hospital Replacement. CDH Partners organized the hospital around a six story glass atrium.",
+        "services": [
+          "Architecture",
+          "Interior design",
+          "Healthcare",
+          "Education",
+          "Housing"
+        ],
+        "sourceUrl": "https://cdhpartners.com/",
+        "homepageScreenshot": {
+          "src": "/directory/savannah-georgia-cdh-partners-savannah.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Renaissance on Henderson",
+            "location": "Marietta, GA",
+            "year": "Year not stated",
+            "summary": "CDH Partners completed Renaissance on Henderson. CDH Partners renovated 150 one bedroom apartments for older residents.",
+            "sourceUrl": "https://cdhpartners.com/project/renaissance-on-henderson-live/",
+            "image": null
+          },
+          {
+            "name": "Lodge at Bethany",
+            "location": "Statesboro, GA",
+            "year": "Year not stated",
+            "summary": "CDH Partners completed Lodge at Bethany. CDH Partners designed the assisted living and memory care facility in Statesboro.",
+            "sourceUrl": "https://cdhpartners.com/project/lodge-at-bethany-live/",
+            "image": null
+          },
+          {
+            "name": "Walton on the Chattahoochee",
+            "location": "Atlanta, GA",
+            "year": "Year not stated",
+            "summary": "CDH Partners completed Walton on the Chattahoochee. CDH Partners designed the three story apartment building with a parking garage.",
+            "sourceUrl": "https://cdhpartners.com/project/walton-on-the-chattahoochee/",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "residential": [
+            {
+              "name": "Renaissance on Henderson",
+              "location": "Marietta, GA",
+              "year": "Year not stated",
+              "summary": "CDH Partners completed Renaissance on Henderson. CDH Partners renovated 150 one bedroom apartments for older residents.",
+              "sourceUrl": "https://cdhpartners.com/project/renaissance-on-henderson-live/",
+              "image": null
+            },
+            {
+              "name": "Lodge at Bethany",
+              "location": "Statesboro, GA",
+              "year": "Year not stated",
+              "summary": "CDH Partners completed Lodge at Bethany. CDH Partners designed the assisted living and memory care facility in Statesboro.",
+              "sourceUrl": "https://cdhpartners.com/project/lodge-at-bethany-live/",
+              "image": null
+            },
+            {
+              "name": "Walton on the Chattahoochee",
+              "location": "Atlanta, GA",
+              "year": "Year not stated",
+              "summary": "CDH Partners completed Walton on the Chattahoochee. CDH Partners designed the three story apartment building with a parking garage.",
+              "sourceUrl": "https://cdhpartners.com/project/walton-on-the-chattahoochee/",
+              "image": null
+            }
+          ],
+          "commercial": [
+            {
+              "name": "Wellstar Corporate Offices",
+              "location": "Marietta, GA",
+              "year": "Year not stated",
+              "summary": "CDH Partners completed Wellstar Corporate Offices. CDH Partners renovated the 112,000 square foot office building, lobby, and cafe.",
+              "sourceUrl": "https://cdhpartners.com/project/wellstar-corporate-offices/",
+              "image": null
+            },
+            {
+              "name": "Kennesaw State University Student Center",
+              "location": "Kennesaw, GA",
+              "year": "Year not stated",
+              "summary": "CDH Partners completed Kennesaw State University Student Center. CDH Partners renovated the student center and designed the deli interior.",
+              "sourceUrl": "https://cdhpartners.com/project/kennesaw-state-student-center/",
+              "image": null
+            }
+          ],
+          "interior-design": [
+            {
+              "name": "Wellstar Corporate Offices",
+              "location": "Marietta, GA",
+              "year": "Year not stated",
+              "summary": "CDH Partners completed Wellstar Corporate Offices. CDH Partners renovated department interiors, conference rooms, and the lower level cafe.",
+              "sourceUrl": "https://cdhpartners.com/project/wellstar-corporate-offices/",
+              "image": null
+            },
+            {
+              "name": "Kennesaw State University Student Center",
+              "location": "Kennesaw, GA",
+              "year": "Year not stated",
+              "summary": "CDH Partners completed Kennesaw State University Student Center. CDH Partners designed interiors that unify the renovated student center.",
+              "sourceUrl": "https://cdhpartners.com/project/kennesaw-state-student-center/",
+              "image": null
+            },
+            {
+              "name": "Renaissance on Henderson",
+              "location": "Marietta, GA",
+              "year": "Year not stated",
+              "summary": "CDH Partners completed Renaissance on Henderson. CDH Partners renovated apartment interiors with new finishes for 150 units.",
+              "sourceUrl": "https://cdhpartners.com/project/renaissance-on-henderson-live/",
+              "image": null
+            }
+          ],
+          "healthcare": [
+            {
+              "name": "Wellstar Paulding Hospital Replacement",
+              "location": "Hiram, GA",
+              "year": "Year not stated",
+              "summary": "CDH Partners completed Wellstar Paulding Hospital Replacement. CDH Partners designed the eight story, 295,000 square foot hospital with 112 private rooms.",
+              "sourceUrl": "https://cdhpartners.com/project/wellstar-paulding-hospital-replacement/",
+              "image": null
+            },
+            {
+              "name": "Southwell Medical Center",
+              "location": "Adel, GA",
+              "year": "Year not stated",
+              "summary": "CDH Partners completed Southwell Medical Center. CDH Partners designed the 129,300 square foot hospital, nursing home, and medical office building.",
+              "sourceUrl": "https://cdhpartners.com/project/southwell-medical-center/",
+              "image": null
+            },
+            {
+              "name": "Tanner Health Pavilion",
+              "location": "Carrollton, GA",
+              "year": "Year not stated",
+              "summary": "CDH Partners completed Tanner Health Pavilion. CDH Partners designed the three story, 140,000 square foot outpatient center.",
+              "sourceUrl": "https://cdhpartners.com/project/tanner-health-pavilion/",
+              "image": null
+            }
+          ],
+          "education-civic": [
+            {
+              "name": "Humphries Elementary School",
+              "location": "Atlanta, GA",
+              "year": "Year not stated",
+              "summary": "CDH Partners completed Humphries Elementary School. CDH Partners renovated the Atlanta Public Schools campus and converted the former auditorium into a media center.",
+              "sourceUrl": "https://cdhpartners.com/project/humphries-elementary-school/",
+              "image": null
+            },
+            {
+              "name": "Pope High School",
+              "location": "Marietta, GA",
+              "year": "Year not stated",
+              "summary": "CDH Partners completed Pope High School. CDH Partners added a 3,000 seat gymnasium and a 750 seat auditorium.",
+              "sourceUrl": "https://cdhpartners.com/project/pope-high-school/",
+              "image": null
+            },
+            {
+              "name": "Kennesaw State University Student Center",
+              "location": "Kennesaw, GA",
+              "year": "Year not stated",
+              "summary": "CDH Partners completed Kennesaw State University Student Center. CDH Partners added a grand stair and meeting rooms in the occupied student center.",
+              "sourceUrl": "https://cdhpartners.com/project/kennesaw-state-student-center/",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "goodwyn-mills-cawood-savannah",
+      "name": "Goodwyn Mills Cawood",
+      "website": "https://www.gmcnetwork.com/",
+      "summary": "Goodwyn Mills Cawood completed Grand Hotel Resort and Spa, Baptist East NICU, and Gulf Shores High School.",
+      "office": "114 Barnard Street, Suite 114-2B, Savannah, GA 31401",
+      "officeSourceUrl": "https://www.gmcnetwork.com/offices/gmc-office-savannah/",
+      "locality": "Savannah",
+      "postalCode": "31401",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "National",
+        "hook": "Goodwyn Mills Cawood completed Grand Hotel Resort and Spa, Baptist East NICU, and Gulf Shores High School.",
+        "about": "Goodwyn Mills Cawood keeps an office at 114 Barnard Street, Suite 114-2B, Savannah, GA 31401. Goodwyn Mills Cawood designs hotels, clinics, schools, and libraries.",
+        "style": "Goodwyn Mills Cawood completed Baptist East NICU. Goodwyn Mills Cawood designed 18 private neonatal rooms.",
+        "services": [
+          "Architecture",
+          "Interior design",
+          "Healthcare",
+          "Education",
+          "Hospitality"
+        ],
+        "sourceUrl": "https://www.gmcnetwork.com/offices/gmc-office-savannah/",
+        "homepageScreenshot": {
+          "src": "/directory/savannah-georgia-goodwyn-mills-cawood-savannah.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Grand Hotel Resort and Spa",
+            "location": "Point Clear, AL",
+            "year": "Year not stated",
+            "summary": "Goodwyn Mills Cawood completed Grand Hotel Resort and Spa. Goodwyn Mills Cawood designed the renovation of the historic hotel for Marriott Autograph Collection.",
+            "sourceUrl": "https://www.gmcnetwork.com/projects/grand-hotel-resort-and-spa/",
+            "image": null
+          },
+          {
+            "name": "Baptist OrthoNow",
+            "location": "Montgomery, AL",
+            "year": "Year not stated",
+            "summary": "Goodwyn Mills Cawood completed Baptist OrthoNow. Goodwyn Mills Cawood designed the 8,100 square foot urgent orthopedic clinic and physical therapy suite.",
+            "sourceUrl": "https://www.gmcnetwork.com/projects/baptist-orthonow/",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "commercial": [
+            {
+              "name": "Grand Hotel Resort and Spa",
+              "location": "Point Clear, AL",
+              "year": "Year not stated",
+              "summary": "Goodwyn Mills Cawood completed Grand Hotel Resort and Spa. Goodwyn Mills Cawood designed the renovation of the historic hotel for Marriott Autograph Collection.",
+              "sourceUrl": "https://www.gmcnetwork.com/projects/grand-hotel-resort-and-spa/",
+              "image": null
+            },
+            {
+              "name": "Baptist OrthoNow",
+              "location": "Montgomery, AL",
+              "year": "Year not stated",
+              "summary": "Goodwyn Mills Cawood completed Baptist OrthoNow. Goodwyn Mills Cawood designed the 8,100 square foot urgent orthopedic clinic and physical therapy suite.",
+              "sourceUrl": "https://www.gmcnetwork.com/projects/baptist-orthonow/",
+              "image": null
+            }
+          ],
+          "healthcare": [
+            {
+              "name": "Baptist East NICU",
+              "location": "Montgomery, AL",
+              "year": "Year not stated",
+              "summary": "Goodwyn Mills Cawood completed Baptist East NICU. Goodwyn Mills Cawood designed the 16,800 square foot neonatal intensive care unit with 18 private rooms.",
+              "sourceUrl": "https://www.gmcnetwork.com/projects/baptist-east-nicu/",
+              "image": null
+            },
+            {
+              "name": "Gainesville VA Community-Based Outpatient Clinic and Mental Health Facility",
+              "location": "Gainesville, GA",
+              "year": "Year not stated",
+              "summary": "Goodwyn Mills Cawood completed Gainesville VA Community-Based Outpatient Clinic and Mental Health Facility. Goodwyn Mills Cawood designed the 100,000 square foot outpatient clinic and the 57,000 square foot mental health clinic.",
+              "sourceUrl": "https://www.gmcnetwork.com/projects/gainesville-va-community-based-outpatient-clinic-and-mental-health-facility/",
+              "image": null
+            },
+            {
+              "name": "Washington County Regional Medical Center Emergency Department Addition",
+              "location": "Sandersville, GA",
+              "year": "Year not stated",
+              "summary": "Goodwyn Mills Cawood completed Washington County Regional Medical Center Emergency Department Addition. Goodwyn Mills Cawood designed the 6,800 square foot emergency department.",
+              "sourceUrl": "https://www.gmcnetwork.com/projects/washington-county-regional-medical-center-emergency-department-addition/",
+              "image": null
+            }
+          ],
+          "education-civic": [
+            {
+              "name": "Gulf Shores High School",
+              "location": "Gulf Shores, AL",
+              "year": "Year not stated",
+              "summary": "Goodwyn Mills Cawood completed Gulf Shores High School. Goodwyn Mills Cawood designed the 287,000 square foot high school with DLR Group.",
+              "sourceUrl": "https://www.gmcnetwork.com/projects/gulf-shores-high-school/",
+              "image": null
+            },
+            {
+              "name": "Pelham Public Library",
+              "location": "Pelham, AL",
+              "year": "Year not stated",
+              "summary": "Goodwyn Mills Cawood completed Pelham Public Library. Goodwyn Mills Cawood designed the 20,000 square foot library.",
+              "sourceUrl": "https://www.gmcnetwork.com/projects/pelham-public-library/",
+              "image": null
+            },
+            {
+              "name": "Goodlettsville Elementary School",
+              "location": "Goodlettsville, TN",
+              "year": "Year not stated",
+              "summary": "Goodwyn Mills Cawood completed Goodlettsville Elementary School. Goodwyn Mills Cawood designed the 81,750 square foot elementary school.",
+              "sourceUrl": "https://www.gmcnetwork.com/projects/goodlettsville-elementary-school/",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "croft-savannah",
+      "name": "CROFT & Associates",
+      "website": "https://www.croftandassociates.com/",
+      "summary": "CROFT & Associates completed YANMAR EVO Center, Skidaway Island State Park Visitor Center, and North Cobb Christian Upper School.",
+      "office": "24 Drayton Street, Suite 700, Savannah, GA 31401",
+      "officeSourceUrl": "https://www.croftandassociates.com/service/architecture/",
+      "locality": "Savannah",
+      "postalCode": "31401",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "National",
+        "hook": "CROFT & Associates completed YANMAR EVO Center, Skidaway Island State Park Visitor Center, and North Cobb Christian Upper School.",
+        "about": "CROFT & Associates keeps an office at 24 Drayton Street, Suite 700, Savannah, GA 31401. CROFT & Associates designs civic, education, and commercial buildings.",
+        "style": "CROFT & Associates completed Skidaway Island State Park Visitor Center. CROFT & Associates designed the 6,200 square foot visitor center in a low country style.",
+        "services": [
+          "Architecture",
+          "Engineering",
+          "Civic",
+          "Education",
+          "Commercial"
+        ],
+        "sourceUrl": "https://www.croftandassociates.com/service/architecture/",
+        "homepageScreenshot": {
+          "src": "/directory/savannah-georgia-croft-savannah.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "YANMAR EVO Center",
+            "location": "Acworth, GA",
+            "year": "Year not stated",
+            "summary": "CROFT and Associates completed YANMAR EVO Center. CROFT and Associates designed the 50,000 square foot corporate training center.",
+            "sourceUrl": "https://www.croftandassociates.com/project/yanmar-evo-center/",
+            "image": null
+          },
+          {
+            "name": "Acworth Police Headquarters",
+            "location": "Acworth, GA",
+            "year": "Year not stated",
+            "summary": "CROFT and Associates completed Acworth Police Headquarters. CROFT and Associates designed 23,400 square feet of new construction and renovated 13,200 square feet.",
+            "sourceUrl": "https://www.croftandassociates.com/project/acworth-police-headquarters/",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "commercial": [
+            {
+              "name": "YANMAR EVO Center",
+              "location": "Acworth, GA",
+              "year": "Year not stated",
+              "summary": "CROFT and Associates completed YANMAR EVO Center. CROFT and Associates designed the 50,000 square foot corporate training center.",
+              "sourceUrl": "https://www.croftandassociates.com/project/yanmar-evo-center/",
+              "image": null
+            },
+            {
+              "name": "Acworth Police Headquarters",
+              "location": "Acworth, GA",
+              "year": "Year not stated",
+              "summary": "CROFT and Associates completed Acworth Police Headquarters. CROFT and Associates designed 23,400 square feet of new construction and renovated 13,200 square feet.",
+              "sourceUrl": "https://www.croftandassociates.com/project/acworth-police-headquarters/",
+              "image": null
+            }
+          ],
+          "education-civic": [
+            {
+              "name": "Skidaway Island State Park Visitor Center",
+              "location": "Savannah, GA",
+              "year": "Year not stated",
+              "summary": "CROFT and Associates completed Skidaway Island State Park Visitor Center. CROFT and Associates designed the 6,200 square foot visitor center.",
+              "sourceUrl": "https://www.croftandassociates.com/project/skidaway-island-state-park-visitor-center/",
+              "image": null
+            },
+            {
+              "name": "North Cobb Christian Upper School",
+              "location": "Kennesaw, GA",
+              "year": "Year not stated",
+              "summary": "CROFT and Associates completed North Cobb Christian Upper School. CROFT and Associates designed the 65,000 square foot high school building and a separate STEM building.",
+              "sourceUrl": "https://www.croftandassociates.com/project/north-cobb-christian-upper-school/",
+              "image": null
+            },
+            {
+              "name": "Horry County Memorial Library, North Myrtle Beach Branch",
+              "location": "North Myrtle Beach, SC",
+              "year": "Year not stated",
+              "summary": "CROFT and Associates completed Horry County Memorial Library, North Myrtle Beach Branch. CROFT and Associates designed the 21,141 square foot library.",
+              "sourceUrl": "https://www.croftandassociates.com/project/horry-county-memorial-library-north-myrtle-beach-branch/",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "pond-savannah",
+      "name": "Pond",
+      "website": "https://www.pondco.com/",
+      "summary": "Pond completed Hotel Trundle, Hilton Garden Inn Lakeshore Drive, and East DeKalb County Senior Center.",
+      "office": "1000 Business Center Drive, Suite 50, Savannah, GA 31405",
+      "officeSourceUrl": "https://www.pondco.com/contact",
+      "locality": "Savannah",
+      "postalCode": "31405",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "National",
+        "hook": "Pond completed Hotel Trundle, Hilton Garden Inn Lakeshore Drive, and East DeKalb County Senior Center.",
+        "about": "Pond keeps an office at 1000 Business Center Drive, Suite 50, Savannah, GA 31405. Pond designs hotel interiors and civic buildings.",
+        "style": "Pond completed Hotel Trundle. Pond restored exposed brick, stamped tin ceilings, and custom wood trim in the Columbia hotel.",
+        "services": [
+          "Architecture",
+          "Interior design",
+          "Hospitality",
+          "Civic",
+          "Education"
+        ],
+        "sourceUrl": "https://www.pondco.com/contact",
+        "homepageScreenshot": {
+          "src": "/directory/savannah-georgia-pond-savannah.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Hotel Trundle",
+            "location": "Columbia, SC",
+            "year": "Year not stated",
+            "summary": "Pond completed Hotel Trundle. Pond designed the interiors of the 41 room boutique hotel in three historic buildings.",
+            "sourceUrl": "https://www.pondco.com/portfolio/hotel-trundle",
+            "image": null
+          },
+          {
+            "name": "Hilton Garden Inn, Lakeshore Drive",
+            "location": "Birmingham, AL",
+            "year": "Year not stated",
+            "summary": "Pond completed Hilton Garden Inn, Lakeshore Drive. Pond renovated the lobby, kitchen, and meeting spaces to Hilton Garden Inn standards.",
+            "sourceUrl": "https://www.pondco.com/portfolio/hilton-garden-inn-lakeshore-drive",
+            "image": null
+          },
+          {
+            "name": "Doubletree Hotel Conversion",
+            "location": "Dothan, AL",
+            "year": "Year not stated",
+            "summary": "Pond completed Doubletree Hotel Conversion. Pond designed the interiors of the four story, 100 room hotel.",
+            "sourceUrl": "https://www.pondco.com/portfolio/doubletree-hotel-conversion",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "commercial": [
+            {
+              "name": "Hotel Trundle",
+              "location": "Columbia, SC",
+              "year": "Year not stated",
+              "summary": "Pond completed Hotel Trundle. Pond designed the interiors of the 41 room boutique hotel in three historic buildings.",
+              "sourceUrl": "https://www.pondco.com/portfolio/hotel-trundle",
+              "image": null
+            },
+            {
+              "name": "Hilton Garden Inn, Lakeshore Drive",
+              "location": "Birmingham, AL",
+              "year": "Year not stated",
+              "summary": "Pond completed Hilton Garden Inn, Lakeshore Drive. Pond renovated the lobby, kitchen, and meeting spaces to Hilton Garden Inn standards.",
+              "sourceUrl": "https://www.pondco.com/portfolio/hilton-garden-inn-lakeshore-drive",
+              "image": null
+            },
+            {
+              "name": "Doubletree Hotel Conversion",
+              "location": "Dothan, AL",
+              "year": "Year not stated",
+              "summary": "Pond completed Doubletree Hotel Conversion. Pond designed the interiors of the four story, 100 room hotel.",
+              "sourceUrl": "https://www.pondco.com/portfolio/doubletree-hotel-conversion",
+              "image": null
+            }
+          ],
+          "interior-design": [
+            {
+              "name": "Hotel Trundle",
+              "location": "Columbia, SC",
+              "year": "Year not stated",
+              "summary": "Pond completed Hotel Trundle. Pond designed the interiors of the 41 room boutique hotel in three historic buildings.",
+              "sourceUrl": "https://www.pondco.com/portfolio/hotel-trundle",
+              "image": null
+            },
+            {
+              "name": "Hilton Garden Inn, Lakeshore Drive",
+              "location": "Birmingham, AL",
+              "year": "Year not stated",
+              "summary": "Pond completed Hilton Garden Inn, Lakeshore Drive. Pond renovated the lobby, kitchen, and meeting spaces to Hilton Garden Inn standards.",
+              "sourceUrl": "https://www.pondco.com/portfolio/hilton-garden-inn-lakeshore-drive",
+              "image": null
+            },
+            {
+              "name": "Doubletree Hotel Conversion",
+              "location": "Dothan, AL",
+              "year": "Year not stated",
+              "summary": "Pond completed Doubletree Hotel Conversion. Pond designed the interiors of the four story, 100 room hotel.",
+              "sourceUrl": "https://www.pondco.com/portfolio/doubletree-hotel-conversion",
+              "image": null
+            }
+          ],
+          "education-civic": [
+            {
+              "name": "East DeKalb County Senior Center",
+              "location": "Lithonia, GA",
+              "year": "Year not stated",
+              "summary": "Pond completed East DeKalb County Senior Center. Pond designed the 16,090 square foot civic center with dining, library, and fitness rooms.",
+              "sourceUrl": "https://www.pondco.com/portfolio/east-dekalb-county-senior-center",
+              "image": null
+            },
+            {
+              "name": "Georgia Piedmont Technical College Nursing Program Renovations",
+              "location": "Clarkston, GA",
+              "year": "Year not stated",
+              "summary": "Pond completed Georgia Piedmont Technical College Nursing Program Renovations. Pond planned the nursing expansion with clinical bed labs and simulation suites.",
+              "sourceUrl": "https://www.pondco.com/portfolio/georgia-piedmont-technical-college-clarkston-and-newton-campus-beautification-and-nursing-program-renovations",
+              "image": null
+            }
+          ]
+        }
+      }
     }
   ],
   "categories": [
@@ -133,25 +2386,69 @@
       "crumb": "Residential",
       "title": "Best residential architects in Savannah, Georgia",
       "card": "Houses, apartments, and residential buildings.",
-      "summary": "Houses, apartments, and residential buildings. A firm is listed only with a named completed project in this category.",
+      "summary": "Recorded work includes Gordon Row, Gentes Residence, Victory House, Drayton Street Work Force Housing, and The Baxly. A firm is listed only with a named completed project in this category.",
+      "intro": "This page lists firms with a recorded Savannah metro office and named completed residential projects. Local and boutique firms are listed first, then national firms with a Savannah metro office.",
+      "methodology": "A firm is listed only with a street address on a checked office record, and with two or three named completed projects on project pages. National firms stay on the list only when a Savannah metro street office was checked. Boutique means a small Savannah metro office. Local means headquarters in the Savannah metro. The order is editorial, not a score. Registration is marked not verified. Project photographs are not shown.",
       "firms": [
         {
-          "slug": "ls3p-savannah",
-          "evidence": "The Baxly, a completed residential project.",
-          "projectName": "The Baxly",
-          "projectUrl": "https://www.ls3p.com/portfolio/the-baxly/"
+          "slug": "homeline-architecture",
+          "evidence": "Gordon Row, a completed project by Homeline Architecture.",
+          "projectName": "Gordon Row",
+          "projectUrl": "https://www.homelinearch.com/gordonrow"
+        },
+        {
+          "slug": "felder-and-associates",
+          "evidence": "Gentes Residence, a completed project by Felder & Associates.",
+          "projectName": "Gentes Residence",
+          "projectUrl": "https://felderassociates.net/portfolio-item/gentes-residence/"
+        },
+        {
+          "slug": "hansen-architects",
+          "evidence": "Private Residence in Historic Landmark District, a completed project by Hansen Architects.",
+          "projectName": "Private Residence in Historic Landmark District",
+          "projectUrl": "https://www.hansensavannah.com/habersham-savannah"
+        },
+        {
+          "slug": "lynch-associates-architects",
+          "evidence": "Victory House, a completed project by Lynch Associates Architects.",
+          "projectName": "Victory House",
+          "projectUrl": "https://www.lyncharch.com/projects/victory-house"
         },
         {
           "slug": "gunn-meyerhoff-shay-architects",
-          "evidence": "Drayton Street Work Force Housing, a completed residential project.",
+          "evidence": "Drayton Street Work Force Housing, a completed project by Gunn Meyerhoff Shay Architects.",
           "projectName": "Drayton Street Work Force Housing",
           "projectUrl": "https://www.savannaharchitects.com/residential/drayton-street-work-force-housing"
         },
         {
-          "slug": "hansen-architects",
-          "evidence": "Private Residence in Historic Landmark District, a completed residential project.",
-          "projectName": "Private Residence in Historic Landmark District",
-          "projectUrl": "https://www.hansensavannah.com/habersham-savannah"
+          "slug": "shah-architecture-interiors",
+          "evidence": "Whitemarsh Island Residence, a completed project by SHAH Architecture & Interiors.",
+          "projectName": "Whitemarsh Island Residence",
+          "projectUrl": "https://www.shaharchitecture.com/portfolio-residential/whitemarsh-island-residence"
+        },
+        {
+          "slug": "rose-architects",
+          "evidence": "708 Barnard Street, a completed project by Rose Architects.",
+          "projectName": "708 Barnard Street",
+          "projectUrl": "https://www.rosearch.co/residential/708-barnard-street"
+        },
+        {
+          "slug": "barnard-architects",
+          "evidence": "Whitemarsh Island Residence, a completed project by Barnard Architects.",
+          "projectName": "Whitemarsh Island Residence",
+          "projectUrl": "https://www.barnardarchitects.com/whitemarshislanrdresidence"
+        },
+        {
+          "slug": "ls3p-savannah",
+          "evidence": "The Baxly, a completed project by LS3P.",
+          "projectName": "The Baxly",
+          "projectUrl": "https://www.ls3p.com/portfolio/the-baxly/"
+        },
+        {
+          "slug": "cdh-partners-savannah",
+          "evidence": "Renaissance on Henderson, a completed project by CDH Partners.",
+          "projectName": "Renaissance on Henderson",
+          "projectUrl": "https://cdhpartners.com/project/renaissance-on-henderson-live/"
         }
       ]
     },
@@ -160,49 +2457,93 @@
       "crumb": "Commercial",
       "title": "Best commercial architects in Savannah, Georgia",
       "card": "Offices, hotels, shops, and workplace buildings.",
-      "summary": "Offices, hotels, shops, and workplace buildings. A firm is listed only with a named completed project in this category.",
+      "summary": "Recorded work includes The Grey, The Marshall House Hotel, Service Brewing Co., Hotel Indigo Savannah Historic District, and Hotel Bardo. A firm is listed only with a named completed project in this category.",
+      "intro": "This page lists firms with a recorded Savannah metro office and named completed commercial projects. Local and boutique firms are listed first, then national firms with a Savannah metro office.",
+      "methodology": "A firm is listed only with a street address on a checked office record, and with two or three named completed projects on project pages. National firms stay on the list only when a Savannah metro street office was checked. Boutique means a small Savannah metro office. Local means headquarters in the Savannah metro. The order is editorial, not a score. Registration is marked not verified. Project photographs are not shown.",
       "firms": [
         {
-          "slug": "ls3p-savannah",
-          "evidence": "Hotel Bardo, a completed commercial project.",
-          "projectName": "Hotel Bardo",
-          "projectUrl": "https://www.ls3p.com/portfolio/hotel-bardo/"
-        },
-        {
-          "slug": "cogdell-mendrala-architects",
-          "evidence": "Joe Murray Rivers, Jr. Intermodal Transit Center, a completed commercial project.",
-          "projectName": "Joe Murray Rivers, Jr. Intermodal Transit Center",
-          "projectUrl": "https://cogdellmendrala.com/project-portfolio/joe-murray-rivers-jr-intermodal-transit-center/"
-        },
-        {
-          "slug": "greenline-architecture",
-          "evidence": "Hotel Indigo Savannah Historic District, a completed commercial project.",
-          "projectName": "Hotel Indigo Savannah Historic District",
-          "projectUrl": "https://www.greenlinearch.com/hotel-indigo-savannah"
-        },
-        {
-          "slug": "gunn-meyerhoff-shay-architects",
-          "evidence": "AC Hotel Savannah Historic District, a completed commercial project.",
-          "projectName": "AC Hotel Savannah Historic District",
-          "projectUrl": "https://www.savannaharchitects.com/post/savannah-ac-hotel-acheives-leed-platinum-certification"
-        },
-        {
           "slug": "felder-and-associates",
-          "evidence": "The Grey, a completed commercial project.",
+          "evidence": "The Grey, a completed project by Felder & Associates.",
           "projectName": "The Grey",
           "projectUrl": "https://felderassociates.net/portfolio-item/the-grey/"
         },
         {
           "slug": "hansen-architects",
-          "evidence": "The Marshall House Hotel, a completed commercial project.",
+          "evidence": "The Marshall House Hotel, a completed project by Hansen Architects.",
           "projectName": "The Marshall House Hotel",
           "projectUrl": "https://www.hansensavannah.com/marshall-house"
         },
         {
           "slug": "lynch-associates-architects",
-          "evidence": "Service Brewing Co., a completed commercial project.",
+          "evidence": "Service Brewing Co., a completed project by Lynch Associates Architects.",
           "projectName": "Service Brewing Co.",
           "projectUrl": "https://www.lyncharch.com/projects/service-brewing-co"
+        },
+        {
+          "slug": "gunn-meyerhoff-shay-architects",
+          "evidence": "AC Hotel Savannah Historic District, a completed project by Gunn Meyerhoff Shay Architects.",
+          "projectName": "AC Hotel Savannah Historic District",
+          "projectUrl": "https://www.savannaharchitects.com/hospitality/ac-hotel"
+        },
+        {
+          "slug": "rose-architects",
+          "evidence": "Origin Coffee, a completed project by Rose Architects.",
+          "projectName": "Origin Coffee",
+          "projectUrl": "https://www.rosearch.co/commercial/origin-coffee"
+        },
+        {
+          "slug": "barnard-architects",
+          "evidence": "Mid-Coast Regional Airport, a completed project by Barnard Architects.",
+          "projectName": "Mid-Coast Regional Airport",
+          "projectUrl": "https://www.barnardarchitects.com/mid-coast-regional-airport"
+        },
+        {
+          "slug": "greenline-architecture",
+          "evidence": "Hotel Indigo Savannah Historic District, a completed project by Greenline Architecture.",
+          "projectName": "Hotel Indigo Savannah Historic District",
+          "projectUrl": "https://www.greenlinearch.com/hotel-indigo-savannah"
+        },
+        {
+          "slug": "cogdell-mendrala-architects",
+          "evidence": "Joe Murray Rivers, Jr. Intermodal Transit Center, a completed project by Cogdell & Mendrala Architects.",
+          "projectName": "Joe Murray Rivers, Jr. Intermodal Transit Center",
+          "projectUrl": "https://cogdellmendrala.com/project-portfolio/joe-murray-rivers-jr-intermodal-transit-center/"
+        },
+        {
+          "slug": "hussey-gay-bell",
+          "evidence": "Great Oaks Bank, a completed project by Hussey Gay Bell.",
+          "projectName": "Great Oaks Bank",
+          "projectUrl": "https://husseygaybell.com/portfolio/great-oaks-bank/"
+        },
+        {
+          "slug": "ls3p-savannah",
+          "evidence": "Hotel Bardo, a completed project by LS3P.",
+          "projectName": "Hotel Bardo",
+          "projectUrl": "https://www.ls3p.com/portfolio/hotel-bardo/"
+        },
+        {
+          "slug": "cdh-partners-savannah",
+          "evidence": "Wellstar Corporate Offices, a completed project by CDH Partners.",
+          "projectName": "Wellstar Corporate Offices",
+          "projectUrl": "https://cdhpartners.com/project/wellstar-corporate-offices/"
+        },
+        {
+          "slug": "goodwyn-mills-cawood-savannah",
+          "evidence": "Grand Hotel Resort and Spa, a completed project by Goodwyn Mills Cawood.",
+          "projectName": "Grand Hotel Resort and Spa",
+          "projectUrl": "https://www.gmcnetwork.com/projects/grand-hotel-resort-and-spa/"
+        },
+        {
+          "slug": "croft-savannah",
+          "evidence": "YANMAR EVO Center, a completed project by CROFT & Associates.",
+          "projectName": "YANMAR EVO Center",
+          "projectUrl": "https://www.croftandassociates.com/project/yanmar-evo-center/"
+        },
+        {
+          "slug": "pond-savannah",
+          "evidence": "Hotel Trundle, a completed project by Pond.",
+          "projectName": "Hotel Trundle",
+          "projectUrl": "https://www.pondco.com/portfolio/hotel-trundle"
         }
       ]
     },
@@ -211,31 +2552,75 @@
       "crumb": "Interior design",
       "title": "Best interior designers in Savannah, Georgia",
       "card": "Practices with a named completed interior project.",
-      "summary": "Practices with a named completed interior project. A firm is listed only with a named completed project in this category.",
+      "summary": "Recorded work includes Macon Street, West Perry Street Residence, The Grey, The Philbrick-Eastman House, and Hotel Trundle. A firm is listed only with a named completed project in this category.",
+      "intro": "This page lists firms with a recorded Savannah metro office and named completed interior projects. Local and boutique firms are listed first, then national firms with a Savannah metro office.",
+      "methodology": "A firm is listed only with a street address on a checked office record, and with two or three named completed projects on project pages. National firms stay on the list only when a Savannah metro street office was checked. Boutique means a small Savannah metro office. Local means headquarters in the Savannah metro. The order is editorial, not a score. Registration is marked not verified. Project photographs are not shown.",
       "firms": [
         {
-          "slug": "ls3p-savannah",
-          "evidence": "Hotel Bardo, a completed interior project.",
-          "projectName": "Hotel Bardo",
-          "projectUrl": "https://www.ls3p.com/portfolio/hotel-bardo/"
+          "slug": "lily-brown-interiors",
+          "evidence": "Macon Street, a completed project by Lily Brown Interiors.",
+          "projectName": "Macon Street",
+          "projectUrl": "https://lilybrowninteriors.com/residential/maconstreet"
         },
         {
-          "slug": "greenline-architecture",
-          "evidence": "The Philbrick-Eastman House (The Parker Companies), a completed interior project.",
-          "projectName": "The Philbrick-Eastman House (The Parker Companies)",
-          "projectUrl": "https://www.greenlinearch.com/the-philbrick-eastman-house"
+          "slug": "asher-and-rye-studio",
+          "evidence": "West Perry Street Residence, a completed project by Asher + Rye Studio.",
+          "projectName": "West Perry Street Residence",
+          "projectUrl": "https://www.asherandrye.studio/west-perry-street"
+        },
+        {
+          "slug": "kaitlyn-koehn-interiors",
+          "evidence": "Drayton Tower, a completed project by Kaitlyn Koehn Interiors.",
+          "projectName": "Drayton Tower",
+          "projectUrl": "https://kaitlynkoehninteriors.com/drayton-tower"
+        },
+        {
+          "slug": "homeline-architecture",
+          "evidence": "Gordon Row, a completed project by Homeline Architecture.",
+          "projectName": "Gordon Row",
+          "projectUrl": "https://www.homelinearch.com/gordonrow"
         },
         {
           "slug": "felder-and-associates",
-          "evidence": "The Grey, a completed interior project.",
+          "evidence": "The Grey, a completed project by Felder & Associates.",
           "projectName": "The Grey",
           "projectUrl": "https://felderassociates.net/portfolio-item/the-grey/"
         },
         {
           "slug": "hansen-architects",
-          "evidence": "The Marshall House Hotel, a completed interior project.",
-          "projectName": "The Marshall House Hotel",
-          "projectUrl": "https://www.hansensavannah.com/marshall-house"
+          "evidence": "Private Residence, Savannah, a completed project by Hansen Architects.",
+          "projectName": "Private Residence, Savannah",
+          "projectUrl": "https://www.hansensavannah.com/int-private-residence-savannah"
+        },
+        {
+          "slug": "shah-architecture-interiors",
+          "evidence": "Brays Island Residence, a completed project by SHAH Architecture & Interiors.",
+          "projectName": "Brays Island Residence",
+          "projectUrl": "https://www.shaharchitecture.com/portfolio-interiors/brays-island-residence"
+        },
+        {
+          "slug": "greenline-architecture",
+          "evidence": "The Philbrick-Eastman House, a completed project by Greenline Architecture.",
+          "projectName": "The Philbrick-Eastman House",
+          "projectUrl": "https://www.greenlinearch.com/the-philbrick-eastman-house"
+        },
+        {
+          "slug": "ls3p-savannah",
+          "evidence": "SkyGarden Apartments, a completed project by LS3P.",
+          "projectName": "SkyGarden Apartments",
+          "projectUrl": "https://www.ls3p.com/portfolio/skygarden-apartments/"
+        },
+        {
+          "slug": "cdh-partners-savannah",
+          "evidence": "Wellstar Corporate Offices, a completed project by CDH Partners.",
+          "projectName": "Wellstar Corporate Offices",
+          "projectUrl": "https://cdhpartners.com/project/wellstar-corporate-offices/"
+        },
+        {
+          "slug": "pond-savannah",
+          "evidence": "Hotel Trundle, a completed project by Pond.",
+          "projectName": "Hotel Trundle",
+          "projectUrl": "https://www.pondco.com/portfolio/hotel-trundle"
         }
       ]
     },
@@ -244,13 +2629,45 @@
       "crumb": "Healthcare",
       "title": "Best healthcare architects in Savannah, Georgia",
       "card": "Clinics, hospitals, and healthcare buildings.",
-      "summary": "Clinics, hospitals, and healthcare buildings. A firm is listed only with a named completed project in this category.",
+      "summary": "Recorded work includes Shrink Savannah, Vision Center at Seaside Farms, Memorial Heart and Vascular ICU, Self Regional Healthcare Main Hospital, and Wellstar Paulding Hospital Replacement. A firm is listed only with a named completed project in this category.",
+      "intro": "This page lists firms with a recorded Savannah metro office and named completed healthcare projects. Local and boutique firms are listed first, then national firms with a Savannah metro office.",
+      "methodology": "A firm is listed only with a street address on a checked office record, and with two or three named completed projects on project pages. National firms stay on the list only when a Savannah metro street office was checked. Boutique means a small Savannah metro office. Local means headquarters in the Savannah metro. The order is editorial, not a score. Registration is marked not verified. Project photographs are not shown.",
       "firms": [
         {
           "slug": "lynch-associates-architects",
-          "evidence": "Shrink Savannah, a completed healthcare project.",
+          "evidence": "Shrink Savannah, a completed project by Lynch Associates Architects.",
           "projectName": "Shrink Savannah",
           "projectUrl": "https://www.lyncharch.com/projects/shrink-savannah"
+        },
+        {
+          "slug": "felder-and-associates",
+          "evidence": "Vision Center at Seaside Farms, a completed project by Felder & Associates.",
+          "projectName": "Vision Center at Seaside Farms",
+          "projectUrl": "https://felderassociates.net/portfolio-item/vision-center-at-seaside-farms/"
+        },
+        {
+          "slug": "hussey-gay-bell",
+          "evidence": "Memorial Heart and Vascular ICU, a completed project by Hussey Gay Bell.",
+          "projectName": "Memorial Heart and Vascular ICU",
+          "projectUrl": "https://husseygaybell.com/portfolio/memorial-heart-vascular-icu/"
+        },
+        {
+          "slug": "ls3p-savannah",
+          "evidence": "Self Regional Healthcare Main Hospital, a completed project by LS3P.",
+          "projectName": "Self Regional Healthcare Main Hospital",
+          "projectUrl": "https://www.ls3p.com/portfolio/self-regional-healthcare-main-hospital/"
+        },
+        {
+          "slug": "cdh-partners-savannah",
+          "evidence": "Wellstar Paulding Hospital Replacement, a completed project by CDH Partners.",
+          "projectName": "Wellstar Paulding Hospital Replacement",
+          "projectUrl": "https://cdhpartners.com/project/wellstar-paulding-hospital-replacement/"
+        },
+        {
+          "slug": "goodwyn-mills-cawood-savannah",
+          "evidence": "Baptist East NICU, a completed project by Goodwyn Mills Cawood.",
+          "projectName": "Baptist East NICU",
+          "projectUrl": "https://www.gmcnetwork.com/projects/baptist-east-nicu/"
         }
       ]
     },
@@ -259,37 +2676,87 @@
       "crumb": "Education and civic",
       "title": "Best education and civic architects in Savannah, Georgia",
       "card": "Schools, universities, libraries, and public buildings.",
-      "summary": "Schools, universities, libraries, and public buildings. A firm is listed only with a named completed project in this category.",
+      "summary": "Recorded work includes Bull Street Library, Yamacraw Center for the Performing Arts, Savannah Culinary Institute, Georgia Historical Society Hodgson Hall, and Davis-Edwards-Harris Educational Complex. A firm is listed only with a named completed project in this category.",
+      "intro": "This page lists firms with a recorded Savannah metro office and named completed education and civic projects. Local and boutique firms are listed first, then national firms with a Savannah metro office.",
+      "methodology": "A firm is listed only with a street address on a checked office record, and with two or three named completed projects on project pages. National firms stay on the list only when a Savannah metro street office was checked. Boutique means a small Savannah metro office. Local means headquarters in the Savannah metro. The order is editorial, not a score. Registration is marked not verified. Project photographs are not shown.",
       "firms": [
         {
-          "slug": "ls3p-savannah",
-          "evidence": "Davis-Edwards-Harris Educational Complex, a completed education or civic project.",
-          "projectName": "Davis-Edwards-Harris Educational Complex",
-          "projectUrl": "https://www.ls3p.com/portfolio/groves-k-12-school/"
-        },
-        {
           "slug": "cogdell-mendrala-architects",
-          "evidence": "Bull Street Library, a completed education or civic project.",
+          "evidence": "Bull Street Library, a completed project by Cogdell & Mendrala Architects.",
           "projectName": "Bull Street Library",
           "projectUrl": "https://cogdellmendrala.com/project-portfolio/bull-street-library/"
         },
         {
-          "slug": "greenline-architecture",
-          "evidence": "Yamacraw Center for the Performing Arts, a completed education or civic project.",
-          "projectName": "Yamacraw Center for the Performing Arts",
-          "projectUrl": "https://www.greenlinearch.com/yamacrawcenter"
-        },
-        {
           "slug": "hansen-architects",
-          "evidence": "Savannah Culinary Institute, a completed education or civic project.",
+          "evidence": "Savannah Culinary Institute, a completed project by Hansen Architects.",
           "projectName": "Savannah Culinary Institute",
           "projectUrl": "https://www.hansensavannah.com/savannah-culinary-institute"
         },
         {
           "slug": "lynch-associates-architects",
-          "evidence": "Georgia Historical Society, Hodgson Hall, a completed education or civic project.",
+          "evidence": "Georgia Historical Society, Hodgson Hall, a completed project by Lynch Associates Architects.",
           "projectName": "Georgia Historical Society, Hodgson Hall",
           "projectUrl": "https://www.lyncharch.com/projects/georgia-historical-society-hodgson-hall"
+        },
+        {
+          "slug": "gunn-meyerhoff-shay-architects",
+          "evidence": "Oglethorpe Library, a completed project by Gunn Meyerhoff Shay Architects.",
+          "projectName": "Oglethorpe Library",
+          "projectUrl": "https://www.savannaharchitects.com/Religious-Educational/oglethorpe-library"
+        },
+        {
+          "slug": "felder-and-associates",
+          "evidence": "St. Francis Xavier Catholic School, a completed project by Felder & Associates.",
+          "projectName": "St. Francis Xavier Catholic School",
+          "projectUrl": "https://felderassociates.net/portfolio-item/st-francis-xavier-catholic-school/"
+        },
+        {
+          "slug": "rose-architects",
+          "evidence": "Pin Point Heritage Museum, a completed project by Rose Architects.",
+          "projectName": "Pin Point Heritage Museum",
+          "projectUrl": "https://www.rosearch.co/preservation/pin-point-heritage-museum"
+        },
+        {
+          "slug": "greenline-architecture",
+          "evidence": "Yamacraw Center for the Performing Arts, a completed project by Greenline Architecture.",
+          "projectName": "Yamacraw Center for the Performing Arts",
+          "projectUrl": "https://www.greenlinearch.com/yamacrawcenter"
+        },
+        {
+          "slug": "hussey-gay-bell",
+          "evidence": "Herschel V. Jenkins High School, a completed project by Hussey Gay Bell.",
+          "projectName": "Herschel V. Jenkins High School",
+          "projectUrl": "https://husseygaybell.com/portfolio/sccpss-jenkins-high-school/"
+        },
+        {
+          "slug": "ls3p-savannah",
+          "evidence": "Davis-Edwards-Harris Educational Complex, a completed project by LS3P.",
+          "projectName": "Davis-Edwards-Harris Educational Complex",
+          "projectUrl": "https://www.ls3p.com/portfolio/groves-k-12-school/"
+        },
+        {
+          "slug": "cdh-partners-savannah",
+          "evidence": "Humphries Elementary School, a completed project by CDH Partners.",
+          "projectName": "Humphries Elementary School",
+          "projectUrl": "https://cdhpartners.com/project/humphries-elementary-school/"
+        },
+        {
+          "slug": "goodwyn-mills-cawood-savannah",
+          "evidence": "Gulf Shores High School, a completed project by Goodwyn Mills Cawood.",
+          "projectName": "Gulf Shores High School",
+          "projectUrl": "https://www.gmcnetwork.com/projects/gulf-shores-high-school/"
+        },
+        {
+          "slug": "croft-savannah",
+          "evidence": "Skidaway Island State Park Visitor Center, a completed project by CROFT & Associates.",
+          "projectName": "Skidaway Island State Park Visitor Center",
+          "projectUrl": "https://www.croftandassociates.com/project/skidaway-island-state-park-visitor-center/"
+        },
+        {
+          "slug": "pond-savannah",
+          "evidence": "East DeKalb County Senior Center, a completed project by Pond.",
+          "projectName": "East DeKalb County Senior Center",
+          "projectUrl": "https://www.pondco.com/portfolio/east-dekalb-county-senior-center"
         }
       ]
     }

@@ -6,7 +6,7 @@
   "edition": "2026",
   "checked": "29 December 2026",
   "title": "Best architects in Miami, Florida",
-  "summary": "27 practices with a recorded office for Miami, Florida are on this guide. Category pages list firms with a named completed project in that kind of work.",
+  "summary": "29 practices with a recorded office for Miami, Florida are on this guide. Category pages list firms with a named completed project in that kind of work.",
   "placeLine": "Miami, Florida, with houses, workplaces, clinics, schools, and interiors among the recorded work.",
   "sourcesNote": "Firms were checked on 29 December 2026. A practice is listed only with a street or office address, a named principal or practice lead, and a named completed project on a project page. Registration is marked not verified unless a license record was checked. A category is listed only with a named completed project. License records can be searched at the Florida license search. Project photographs are not shown.",
   "licenseSearchUrl": "https://www.myfloridalicense.com/wl11.asp",
@@ -407,6 +407,34 @@
       "registrationStatus": "unverified",
       "licenseNumber": null,
       "checked": "29 December 2026"
+    },
+    {
+      "slug": "nelson-worldwide-miami",
+      "name": "NELSON Worldwide (Miami)",
+      "website": "https://nelsonworldwide.com/",
+      "summary": "NELSON Worldwide Miami studio is named on the practice pages. Office recorded at 3081 Salzedo Street, Third Floor, Coral Gables, FL 33134.",
+      "office": "3081 Salzedo Street, Third Floor, Coral Gables, FL 33134",
+      "officeSourceUrl": "https://nelsonworldwide.com/contact/",
+      "locality": "Coral Gables",
+      "postalCode": "33134",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "naya-architects",
+      "name": "Naya Architects",
+      "website": "https://www.nayaarchitects.com/",
+      "summary": "Luis E. Naya is named on the practice pages. Office recorded at 2828 Coral Way, Suite 480, Miami, FL 33145.",
+      "office": "2828 Coral Way, Suite 480, Miami, FL 33145",
+      "officeSourceUrl": "https://www.nayaarchitects.com/contact/",
+      "locality": "Miami",
+      "postalCode": "33145",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
     }
   ],
   "categories": [
@@ -701,6 +729,18 @@
           "evidence": "Jackson Memorial Hospital, a completed healthcare project.",
           "projectName": "Jackson Memorial Hospital",
           "projectUrl": "https://aecom.com/ae/projects/jackson-memorial-hospital/"
+        },
+        {
+          "slug": "nelson-worldwide-miami",
+          "evidence": "Doctors Hospital Coral Gables, a completed hospital renovation in Coral Gables.",
+          "projectName": "Doctors Hospital Coral Gables",
+          "projectUrl": "https://nelsonworldwide.com/project/doctors-hospital-coral-gables/"
+        },
+        {
+          "slug": "naya-architects",
+          "evidence": "Miami Neuroscience Center at Larkin Community Hospital, a completed healthcare facility in Miami.",
+          "projectName": "Miami Neuroscience Center at Larkin Community Hospital",
+          "projectUrl": "https://www.nayaarchitects.com/project/miami-neuroscience-center-larkin-community-hospital/"
         }
       ]
     },

@@ -6,7 +6,7 @@
   "edition": "2026",
   "checked": "29 December 2026",
   "title": "Best architects in Boston, Massachusetts",
-  "summary": "23 practices with a recorded office for Boston, Massachusetts are on this guide. Category pages list firms with a named completed project in that kind of work.",
+  "summary": "30 practices with a recorded office for Boston, Massachusetts are on this guide. Category pages list firms with a named completed project in that kind of work.",
   "placeLine": "Boston, Massachusetts, with houses, workplaces, clinics, schools, and interiors among the recorded work.",
   "sourcesNote": "Firms were checked on 29 December 2026. A practice is listed only with a street or office address, a named principal or practice lead, and a named completed project on a project page. Registration is marked not verified unless a license record was checked. A category is listed only with a named completed project. License records can be searched at the Massachusetts license search. Project photographs are not shown.",
   "licenseSearchUrl": "https://checkahealthlicense.mass.gov/",
@@ -351,6 +351,104 @@
       "registrationStatus": "unverified",
       "licenseNumber": null,
       "checked": "29 December 2026"
+    },
+    {
+      "slug": "leers-weinzapfel-associates",
+      "name": "Leers Weinzapfel Associates",
+      "website": "https://www.lwa-architects.com/",
+      "summary": "Andrea Leers and Jane Weinzapfel is named on the practice pages. Office recorded at 75 Kneeland Street, Suite 301, Boston, MA 02111.",
+      "office": "75 Kneeland Street, Suite 301, Boston, MA 02111",
+      "officeSourceUrl": "https://www.lwa-architects.com/",
+      "locality": "Boston",
+      "postalCode": "02111",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "shepley-bulfinch",
+      "name": "Shepley Bulfinch",
+      "website": "https://shepleybulfinch.com/",
+      "summary": "Angela Watson, President and CEO is named on the practice pages. Office recorded at 200 State Street, Suite 805, Boston, MA 02109.",
+      "office": "200 State Street, Suite 805, Boston, MA 02109",
+      "officeSourceUrl": "https://shepleybulfinch.com/",
+      "locality": "Boston",
+      "postalCode": "02109",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "dimella-shaffer",
+      "name": "DiMella Shaffer",
+      "website": "https://www.dimellashaffer.com/",
+      "summary": "DiMella Shaffer principals is named on the practice pages. Office recorded at 24 Farnsworth Street, Boston, MA 02210.",
+      "office": "24 Farnsworth Street, Boston, MA 02210",
+      "officeSourceUrl": "https://www.dimellashaffer.com/projects/deanna-and-sidney-wolk-family-pavilion/",
+      "locality": "Boston",
+      "postalCode": "02210",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "arrowstreet",
+      "name": "Arrowstreet",
+      "website": "https://www.arrowstreet.com/",
+      "summary": "Arrowstreet principals is named on the practice pages. Office recorded at 10 Post Office Square, Suite 700N, Boston, MA 02109.",
+      "office": "10 Post Office Square, Suite 700N, Boston, MA 02109",
+      "officeSourceUrl": "https://www.arrowstreet.com/portfolio/131-dartmouth-street/",
+      "locality": "Boston",
+      "postalCode": "02109",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "embarc-design",
+      "name": "EMBARC",
+      "website": "https://www.embarcdesign.com/",
+      "summary": "EMBARC is named on the practice pages. Office recorded at 580 Harrison Avenue, Suite 2W, Boston, MA 02118.",
+      "office": "580 Harrison Avenue, Suite 2W, Boston, MA 02118",
+      "officeSourceUrl": "https://www.embarcdesign.com/contact",
+      "locality": "Boston",
+      "postalCode": "02118",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "balance-architects",
+      "name": "Balance Architects",
+      "website": "https://www.balance-architects.com/",
+      "summary": "Balance Architects is named on the practice pages. Office recorded at 1 Thompson Square, Suite 207, Boston, MA 02129.",
+      "office": "1 Thompson Square, Suite 207, Boston, MA 02129",
+      "officeSourceUrl": "https://www.balance-architects.com/contact",
+      "locality": "Boston",
+      "postalCode": "02129",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "elms-interior-design",
+      "name": "Elms Interior Design",
+      "website": "https://www.elmsid.com/",
+      "summary": "Dee Elms is named on the practice pages. Office recorded at 535 Albany Street, 4th Floor, Boston, MA 02118.",
+      "office": "535 Albany Street, 4th Floor, Boston, MA 02118",
+      "officeSourceUrl": "https://www.elmsid.com/contact",
+      "locality": "Boston",
+      "postalCode": "02118",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
     }
   ],
   "categories": [
@@ -384,6 +482,18 @@
           "evidence": "2 Clarendon Square, a completed residential project.",
           "projectName": "2 Clarendon Square",
           "projectUrl": "https://www.faainc.com/project/select-development-projects"
+        },
+        {
+          "slug": "embarc-design",
+          "evidence": "West Brookline Street, a completed house renovation in Boston.",
+          "projectName": "West Brookline Street",
+          "projectUrl": "https://embarcdesign.com/project/w-brookline/"
+        },
+        {
+          "slug": "balance-architects",
+          "evidence": "127 Tremont, The Monty, a completed residential conversion in Boston.",
+          "projectName": "127 Tremont, The Monty",
+          "projectUrl": "https://www.balance-architects.com/projects/127-tremont"
         }
       ]
     },
@@ -435,6 +545,12 @@
           "evidence": "250-290 Binney Street Kendall Square MXD Commercial Towers, a completed commercial project.",
           "projectName": "250-290 Binney Street Kendall Square MXD Commercial Towers",
           "projectUrl": "https://www.stantec.com/en/projects/united-states-projects/-/250-290-binney-street"
+        },
+        {
+          "slug": "arrowstreet",
+          "evidence": "131 Dartmouth Street, a completed office building in Boston.",
+          "projectName": "131 Dartmouth Street",
+          "projectUrl": "https://www.arrowstreet.com/portfolio/131-dartmouth-street/"
         }
       ]
     },
@@ -486,6 +602,12 @@
           "evidence": "Back Bay Historic Home Renovation, a completed interior project.",
           "projectName": "Back Bay Historic Home Renovation",
           "projectUrl": "https://www.modernluxury.com/eric-roseff-interior-design-home-feature/"
+        },
+        {
+          "slug": "elms-interior-design",
+          "evidence": "Contemporary Intercontinental Residence, a completed residence interior in Boston.",
+          "projectName": "Contemporary Intercontinental Residence",
+          "projectUrl": "https://www.elmsid.com/interiors/intercontinental-residence"
         }
       ]
     },
@@ -537,6 +659,24 @@
           "evidence": "Massachusetts General Hospital Phillip and Susan Ragon Building, a completed healthcare project.",
           "projectName": "Massachusetts General Hospital Phillip and Susan Ragon Building",
           "projectUrl": "https://www.nbbj.com/news/aia-healthcare-design-awards-honors-two-nbbj-projects"
+        },
+        {
+          "slug": "shepley-bulfinch",
+          "evidence": "Boston Children's Hospital Hale Family Building, a completed hospital building in Boston.",
+          "projectName": "Boston Children's Hospital Hale Family Building",
+          "projectUrl": "https://shepleybulfinch.com/projects/boston-childrens-hospital-hale-family-building/"
+        },
+        {
+          "slug": "dimella-shaffer",
+          "evidence": "Deanna and Sidney Wolk Family Pavilion, a completed skilled nursing building in Boston.",
+          "projectName": "Deanna and Sidney Wolk Family Pavilion",
+          "projectUrl": "https://www.dimellashaffer.com/projects/deanna-and-sidney-wolk-family-pavilion/"
+        },
+        {
+          "slug": "margulies-perruzzi",
+          "evidence": "Home Base, a completed behavioral health clinic in Charlestown.",
+          "projectName": "Home Base",
+          "projectUrl": "https://mparchitectsboston.com/work/home-base/"
         }
       ]
     },
@@ -582,6 +722,12 @@
           "evidence": "Northeastern University Bouve College of Health Sciences, a completed education or civic project.",
           "projectName": "Northeastern University Bouve College of Health Sciences",
           "projectUrl": "https://www.ellenzweig.com/our-projects/northeastern-university/"
+        },
+        {
+          "slug": "leers-weinzapfel-associates",
+          "evidence": "Center for Engineering, Innovation, and Sciences, a completed university building in Boston.",
+          "projectName": "Center for Engineering, Innovation, and Sciences",
+          "projectUrl": "https://www.lwa-architects.com/project/wentworth-center-for-engineering-innovation-sciences/"
         }
       ]
     }

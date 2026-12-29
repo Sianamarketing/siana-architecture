@@ -6,7 +6,7 @@
   "edition": "2026",
   "checked": "29 December 2026",
   "title": "Best architects in Palm Beach, Florida",
-  "summary": "15 practices with a recorded office for Palm Beach, Florida are on this guide. Category pages list firms with a named completed project in that kind of work.",
+  "summary": "18 practices with a recorded office for Palm Beach, Florida are on this guide. Category pages list firms with a named completed project in that kind of work.",
   "placeLine": "Palm Beach, Florida, with houses, workplaces, clinics, schools, and interiors among the recorded work.",
   "sourcesNote": "Firms were checked on 29 December 2026. A practice is listed only with a street or office address, a named principal or practice lead, and a named completed project on a project page. Registration is marked not verified unless a license record was checked. A category is listed only with a named completed project. License records can be searched at the Florida license search. Project photographs are not shown.",
   "licenseSearchUrl": "https://www.myfloridalicense.com/wl11.asp",
@@ -239,6 +239,48 @@
       "registrationStatus": "unverified",
       "licenseNumber": null,
       "checked": "29 December 2026"
+    },
+    {
+      "slug": "fairfax-and-sammons-architecture",
+      "name": "Fairfax & Sammons Architecture",
+      "website": "https://www.fairfaxandsammons.com/",
+      "summary": "Anne Fairfax and Richard Sammons is named on the practice pages. Office recorded at 189 Bradley Place, Palm Beach, FL 33480.",
+      "office": "189 Bradley Place, Palm Beach, FL 33480",
+      "officeSourceUrl": "https://www.fairfaxandsammons.com/portfolio/seaside/il-cortile/",
+      "locality": "Palm Beach",
+      "postalCode": "33480",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "stantec-west-palm-beach",
+      "name": "Stantec (West Palm Beach)",
+      "website": "https://www.stantec.com/en/offices/united-states-locations/florida-offices-filtered/west-palm-beach-florida-office",
+      "summary": "West Palm Beach office leadership is named on the practice pages. Office recorded at 2056 Vista Parkway, Suite 100, West Palm Beach, FL 33411.",
+      "office": "2056 Vista Parkway, Suite 100, West Palm Beach, FL 33411",
+      "officeSourceUrl": "https://www.stantec.com/en/offices/united-states-locations/florida-offices-filtered/west-palm-beach-florida-office",
+      "locality": "West Palm Beach",
+      "postalCode": "33411",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "csa-architects",
+      "name": "CSA Architects",
+      "website": "https://www.csa-architects.com/",
+      "summary": "Currie Sowards Aguila Architects is named on the practice pages. Office recorded at 185 Northeast 4th Avenue, Suite 101, Delray Beach, FL 33483.",
+      "office": "185 Northeast 4th Avenue, Suite 101, Delray Beach, FL 33483",
+      "officeSourceUrl": "https://www.csa-architects.com/",
+      "locality": "Delray Beach",
+      "postalCode": "33483",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
     }
   ],
   "categories": [
@@ -272,6 +314,12 @@
           "evidence": "Pine Street Multifamily, a completed residential project.",
           "projectName": "Pine Street Multifamily",
           "projectUrl": "https://garciastromberg.com/portfolio/pine-st-muti-family/"
+        },
+        {
+          "slug": "fairfax-and-sammons-architecture",
+          "evidence": "Il Cortile, a completed house in Palm Beach.",
+          "projectName": "Il Cortile",
+          "projectUrl": "https://www.fairfaxandsammons.com/portfolio/seaside/il-cortile/"
         }
       ]
     },
@@ -311,6 +359,12 @@
           "evidence": "Robb & Stucky, a completed commercial project.",
           "projectName": "Robb & Stucky",
           "projectUrl": "https://mhkarchitecture.com/projects/robb-stucky-2/"
+        },
+        {
+          "slug": "csa-architects",
+          "evidence": "501 Palm Studio, a completed office building in West Palm Beach.",
+          "projectName": "501 Palm Studio",
+          "projectUrl": "https://www.csa-architects.com/copy-of-commercial-1-3"
         }
       ]
     },
@@ -364,13 +418,19 @@
       "crumb": "Healthcare",
       "title": "Best healthcare architects in Palm Beach, Florida",
       "card": "Clinics, hospitals, and healthcare buildings.",
-      "summary": "Recorded work includes HSS Medical & Surgical Center. A firm is listed only with a named completed project in this category.",
+      "summary": "Recorded work includes HSS Medical & Surgical Center, South Florida Proton Therapy Institute. A firm is listed only with a named completed project in this category.",
       "firms": [
         {
           "slug": "aha-alfonso-hernandez-architect",
           "evidence": "HSS Medical & Surgical Center, a completed healthcare project.",
           "projectName": "HSS Medical & Surgical Center",
           "projectUrl": "https://www.aha-wpb.com/projects/hss-medical-surgical-center"
+        },
+        {
+          "slug": "stantec-west-palm-beach",
+          "evidence": "South Florida Proton Therapy Institute, a completed cancer treatment center in Delray Beach.",
+          "projectName": "South Florida Proton Therapy Institute",
+          "projectUrl": "https://www.stantec.com/en/projects/united-states-projects/s/south-florida-proton-therapy-institute"
         }
       ]
     },
@@ -416,6 +476,12 @@
           "evidence": "Palm Beach Synagogue, a completed education or civic project.",
           "projectName": "Palm Beach Synagogue",
           "projectUrl": "https://affinitiarchitects.com/portfolio/palm-beach-synagogue/"
+        },
+        {
+          "slug": "stantec-west-palm-beach",
+          "evidence": "Palm Beach Atlantic University Student Housing, a completed student residence in West Palm Beach.",
+          "projectName": "Palm Beach Atlantic University Student Housing",
+          "projectUrl": "https://www.stantec.com/en/projects/united-states-projects/p/palm-beach-atlantic-university-student-housing"
         }
       ]
     }

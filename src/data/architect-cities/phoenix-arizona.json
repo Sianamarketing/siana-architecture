@@ -6,7 +6,7 @@
   "edition": "2026",
   "checked": "29 December 2026",
   "title": "Best architects in Phoenix, Arizona",
-  "summary": "20 practices with a recorded office for Phoenix, Arizona are on this guide. Category pages list firms with a named completed project in that kind of work.",
+  "summary": "23 practices with a recorded office for Phoenix, Arizona are on this guide. Category pages list firms with a named completed project in that kind of work.",
   "placeLine": "Phoenix, Arizona, with houses, workplaces, clinics, schools, and interiors among the recorded work.",
   "sourcesNote": "Firms were checked on 29 December 2026. A practice is listed only with a street or office address, a named principal or practice lead, and a named completed project on a project page. Registration is marked not verified unless a license record was checked. A category is listed only with a named completed project. License records can be searched at the Arizona Board of Technical Registration search. Project photographs are not shown.",
   "licenseSearchUrl": "https://btr.az.gov/public/registered-professional-search",
@@ -309,6 +309,48 @@
       "registrationStatus": "unverified",
       "licenseNumber": null,
       "checked": "29 December 2026"
+    },
+    {
+      "slug": "studio-ma",
+      "name": "Studio Ma",
+      "website": "https://studioma.com/",
+      "summary": "Christiana Moss, President is named on the practice pages. Office recorded at 4035 East Indian School Road, Phoenix, AZ 85018.",
+      "office": "4035 East Indian School Road, Phoenix, AZ 85018",
+      "officeSourceUrl": "https://studioma.com/contact/",
+      "locality": "Phoenix",
+      "postalCode": "85018",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "holly-street-studio",
+      "name": "Holly Street Studio",
+      "website": "https://www.hollystreetstudio.com/",
+      "summary": "Diane Jacobs and Michael Jacobs is named on the practice pages. Office recorded at 1319 East Van Buren Street, Phoenix, AZ 85006.",
+      "office": "1319 East Van Buren Street, Phoenix, AZ 85006",
+      "officeSourceUrl": "https://www.hollystreetstudio.com/",
+      "locality": "Phoenix",
+      "postalCode": "85006",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "smithgroup-phoenix",
+      "name": "SmithGroup (Phoenix)",
+      "website": "https://www.smithgroup.com/our-firm/locations/phoenix",
+      "summary": "SmithGroup Phoenix office is named on the practice pages. Office recorded at 455 North Third Street, Suite 250, Phoenix, AZ 85004.",
+      "office": "455 North Third Street, Suite 250, Phoenix, AZ 85004",
+      "officeSourceUrl": "https://www.smithgroup.com/our-firm/locations/phoenix",
+      "locality": "Phoenix",
+      "postalCode": "85004",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
     }
   ],
   "categories": [
@@ -411,6 +453,12 @@
           "evidence": "Papago Golf Club, a completed commercial project.",
           "projectName": "Papago Golf Club",
           "projectUrl": "https://dfarchitects.com/2021/06/papago/"
+        },
+        {
+          "slug": "smithgroup-phoenix",
+          "evidence": "DPR Construction Phoenix Regional Office, a completed office in Phoenix.",
+          "projectName": "DPR Construction Phoenix Regional Office",
+          "projectUrl": "https://www.smithgroup.com/projects/dpr-construction-phoenix-regional-office"
         }
       ]
     },
@@ -444,6 +492,12 @@
           "evidence": "Camelback Pediatrics, a completed interior project.",
           "projectName": "Camelback Pediatrics",
           "projectUrl": "https://jacobiinteriors.com/camelback-pediatrics-2/"
+        },
+        {
+          "slug": "smithgroup-phoenix",
+          "evidence": "SmithGroup Phoenix Office, a completed workplace interior in Phoenix.",
+          "projectName": "SmithGroup Phoenix Office",
+          "projectUrl": "https://www.smithgroup.com/projects/smithgroup-phoenix-office"
         }
       ]
     },
@@ -558,6 +612,18 @@
           "evidence": "Ak-Chin Indian Community Multi-Purpose Justice Complex, a completed education or civic project.",
           "projectName": "Ak-Chin Indian Community Multi-Purpose Justice Complex",
           "projectUrl": "https://www.awarch.com/portfolio-posts/ak-chin-indian-community-multi-purpose-justice-complex/"
+        },
+        {
+          "slug": "studio-ma",
+          "evidence": "ASU Fusion on First, a completed university building in Phoenix.",
+          "projectName": "ASU Fusion on First",
+          "projectUrl": "https://studioma.com/projects/asu-fusion-on-first/"
+        },
+        {
+          "slug": "holly-street-studio",
+          "evidence": "Phoenix College Physical Sciences Building, a completed college building in Phoenix.",
+          "projectName": "Phoenix College Physical Sciences Building",
+          "projectUrl": "https://www.hollystreetstudio.com/work/phoenix-college-building-c"
         }
       ]
     }

@@ -6,7 +6,7 @@
   "edition": "2026",
   "checked": "29 December 2026",
   "title": "Best architects in San Francisco, California",
-  "summary": "30 practices with a recorded office for San Francisco, California are on this guide. Category pages list firms with a named completed project in that kind of work.",
+  "summary": "32 practices with a recorded office for San Francisco, California are on this guide. Category pages list firms with a named completed project in that kind of work.",
   "placeLine": "San Francisco, California, with houses, workplaces, clinics, schools, and interiors among the recorded work.",
   "sourcesNote": "Firms were checked on 29 December 2026. A practice is listed only with a street or office address, a named principal or practice lead, and a named completed project on a project page. Registration is marked not verified unless a license record was checked. A category is listed only with a named completed project. License records can be searched at the California Architects Board license lookup. Project photographs are not shown.",
   "licenseSearchUrl": "https://www.cab.ca.gov/consumers/license_lookup.shtml",
@@ -449,6 +449,34 @@
       "registrationStatus": "unverified",
       "licenseNumber": null,
       "checked": "29 December 2026"
+    },
+    {
+      "slug": "mork-ulnes-architects",
+      "name": "Mork-Ulnes Architects",
+      "website": "https://www.morkulnes.com/",
+      "summary": "Casper Mork-Ulnes is named on the practice pages. Office recorded at 1045 Sansome Street, Suite 402, San Francisco, CA 94111.",
+      "office": "1045 Sansome Street, Suite 402, San Francisco, CA 94111",
+      "officeSourceUrl": "https://www.morkulnes.com/",
+      "locality": "San Francisco",
+      "postalCode": "94111",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "handel-architects-san-francisco",
+      "name": "Handel Architects (San Francisco)",
+      "website": "https://handelarchitects.com/",
+      "summary": "Handel Architects San Francisco studio is named on the practice pages. Office recorded at 735 Market Street, 2nd Floor, San Francisco, CA 94103.",
+      "office": "735 Market Street, 2nd Floor, San Francisco, CA 94103",
+      "officeSourceUrl": "https://handelarchitects.com/contact",
+      "locality": "San Francisco",
+      "postalCode": "94103",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
     }
   ],
   "categories": [
@@ -512,6 +540,12 @@
           "evidence": "Trestle Residence, a completed house in Northern California.",
           "projectName": "Trestle Residence",
           "projectUrl": "https://aidlindarlingdesign.com/projects/trestle-residence/"
+        },
+        {
+          "slug": "mork-ulnes-architects",
+          "evidence": "The Silver Lining House, a completed house in San Francisco.",
+          "projectName": "The Silver Lining House",
+          "projectUrl": "https://www.morkulnes.com/project/the-silver-lining-house"
         }
       ]
     },
@@ -575,6 +609,18 @@
           "evidence": "AstraZeneca South San Francisco Fit-Out, a completed commercial project.",
           "projectName": "AstraZeneca South San Francisco Fit-Out",
           "projectUrl": "https://www.hok.com/news/2019-02/astrazeneca-completes-leed-platinum-fit-out-of-leed-gold-building-in-south-san-francisco/"
+        },
+        {
+          "slug": "handel-architects-san-francisco",
+          "evidence": "531 Bryant, a completed office building in San Francisco.",
+          "projectName": "531 Bryant",
+          "projectUrl": "https://handelarchitects.com/project/531-bryant"
+        },
+        {
+          "slug": "mark-cavagnero-associates",
+          "evidence": "Investment Firm, a completed office interior in San Francisco.",
+          "projectName": "Investment Firm",
+          "projectUrl": "https://www.cavagnero.com/project/investment-firm-3/"
         }
       ]
     },

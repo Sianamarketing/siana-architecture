@@ -6,7 +6,7 @@
   "edition": "2026",
   "checked": "29 December 2026",
   "title": "Best architects in Tucson, Arizona",
-  "summary": "16 practices with a recorded office for Tucson, Arizona are on this guide. Category pages list firms with a named completed project in that kind of work.",
+  "summary": "17 practices with a recorded office for Tucson, Arizona are on this guide. Category pages list firms with a named completed project in that kind of work.",
   "placeLine": "Tucson, Arizona, with houses, workplaces, clinics, schools, and interiors among the recorded work.",
   "sourcesNote": "Firms were checked on 29 December 2026. A practice is listed only with a street or office address, a named principal or practice lead, and a named completed project on a project page. Registration is marked not verified unless a license record was checked. A category is listed only with a named completed project. License records can be searched at the Arizona Board of Technical Registration search. Project photographs are not shown.",
   "licenseSearchUrl": "https://btr.az.gov/public/registered-professional-search",
@@ -253,6 +253,20 @@
       "registrationStatus": "unverified",
       "licenseNumber": null,
       "checked": "29 December 2026"
+    },
+    {
+      "slug": "bws-architects",
+      "name": "BWS Architects",
+      "website": "https://www.bwsarchitects.com/",
+      "summary": "Robin Shambach is named on the practice pages. Office recorded at 261 North Court Avenue, Tucson, AZ 85701.",
+      "office": "261 North Court Avenue, Tucson, AZ 85701",
+      "officeSourceUrl": "https://www.bwsarchitects.com/healthcare",
+      "locality": "Tucson",
+      "postalCode": "85701",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
     }
   ],
   "categories": [
@@ -379,6 +393,12 @@
           "evidence": "AAA Call Center, University of Arizona Tech Park, a completed commercial project.",
           "projectName": "AAA Call Center, University of Arizona Tech Park",
           "projectUrl": "https://www.withinstudio.com/corporate"
+        },
+        {
+          "slug": "bws-architects",
+          "evidence": "RC Lurie Tucson Office, a completed office in Tucson.",
+          "projectName": "RC Lurie Tucson Office",
+          "projectUrl": "https://www.bwsarchitects.com/commercial-office"
         }
       ]
     },
@@ -463,6 +483,12 @@
           "evidence": "Ronald McDonald Family Room, Tucson Medical Center, a completed healthcare project.",
           "projectName": "Ronald McDonald Family Room, Tucson Medical Center",
           "projectUrl": "https://indesignaz.com/commercial-cat/medical/"
+        },
+        {
+          "slug": "bws-architects",
+          "evidence": "El Rio Grant Health Center, a completed clinic in Tucson.",
+          "projectName": "El Rio Grant Health Center",
+          "projectUrl": "https://biztucson.com/el-rio-healths-new-grant-health-center/"
         }
       ]
     },
@@ -514,6 +540,12 @@
           "evidence": "Salpointe Catholic High School Center for the Arts, a completed education or civic project.",
           "projectName": "Salpointe Catholic High School Center for the Arts",
           "projectUrl": "https://www.withinstudio.com/private"
+        },
+        {
+          "slug": "bws-architects",
+          "evidence": "Eckstrom-Columbus Branch Library, a completed library in Tucson.",
+          "projectName": "Eckstrom-Columbus Branch Library",
+          "projectUrl": "https://www.bwsarchitects.com/libraries"
         }
       ]
     }

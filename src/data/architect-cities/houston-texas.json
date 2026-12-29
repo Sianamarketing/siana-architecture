@@ -6,7 +6,7 @@
   "edition": "2026",
   "checked": "29 December 2026",
   "title": "Best architects in Houston, Texas",
-  "summary": "17 practices with a recorded office for Houston, Texas are on this guide. Category pages list firms with a named completed project in that kind of work.",
+  "summary": "28 practices with a recorded office for Houston, Texas are on this guide. Category pages list firms with a named completed project in that kind of work.",
   "placeLine": "Houston, Texas, with houses, workplaces, clinics, schools, and interiors among the recorded work.",
   "sourcesNote": "Firms were checked on 29 December 2026. A practice is listed only with a street or office address, a named principal or practice lead, and a named completed project on a project page. Registration is marked not verified unless a license record was checked. A category is listed only with a named completed project. License records can be searched at the Texas Board of Architectural Examiners. Project photographs are not shown.",
   "licenseSearchUrl": "https://www.tbae.texas.gov/",
@@ -60,9 +60,9 @@
     },
     {
       "slug": "carlos-jimenez-studio",
-      "name": "Carlos Jim\u00e9nez Studio",
+      "name": "Carlos Jiménez Studio",
       "website": "https://carlosjimenezstudio.com/",
-      "summary": "Carlos Jim\u00e9nez (Founder & Rice University Professor) is named on the practice pages. Office recorded at Montrose Studio, Houston, TX 77006.",
+      "summary": "Carlos Jiménez (Founder & Rice University Professor) is named on the practice pages. Office recorded at Montrose Studio, Houston, TX 77006.",
       "office": "Montrose Studio, Houston, TX 77006",
       "officeSourceUrl": "https://engineerwarehouse.com/pages/best-architecture-firms-houston",
       "locality": "Houston",
@@ -267,6 +267,160 @@
       "registrationStatus": "unverified",
       "licenseNumber": null,
       "checked": "29 December 2026"
+    },
+    {
+      "slug": "ziegler-cooper-architects",
+      "name": "Ziegler Cooper Architects",
+      "website": "https://www.zieglercooper.com/",
+      "summary": "Scott Ziegler, Senior Principal is named on the practice pages. Office recorded at 700 Louisiana Street, Suite 350, Houston, TX 77002.",
+      "office": "700 Louisiana Street, Suite 350, Houston, TX 77002",
+      "officeSourceUrl": "https://www.zieglercooper.com/highrise-residential/the-driscoll",
+      "locality": "Houston",
+      "postalCode": "77002",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "pgal",
+      "name": "PGAL",
+      "website": "https://www.pgal.com/",
+      "summary": "PGAL principals is named on the practice pages. Office recorded at 3131 Briarpark Drive, Suite 200, Houston, TX 77042.",
+      "office": "3131 Briarpark Drive, Suite 200, Houston, TX 77042",
+      "officeSourceUrl": "https://www.pgal.com/",
+      "locality": "Houston",
+      "postalCode": "77042",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "pbk",
+      "name": "PBK",
+      "website": "https://pbk.com/",
+      "summary": "PBK executive leadership is named on the practice pages. Office recorded at 11 Greenway Plaza, Suite 2210, Houston, TX 77046.",
+      "office": "11 Greenway Plaza, Suite 2210, Houston, TX 77046",
+      "officeSourceUrl": "https://pbk.com/",
+      "locality": "Houston",
+      "postalCode": "77046",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "murphy-mears-architects",
+      "name": "Murphy Mears Architects",
+      "website": "https://murphymears.com/",
+      "summary": "Kirby C. Mears is named on the practice pages. Office recorded at 1973 West Gray Street, Suite 13, Houston, TX 77019.",
+      "office": "1973 West Gray Street, Suite 13, Houston, TX 77019",
+      "officeSourceUrl": "https://murphymears.com/zaguan-house/",
+      "locality": "Houston",
+      "postalCode": "77019",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "brett-zamore-design",
+      "name": "Brett Zamore Design",
+      "website": "https://www.zamorearchitects.com/",
+      "summary": "Brett Zamore is named on the practice pages. Office recorded at 1501 Laird Street, Houston, TX 77008.",
+      "office": "1501 Laird Street, Houston, TX 77008",
+      "officeSourceUrl": "https://www.zamorearchitects.com/projects/gibbs-house",
+      "locality": "Houston",
+      "postalCode": "77008",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "content-architecture",
+      "name": "CONTENT Architecture",
+      "website": "https://contentarchitecture.com/",
+      "summary": "CONTENT Architecture principals is named on the practice pages. Office recorded at 2110 Alabama Street, Houston, TX 77004.",
+      "office": "2110 Alabama Street, Houston, TX 77004",
+      "officeSourceUrl": "https://contentarchitecture.com/",
+      "locality": "Houston",
+      "postalCode": "77004",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "kendall-heaton-associates",
+      "name": "Kendall/Heaton Associates",
+      "website": "https://www.kendall-heaton.com/",
+      "summary": "Kendall/Heaton Associates is named on the practice pages. Office recorded at 3050 Post Oak Boulevard, Suite 1000, Houston, TX 77056.",
+      "office": "3050 Post Oak Boulevard, Suite 1000, Houston, TX 77056",
+      "officeSourceUrl": "https://www.kendall-heaton.com/contact/",
+      "locality": "Houston",
+      "postalCode": "77056",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "philowilke-partnership",
+      "name": "PhiloWilke Partnership",
+      "website": "https://philowilke.com/",
+      "summary": "Kenneth Olson, Partner is named on the practice pages. Office recorded at 10350 Richmond Avenue, Suite 400, Houston, TX 77042.",
+      "office": "10350 Richmond Avenue, Suite 400, Houston, TX 77042",
+      "officeSourceUrl": "https://philowilke.com/contact/",
+      "locality": "Houston",
+      "postalCode": "77042",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "pfluger-architects-houston",
+      "name": "Pfluger Architects (Houston)",
+      "website": "https://pflugerarchitects.com/",
+      "summary": "Pfluger Architects Houston office is named on the practice pages. Office recorded at 2 Greenway Plaza, Suite 460, Houston, TX 77046.",
+      "office": "2 Greenway Plaza, Suite 460, Houston, TX 77046",
+      "officeSourceUrl": "https://pflugerarchitects.com/contact/houston/",
+      "locality": "Houston",
+      "postalCode": "77046",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "lucinda-loya-interiors",
+      "name": "Lucinda Loya Interiors",
+      "website": "https://www.lucindaloyainteriors.com/",
+      "summary": "Lucinda Loya, Founder and Principal Designer is named on the practice pages. Office recorded at 1020 West Loop North Freeway, Suite 150, Houston, TX 77055.",
+      "office": "1020 West Loop North Freeway, Suite 150, Houston, TX 77055",
+      "officeSourceUrl": "https://www.lucindaloyainteriors.com/interior-design-project/bluebonnet-residence-houston",
+      "locality": "Houston",
+      "postalCode": "77055",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "nicole-zarr-associates",
+      "name": "Nicole Zarr and Associates",
+      "website": "https://nicolezarr.com/",
+      "summary": "Nicole Zarr is named on the practice pages. Office recorded at 1020 West Loop North, Suite 170, Houston, TX 77055.",
+      "office": "1020 West Loop North, Suite 170, Houston, TX 77055",
+      "officeSourceUrl": "https://nicolezarr.com/project/west-u/",
+      "locality": "Houston",
+      "postalCode": "77055",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
     }
   ],
   "categories": [
@@ -275,7 +429,7 @@
       "crumb": "Residential",
       "title": "Best residential architects in Houston, Texas",
       "card": "Houses, apartments, and residential buildings.",
-      "summary": "Recorded work includes The Birdsall Residences, Willard Street House. A firm is listed only with a named completed project in this category.",
+      "summary": "Recorded work includes The Birdsall Residences, Crowley House, The Driscoll, Zaguan House. A firm is listed only with a named completed project in this category.",
       "firms": [
         {
           "slug": "dillon-kyle-architects",
@@ -288,6 +442,30 @@
           "evidence": "Crowley House, a completed house on Willard Street in Houston.",
           "projectName": "Crowley House",
           "projectUrl": "https://carlosjimenezstudio.com/crowley-house"
+        },
+        {
+          "slug": "ziegler-cooper-architects",
+          "evidence": "The Driscoll, a completed residential tower in Houston.",
+          "projectName": "The Driscoll",
+          "projectUrl": "https://www.zieglercooper.com/highrise-residential/the-driscoll"
+        },
+        {
+          "slug": "murphy-mears-architects",
+          "evidence": "Zaguan House, a completed house in Houston.",
+          "projectName": "Zaguan House",
+          "projectUrl": "https://murphymears.com/zaguan-house/"
+        },
+        {
+          "slug": "brett-zamore-design",
+          "evidence": "Gibbs House, a completed house in Houston.",
+          "projectName": "Gibbs House",
+          "projectUrl": "https://www.zamorearchitects.com/projects/gibbs-house"
+        },
+        {
+          "slug": "content-architecture",
+          "evidence": "Puzzle House, a completed house in Houston.",
+          "projectName": "Puzzle House",
+          "projectUrl": "https://www.contentarchitecture.com/puzzle-house/"
         }
       ]
     },
@@ -296,7 +474,7 @@
       "crumb": "Commercial",
       "title": "Best commercial architects in Houston, Texas",
       "card": "Offices, hotels, shops, and workplace buildings.",
-      "summary": "Recorded work includes Electrolit Houston Headquarters, JLL Houston Headquarters, 2 Houston Center Repositioning. A firm is listed only with a named completed project in this category.",
+      "summary": "Recorded work includes Electrolit Houston Headquarters, JLL Houston Headquarters, 2 Houston Center Repositioning, Westchase Park II. A firm is listed only with a named completed project in this category.",
       "firms": [
         {
           "slug": "schaum-architects",
@@ -315,6 +493,24 @@
           "evidence": "2 Houston Center Repositioning, a completed commercial project.",
           "projectName": "2 Houston Center Repositioning",
           "projectUrl": "https://www.gensler.com/projects/houston-center-repositioning"
+        },
+        {
+          "slug": "ziegler-cooper-architects",
+          "evidence": "Westchase Park II, a completed office building in Houston.",
+          "projectName": "Westchase Park II",
+          "projectUrl": "https://www.zieglercooper.com/corporate-and-commercial-architecture/westchase-park-ii"
+        },
+        {
+          "slug": "pgal",
+          "evidence": "Galaxy Aviation Fixed Base Operator and Hangar Facility, a completed aviation terminal in Houston.",
+          "projectName": "Galaxy Aviation Fixed Base Operator and Hangar Facility",
+          "projectUrl": "https://www.pgal.com/portfolio/galaxy-aviation-fixed-base-operator-hangar-facility-at-william-p-hobby-airport-hou/"
+        },
+        {
+          "slug": "kendall-heaton-associates",
+          "evidence": "Texas Tower, a completed office tower in Houston.",
+          "projectName": "Texas Tower",
+          "projectUrl": "https://www.kendall-heaton.com/projects/texas-tower/"
         }
       ]
     },
@@ -360,6 +556,18 @@
           "evidence": "Marie Flanigan Interiors Allen Parkway Headquarters, a completed interior project.",
           "projectName": "Marie Flanigan Interiors Allen Parkway Headquarters",
           "projectUrl": "https://www.marieflanigan.com/post/marie-flanigan-interiors-headquarters-reveal"
+        },
+        {
+          "slug": "lucinda-loya-interiors",
+          "evidence": "Bluebonnet Residence, a completed residence interior in Houston.",
+          "projectName": "Bluebonnet Residence",
+          "projectUrl": "https://www.lucindaloyainteriors.com/interior-design-project/bluebonnet-residence-houston"
+        },
+        {
+          "slug": "nicole-zarr-associates",
+          "evidence": "West University, a completed residence interior in Houston.",
+          "projectName": "West University",
+          "projectUrl": "https://nicolezarr.com/project/west-u/"
         }
       ]
     },
@@ -405,6 +613,18 @@
           "evidence": "Alkek Tower expansion at MD Anderson Cancer Center in Houston.",
           "projectName": "MD Anderson Cancer Center Alkek Tower Expansion",
           "projectUrl": "https://www.hksinc.com/what-we-do/projects/university-of-texas-md-anderson-cancer-center-alkek-tower-expansion/"
+        },
+        {
+          "slug": "philowilke-partnership",
+          "evidence": "Asian American Health Coalition HOPE Clinic, a completed clinic in Houston.",
+          "projectName": "Asian American Health Coalition HOPE Clinic",
+          "projectUrl": "https://philowilke.com/portfolio/asian-american-health-coalition-hope-clinic/"
+        },
+        {
+          "slug": "ziegler-cooper-architects",
+          "evidence": "Houston Plastic Surgery Center and Clinic, a completed clinic in Houston.",
+          "projectName": "Houston Plastic Surgery Center and Clinic",
+          "projectUrl": "https://www.zieglercooper.com/healthcare/houston-plastic-surgery-center"
         }
       ]
     },
@@ -413,7 +633,7 @@
       "crumb": "Education and civic",
       "title": "Best education and civic architects in Houston, Texas",
       "card": "Schools, universities, libraries, and public buildings.",
-      "summary": "Recorded work includes UTHealth Houston School of Public Health, River Oaks Baptist Church School, UH Health and Biomedical Sciences Buildings 1 & 2. A firm is listed only with a named completed project in this category.",
+      "summary": "Recorded work includes UTHealth Houston School of Public Health, River Oaks Baptist Church School, UH Health and Biomedical Sciences Buildings 1 & 2, Bellaire High School. A firm is listed only with a named completed project in this category.",
       "firms": [
         {
           "slug": "kirksey-architecture",
@@ -432,6 +652,18 @@
           "evidence": "UH Health and Biomedical Sciences Buildings 1 & 2, a completed education or civic project.",
           "projectName": "UH Health and Biomedical Sciences Buildings 1 & 2",
           "projectUrl": "https://shepleybulfinch.com/projects/university-of-houston-health-and-biomedical-sciences-buildings-1-2/"
+        },
+        {
+          "slug": "pbk",
+          "evidence": "Bellaire High School, a completed high school in Houston.",
+          "projectName": "Bellaire High School",
+          "projectUrl": "https://pbk.com/project/bellaire-high-school/"
+        },
+        {
+          "slug": "pfluger-architects-houston",
+          "evidence": "The Harvey Schools, a completed elementary schools in Houston.",
+          "projectName": "The Harvey Schools",
+          "projectUrl": "https://pflugerarchitects.com/portfolio/the-harvey-schools/"
         }
       ]
     }

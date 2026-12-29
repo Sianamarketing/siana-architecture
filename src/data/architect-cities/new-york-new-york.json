@@ -6,7 +6,7 @@
   "edition": "2026",
   "checked": "29 December 2026",
   "title": "Best architects in New York, New York",
-  "summary": "17 practices with a recorded office for New York, New York are on this guide. Category pages list firms with a named completed project in that kind of work.",
+  "summary": "30 practices with a recorded office for New York, New York are on this guide. Category pages list firms with a named completed project in that kind of work.",
   "placeLine": "New York, New York, with houses, workplaces, clinics, schools, and interiors among the recorded work.",
   "sourcesNote": "Firms were checked on 29 December 2026. A practice is listed only with a street or office address, a named principal or practice lead, and a named completed project on a project page. Registration is marked not verified unless a license record was checked. A category is listed only with a named completed project. License records can be searched at the New York license verification search. Project photographs are not shown.",
   "licenseSearchUrl": "https://www.op.nysed.gov/verification-search",
@@ -267,6 +267,188 @@
       "registrationStatus": "unverified",
       "licenseNumber": null,
       "checked": "29 December 2026"
+    },
+    {
+      "slug": "steven-holl-architects",
+      "name": "Steven Holl Architects",
+      "website": "https://www.stevenholl.com/",
+      "summary": "Steven Holl is named on the practice pages. Office recorded at 450 West 31st Street, 11th Floor, New York, NY 10001.",
+      "office": "450 West 31st Street, 11th Floor, New York, NY 10001",
+      "officeSourceUrl": "https://www.stevenholl.com/project/nyu-philosophy-department/",
+      "locality": "New York",
+      "postalCode": "10001",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "peter-marino-architect",
+      "name": "Peter Marino Architect",
+      "website": "https://www.petermarinoarchitect.com/",
+      "summary": "Peter Marino is named on the practice pages. Office recorded at 150 East 58th Street, New York, NY 10155.",
+      "office": "150 East 58th Street, New York, NY 10155",
+      "officeSourceUrl": "https://www.petermarinoarchitect.com/architecture/work/chanel-57th-street",
+      "locality": "New York",
+      "postalCode": "10155",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "gensler-new-york",
+      "name": "Gensler (New York)",
+      "website": "https://www.gensler.com/offices/new-york",
+      "summary": "Gensler New York studio leadership is named on the practice pages. Office recorded at 1700 Broadway, Suite 400, New York, NY 10019.",
+      "office": "1700 Broadway, Suite 400, New York, NY 10019",
+      "officeSourceUrl": "https://www.gensler.com/offices/new-york",
+      "locality": "New York",
+      "postalCode": "10019",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "hok-new-york",
+      "name": "HOK (New York)",
+      "website": "https://www.hok.com/studios/new-york/",
+      "summary": "HOK New York studio leadership is named on the practice pages. Office recorded at 5 Bryant Park, 1065 Avenue of the Americas, 6th Floor, New York, NY 10018.",
+      "office": "5 Bryant Park, 1065 Avenue of the Americas, 6th Floor, New York, NY 10018",
+      "officeSourceUrl": "https://www.hok.com/studios/new-york/",
+      "locality": "New York",
+      "postalCode": "10018",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "perkins-and-will-new-york",
+      "name": "Perkins&Will (New York)",
+      "website": "https://perkinswill.com/studio/new-york/",
+      "summary": "Kate Thatcher, Managing Director is named on the practice pages. Office recorded at 1250 Broadway, Suite 200, New York, NY 10001.",
+      "office": "1250 Broadway, Suite 200, New York, NY 10001",
+      "officeSourceUrl": "https://perkinswill.com/studio/new-york/",
+      "locality": "New York",
+      "postalCode": "10001",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "pembrooke-and-ives",
+      "name": "Pembrooke & Ives",
+      "website": "https://www.pembrookeandives.com/",
+      "summary": "Andrew Sheinman is named on the practice pages. Office recorded at 519 8th Avenue, Floor 18, New York, NY 10018.",
+      "office": "519 8th Avenue, Floor 18, New York, NY 10018",
+      "officeSourceUrl": "https://www.pembrookeandives.com/",
+      "locality": "New York",
+      "postalCode": "10018",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "1100-architect",
+      "name": "1100 Architect",
+      "website": "https://www.1100architect.com/",
+      "summary": "Gwendolyn Conners, Principal is named on the practice pages. Office recorded at 853 Broadway, 15th Floor, New York, NY 10003.",
+      "office": "853 Broadway, 15th Floor, New York, NY 10003",
+      "officeSourceUrl": "https://www.1100architect.com/project/midtown-apartment/",
+      "locality": "New York",
+      "postalCode": "10003",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "studio-a-t",
+      "name": "Studio A+T",
+      "website": "https://satarchitects.com/",
+      "summary": "Studio A+T Architects is named on the practice pages. Office recorded at 34 West 27th Street, Suite 401, New York, NY 10001.",
+      "office": "34 West 27th Street, Suite 401, New York, NY 10001",
+      "officeSourceUrl": "https://satarchitects.com/contact-us/",
+      "locality": "New York",
+      "postalCode": "10001",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "jack-l-gordon-architects",
+      "name": "Jack L. Gordon Architects",
+      "website": "https://jlgordon.com/",
+      "summary": "Jack L. Gordon is named on the practice pages. Office recorded at 345 7th Avenue, New York, NY 10001.",
+      "office": "345 7th Avenue, New York, NY 10001",
+      "officeSourceUrl": "https://jlgordon.com/contact-us/",
+      "locality": "New York",
+      "postalCode": "10001",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "stephen-yablon-architecture",
+      "name": "Stephen Yablon Architecture",
+      "website": "https://www.syarchitecture.com/",
+      "summary": "Stephen Yablon is named on the practice pages. Office recorded at 306 West 38th Street, 17th Floor, New York, NY 10018.",
+      "office": "306 West 38th Street, 17th Floor, New York, NY 10018",
+      "officeSourceUrl": "https://archinect.com/syarchitecture",
+      "locality": "New York",
+      "postalCode": "10018",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "slo-architecture",
+      "name": "SLO Architecture",
+      "website": "https://www.sloarchitecture.com/",
+      "summary": "Amanda Schachter and Alexander Levi is named on the practice pages. Office recorded at 1123 Broadway, Suite 310, New York, NY 10010.",
+      "office": "1123 Broadway, Suite 310, New York, NY 10010",
+      "officeSourceUrl": "https://www.sloarchitecture.com/contact/",
+      "locality": "New York",
+      "postalCode": "10010",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "studio-db",
+      "name": "Studio DB",
+      "website": "https://www.studiodb.com/",
+      "summary": "Britt Zunino and Damian Zunino is named on the practice pages. Office recorded at 9 East 19th Street, 8th Floor, New York, NY 10003.",
+      "office": "9 East 19th Street, 8th Floor, New York, NY 10003",
+      "officeSourceUrl": "https://www.studiodb.com/studio-db-design/a-precious-pied-a-terre",
+      "locality": "New York",
+      "postalCode": "10003",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "nicole-fisher-interiors",
+      "name": "Nicole Fisher Interiors",
+      "website": "https://www.nicolefisher.com/",
+      "summary": "Nicole Fisher is named on the practice pages. Office recorded at 307 7th Avenue, Suite 907, New York, NY 10001.",
+      "office": "307 7th Avenue, Suite 907, New York, NY 10001",
+      "officeSourceUrl": "https://www.nicolefisher.com/studio-portfolio",
+      "locality": "New York",
+      "postalCode": "10001",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
     }
   ],
   "categories": [
@@ -318,6 +500,18 @@
           "evidence": "The Fitzroy, a completed residential project.",
           "projectName": "The Fitzroy",
           "projectUrl": "https://romanandwilliams.com/pages/projects/the-fitzroy"
+        },
+        {
+          "slug": "1100-architect",
+          "evidence": "Midtown Apartment, a completed apartment renovation in New York.",
+          "projectName": "Midtown Apartment",
+          "projectUrl": "https://www.1100architect.com/project/midtown-apartment/"
+        },
+        {
+          "slug": "slo-architecture",
+          "evidence": "Brooklyn House 01, a completed house in Brooklyn.",
+          "projectName": "Brooklyn House 01",
+          "projectUrl": "https://www.sloarchitecture.com/projects/brooklyn-house-01/"
         }
       ]
     },
@@ -363,6 +557,18 @@
           "evidence": "WME/IMG Office, a completed commercial project.",
           "projectName": "WME/IMG Office",
           "projectUrl": "https://www.rockwellgroup.com/projects/wmeimg-office"
+        },
+        {
+          "slug": "peter-marino-architect",
+          "evidence": "Chanel 57th Street, a completed retail building in New York.",
+          "projectName": "Chanel 57th Street",
+          "projectUrl": "https://www.petermarinoarchitect.com/architecture/work/chanel-57th-street"
+        },
+        {
+          "slug": "perkins-and-will-new-york",
+          "evidence": "Feil Family and Weill Family Residence Hall, a completed student residence in New York.",
+          "projectName": "Feil Family and Weill Family Residence Hall",
+          "projectUrl": "https://perkinswill.com/project/feil-family-and-weill-family-residence-hall/"
         }
       ]
     },
@@ -371,7 +577,7 @@
       "crumb": "Interior design",
       "title": "Best interior designers in New York, New York",
       "card": "Practices with a named completed interior project.",
-      "summary": "Recorded work includes WME/IMG Office, The Fitzroy, 1228 Madison Avenue. A firm is listed only with a named completed project in this category.",
+      "summary": "Recorded work includes WME/IMG Office, The Fitzroy, 1228 Madison Avenue, Chanel 57th Street. A firm is listed only with a named completed project in this category.",
       "firms": [
         {
           "slug": "rockwell-group",
@@ -390,6 +596,36 @@
           "evidence": "1228 Madison Avenue, a completed interior project.",
           "projectName": "1228 Madison Avenue",
           "projectUrl": "https://1228madison.com/interiordesigner/"
+        },
+        {
+          "slug": "peter-marino-architect",
+          "evidence": "Chanel 57th Street, a completed retail interior in New York.",
+          "projectName": "Chanel 57th Street",
+          "projectUrl": "https://petermarinoarchitect.com/interior-design/work/chanel-57th-street"
+        },
+        {
+          "slug": "gensler-new-york",
+          "evidence": "JPMorganChase Tower, a completed workplace interior in New York.",
+          "projectName": "JPMorganChase Tower",
+          "projectUrl": "https://www.gensler.com/projects/jpmorganchase-tower"
+        },
+        {
+          "slug": "pembrooke-and-ives",
+          "evidence": "Uptown Penthouse, a completed residence interior in New York.",
+          "projectName": "Uptown Penthouse",
+          "projectUrl": "https://www.pembrookeandives.com/projects/view/uptown-penthouse/"
+        },
+        {
+          "slug": "studio-db",
+          "evidence": "A Polished Pied-a-Terre, a completed apartment interior in New York.",
+          "projectName": "A Polished Pied-a-Terre",
+          "projectUrl": "https://www.studiodb.com/studio-db-design/a-precious-pied-a-terre"
+        },
+        {
+          "slug": "nicole-fisher-interiors",
+          "evidence": "NFI Studio, a completed studio interior in New York.",
+          "projectName": "NFI Studio",
+          "projectUrl": "https://www.nicolefisher.com/studio-portfolio"
         }
       ]
     },
@@ -447,6 +683,36 @@
           "evidence": "NewYork-Presbyterian Och Spine at The Spiral, a completed healthcare project.",
           "projectName": "NewYork-Presbyterian Och Spine at The Spiral",
           "projectUrl": "https://www.array-architects.com/work-insight/newyork-presbyterian-och-spine-the-spiral"
+        },
+        {
+          "slug": "hok-new-york",
+          "evidence": "NewYork-Presbyterian David H. Koch Center, a completed healthcare building in New York.",
+          "projectName": "NewYork-Presbyterian David H. Koch Center",
+          "projectUrl": "https://www.hok.com/projects/view/newyork-presbyterian-david-h-koch-center-2/"
+        },
+        {
+          "slug": "perkins-and-will-new-york",
+          "evidence": "NYU Langone 222 East 41st Street, a completed outpatient facility in New York.",
+          "projectName": "NYU Langone 222 East 41st Street",
+          "projectUrl": "https://perkinswill.com/project/nyu-langone-222-east-41st-street/"
+        },
+        {
+          "slug": "studio-a-t",
+          "evidence": "Brooklyn Hospital Urgent Care Center and Primary Care, a completed clinic in Brooklyn.",
+          "projectName": "Brooklyn Hospital Urgent Care Center and Primary Care",
+          "projectUrl": "https://satarchitects.com/project/brooklyn-hospital/"
+        },
+        {
+          "slug": "jack-l-gordon-architects",
+          "evidence": "Ambulatory Care Center, a completed community health center in Brooklyn.",
+          "projectName": "Ambulatory Care Center",
+          "projectUrl": "https://jlgordon.com/portfolio-item/ambulatory-care-center/"
+        },
+        {
+          "slug": "stephen-yablon-architecture",
+          "evidence": "Planned Parenthood Brooklyn, a completed health center in Brooklyn.",
+          "projectName": "Planned Parenthood Brooklyn",
+          "projectUrl": "https://www.syarchitecture.com/projects/planned-parenthood-brooklyn"
         }
       ]
     },
@@ -492,6 +758,18 @@
           "evidence": "Princeton University Residential Colleges, a completed education or civic project.",
           "projectName": "Princeton University Residential Colleges",
           "projectUrl": "https://tenberke.com/project/princeton-university-residential-colleges/"
+        },
+        {
+          "slug": "steven-holl-architects",
+          "evidence": "NYU Department of Philosophy, a completed academic interior in New York.",
+          "projectName": "NYU Department of Philosophy",
+          "projectUrl": "https://www.stevenholl.com/project/nyu-philosophy-department/"
+        },
+        {
+          "slug": "perkins-and-will-new-york",
+          "evidence": "Columbia University Philip and Cheryl Milstein Family Tennis Center, a completed university athletics building in New York.",
+          "projectName": "Columbia University Philip and Cheryl Milstein Family Tennis Center",
+          "projectUrl": "https://perkinswill.com/project/columbia-university-philip-cheryl-milstein-family-tennis-center/"
         }
       ]
     }

@@ -6,7 +6,7 @@
   "edition": "2026",
   "checked": "29 December 2026",
   "title": "Best architects in Dallas, Texas",
-  "summary": "19 practices with a recorded office for Dallas, Texas are on this guide. Category pages list firms with a named completed project in that kind of work.",
+  "summary": "29 practices with a recorded office for Dallas, Texas are on this guide. Category pages list firms with a named completed project in that kind of work.",
   "placeLine": "Dallas, Texas, with houses, workplaces, clinics, schools, and interiors among the recorded work.",
   "sourcesNote": "Firms were checked on 29 December 2026. A practice is listed only with a street or office address, a named principal or practice lead, and a named completed project on a project page. Registration is marked not verified unless a license record was checked. A category is listed only with a named completed project. License records can be searched at the Texas Board of Architectural Examiners. Project photographs are not shown.",
   "licenseSearchUrl": "https://www.tbae.texas.gov/",
@@ -295,6 +295,146 @@
       "registrationStatus": "unverified",
       "licenseNumber": null,
       "checked": "29 December 2026"
+    },
+    {
+      "slug": "max-levy-architect",
+      "name": "Max Levy Architect",
+      "website": "https://www.maxlevyarchitect.com/",
+      "summary": "Max Levy, FAIA is named on the practice pages. Office recorded at 5646 Milton Street, Suite 709, Dallas, TX 75206.",
+      "office": "5646 Milton Street, Suite 709, Dallas, TX 75206",
+      "officeSourceUrl": "https://www.maxlevyarchitect.com/",
+      "locality": "Dallas",
+      "postalCode": "75206",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "shipley-architects",
+      "name": "Shipley Architects",
+      "website": "https://www.shipleyarchitects.com/",
+      "summary": "Dan Shipley, FAIA is named on the practice pages. Office recorded at 1709 Gould Street, Dallas, TX 75215.",
+      "office": "1709 Gould Street, Dallas, TX 75215",
+      "officeSourceUrl": "https://www.shipleyarchitects.com/",
+      "locality": "Dallas",
+      "postalCode": "75215",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "hdr-dallas",
+      "name": "HDR (Dallas)",
+      "website": "https://www.hdrinc.com/locations/US/Texas/Dallas",
+      "summary": "HDR Dallas architecture leadership is named on the practice pages. Office recorded at 17111 Preston Road, Suite 300, Dallas, TX 75248.",
+      "office": "17111 Preston Road, Suite 300, Dallas, TX 75248",
+      "officeSourceUrl": "https://www.hdrinc.com/locations/US/Texas/Dallas",
+      "locality": "Dallas",
+      "postalCode": "75248",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "vlk-architects",
+      "name": "VLK Architects",
+      "website": "https://vlkarchitects.com/",
+      "summary": "VLK Architects principals is named on the practice pages. Office recorded at 5801 Tennyson Parkway, Suite 100, Plano, TX 75024.",
+      "office": "5801 Tennyson Parkway, Suite 100, Plano, TX 75024",
+      "officeSourceUrl": "https://vlkarchitects.com/contact/",
+      "locality": "Plano",
+      "postalCode": "75024",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "huckabee",
+      "name": "Huckabee",
+      "website": "https://www.huckabee-inc.com/",
+      "summary": "Andre Brackens, Dallas office director is named on the practice pages. Office recorded at 5830 Granite Parkway, Building 5, Suite 750, Plano, TX 75024.",
+      "office": "5830 Granite Parkway, Building 5, Suite 750, Plano, TX 75024",
+      "officeSourceUrl": "https://www.mapquest.com/us/texas/huckabee-400497785",
+      "locality": "Plano",
+      "postalCode": "75024",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "a-gruppo-architects",
+      "name": "A.GRUPPO Architects",
+      "website": "https://www.agruppo.com/",
+      "summary": "Thad Reeves and Andrew Nance is named on the practice pages. Office recorded at 3800 Main Street, Suite E, Dallas, TX 75226.",
+      "office": "3800 Main Street, Suite E, Dallas, TX 75226",
+      "officeSourceUrl": "https://www.agruppo.com/contact",
+      "locality": "Dallas",
+      "postalCode": "75226",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "ghost-architects",
+      "name": "Ghost Architects",
+      "website": "https://www.ghost-architects.com/",
+      "summary": "Ghost Architects is named on the practice pages. Office recorded at 3800 Main Street, Suite C, Dallas, TX 75226.",
+      "office": "3800 Main Street, Suite C, Dallas, TX 75226",
+      "officeSourceUrl": "https://www.ghost-architects.com/contact",
+      "locality": "Dallas",
+      "postalCode": "75226",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "hoefer-welker-dallas",
+      "name": "Hoefer Welker (Dallas)",
+      "website": "https://hoeferwelker.com/locations/dallas",
+      "summary": "Tiffany Kalloor, Managing Principal is named on the practice pages. Office recorded at 500 North Akard Street, Suite 2450, Dallas, TX 75201.",
+      "office": "500 North Akard Street, Suite 2450, Dallas, TX 75201",
+      "officeSourceUrl": "https://hoeferwelker.com/locations/dallas",
+      "locality": "Dallas",
+      "postalCode": "75201",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "guide-architecture",
+      "name": "Guide Architecture",
+      "website": "https://guidearch.com/",
+      "summary": "Guide Architecture is named on the practice pages. Office recorded at 1108 Quaker Street, Suite 130, Dallas, TX 75207.",
+      "office": "1108 Quaker Street, Suite 130, Dallas, TX 75207",
+      "officeSourceUrl": "https://guidearch.com/contact-guide-architecture/",
+      "locality": "Dallas",
+      "postalCode": "75207",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "obrien-architects-dallas",
+      "name": "O'Brien Architects",
+      "website": "https://obrienarch.com/",
+      "summary": "O'Brien Architects is named on the practice pages. Office recorded at 1722 Routh Street, Suite 122, Dallas, TX 75201.",
+      "office": "1722 Routh Street, Suite 122, Dallas, TX 75201",
+      "officeSourceUrl": "https://obrienarch.com/locations/dallas/",
+      "locality": "Dallas",
+      "postalCode": "75201",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
     }
   ],
   "categories": [
@@ -334,6 +474,36 @@
           "evidence": "Merriman Anderson Downtown Dallas Adaptive Reuse, a completed residential project.",
           "projectName": "Merriman Anderson Downtown Dallas Adaptive Reuse",
           "projectUrl": "https://www.dallasnews.com/business/real-estate/2025/08/05/how-merriman-anderson-architects-bet-on-downtown-and-won/"
+        },
+        {
+          "slug": "max-levy-architect",
+          "evidence": "Sunlit House, a completed house in Dallas.",
+          "projectName": "Sunlit House",
+          "projectUrl": "http://maxlevyarchitect.com/buildings/sunlithouse.html"
+        },
+        {
+          "slug": "shipley-architects",
+          "evidence": "Courtyard House, a completed house in Dallas.",
+          "projectName": "Courtyard House",
+          "projectUrl": "https://magazine.texasarchitects.org/2025/10/16/courtyard-house-2/"
+        },
+        {
+          "slug": "a-gruppo-architects",
+          "evidence": "16 Vanguard, a completed house in Dallas.",
+          "projectName": "16 Vanguard",
+          "projectUrl": "https://www.agruppo.com/16-vanguard"
+        },
+        {
+          "slug": "ghost-architects",
+          "evidence": "Dissonant House, a completed house renovation in Dallas.",
+          "projectName": "Dissonant House",
+          "projectUrl": "https://www.ghost-architects.com/projects/dissonant-house"
+        },
+        {
+          "slug": "cunningham-architects",
+          "evidence": "Crescent House, a completed house in Dallas.",
+          "projectName": "Crescent House",
+          "projectUrl": "https://www.cunninghamarchitects.com/crescent-house"
         }
       ]
     },
@@ -385,6 +555,12 @@
           "evidence": "Old Parkland West Campus, a completed commercial project.",
           "projectName": "Old Parkland West Campus",
           "projectUrl": "https://www.beckgroup.com/projects/old-parkland/"
+        },
+        {
+          "slug": "obrien-architects-dallas",
+          "evidence": "MW Builders Dallas Office, a completed office in Dallas.",
+          "projectName": "MW Builders Dallas Office",
+          "projectUrl": "https://obrienarch.com/project/mw-builders/"
         }
       ]
     },
@@ -436,6 +612,12 @@
           "evidence": "Hollow Way Residence, a completed interior project.",
           "projectName": "Hollow Way Residence",
           "projectUrl": "https://janshowers.com/pages/hollow-way"
+        },
+        {
+          "slug": "obrien-architects-dallas",
+          "evidence": "MW Builders Dallas Office, a completed office interior in Dallas.",
+          "projectName": "MW Builders Dallas Office",
+          "projectUrl": "https://obrienarch.com/project/mw-builders/"
         }
       ]
     },
@@ -475,6 +657,24 @@
           "evidence": "Medical City Dallas Heart and Spine Hospital Vertical Expansion, a completed healthcare project.",
           "projectName": "Medical City Dallas Heart and Spine Hospital Vertical Expansion",
           "projectUrl": "https://www.enr.com/articles/63833-best-project-healthcare-medical-city-dallas-heart-and-spine-hospital-vertical-expansion"
+        },
+        {
+          "slug": "hdr-dallas",
+          "evidence": "New Parkland Hospital, a completed hospital in Dallas.",
+          "projectName": "New Parkland Hospital",
+          "projectUrl": "https://www.hdrinc.com/portfolio/new-parkland-hospital"
+        },
+        {
+          "slug": "hoefer-welker-dallas",
+          "evidence": "UT Southwestern Clements University Hospital Behavioral Health Unit, a completed hospital unit in Dallas.",
+          "projectName": "UT Southwestern Clements University Hospital Behavioral Health Unit",
+          "projectUrl": "https://hoeferwelker.com/projects/project/ut-southwestern-hospital-behavioral-health"
+        },
+        {
+          "slug": "guide-architecture",
+          "evidence": "Methodist Charlton Medical Center, a completed hospital expansion in Dallas.",
+          "projectName": "Methodist Charlton Medical Center",
+          "projectUrl": "https://guidearch.com/portfolio/methodist-charlton-medical-center/"
         }
       ]
     },
@@ -514,6 +714,24 @@
           "evidence": "University of North Texas at Dallas STEM Building, a completed education or civic project.",
           "projectName": "University of North Texas at Dallas STEM Building",
           "projectUrl": "https://www.stantec.com/en/projects/united-states-projects/u/university-north-texas-dallas-stem-building"
+        },
+        {
+          "slug": "hdr-dallas",
+          "evidence": "UT Southwestern Simulation Center, a completed medical education building in Dallas.",
+          "projectName": "UT Southwestern Simulation Center",
+          "projectUrl": "https://www.hdrinc.com/portfolio/ut-southwestern-simulation-center"
+        },
+        {
+          "slug": "vlk-architects",
+          "evidence": "John Lewis Social Justice Academy at Oliver Wendell Holmes, a completed school in Dallas.",
+          "projectName": "John Lewis Social Justice Academy at Oliver Wendell Holmes",
+          "projectUrl": "https://www.beckgroup.com/projects/dallas-isd-john-lewis-social-justice-academy/"
+        },
+        {
+          "slug": "huckabee",
+          "evidence": "Longfellow Career Exploration Academy, a completed middle school in Dallas.",
+          "projectName": "Longfellow Career Exploration Academy",
+          "projectUrl": "https://moregroup-inc.com/portfolio/longfellow-career-exploration-academy/"
         }
       ]
     }

@@ -1,0 +1,777 @@
+{
+  "slug": "philadelphia-pennsylvania",
+  "city": "Philadelphia",
+  "region": "Pennsylvania",
+  "regionCode": "PA",
+  "edition": "2026",
+  "checked": "29 December 2026",
+  "title": "Best architects in Philadelphia, Pennsylvania",
+  "summary": "27 practices with a recorded office for Philadelphia, Pennsylvania are on this guide. Category pages list firms with a named completed project in that kind of work.",
+  "placeLine": "Philadelphia, Pennsylvania, with houses, workplaces, clinics, schools, and interiors among the recorded work.",
+  "sourcesNote": "Firms were checked on 29 December 2026. A practice is listed only with a street or office address, a named principal or practice lead, and a named completed project on a project page. Registration is marked not verified unless a license record was checked. A category is listed only with a named completed project. License records can be searched at the Pennsylvania PALS license search. Project photographs are not shown.",
+  "licenseSearchUrl": "https://www.pals.pa.gov/#/page/search",
+  "licenseSearchLabel": "Pennsylvania PALS license search",
+  "listed": true,
+  "shortlist": [
+    "kierantimberlake",
+    "digsau",
+    "ballinger-philadelphia",
+    "ewingcole-philadelphia",
+    "perkins-and-will-philadelphia",
+    "array-architects-philadelphia",
+    "francis-cauffman-architects",
+    "meyer-design-philadelphia",
+    "stantec-philadelphia"
+  ],
+  "hashRedirects": {
+    "residential": "residential",
+    "commercial": "commercial",
+    "healthcare": "healthcare",
+    "interiors": "interior-design"
+  },
+  "firms": [
+    {
+      "slug": "kierantimberlake",
+      "name": "KieranTimberlake",
+      "website": "https://kierantimberlake.com",
+      "summary": "Stephen Kieran and James Timberlake is named on the practice pages. Office recorded at 841 N American Street, Philadelphia, PA 19123.",
+      "office": "841 N American Street, Philadelphia, PA 19123",
+      "officeSourceUrl": "https://www.allbiz.com/business/kierantimberlake-215-922-6600",
+      "locality": "Philadelphia",
+      "postalCode": "19123",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "digsau",
+      "name": "DIGSAU",
+      "website": "https://www.digsau.com",
+      "summary": "Jules Dingle, Jeff Goldstein, Mark Sanderson, and Jamie Unkefer is named on the practice pages. Office recorded at 340 N 12th Street, Suite 421, Philadelphia, PA 19107.",
+      "office": "340 N 12th Street, Suite 421, Philadelphia, PA 19107",
+      "officeSourceUrl": "https://www.digsau.com/contact",
+      "locality": "Philadelphia",
+      "postalCode": "19107",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "ballinger-philadelphia",
+      "name": "Ballinger",
+      "website": "https://www.ballinger.com",
+      "summary": "Craig Spangler and Terry Steelman is named on the practice pages. Office recorded at Logan Square, Center City, Philadelphia, PA 19103.",
+      "office": "Logan Square, Center City, Philadelphia, PA 19103",
+      "officeSourceUrl": "https://www.ballinger.com/insights/ballinger-announces-relocation-reinforcing-commitment-to-design-innovation/",
+      "locality": "Philadelphia",
+      "postalCode": "19103",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "ewingcole-philadelphia",
+      "name": "EwingCole",
+      "website": "https://www.ewingcole.com",
+      "summary": "Jared Loos is named on the practice pages. Office recorded at 100 N. 6th Street, Philadelphia, PA 19106.",
+      "office": "100 N. 6th Street, Philadelphia, PA 19106",
+      "officeSourceUrl": "https://www.ewingcole.com/contact/",
+      "locality": "Philadelphia",
+      "postalCode": "19106",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "perkins-and-will-philadelphia",
+      "name": "Perkins&Will",
+      "website": "https://perkinswill.com",
+      "summary": "The Philadelphia office is named on the practice pages. Office recorded at 2000 Market Street, Suite 750, Philadelphia, PA 19103.",
+      "office": "2000 Market Street, Suite 750, Philadelphia, PA 19103",
+      "officeSourceUrl": "https://perkinswill.com/studio/philadelphia/",
+      "locality": "Philadelphia",
+      "postalCode": "19103",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "array-architects-philadelphia",
+      "name": "Array Architects",
+      "website": "https://www.array-architects.com",
+      "summary": "Noah Tolson is named on the practice pages. Office recorded at Conshohocken, PA 19428 (Philadelphia metro).",
+      "office": "Conshohocken, PA 19428 (Philadelphia metro)",
+      "officeSourceUrl": "https://www.linkedin.com/company/array-architects",
+      "locality": "Philadelphia",
+      "postalCode": "19428",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "francis-cauffman-architects",
+      "name": "FCA (Francis Cauffman Architects)",
+      "website": "https://www.fcarchitects.com",
+      "summary": "John Campbell is named on the practice pages. Office recorded at 2000 Market Street, Suite 600, Philadelphia, PA 19103.",
+      "office": "2000 Market Street, Suite 600, Philadelphia, PA 19103",
+      "officeSourceUrl": "https://www.mapquest.com/us/pennsylvania/francis-cauffman-275261170",
+      "locality": "Philadelphia",
+      "postalCode": "19103",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "meyer-design-philadelphia",
+      "name": "Meyer Design",
+      "website": "https://meyerdesigninc.com",
+      "summary": "Norman Liedtke is named on the practice pages. Office recorded at 227 E Lancaster Avenue, Ardmore, PA 19003.",
+      "office": "227 E Lancaster Avenue, Ardmore, PA 19003",
+      "officeSourceUrl": "https://www.mapquest.com/us/pennsylvania/meyer-design-inc-2249735",
+      "locality": "Philadelphia",
+      "postalCode": "19003",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "stantec-philadelphia",
+      "name": "Stantec",
+      "website": "https://www.stantec.com",
+      "summary": "The Philadelphia office is named on the practice pages. Office recorded at 1500 Spring Garden Street, Suite 1200, Philadelphia, PA 19130.",
+      "office": "1500 Spring Garden Street, Suite 1200, Philadelphia, PA 19130",
+      "officeSourceUrl": "https://www.whereorg.com/stantec-consulting-service-28867193",
+      "locality": "Philadelphia",
+      "postalCode": "19130",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "perkins-eastman-philadelphia",
+      "name": "Perkins Eastman",
+      "website": "https://www.perkinseastman.com",
+      "summary": "The Philadelphia office is named on the practice pages. Office recorded at 123 S Broad Street, Philadelphia, PA 19109.",
+      "office": "123 S Broad Street, Philadelphia, PA 19109",
+      "officeSourceUrl": "https://directory.aiaphiladelphia.org/philadelphia/architecture-firm/perkins-eastman",
+      "locality": "Philadelphia",
+      "postalCode": "19109",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "hdr-philadelphia",
+      "name": "HDR",
+      "website": "https://www.hdrinc.com",
+      "summary": "The Philadelphia office is named on the practice pages. Office recorded at 1700 Market Street, Philadelphia, PA 19103.",
+      "office": "1700 Market Street, Philadelphia, PA 19103",
+      "officeSourceUrl": "https://www.hdrinc.com/portfolio/clifton-center-medical-breakthroughs",
+      "locality": "Philadelphia",
+      "postalCode": "19103",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "hok-philadelphia",
+      "name": "HOK",
+      "website": "https://www.hok.com",
+      "summary": "The Philadelphia office is named on the practice pages. Office recorded at 1700 Market Street, Suite 1500, Philadelphia, PA 19103.",
+      "office": "1700 Market Street, Suite 1500, Philadelphia, PA 19103",
+      "officeSourceUrl": "https://www.hok.com/projects/view/penn-medicine-princeton-medical-center/",
+      "locality": "Philadelphia",
+      "postalCode": "19103",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "gensler-philadelphia",
+      "name": "Gensler",
+      "website": "https://www.gensler.com",
+      "summary": "The Philadelphia office is named on the practice pages. Office recorded at 2005 Market Street, Suite 1550, Philadelphia, PA 19103.",
+      "office": "2005 Market Street, Suite 1550, Philadelphia, PA 19103",
+      "officeSourceUrl": "https://www.allbiz.com/business/gensler_96R-215-419-7010",
+      "locality": "Philadelphia",
+      "postalCode": "19103",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "bohlin-cywinski-jackson-philadelphia",
+      "name": "Bohlin Cywinski Jackson",
+      "website": "https://www.bcj.com",
+      "summary": "Frank Grauman and Gregory Mottola is named on the practice pages. Office recorded at 1100 Ludlow Street, Suite 600, Philadelphia, PA 19107.",
+      "office": "1100 Ludlow Street, Suite 600, Philadelphia, PA 19107",
+      "officeSourceUrl": "https://www.mapquest.com/us/pennsylvania/bohlin-cywinski-jackson-architects-379523298",
+      "locality": "Philadelphia",
+      "postalCode": "19107",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "voith-and-mactavish-architects",
+      "name": "Voith & Mactavish Architects (VMA)",
+      "website": "https://voithandmactavish.com",
+      "summary": "Daniela Holt Voith and Cameron Mactavish is named on the practice pages. Office recorded at 2401 Walnut Street, 6th Floor, Philadelphia, PA 19103.",
+      "office": "2401 Walnut Street, 6th Floor, Philadelphia, PA 19103",
+      "officeSourceUrl": "https://voithandmactavish.com/contact/",
+      "locality": "Philadelphia",
+      "postalCode": "19103",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "atkin-olshin-schade-architects",
+      "name": "Atkin Olshin Schade Architects",
+      "website": "https://www.aosarchitects.com",
+      "summary": "Tony Atkin, Samuel Olshin, and Michael Schade is named on the practice pages. Office recorded at 125 S 9th Street, Suite 900, Philadelphia, PA 19107.",
+      "office": "125 S 9th Street, Suite 900, Philadelphia, PA 19107",
+      "officeSourceUrl": "https://local.yahoo.com/info-42215693-atkin-olshin-schade-architects-inc-philadelphia/",
+      "locality": "Philadelphia",
+      "postalCode": "19107",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "wrt-philadelphia",
+      "name": "WRT (Wallace Roberts & Todd)",
+      "website": "https://www.wrtdesign.com",
+      "summary": "Nando Micale is named on the practice pages. Office recorded at 1700 Market Street, 28th Floor, Philadelphia, PA 19103.",
+      "office": "1700 Market Street, 28th Floor, Philadelphia, PA 19103",
+      "officeSourceUrl": "https://www.wrtdesign.com/projects/paseo-verde",
+      "locality": "Philadelphia",
+      "postalCode": "19103",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "erdy-mchenry-architecture",
+      "name": "Erdy McHenry Architecture",
+      "website": "https://em-arc.com",
+      "summary": "Scott Erdy and David McHenry is named on the practice pages. Office recorded at 915 N Orianna Street, Philadelphia, PA 19123.",
+      "office": "915 N Orianna Street, Philadelphia, PA 19123",
+      "officeSourceUrl": "https://www.mapquest.com/us/pennsylvania/erdy-mchenry-architecture-llc-41989371",
+      "locality": "Philadelphia",
+      "postalCode": "19123",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "interface-studio-architects",
+      "name": "ISA (Interface Studio Architects)",
+      "website": "https://www.is-architects.com",
+      "summary": "Brian Phillips is named on the practice pages. Office recorded at 1400 N American Street, Suite 301, Philadelphia, PA 19122.",
+      "office": "1400 N American Street, Suite 301, Philadelphia, PA 19122",
+      "officeSourceUrl": "https://www.allbiz.com/business/interface-studio-architects-llc-215-232-1500",
+      "locality": "Philadelphia",
+      "postalCode": "19122",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "cannodesign",
+      "name": "CANNOdesign",
+      "website": "https://www.cannodesign.com",
+      "summary": "Michael Canno is named on the practice pages. Office recorded at Philadelphia, PA 19125.",
+      "office": "Philadelphia, PA 19125",
+      "officeSourceUrl": "https://www.cannodesign.com/multi-family/2654-coral",
+      "locality": "Philadelphia",
+      "postalCode": "19125",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "moto-designshop",
+      "name": "Moto Designshop",
+      "website": "https://motodesignshop.com",
+      "summary": "Adam Montalbano and Eric Oskey is named on the practice pages. Office recorded at 228 Vine Street, Philadelphia, PA 19106.",
+      "office": "228 Vine Street, Philadelphia, PA 19106",
+      "officeSourceUrl": "https://motodesignshop.com/portfolio/",
+      "locality": "Philadelphia",
+      "postalCode": "19106",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "gnome-architects",
+      "name": "Gnome Architects",
+      "website": "https://gnomearch.com/",
+      "summary": "Derek Spencer, RA and Gabriel Deck, AIA is named on the practice pages. Office recorded at 1901 S 9th Street, Room 302A, Philadelphia, PA 19148.",
+      "office": "1901 S 9th Street, Room 302A, Philadelphia, PA 19148",
+      "officeSourceUrl": "https://www.gnomearch.com/studio",
+      "locality": "Philadelphia",
+      "postalCode": "19148",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "studio-6mm",
+      "name": "Studio 6mm",
+      "website": "https://www.studio6mm.com",
+      "summary": "The Philadelphia office is named on the practice pages. Office recorded at 718 Arch Street, Suite 302S, Philadelphia, PA 19106.",
+      "office": "718 Arch Street, Suite 302S, Philadelphia, PA 19106",
+      "officeSourceUrl": "http://studio6mm.com/general",
+      "locality": "Philadelphia",
+      "postalCode": "19106",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "revision-architecture",
+      "name": "Re:Vision Architecture",
+      "website": "https://www.revisionarch.com",
+      "summary": "Scott Kelly is named on the practice pages. Office recorded at 133 Grape Street, Philadelphia, PA 19127.",
+      "office": "133 Grape Street, Philadelphia, PA 19127",
+      "officeSourceUrl": "https://revisionarch.com/contact/",
+      "locality": "Philadelphia",
+      "postalCode": "19127",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "ia-interior-architects-philadelphia",
+      "name": "IA Interior Architects",
+      "website": "https://ia.design",
+      "summary": "The Philadelphia office is named on the practice pages. Office recorded at Center City, Philadelphia, PA 19103.",
+      "office": "Center City, Philadelphia, PA 19103",
+      "officeSourceUrl": "https://interiorarchitects.com/projects/brickstone-realty-lits-building/",
+      "locality": "Philadelphia",
+      "postalCode": "19103",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "floss-barber-inc",
+      "name": "Floss Barber Inc.",
+      "website": "https://www.flossbarber.com",
+      "summary": "Floss Barber is named on the practice pages. Office recorded at Philadelphia, PA 19106.",
+      "office": "Philadelphia, PA 19106",
+      "officeSourceUrl": "https://www.flossbarber.com/portfolio/the-chestnut-at-university-city/",
+      "locality": "Philadelphia",
+      "postalCode": "19106",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "glenna-stone-interiors",
+      "name": "Glenna Stone Interiors",
+      "website": "https://glennastone.com",
+      "summary": "Glenna Stone is named on the practice pages. Office recorded at 8219 Germantown Avenue, Philadelphia, PA 19118.",
+      "office": "8219 Germantown Avenue, Philadelphia, PA 19118",
+      "officeSourceUrl": "https://www.glonstruct.com/US/Philadelphia/371739516169781/Glenna-Stone-Interiors",
+      "locality": "Philadelphia",
+      "postalCode": "19118",
+      "registration": "Interior design credentials: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    }
+  ],
+  "categories": [
+    {
+      "id": "residential",
+      "crumb": "Residential",
+      "title": "Best residential architects in Philadelphia, Pennsylvania",
+      "card": "Houses, apartments, and residential buildings.",
+      "summary": "Houses, apartments, and residential buildings. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "digsau",
+          "evidence": "Loggia Loft, a completed residential project.",
+          "projectName": "Loggia Loft",
+          "projectUrl": "https://www.digsau.com/work/projects/loggia-loft"
+        },
+        {
+          "slug": "ewingcole-philadelphia",
+          "evidence": "Ronald McDonald House Jill & Alan B. Miller Tower and Renovation, a completed residential project.",
+          "projectName": "Ronald McDonald House Jill & Alan B. Miller Tower and Renovation",
+          "projectUrl": "https://www.ewingcole.com/project/ronald-mcdonald-house-jill-allen-miller-tower-and-renovation/"
+        },
+        {
+          "slug": "meyer-design-philadelphia",
+          "evidence": "Uptown Worthington, a completed residential project.",
+          "projectName": "Uptown Worthington",
+          "projectUrl": "https://meyerdesigninc.com/project/uptown-worthington/"
+        },
+        {
+          "slug": "bohlin-cywinski-jackson-philadelphia",
+          "evidence": "Gallatin Residence, a completed residential project.",
+          "projectName": "Gallatin Residence",
+          "projectUrl": "https://www.bcj.com/news/gallatin-residence-wins-aia-philadelphia-design-award/"
+        },
+        {
+          "slug": "wrt-philadelphia",
+          "evidence": "Paseo Verde, a completed residential project.",
+          "projectName": "Paseo Verde",
+          "projectUrl": "https://www.wrtdesign.com/projects/paseo-verde"
+        },
+        {
+          "slug": "erdy-mchenry-architecture",
+          "evidence": "VUE 32, a completed residential project.",
+          "projectName": "VUE 32",
+          "projectUrl": "https://em-arc.com/VUE-32"
+        },
+        {
+          "slug": "interface-studio-architects",
+          "evidence": "The Magnet, a completed residential project.",
+          "projectName": "The Magnet",
+          "projectUrl": "https://www.is-architects.com/the-magnet"
+        },
+        {
+          "slug": "cannodesign",
+          "evidence": "2654 Coral, a completed residential project.",
+          "projectName": "2654 Coral",
+          "projectUrl": "https://www.cannodesign.com/multi-family/2654-coral"
+        },
+        {
+          "slug": "gnome-architects",
+          "evidence": "17 West, a completed residential project.",
+          "projectName": "17 West",
+          "projectUrl": "https://gnomearch.com/17-west"
+        },
+        {
+          "slug": "floss-barber-inc",
+          "evidence": "The Chestnut at University City, a completed residential project.",
+          "projectName": "The Chestnut at University City",
+          "projectUrl": "https://www.flossbarber.com/portfolio/the-chestnut-at-university-city/"
+        }
+      ]
+    },
+    {
+      "id": "commercial",
+      "crumb": "Commercial",
+      "title": "Best commercial architects in Philadelphia, Pennsylvania",
+      "card": "Offices, hotels, shops, and workplace buildings.",
+      "summary": "Offices, hotels, shops, and workplace buildings. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "kierantimberlake",
+          "evidence": "2300 Market, a completed commercial project.",
+          "projectName": "2300 Market",
+          "projectUrl": "https://kierantimberlake.com/work/2300-market/"
+        },
+        {
+          "slug": "digsau",
+          "evidence": "Iovance Biotherapeutics, a completed commercial project.",
+          "projectName": "Iovance Biotherapeutics",
+          "projectUrl": "https://www.digsau.com/work/projects/iovance-headquarters"
+        },
+        {
+          "slug": "ballinger-philadelphia",
+          "evidence": "Drexel University Health Sciences Building, a completed commercial project.",
+          "projectName": "Drexel University Health Sciences Building",
+          "projectUrl": "https://www.ballinger.com/design/wexford-science-technology"
+        },
+        {
+          "slug": "perkins-and-will-philadelphia",
+          "evidence": "Penn Medicine 3600 Civic Center Boulevard, a completed commercial project.",
+          "projectName": "Penn Medicine 3600 Civic Center Boulevard",
+          "projectUrl": "https://perkinswill.com/project/penn-medicine-3600-civic-center-boulevard/"
+        },
+        {
+          "slug": "meyer-design-philadelphia",
+          "evidence": "Uptown Worthington, a completed commercial project.",
+          "projectName": "Uptown Worthington",
+          "projectUrl": "https://meyerdesigninc.com/project/uptown-worthington/"
+        },
+        {
+          "slug": "gensler-philadelphia",
+          "evidence": "3151 Market Street, a completed commercial project.",
+          "projectName": "3151 Market Street",
+          "projectUrl": "https://www.gensler.com/projects/3151-market-street"
+        },
+        {
+          "slug": "wrt-philadelphia",
+          "evidence": "Paseo Verde, a completed commercial project.",
+          "projectName": "Paseo Verde",
+          "projectUrl": "https://www.wrtdesign.com/projects/paseo-verde"
+        },
+        {
+          "slug": "erdy-mchenry-architecture",
+          "evidence": "VUE 32, a completed commercial project.",
+          "projectName": "VUE 32",
+          "projectUrl": "https://em-arc.com/VUE-32"
+        },
+        {
+          "slug": "cannodesign",
+          "evidence": "1010 North Delaware, a completed commercial project.",
+          "projectName": "1010 North Delaware",
+          "projectUrl": "https://www.cannodesign.com/multi-family/1010delaware"
+        },
+        {
+          "slug": "gnome-architects",
+          "evidence": "17 West, a completed commercial project.",
+          "projectName": "17 West",
+          "projectUrl": "https://gnomearch.com/17-west"
+        },
+        {
+          "slug": "revision-architecture",
+          "evidence": "CertainTeed Malvern Sustainable Innovation Center, a completed commercial project.",
+          "projectName": "CertainTeed Malvern Sustainable Innovation Center",
+          "projectUrl": "https://revisionarch.com/projects/sgct-im/"
+        },
+        {
+          "slug": "ia-interior-architects-philadelphia",
+          "evidence": "Brickstone Realty, The Lits Building, a completed commercial project.",
+          "projectName": "Brickstone Realty, The Lits Building",
+          "projectUrl": "https://interiorarchitects.com/projects/brickstone-realty-lits-building/"
+        }
+      ]
+    },
+    {
+      "id": "interior-design",
+      "crumb": "Interior design",
+      "title": "Best interior designers in Philadelphia, Pennsylvania",
+      "card": "Practices with a named completed interior project.",
+      "summary": "Practices with a named completed interior project. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "kierantimberlake",
+          "evidence": "2300 Market, a completed interior project.",
+          "projectName": "2300 Market",
+          "projectUrl": "https://kierantimberlake.com/work/2300-market/"
+        },
+        {
+          "slug": "digsau",
+          "evidence": "Loggia Loft, a completed interior project.",
+          "projectName": "Loggia Loft",
+          "projectUrl": "https://www.digsau.com/work/projects/loggia-loft"
+        },
+        {
+          "slug": "ewingcole-philadelphia",
+          "evidence": "Ronald McDonald House Jill & Alan B. Miller Tower and Renovation, a completed interior project.",
+          "projectName": "Ronald McDonald House Jill & Alan B. Miller Tower and Renovation",
+          "projectUrl": "https://www.ewingcole.com/project/ronald-mcdonald-house-jill-allen-miller-tower-and-renovation/"
+        },
+        {
+          "slug": "meyer-design-philadelphia",
+          "evidence": "Jefferson Seamless Access, a completed interior project.",
+          "projectName": "Jefferson Seamless Access",
+          "projectUrl": "https://meyerdesigninc.com/project/jefferson-seamless-access/"
+        },
+        {
+          "slug": "gensler-philadelphia",
+          "evidence": "The Waylen Hotel, a completed interior project.",
+          "projectName": "The Waylen Hotel",
+          "projectUrl": "https://www.gensler.com/projects/the-waylen-hotel"
+        },
+        {
+          "slug": "voith-and-mactavish-architects",
+          "evidence": "University of Pennsylvania Biotech Commons, a completed interior project.",
+          "projectName": "University of Pennsylvania Biotech Commons",
+          "projectUrl": "https://voithandmactavish.com/projects/university-of-pennsylvania-biotech-commons/"
+        },
+        {
+          "slug": "studio-6mm",
+          "evidence": "Bebashi Transition to Hope Headquarters, a completed interior project.",
+          "projectName": "Bebashi Transition to Hope Headquarters",
+          "projectUrl": "http://studio6mm.com/bebashi"
+        },
+        {
+          "slug": "revision-architecture",
+          "evidence": "CertainTeed Malvern Sustainable Innovation Center, a completed interior project.",
+          "projectName": "CertainTeed Malvern Sustainable Innovation Center",
+          "projectUrl": "https://revisionarch.com/projects/sgct-im/"
+        },
+        {
+          "slug": "ia-interior-architects-philadelphia",
+          "evidence": "Brickstone Realty, The Lits Building, a completed interior project.",
+          "projectName": "Brickstone Realty, The Lits Building",
+          "projectUrl": "https://interiorarchitects.com/projects/brickstone-realty-lits-building/"
+        },
+        {
+          "slug": "floss-barber-inc",
+          "evidence": "The Chestnut at University City, a completed interior project.",
+          "projectName": "The Chestnut at University City",
+          "projectUrl": "https://www.flossbarber.com/portfolio/the-chestnut-at-university-city/"
+        },
+        {
+          "slug": "glenna-stone-interiors",
+          "evidence": "Rittenhouse Townhome, a completed interior project.",
+          "projectName": "Rittenhouse Townhome",
+          "projectUrl": "https://glennastone.com/rittenhouse-townhome/"
+        }
+      ]
+    },
+    {
+      "id": "healthcare",
+      "crumb": "Healthcare",
+      "title": "Best healthcare architects in Philadelphia, Pennsylvania",
+      "card": "Clinics, hospitals, and healthcare buildings.",
+      "summary": "Clinics, hospitals, and healthcare buildings. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "ballinger-philadelphia",
+          "evidence": "Middleman Family Pavilion (CHOP), a completed healthcare project.",
+          "projectName": "Middleman Family Pavilion (CHOP)",
+          "projectUrl": "https://www.ballinger.com/design/middleman-family-pavilion/"
+        },
+        {
+          "slug": "ewingcole-philadelphia",
+          "evidence": "Penn Health Pavilion for Advanced Care, a completed healthcare project.",
+          "projectName": "Penn Health Pavilion for Advanced Care",
+          "projectUrl": "https://www.ewingcole.com/project/penn-health-pavilion-for-advanced-care/"
+        },
+        {
+          "slug": "perkins-and-will-philadelphia",
+          "evidence": "Penn Medicine 3600 Civic Center Boulevard, a completed healthcare project.",
+          "projectName": "Penn Medicine 3600 Civic Center Boulevard",
+          "projectUrl": "https://perkinswill.com/project/penn-medicine-3600-civic-center-boulevard/"
+        },
+        {
+          "slug": "array-architects-philadelphia",
+          "evidence": "Thomas Jefferson University Hospital Navy Yard Multispecialty Outpatient Center, a completed healthcare project.",
+          "projectName": "Thomas Jefferson University Hospital Navy Yard Multispecialty Outpatient Center",
+          "projectUrl": "https://www.array-architects.com/work-insight/thomas-jefferson-university-hospital-navy-yard-multispecialty-outpatient-center"
+        },
+        {
+          "slug": "francis-cauffman-architects",
+          "evidence": "Aria-Jefferson Health Torresdale Hospital Emergency Department Addition, a completed healthcare project.",
+          "projectName": "Aria-Jefferson Health Torresdale Hospital Emergency Department Addition",
+          "projectUrl": "https://www.fcarchitects.com/work/aria-jefferson-health-torresdale-hospital-emergency-department-addition"
+        },
+        {
+          "slug": "meyer-design-philadelphia",
+          "evidence": "Jefferson Seamless Access, a completed healthcare project.",
+          "projectName": "Jefferson Seamless Access",
+          "projectUrl": "https://meyerdesigninc.com/project/jefferson-seamless-access/"
+        },
+        {
+          "slug": "stantec-philadelphia",
+          "evidence": "Jefferson Health Honickman Center, a completed healthcare project.",
+          "projectName": "Jefferson Health Honickman Center",
+          "projectUrl": "https://www.stantec.com/en/projects/united-states-projects/j/jefferson-health-specialty-care-pavilion"
+        },
+        {
+          "slug": "perkins-eastman-philadelphia",
+          "evidence": "University of Pennsylvania Perelman Center for Advanced Medicine, a completed healthcare project.",
+          "projectName": "University of Pennsylvania Perelman Center for Advanced Medicine",
+          "projectUrl": "https://www.perkinseastman.com/projects/university-of-pennsylvania-perelman-center-for-advanced-medicine/"
+        },
+        {
+          "slug": "hdr-philadelphia",
+          "evidence": "Clifton Center for Medical Breakthroughs (Penn Medicine Pavilion), a completed healthcare project.",
+          "projectName": "Clifton Center for Medical Breakthroughs (Penn Medicine Pavilion)",
+          "projectUrl": "https://www.hdrinc.com/portfolio/clifton-center-medical-breakthroughs"
+        },
+        {
+          "slug": "hok-philadelphia",
+          "evidence": "Penn Medicine Princeton Medical Center, a completed healthcare project.",
+          "projectName": "Penn Medicine Princeton Medical Center",
+          "projectUrl": "https://www.hok.com/projects/view/penn-medicine-princeton-medical-center/"
+        }
+      ]
+    },
+    {
+      "id": "education-civic",
+      "crumb": "Education and civic",
+      "title": "Best education and civic architects in Philadelphia, Pennsylvania",
+      "card": "Schools, universities, libraries, and public buildings.",
+      "summary": "Schools, universities, libraries, and public buildings. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "kierantimberlake",
+          "evidence": "Stuart Weitzman Hall, a completed education or civic project.",
+          "projectName": "Stuart Weitzman Hall",
+          "projectUrl": "https://kierantimberlake.com/work/weitzman-hall/"
+        },
+        {
+          "slug": "digsau",
+          "evidence": "All-School Commons, Germantown Friends School, a completed education or civic project.",
+          "projectName": "All-School Commons, Germantown Friends School",
+          "projectUrl": "https://www.digsau.com/work/projects/all-school-commons"
+        },
+        {
+          "slug": "ballinger-philadelphia",
+          "evidence": "Drexel University Health Sciences Building, a completed education or civic project.",
+          "projectName": "Drexel University Health Sciences Building",
+          "projectUrl": "https://www.ballinger.com/design/wexford-science-technology"
+        },
+        {
+          "slug": "ewingcole-philadelphia",
+          "evidence": "Richard A. Balderston OPC'69 Lower School, a completed education or civic project.",
+          "projectName": "Richard A. Balderston OPC'69 Lower School",
+          "projectUrl": "https://www.ewingcole.com/project/richard-a-balderston-opc-69-lower-school/"
+        },
+        {
+          "slug": "bohlin-cywinski-jackson-philadelphia",
+          "evidence": "North Philly Peace Park Pavilion, a completed education or civic project.",
+          "projectName": "North Philly Peace Park Pavilion",
+          "projectUrl": "https://www.bcj.com/projects/civic-cultural/north-philly-peace-park-pavilion/"
+        },
+        {
+          "slug": "voith-and-mactavish-architects",
+          "evidence": "University of Pennsylvania Biotech Commons, a completed education or civic project.",
+          "projectName": "University of Pennsylvania Biotech Commons",
+          "projectUrl": "https://voithandmactavish.com/projects/university-of-pennsylvania-biotech-commons/"
+        },
+        {
+          "slug": "atkin-olshin-schade-architects",
+          "evidence": "YouthBuild Philadelphia, a completed education or civic project.",
+          "projectName": "YouthBuild Philadelphia",
+          "projectUrl": "https://www.aosarchitects.com/case-study/youthbuild-philadelphia"
+        },
+        {
+          "slug": "wrt-philadelphia",
+          "evidence": "Paseo Verde, a completed education or civic project.",
+          "projectName": "Paseo Verde",
+          "projectUrl": "https://www.wrtdesign.com/projects/paseo-verde"
+        },
+        {
+          "slug": "moto-designshop",
+          "evidence": "Myers Green Switchgear, a completed education or civic project.",
+          "projectName": "Myers Green Switchgear",
+          "projectUrl": "https://www.intechconstruction.com/projects/drexel-university-myers-green-switchgear/"
+        },
+        {
+          "slug": "studio-6mm",
+          "evidence": "Bebashi Transition to Hope Headquarters, a completed education or civic project.",
+          "projectName": "Bebashi Transition to Hope Headquarters",
+          "projectUrl": "http://studio6mm.com/bebashi"
+        }
+      ]
+    }
+  ]
+}

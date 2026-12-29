@@ -10,6 +10,8 @@
     "slug": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" },
     "city": { "type": "string" },
     "region": { "type": "string" },
+    "regionCode": { "type": "string" },
+    "listed": { "type": "boolean" },
     "edition": { "type": "string" },
     "checked": { "type": "string" },
     "title": { "type": "string" },

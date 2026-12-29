@@ -1,0 +1,489 @@
+{
+  "slug": "palm-beach-florida",
+  "city": "Palm Beach",
+  "region": "Florida",
+  "regionCode": "FL",
+  "edition": "2026",
+  "checked": "29 December 2026",
+  "title": "Best architects in Palm Beach, Florida",
+  "summary": "18 practices with a recorded office for Palm Beach, Florida are on this guide. Category pages list firms with a named completed project in that kind of work.",
+  "placeLine": "Palm Beach, Florida, with houses, workplaces, clinics, schools, and interiors among the recorded work.",
+  "sourcesNote": "Firms were checked on 29 December 2026. A practice is listed only with a street or office address, a named principal or practice lead, and a named completed project on a project page. Registration is marked not verified unless a license record was checked. A category is listed only with a named completed project. License records can be searched at the Florida license search. Project photographs are not shown.",
+  "licenseSearchUrl": "https://www.myfloridalicense.com/wl11.asp",
+  "licenseSearchLabel": "Florida license search",
+  "listed": true,
+  "shortlist": [
+    "leo-a-daly-west-palm-beach",
+    "spina-orourke-partners",
+    "song-and-associates",
+    "reg-architects",
+    "pbk-west-palm-beach",
+    "aha-alfonso-hernandez-architect",
+    "pgal-boca-raton",
+    "smith-and-moore-architects",
+    "dailey-janssen-architects"
+  ],
+  "hashRedirects": {
+    "residential": "residential",
+    "commercial": "commercial",
+    "healthcare": "healthcare",
+    "interiors": "interior-design"
+  },
+  "firms": [
+    {
+      "slug": "leo-a-daly-west-palm-beach",
+      "name": "LEO A DALY (West Palm Beach)",
+      "website": "https://leoadaly.com/locations/west-palm-beach",
+      "summary": "West Palm Beach Studio Leadership is named on the practice pages. Office recorded at 1400 Centrepark Blvd, Suite 500, West Palm Beach, FL 33401.",
+      "office": "1400 Centrepark Blvd, Suite 500, West Palm Beach, FL 33401",
+      "officeSourceUrl": "https://www.miamiarchitect.org/the-best-commercial-architects-in-west-palm-beach-florida/",
+      "locality": "West Palm Beach",
+      "postalCode": "33401",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "spina-orourke-partners",
+      "name": "Spina O'Rourke + Partners",
+      "website": "https://www.spinaorourke.com/",
+      "summary": "Keith M. Spina, Jessica Gomes, and William Caldwell are named on the practice pages. Office recorded at 285 Banyan Blvd, West Palm Beach, FL 33401.",
+      "office": "285 Banyan Blvd, West Palm Beach, FL 33401",
+      "officeSourceUrl": "https://www.spinaorourke.com/contact/",
+      "locality": "West Palm Beach",
+      "postalCode": "33401",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "song-and-associates",
+      "name": "Song + Associates",
+      "website": "https://www.songandassociates.com/",
+      "summary": "Young Song is named on the practice pages. Office recorded at 1545 Centrepark Dr N, West Palm Beach, FL 33401.",
+      "office": "1545 Centrepark Dr N, West Palm Beach, FL 33401",
+      "officeSourceUrl": "https://www.mapquest.com/us/florida/song--associates-inc-375939748",
+      "locality": "West Palm Beach",
+      "postalCode": "33401",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "reg-architects",
+      "name": "REG Architects",
+      "website": "https://www.regarchitects.com/",
+      "summary": "Rick Gonzalez is named on the practice pages. Office recorded at 120 South Olive Avenue, Suite 210, West Palm Beach, FL 33401.",
+      "office": "120 South Olive Avenue, Suite 210, West Palm Beach, FL 33401",
+      "officeSourceUrl": "https://www.regarchitects.com/contact-us/",
+      "locality": "West Palm Beach",
+      "postalCode": "33401",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "pbk-west-palm-beach",
+      "name": "PBK (formerly Harvard Jolly Architecture)",
+      "website": "https://pbk.com/location/west-palm-beach/",
+      "summary": "West Palm Beach Office Leadership is named on the practice pages. Office recorded at 2090 Palm Beach Lakes Blvd, Suite 600, West Palm Beach, FL 33409.",
+      "office": "2090 Palm Beach Lakes Blvd, Suite 600, West Palm Beach, FL 33409",
+      "officeSourceUrl": "https://pbk.com/location/west-palm-beach/",
+      "locality": "West Palm Beach",
+      "postalCode": "33409",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "aha-alfonso-hernandez-architect",
+      "name": "AHA (Alfonso Hernandez Architect)",
+      "website": "https://www.aha-wpb.com/",
+      "summary": "Alfonso Hernandez is named on the practice pages. Office recorded at West Palm Beach, FL.",
+      "office": "West Palm Beach, FL",
+      "officeSourceUrl": "https://www.aha-wpb.com/about-us",
+      "locality": "West Palm Beach",
+      "postalCode": "",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "pgal-boca-raton",
+      "name": "PGAL (Boca Raton)",
+      "website": "https://www.pgal.com/",
+      "summary": "Boca Raton Office Leadership is named on the practice pages. Office recorded at 791 Park of Commerce Blvd, Suite 400, Boca Raton, FL 33487.",
+      "office": "791 Park of Commerce Blvd, Suite 400, Boca Raton, FL 33487",
+      "officeSourceUrl": "https://boca.guide/item/pgal/",
+      "locality": "Boca Raton",
+      "postalCode": "33487",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "smith-and-moore-architects",
+      "name": "Smith and Moore Architects",
+      "website": "https://www.smithmoorearchitects.com/",
+      "summary": "Daniel Smith and Jonathan Moore are named on the practice pages. Office recorded at 1500 S Olive Ave, West Palm Beach, FL 33401.",
+      "office": "1500 S Olive Ave, West Palm Beach, FL 33401",
+      "officeSourceUrl": "https://www.smithmoorearchitects.com/spaces",
+      "locality": "West Palm Beach",
+      "postalCode": "33401",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "dailey-janssen-architects",
+      "name": "Dailey Janssen Architects",
+      "website": "https://www.daileyjanssen.com/",
+      "summary": "Dailey Janssen Partners is named on the practice pages. Office recorded at West Palm Beach, FL.",
+      "office": "West Palm Beach, FL",
+      "officeSourceUrl": "https://bisprofiles.com/fl/dailey-janssen-architects-p-a-l80358",
+      "locality": "West Palm Beach",
+      "postalCode": "",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "mhk-architecture",
+      "name": "MHK Architecture",
+      "website": "https://mhkarchitecture.com/",
+      "summary": "MHK Architecture Leadership is named on the practice pages. Office recorded at 211 Seaview Avenue, Palm Beach, FL 33480.",
+      "office": "211 Seaview Avenue, Palm Beach, FL 33480",
+      "officeSourceUrl": "https://mhkarchitecture.com/contact-commercial/",
+      "locality": "Palm Beach",
+      "postalCode": "33480",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "affiniti-architects",
+      "name": "Affiniti Architects",
+      "website": "https://affinitiarchitects.com/",
+      "summary": "Affiniti Architects Leadership is named on the practice pages. Office recorded at 6100 Broken Sound Parkway NW, Suite 8, Boca Raton, FL 33487.",
+      "office": "6100 Broken Sound Parkway NW, Suite 8, Boca Raton, FL 33487",
+      "officeSourceUrl": "https://oropalmbeach.com/agent/affiniti-architects",
+      "locality": "Boca Raton",
+      "postalCode": "33487",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "garcia-stromberg",
+      "name": "Garcia Stromberg (GS4 Studios)",
+      "website": "https://garciastromberg.com/",
+      "summary": "Peter T. Stromberg and Jorge Garcia are named on the practice pages. Office recorded at 2365 Vista Parkway, Suite 16, West Palm Beach, FL 33411.",
+      "office": "2365 Vista Parkway, Suite 16, West Palm Beach, FL 33411",
+      "officeSourceUrl": "https://www.city-data.com/business-entities/FL/GS4-STUDIOS-LLC-45-2558354-FL.html",
+      "locality": "West Palm Beach",
+      "postalCode": "33411",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "kemble-interiors",
+      "name": "Kemble Interiors",
+      "website": "https://www.kembleinteriors.com/",
+      "summary": "Mimi Maddock McMakin and Celerie Kemble are named on the practice pages. Office recorded at 294 Hibiscus Avenue, Palm Beach, FL 33480.",
+      "office": "294 Hibiscus Avenue, Palm Beach, FL 33480",
+      "officeSourceUrl": "https://opengovus.com/florida-corporation/J79550",
+      "locality": "Palm Beach",
+      "postalCode": "33480",
+      "registration": "Interior design credentials: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "meg-braff-designs",
+      "name": "Meg Braff Designs",
+      "website": "https://megbraffdesigns.com/",
+      "summary": "Meg Braff is named on the practice pages. Office recorded at 6417 Georgia Avenue, West Palm Beach, FL 33405.",
+      "office": "6417 Georgia Avenue, West Palm Beach, FL 33405",
+      "officeSourceUrl": "https://www.mckinnonharris.com/locations/partners/meg-braff-designs-palm-beach",
+      "locality": "West Palm Beach",
+      "postalCode": "33405",
+      "registration": "Interior design credentials: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "amanda-lindroth-design",
+      "name": "Amanda Lindroth Design",
+      "website": "https://amandalindroth.com/",
+      "summary": "Amanda Lindroth is named on the practice pages. Office recorded at 312 S County Rd, Palm Beach, FL 33480.",
+      "office": "312 S County Rd, Palm Beach, FL 33480",
+      "officeSourceUrl": "https://www.mapquest.com/us/florida/amanda-lindroth-467095261",
+      "locality": "Palm Beach",
+      "postalCode": "33480",
+      "registration": "Interior design credentials: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "fairfax-and-sammons-architecture",
+      "name": "Fairfax & Sammons Architecture",
+      "website": "https://www.fairfaxandsammons.com/",
+      "summary": "Anne Fairfax and Richard Sammons is named on the practice pages. Office recorded at 189 Bradley Place, Palm Beach, FL 33480.",
+      "office": "189 Bradley Place, Palm Beach, FL 33480",
+      "officeSourceUrl": "https://www.fairfaxandsammons.com/portfolio/seaside/il-cortile/",
+      "locality": "Palm Beach",
+      "postalCode": "33480",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "stantec-west-palm-beach",
+      "name": "Stantec (West Palm Beach)",
+      "website": "https://www.stantec.com/en/offices/united-states-locations/florida-offices-filtered/west-palm-beach-florida-office",
+      "summary": "West Palm Beach office leadership is named on the practice pages. Office recorded at 2056 Vista Parkway, Suite 100, West Palm Beach, FL 33411.",
+      "office": "2056 Vista Parkway, Suite 100, West Palm Beach, FL 33411",
+      "officeSourceUrl": "https://www.stantec.com/en/offices/united-states-locations/florida-offices-filtered/west-palm-beach-florida-office",
+      "locality": "West Palm Beach",
+      "postalCode": "33411",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "csa-architects",
+      "name": "CSA Architects",
+      "website": "https://www.csa-architects.com/",
+      "summary": "Currie Sowards Aguila Architects is named on the practice pages. Office recorded at 185 Northeast 4th Avenue, Suite 101, Delray Beach, FL 33483.",
+      "office": "185 Northeast 4th Avenue, Suite 101, Delray Beach, FL 33483",
+      "officeSourceUrl": "https://www.csa-architects.com/",
+      "locality": "Delray Beach",
+      "postalCode": "33483",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    }
+  ],
+  "categories": [
+    {
+      "id": "residential",
+      "crumb": "Residential",
+      "title": "Best residential architects in Palm Beach, Florida",
+      "card": "Houses, apartments, and residential buildings.",
+      "summary": "Recorded work includes The Sound, Palm Beach Residence 17, Artistry Palm Beach Gardens, Pine Street Multifamily. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "spina-orourke-partners",
+          "evidence": "The Sound, a completed residential project.",
+          "projectName": "The Sound",
+          "projectUrl": "https://www.oftmw.com/projects/the-sound/"
+        },
+        {
+          "slug": "dailey-janssen-architects",
+          "evidence": "Palm Beach Residence 17, a completed residential project.",
+          "projectName": "Palm Beach Residence 17",
+          "projectUrl": "https://www.daileyjanssen.com/work/palm-beach-residence-17"
+        },
+        {
+          "slug": "affiniti-architects",
+          "evidence": "Artistry Palm Beach Gardens, a completed residential project.",
+          "projectName": "Artistry Palm Beach Gardens",
+          "projectUrl": "https://affinitiarchitects.com/portfolio/artistry-palm-beach-gardens/"
+        },
+        {
+          "slug": "garcia-stromberg",
+          "evidence": "Pine Street Multifamily, a completed residential project.",
+          "projectName": "Pine Street Multifamily",
+          "projectUrl": "https://garciastromberg.com/portfolio/pine-st-muti-family/"
+        },
+        {
+          "slug": "fairfax-and-sammons-architecture",
+          "evidence": "Il Cortile, a completed house in Palm Beach.",
+          "projectName": "Il Cortile",
+          "projectUrl": "https://www.fairfaxandsammons.com/portfolio/seaside/il-cortile/"
+        }
+      ]
+    },
+    {
+      "id": "commercial",
+      "crumb": "Commercial",
+      "title": "Best commercial architects in Palm Beach, Florida",
+      "card": "Offices, hotels, shops, and workplace buildings.",
+      "summary": "Recorded work includes 2000 Wynwood, Gulfstream Bath and Tennis Club, Palm Beach Par 3 Clubhouse, Palm Beach Mixed-Use Project. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "leo-a-daly-west-palm-beach",
+          "evidence": "2000 Wynwood, a completed commercial project.",
+          "projectName": "2000 Wynwood",
+          "projectUrl": "https://leoadaly.com/news/2000-wynwood-miami-breaks-ground"
+        },
+        {
+          "slug": "spina-orourke-partners",
+          "evidence": "Gulfstream Bath and Tennis Club, a completed commercial project.",
+          "projectName": "Gulfstream Bath and Tennis Club",
+          "projectUrl": "https://www.spinaorourke.com/projects/gulfstream/"
+        },
+        {
+          "slug": "smith-and-moore-architects",
+          "evidence": "Palm Beach Par 3 Clubhouse, a completed commercial project.",
+          "projectName": "Palm Beach Par 3 Clubhouse",
+          "projectUrl": "https://www.sianamarketing.com/directories/architecture/palm-beach/smith-and-moore-architects"
+        },
+        {
+          "slug": "dailey-janssen-architects",
+          "evidence": "Palm Beach Mixed-Use Project, a completed commercial project.",
+          "projectName": "Palm Beach Mixed-Use Project",
+          "projectUrl": "https://www.azcentral.com/story/business/real-estate/2023/11/10/palm-beach-house-mixed-use-project-earn-awards-for-architecture-firm/71491552007/"
+        },
+        {
+          "slug": "mhk-architecture",
+          "evidence": "Robb & Stucky, a completed commercial project.",
+          "projectName": "Robb & Stucky",
+          "projectUrl": "https://mhkarchitecture.com/projects/robb-stucky-2/"
+        },
+        {
+          "slug": "csa-architects",
+          "evidence": "501 Palm Studio, a completed office building in West Palm Beach.",
+          "projectName": "501 Palm Studio",
+          "projectUrl": "https://www.csa-architects.com/copy-of-commercial-1-3"
+        }
+      ]
+    },
+    {
+      "id": "interior-design",
+      "crumb": "Interior design",
+      "title": "Best interior designers in Palm Beach, Florida",
+      "card": "Practices with a named completed interior project.",
+      "summary": "Recorded work includes Palm Beach Atlantic University, Gulfstream Bath and Tennis Club, Manatee Lagoon, West Palm Beach Home. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "leo-a-daly-west-palm-beach",
+          "evidence": "Palm Beach Atlantic University, a completed interior project.",
+          "projectName": "Palm Beach Atlantic University",
+          "projectUrl": "https://leoadaly.com/news/miami-dade-school-of-justice-aia-palm-beach-honor-award"
+        },
+        {
+          "slug": "spina-orourke-partners",
+          "evidence": "Gulfstream Bath and Tennis Club, a completed interior project.",
+          "projectName": "Gulfstream Bath and Tennis Club",
+          "projectUrl": "https://www.spinaorourke.com/projects/gulfstream/"
+        },
+        {
+          "slug": "song-and-associates",
+          "evidence": "Manatee Lagoon, a completed interior project.",
+          "projectName": "Manatee Lagoon",
+          "projectUrl": "https://www.songandassociates.com/projects-1-1"
+        },
+        {
+          "slug": "kemble-interiors",
+          "evidence": "West Palm Beach Home, a completed interior project.",
+          "projectName": "West Palm Beach Home",
+          "projectUrl": "https://www.housebeautiful.com/design-inspiration/house-tours/a74108642/digital-home-tour-kemble-interiors-west-palm-beach-fl/"
+        },
+        {
+          "slug": "meg-braff-designs",
+          "evidence": "Palm Beach Studio & Showroom, a completed interior project.",
+          "projectName": "Palm Beach Studio & Showroom",
+          "projectUrl": "https://www.mckinnonharris.com/locations/partners/meg-braff-designs-palm-beach"
+        },
+        {
+          "slug": "amanda-lindroth-design",
+          "evidence": "400 South Ocean Boulevard Residence, a completed interior project.",
+          "projectName": "400 South Ocean Boulevard Residence",
+          "projectUrl": "https://www.sianamarketing.com/directories/interior-design/palm-beach/amanda-lindroth"
+        }
+      ]
+    },
+    {
+      "id": "healthcare",
+      "crumb": "Healthcare",
+      "title": "Best healthcare architects in Palm Beach, Florida",
+      "card": "Clinics, hospitals, and healthcare buildings.",
+      "summary": "Recorded work includes HSS Medical & Surgical Center, South Florida Proton Therapy Institute. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "aha-alfonso-hernandez-architect",
+          "evidence": "HSS Medical & Surgical Center, a completed healthcare project.",
+          "projectName": "HSS Medical & Surgical Center",
+          "projectUrl": "https://www.aha-wpb.com/projects/hss-medical-surgical-center"
+        },
+        {
+          "slug": "stantec-west-palm-beach",
+          "evidence": "South Florida Proton Therapy Institute, a completed cancer treatment center in Delray Beach.",
+          "projectName": "South Florida Proton Therapy Institute",
+          "projectUrl": "https://www.stantec.com/en/projects/united-states-projects/s/south-florida-proton-therapy-institute"
+        }
+      ]
+    },
+    {
+      "id": "education-civic",
+      "crumb": "Education and civic",
+      "title": "Best education and civic architects in Palm Beach, Florida",
+      "card": "Schools, universities, libraries, and public buildings.",
+      "summary": "Recorded work includes Palm Beach Atlantic University, Manatee Lagoon, Palm Beach County School District Facilities, Lemon Bay High School. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "leo-a-daly-west-palm-beach",
+          "evidence": "Palm Beach Atlantic University, a completed education or civic project.",
+          "projectName": "Palm Beach Atlantic University",
+          "projectUrl": "https://leoadaly.com/news/miami-dade-school-of-justice-aia-palm-beach-honor-award"
+        },
+        {
+          "slug": "song-and-associates",
+          "evidence": "Manatee Lagoon, a completed education or civic project.",
+          "projectName": "Manatee Lagoon",
+          "projectUrl": "https://www.songandassociates.com/projects-1-1"
+        },
+        {
+          "slug": "reg-architects",
+          "evidence": "Palm Beach County School District Facilities, a completed education or civic project.",
+          "projectName": "Palm Beach County School District Facilities",
+          "projectUrl": "https://www.regarchitects.com/portfolio-item/pbc-school-district/"
+        },
+        {
+          "slug": "pbk-west-palm-beach",
+          "evidence": "Lemon Bay High School, a completed education or civic project.",
+          "projectName": "Lemon Bay High School",
+          "projectUrl": "https://pbk.com/project/lemon-bay-high-school/"
+        },
+        {
+          "slug": "pgal-boca-raton",
+          "evidence": "City of Boca Raton Downtown Library, a completed education or civic project.",
+          "projectName": "City of Boca Raton Downtown Library",
+          "projectUrl": "https://www.pgal.com/portfolio/city-of-boca-raton-downtown-library/"
+        },
+        {
+          "slug": "affiniti-architects",
+          "evidence": "Palm Beach Synagogue, a completed education or civic project.",
+          "projectName": "Palm Beach Synagogue",
+          "projectUrl": "https://affinitiarchitects.com/portfolio/palm-beach-synagogue/"
+        },
+        {
+          "slug": "stantec-west-palm-beach",
+          "evidence": "Palm Beach Atlantic University Student Housing, a completed student residence in West Palm Beach.",
+          "projectName": "Palm Beach Atlantic University Student Housing",
+          "projectUrl": "https://www.stantec.com/en/projects/united-states-projects/p/palm-beach-atlantic-university-student-housing"
+        }
+      ]
+    }
+  ]
+}

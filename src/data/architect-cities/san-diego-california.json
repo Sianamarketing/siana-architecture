@@ -1,0 +1,659 @@
+{
+  "slug": "san-diego-california",
+  "city": "San Diego",
+  "region": "California",
+  "regionCode": "CA",
+  "edition": "2026",
+  "checked": "29 December 2026",
+  "title": "Best architects in San Diego, California",
+  "summary": "22 practices with a recorded office for San Diego, California are on this guide. Category pages list firms with a named completed project in that kind of work.",
+  "placeLine": "San Diego, California, with houses, workplaces, clinics, schools, and interiors among the recorded work.",
+  "sourcesNote": "Firms were checked on 29 December 2026. A practice is listed only with a street or office address, a named principal or practice lead, and a named completed project on a project page. Registration is marked not verified unless a license record was checked. A category is listed only with a named completed project. License records can be searched at the California Architects Board license lookup. Project photographs are not shown.",
+  "licenseSearchUrl": "https://www.cab.ca.gov/consumers/license_lookup.shtml",
+  "licenseSearchLabel": "California Architects Board license lookup",
+  "listed": true,
+  "shortlist": [
+    "safdie-rabines-architects",
+    "carrier-johnson-culture",
+    "platt-whitelaw-architects",
+    "studio-e-architects",
+    "delawie",
+    "lpa-design-studios-san-diego",
+    "is-architecture",
+    "jonathan-segal-faia",
+    "basile-studio"
+  ],
+  "hashRedirects": {
+    "residential": "residential",
+    "commercial": "commercial",
+    "healthcare": "healthcare",
+    "interiors": "interior-design"
+  },
+  "firms": [
+    {
+      "slug": "safdie-rabines-architects",
+      "name": "Safdie Rabines Architects",
+      "website": "https://www.safdierabines.com/",
+      "summary": "Taal Safdie, FAIA and Ricardo Rabines, FAIA (Founding Principals) is named on the practice pages. Office recorded at 925 Fort Stockton Drive, San Diego, CA 92103.",
+      "office": "925 Fort Stockton Drive, San Diego, CA 92103",
+      "officeSourceUrl": "https://www.safdierabines.com/contact/",
+      "locality": "San Diego",
+      "postalCode": "92103",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "carrier-johnson-culture",
+      "name": "Carrier Johnson + CULTURE",
+      "website": "https://carrierjohnson.com/",
+      "summary": "The San Diego office is named on the practice pages. Office recorded at 185 F Street, Suite 500, San Diego, CA 92101.",
+      "office": "185 F Street, Suite 500, San Diego, CA 92101",
+      "officeSourceUrl": "https://carrierjohnson.com/contact/",
+      "locality": "San Diego",
+      "postalCode": "92101",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "platt-whitelaw-architects",
+      "name": "Platt/Whitelaw Architects",
+      "website": "https://plattwhitelaw.com/",
+      "summary": "Alison Whitelaw, FAIA and Naveen Waney, AIA (Principals) is named on the practice pages. Office recorded at 2251 San Diego Avenue, Suite B-250, San Diego, CA 92110.",
+      "office": "2251 San Diego Avenue, Suite B-250, San Diego, CA 92110",
+      "officeSourceUrl": "https://plattwhitelaw.com/contact/",
+      "locality": "San Diego",
+      "postalCode": "92110",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "studio-e-architects",
+      "name": "Studio E Architects",
+      "website": "https://www.studioearchitects.com/",
+      "summary": "Eric Naslund, FAIA and John Sheehan, AIA (Principals) is named on the practice pages. Office recorded at 450 B Street, Suite 325, San Diego, CA 92101.",
+      "office": "450 B Street, Suite 325, San Diego, CA 92101",
+      "officeSourceUrl": "https://www.studioearchitects.com/contact/",
+      "locality": "San Diego",
+      "postalCode": "92101",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "delawie",
+      "name": "Delawie",
+      "website": "https://www.delawie.com/",
+      "summary": "The San Diego office is named on the practice pages. Office recorded at 1515 Morena Blvd, San Diego, CA 92110.",
+      "office": "1515 Morena Blvd, San Diego, CA 92110",
+      "officeSourceUrl": "https://www.delawie.com/contact/",
+      "locality": "San Diego",
+      "postalCode": "92110",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "lpa-design-studios-san-diego",
+      "name": "LPA Design Studios (San Diego)",
+      "website": "https://lpadesignstudios.com/locations/san-diego",
+      "summary": "The San Diego office is named on the practice pages. Office recorded at 2765 Truxtun Road, San Diego, CA 92106.",
+      "office": "2765 Truxtun Road, San Diego, CA 92106",
+      "officeSourceUrl": "https://lpadesignstudios.com/locations/san-diego",
+      "locality": "San Diego",
+      "postalCode": "92106",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "is-architecture",
+      "name": "IS Architecture",
+      "website": "https://isarchitecture.com/",
+      "summary": "Ione R. Stiegler, FAIA (Founder and Principal) is named on the practice pages. Office recorded at 5645 La Jolla Blvd., La Jolla, CA 92037.",
+      "office": "5645 La Jolla Blvd., La Jolla, CA 92037",
+      "officeSourceUrl": "https://isarchitecture.com/contact/",
+      "locality": "San Diego",
+      "postalCode": "92037",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "jonathan-segal-faia",
+      "name": "Jonathan Segal FAIA",
+      "website": "https://www.jonathansegalarchitect.com/",
+      "summary": "Jonathan Segal, FAIA (Founder and Principal) is named on the practice pages. Office recorded at 6110 Camino De La Costa, La Jolla, CA 92037.",
+      "office": "6110 Camino De La Costa, La Jolla, CA 92037",
+      "officeSourceUrl": "https://www.jonathansegalarchitect.com/contact",
+      "locality": "San Diego",
+      "postalCode": "92037",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "basile-studio",
+      "name": "BASILE Studio",
+      "website": "https://www.basilestudio.com/",
+      "summary": "Paul Basile (Founder and Principal) is named on the practice pages. Office recorded at 840 11th Ave, San Diego, CA 92101.",
+      "office": "840 11th Ave, San Diego, CA 92101",
+      "officeSourceUrl": "https://www.basilestudio.com/contact",
+      "locality": "San Diego",
+      "postalCode": "92101",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "mw-steele-group",
+      "name": "M.W. Steele Group",
+      "website": "https://www.mwsteele.com/",
+      "summary": "Mark Steele, FAIA (Founder and Principal) is named on the practice pages. Office recorded at 448 W Market Street, Suite 202, San Diego, CA 92101.",
+      "office": "448 W Market Street, Suite 202, San Diego, CA 92101",
+      "officeSourceUrl": "https://www.mwsteele.com/contact",
+      "locality": "San Diego",
+      "postalCode": "92101",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "tucker-sadler-architects",
+      "name": "Tucker Sadler Architects",
+      "website": "https://www.tuckersadler.com/",
+      "summary": "Greg Mueller, AIA (CEO and Principal) is named on the practice pages. Office recorded at 1747 Hancock Street, Suite A, San Diego, CA 92101.",
+      "office": "1747 Hancock Street, Suite A, San Diego, CA 92101",
+      "officeSourceUrl": "https://www.tuckersadler.com/contact",
+      "locality": "San Diego",
+      "postalCode": "92101",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "domusstudio-architecture",
+      "name": "Domusstudio Architecture",
+      "website": "https://domusstudio.com/",
+      "summary": "David Pfeifer, AIA and Wayne Holtan, AIA (Principals) is named on the practice pages. Office recorded at 2800 Third Avenue, San Diego, CA 92103.",
+      "office": "2800 Third Avenue, San Diego, CA 92103",
+      "officeSourceUrl": "https://domusstudio.com/contact/",
+      "locality": "San Diego",
+      "postalCode": "92103",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "co-architects-san-diego",
+      "name": "CO Architects (San Diego)",
+      "website": "https://coarchitects.com/",
+      "summary": "The San Diego office is named on the practice pages. Office recorded at 101 West Broadway, Suite 1130, San Diego, CA 92101.",
+      "office": "101 West Broadway, Suite 1130, San Diego, CA 92101",
+      "officeSourceUrl": "https://coarchitects.com/practice/contact",
+      "locality": "San Diego",
+      "postalCode": "92101",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "gensler-san-diego",
+      "name": "Gensler (San Diego)",
+      "website": "https://www.gensler.com/offices/san-diego",
+      "summary": "The San Diego office is named on the practice pages. Office recorded at 225 Broadway, Suite 100, San Diego, CA 92101.",
+      "office": "225 Broadway, Suite 100, San Diego, CA 92101",
+      "officeSourceUrl": "https://www.gensler.com/offices/san-diego",
+      "locality": "San Diego",
+      "postalCode": "92101",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "perkins-will-san-diego",
+      "name": "Perkins&Will (San Diego)",
+      "website": "https://perkinswill.com/studio/san-diego/",
+      "summary": "The San Diego office is named on the practice pages. Office recorded at 1420 Kettner Blvd, Suite 510, San Diego, CA 92101.",
+      "office": "1420 Kettner Blvd, Suite 510, San Diego, CA 92101",
+      "officeSourceUrl": "https://perkinswill.com/studio/san-diego/",
+      "locality": "San Diego",
+      "postalCode": "92101",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "cannondesign-san-diego",
+      "name": "CannonDesign (San Diego)",
+      "website": "https://www.cannondesign.com/contact/san-diego",
+      "summary": "The San Diego office is named on the practice pages. Office recorded at 797 J. St., San Diego, CA 92101.",
+      "office": "797 J. St., San Diego, CA 92101",
+      "officeSourceUrl": "https://www.cannondesign.com/contact/san-diego",
+      "locality": "San Diego",
+      "postalCode": "92101",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "hdr-san-diego",
+      "name": "HDR (San Diego)",
+      "website": "https://www.hdrinc.com/locations/US/California/San%20Diego",
+      "summary": "The San Diego office is named on the practice pages. Office recorded at 591 Camino de la Reina, Suite 300, San Diego, CA 92108.",
+      "office": "591 Camino de la Reina, Suite 300, San Diego, CA 92108",
+      "officeSourceUrl": "https://www.hdrinc.com/locations/US/California/San%20Diego",
+      "locality": "San Diego",
+      "postalCode": "92108",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "hmc-architects-san-diego",
+      "name": "HMC Architects (San Diego)",
+      "website": "https://hmcarchitects.com/contact/",
+      "summary": "Brian Staton, AIA (President and CEO) is named on the practice pages. Office recorded at 201 Lomas Santa Fe Drive, Suite 200, Solana Beach, CA 92075.",
+      "office": "201 Lomas Santa Fe Drive, Suite 200, Solana Beach, CA 92075",
+      "officeSourceUrl": "https://hmcarchitects.com/contact/",
+      "locality": "San Diego",
+      "postalCode": "92075",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "miller-hull-partnership-san-diego",
+      "name": "The Miller Hull Partnership (San Diego)",
+      "website": "https://millerhull.com/connect/studios/",
+      "summary": "The San Diego office is named on the practice pages. Office recorded at 4980 North Harbor Drive, Suite 100, San Diego, CA 92106.",
+      "office": "4980 North Harbor Drive, Suite 100, San Diego, CA 92106",
+      "officeSourceUrl": "https://millerhull.com/connect/studios/",
+      "locality": "San Diego",
+      "postalCode": "92106",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "ware-malcomb-san-diego",
+      "name": "Ware Malcomb (San Diego)",
+      "website": "https://waremalcomb.com/locations/san-diego/",
+      "summary": "The San Diego office is named on the practice pages. Office recorded at 3911 Sorrento Valley Blvd., Suite 120, San Diego, CA 92121.",
+      "office": "3911 Sorrento Valley Blvd., Suite 120, San Diego, CA 92121",
+      "officeSourceUrl": "https://waremalcomb.com/locations/san-diego/",
+      "locality": "San Diego",
+      "postalCode": "92121",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "rob-wellington-quigley",
+      "name": "Rob Wellington Quigley, FAIA",
+      "website": "https://site.robquigley.com/",
+      "summary": "Rob Wellington Quigley, FAIA is named on the practice pages. Office recorded at 416 13th Street, San Diego, CA 92101.",
+      "office": "416 13th Street, San Diego, CA 92101",
+      "officeSourceUrl": "https://site.robquigley.com/",
+      "locality": "San Diego",
+      "postalCode": "92101",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "bnim-san-diego",
+      "name": "BNIM (San Diego)",
+      "website": "https://www.bnim.com/locations/san-diego/",
+      "summary": "The San Diego office is named on the practice pages. Office recorded at 845 15th Street, Suite 103, San Diego, CA 92101.",
+      "office": "845 15th Street, Suite 103, San Diego, CA 92101",
+      "officeSourceUrl": "https://www.bnim.com/news/bnim-san-diego-moves-to-makers-quarter-block-d/",
+      "locality": "San Diego",
+      "postalCode": "92101",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    }
+  ],
+  "categories": [
+    {
+      "id": "residential",
+      "crumb": "Residential",
+      "title": "Best residential architects in San Diego, California",
+      "card": "Houses, apartments, and residential buildings.",
+      "summary": "Houses, apartments, and residential buildings. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "safdie-rabines-architects",
+          "evidence": "Observatory House, a completed residential project.",
+          "projectName": "Observatory House",
+          "projectUrl": "https://www.dwell.com/home/observatory-house-02e01cfc"
+        },
+        {
+          "slug": "carrier-johnson-culture",
+          "evidence": "5th Ave Promenade, a completed residential project.",
+          "projectName": "5th Ave Promenade",
+          "projectUrl": "https://carrierjohnson.com/work/5th-ave-promenade/"
+        },
+        {
+          "slug": "studio-e-architects",
+          "evidence": "Celadon at 9th & Broadway, a completed residential project.",
+          "projectName": "Celadon at 9th & Broadway",
+          "projectUrl": "https://www.studioearchitects.com/work/celadon-at-9th-broadway/"
+        },
+        {
+          "slug": "is-architecture",
+          "evidence": "Loch Crane Residence, a completed residential project.",
+          "projectName": "Loch Crane Residence",
+          "projectUrl": "https://isarchitecture.com/loch-crane-residence/"
+        },
+        {
+          "slug": "jonathan-segal-faia",
+          "evidence": "Park & Polk, a completed residential project.",
+          "projectName": "Park & Polk",
+          "projectUrl": "https://www.jonathansegalarchitect.com/park-and-polk"
+        },
+        {
+          "slug": "gensler-san-diego",
+          "evidence": "One Paseo, a completed residential project.",
+          "projectName": "One Paseo",
+          "projectUrl": "https://www.gensler.com/projects/one-paseo"
+        },
+        {
+          "slug": "perkins-will-san-diego",
+          "evidence": "UC San Diego Pepper Canyon West Student Housing, a completed residential project.",
+          "projectName": "UC San Diego Pepper Canyon West Student Housing",
+          "projectUrl": "https://perkinswill.com/project/university-of-california-san-diego-pepper-canyon-west-student-housing/"
+        },
+        {
+          "slug": "miller-hull-partnership-san-diego",
+          "evidence": "IDEA1, a completed residential project.",
+          "projectName": "IDEA1",
+          "projectUrl": "https://millerhull.com/project/idea1"
+        }
+      ]
+    },
+    {
+      "id": "commercial",
+      "crumb": "Commercial",
+      "title": "Best commercial architects in San Diego, California",
+      "card": "Offices, hotels, shops, and workplace buildings.",
+      "summary": "Offices, hotels, shops, and workplace buildings. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "carrier-johnson-culture",
+          "evidence": "Town and Country Resort, a completed commercial project.",
+          "projectName": "Town and Country Resort",
+          "projectUrl": "https://carrierjohnson.com/work/town-and-country/"
+        },
+        {
+          "slug": "delawie",
+          "evidence": "Coast Air Center Hangar & Flight School, a completed commercial project.",
+          "projectName": "Coast Air Center Hangar & Flight School",
+          "projectUrl": "https://www.delawie.com/portfolio/coast-air-center-hangar-flight-school/"
+        },
+        {
+          "slug": "lpa-design-studios-san-diego",
+          "evidence": "One La Jolla Center, a completed commercial project.",
+          "projectName": "One La Jolla Center",
+          "projectUrl": "https://lpadesignstudios.com/projects/one-la-jolla-center"
+        },
+        {
+          "slug": "jonathan-segal-faia",
+          "evidence": "The Q, a completed commercial project.",
+          "projectName": "The Q",
+          "projectUrl": "https://www.jonathansegalarchitect.com/the-q"
+        },
+        {
+          "slug": "basile-studio",
+          "evidence": "The Nolen, a completed commercial project.",
+          "projectName": "The Nolen",
+          "projectUrl": "https://www.basilestudio.com/nolen"
+        },
+        {
+          "slug": "gensler-san-diego",
+          "evidence": "Aperture Del Mar, a completed commercial project.",
+          "projectName": "Aperture Del Mar",
+          "projectUrl": "https://www.gensler.com/projects/aperture-del-mar"
+        },
+        {
+          "slug": "perkins-will-san-diego",
+          "evidence": "Headquarters Point, a completed commercial project.",
+          "projectName": "Headquarters Point",
+          "projectUrl": "https://perkinswill.com/project/headquarters-point/"
+        },
+        {
+          "slug": "miller-hull-partnership-san-diego",
+          "evidence": "IDEA1, a completed commercial project.",
+          "projectName": "IDEA1",
+          "projectUrl": "https://millerhull.com/project/idea1"
+        },
+        {
+          "slug": "ware-malcomb-san-diego",
+          "evidence": "Vista Sorrento Labs, a completed commercial project.",
+          "projectName": "Vista Sorrento Labs",
+          "projectUrl": "https://waremalcomb.com/projects/vista-sorrento-labs/"
+        },
+        {
+          "slug": "bnim-san-diego",
+          "evidence": "Makers Quarter Block D, a completed commercial project.",
+          "projectName": "Makers Quarter Block D",
+          "projectUrl": "https://www.bnim.com/projects/makers-quarter-block-d/"
+        }
+      ]
+    },
+    {
+      "id": "interior-design",
+      "crumb": "Interior design",
+      "title": "Best interior designers in San Diego, California",
+      "card": "Practices with a named completed interior project.",
+      "summary": "Practices with a named completed interior project. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "carrier-johnson-culture",
+          "evidence": "Town and Country Resort, a completed interior project.",
+          "projectName": "Town and Country Resort",
+          "projectUrl": "https://carrierjohnson.com/work/town-and-country/"
+        },
+        {
+          "slug": "delawie",
+          "evidence": "Knauss Center for Business Education, a completed interior project.",
+          "projectName": "Knauss Center for Business Education",
+          "projectUrl": "https://www.delawie.com/portfolio/knauss-center-for-business-education/"
+        },
+        {
+          "slug": "lpa-design-studios-san-diego",
+          "evidence": "One La Jolla Center, a completed interior project.",
+          "projectName": "One La Jolla Center",
+          "projectUrl": "https://lpadesignstudios.com/projects/one-la-jolla-center"
+        },
+        {
+          "slug": "basile-studio",
+          "evidence": "The Nolen, a completed interior project.",
+          "projectName": "The Nolen",
+          "projectUrl": "https://www.basilestudio.com/nolen"
+        },
+        {
+          "slug": "gensler-san-diego",
+          "evidence": "Aperture Del Mar, a completed interior project.",
+          "projectName": "Aperture Del Mar",
+          "projectUrl": "https://www.gensler.com/projects/aperture-del-mar"
+        },
+        {
+          "slug": "perkins-will-san-diego",
+          "evidence": "Franklin Antonio Hall, UC San Diego, a completed interior project.",
+          "projectName": "Franklin Antonio Hall, UC San Diego",
+          "projectUrl": "https://perkinswill.com/project/franklin-antonio-hall-university-of-california-san-diego/"
+        },
+        {
+          "slug": "ware-malcomb-san-diego",
+          "evidence": "Vista Sorrento Labs, a completed interior project.",
+          "projectName": "Vista Sorrento Labs",
+          "projectUrl": "https://waremalcomb.com/projects/vista-sorrento-labs/"
+        },
+        {
+          "slug": "bnim-san-diego",
+          "evidence": "Housing and Community Development Office Renovation, a completed interior project.",
+          "projectName": "Housing and Community Development Office Renovation",
+          "projectUrl": "https://www.bnim.com/projects/housing-and-community-development-office-renovation/"
+        }
+      ]
+    },
+    {
+      "id": "healthcare",
+      "crumb": "Healthcare",
+      "title": "Best healthcare architects in San Diego, California",
+      "card": "Clinics, hospitals, and healthcare buildings.",
+      "summary": "Clinics, hospitals, and healthcare buildings. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "delawie",
+          "evidence": "San Diego Mesa College Allied Health Center, a completed healthcare project.",
+          "projectName": "San Diego Mesa College Allied Health Center",
+          "projectUrl": "https://www.delawie.com/portfolio/san-diego-mesa-college-allied-health-center/"
+        },
+        {
+          "slug": "co-architects-san-diego",
+          "evidence": "UC San Diego Health Outpatient Pavilion, a completed healthcare project.",
+          "projectName": "UC San Diego Health Outpatient Pavilion",
+          "projectUrl": "https://coarchitects.com/projects/healthcare/uc-san-diego-health-outpatient-pavilion/"
+        },
+        {
+          "slug": "perkins-will-san-diego",
+          "evidence": "Center for Novel Therapeutics, a completed healthcare project.",
+          "projectName": "Center for Novel Therapeutics",
+          "projectUrl": "https://perkinswill.com/project/center-for-novel-therapeutics/"
+        },
+        {
+          "slug": "cannondesign-san-diego",
+          "evidence": "UCSD Jacobs Medical Center, a completed healthcare project.",
+          "projectName": "UCSD Jacobs Medical Center",
+          "projectUrl": "https://www.cannondesign.com/work/ucsd-jacobs-medical-center"
+        },
+        {
+          "slug": "hdr-san-diego",
+          "evidence": "Sharp Memorial Hospital, a completed healthcare project.",
+          "projectName": "Sharp Memorial Hospital",
+          "projectUrl": "https://www.hdrinc.com/portfolio/sharp-memorial-hospital"
+        },
+        {
+          "slug": "hmc-architects-san-diego",
+          "evidence": "County of San Diego North Coastal Live Well Health Center, a completed healthcare project.",
+          "projectName": "County of San Diego North Coastal Live Well Health Center",
+          "projectUrl": "https://hmcarchitects.com/portfolio/sustainability/the-county-of-san-diego-north-coastal-live-well-health-center/"
+        },
+        {
+          "slug": "ware-malcomb-san-diego",
+          "evidence": "Rady Children's Cerebral Palsy Center, a completed healthcare project.",
+          "projectName": "Rady Children's Cerebral Palsy Center",
+          "projectUrl": "https://waremalcomb.com/projects/rady-childrens-cerebral-palsy-center/"
+        }
+      ]
+    },
+    {
+      "id": "education-civic",
+      "crumb": "Education and civic",
+      "title": "Best education and civic architects in San Diego, California",
+      "card": "Schools, universities, libraries, and public buildings.",
+      "summary": "Schools, universities, libraries, and public buildings. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "carrier-johnson-culture",
+          "evidence": "San Diego Center for Children, a completed education or civic project.",
+          "projectName": "San Diego Center for Children",
+          "projectUrl": "https://carrierjohnson.com/work/san-diego-center-for-children/"
+        },
+        {
+          "slug": "platt-whitelaw-architects",
+          "evidence": "North Pacific Beach Lifeguard Station, a completed education or civic project.",
+          "projectName": "North Pacific Beach Lifeguard Station",
+          "projectUrl": "https://plattwhitelaw.com/portfolio-item/north-pacific-beach-lifeguard-station/"
+        },
+        {
+          "slug": "delawie",
+          "evidence": "Knauss Center for Business Education, a completed education or civic project.",
+          "projectName": "Knauss Center for Business Education",
+          "projectUrl": "https://www.delawie.com/portfolio/knauss-center-for-business-education/"
+        },
+        {
+          "slug": "lpa-design-studios-san-diego",
+          "evidence": "York Hall, UC San Diego, a completed education or civic project.",
+          "projectName": "York Hall, UC San Diego",
+          "projectUrl": "https://lpadesignstudios.com/projects/york-hall-ucsd"
+        },
+        {
+          "slug": "mw-steele-group",
+          "evidence": "Glickman Hillel Center at UCSD, a completed education or civic project.",
+          "projectName": "Glickman Hillel Center at UCSD",
+          "projectUrl": "https://www.mwsteele.com/community/glickman-hillel-center-ucsd"
+        },
+        {
+          "slug": "tucker-sadler-architects",
+          "evidence": "The Rady Shell at Jacobs Park, a completed education or civic project.",
+          "projectName": "The Rady Shell at Jacobs Park",
+          "projectUrl": "https://www.tuckersadler.com/projects/rady-shell"
+        },
+        {
+          "slug": "domusstudio-architecture",
+          "evidence": "St. Augustine High School, a completed education or civic project.",
+          "projectName": "St. Augustine High School",
+          "projectUrl": "https://domusstudio.com/portfolio/educational-architecture-st-augustine-high-school/"
+        },
+        {
+          "slug": "co-architects-san-diego",
+          "evidence": "UC San Diego Tata Hall for the Sciences, a completed education or civic project.",
+          "projectName": "UC San Diego Tata Hall for the Sciences",
+          "projectUrl": "https://coarchitects.com/projects/science-technology/uc-san-diego-tata-hall-for-the-sciences"
+        },
+        {
+          "slug": "perkins-will-san-diego",
+          "evidence": "Franklin Antonio Hall, UC San Diego, a completed education or civic project.",
+          "projectName": "Franklin Antonio Hall, UC San Diego",
+          "projectUrl": "https://perkinswill.com/project/franklin-antonio-hall-university-of-california-san-diego/"
+        },
+        {
+          "slug": "hdr-san-diego",
+          "evidence": "UC San Diego Centralized Research Services Facility, a completed education or civic project.",
+          "projectName": "UC San Diego Centralized Research Services Facility",
+          "projectUrl": "https://www.hdrinc.com/portfolio/uc-san-diego-centralized-research-services-facility"
+        },
+        {
+          "slug": "miller-hull-partnership-san-diego",
+          "evidence": "Del Mar Civic Center, a completed education or civic project.",
+          "projectName": "Del Mar Civic Center",
+          "projectUrl": "https://millerhull.com/project/del-mar-civic-center"
+        },
+        {
+          "slug": "rob-wellington-quigley",
+          "evidence": "The New Children's Museum, a completed education or civic project.",
+          "projectName": "The New Children's Museum",
+          "projectUrl": "https://site.robquigley.com/project/the-new-childrens-museum/"
+        }
+      ]
+    }
+  ]
+}

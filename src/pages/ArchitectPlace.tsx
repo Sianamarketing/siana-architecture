@@ -3,6 +3,7 @@ import NotFound from "@/pages/NotFound";
 import { CategoryCards, GuideShell, GuideSources, Shortlist } from "@/components/site/SpringfieldGuide";
 import {
   cityGuideBySlug,
+  cityHubIsIndexable,
   hashRedirect,
   hubSourceLinks,
   shortlistProfiles,
@@ -62,6 +63,7 @@ export default function ArchitectPlace() {
         { label: city.label },
       ]}
       jsonLd={jsonLd}
+      robots={cityHubIsIndexable(city) ? undefined : "noindex, follow"}
     >
       <Shortlist firms={firms} />
       <CategoryCards city={city} currentPath={city.path} />

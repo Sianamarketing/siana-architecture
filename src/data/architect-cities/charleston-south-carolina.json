@@ -1,0 +1,369 @@
+{
+  "slug": "charleston-south-carolina",
+  "city": "Charleston",
+  "region": "South Carolina",
+  "regionCode": "SC",
+  "edition": "2026",
+  "checked": "29 December 2026",
+  "title": "Best architects in Charleston, South Carolina",
+  "summary": "9 practices with a recorded office for Charleston, South Carolina are on this guide. Category pages list firms with a named completed project in that kind of work.",
+  "placeLine": "Charleston, South Carolina, with houses, workplaces, clinics, schools, and interiors among the recorded work.",
+  "sourcesNote": "Firms were checked on 29 December 2026. A practice is listed only with a street or office address, a named principal or practice lead, and a named completed project on a project page. Registration is marked not verified unless a license record was checked. A category is listed only with a named completed project. License records can be searched at the South Carolina LLR license lookup. Project photographs are not shown.",
+  "licenseSearchUrl": "https://verify.llronline.com/LicLookup/LookupMain.aspx",
+  "licenseSearchLabel": "South Carolina LLR license lookup",
+  "listed": true,
+  "shortlist": [
+    "ls3p-charleston",
+    "mcmillan-pazdan-smith-charleston",
+    "liollio-architecture",
+    "smha-charleston",
+    "bello-garris-architects",
+    "caplea-coe-architects",
+    "goff-dantonio-associates",
+    "greenbergfarrow-charleston",
+    "kevan-hoertdoerfer-architects"
+  ],
+  "hashRedirects": {
+    "residential": "residential",
+    "commercial": "commercial",
+    "healthcare": "healthcare",
+    "interiors": "interior-design"
+  },
+  "firms": [
+    {
+      "slug": "ls3p-charleston",
+      "name": "LS3P",
+      "website": "https://www.ls3p.com/ls3p-charleston/",
+      "summary": "The Charleston office is named on the practice pages. Office recorded at 205 1/2 King Street, Charleston, SC 29401.",
+      "office": "205 1/2 King Street, Charleston, SC 29401",
+      "officeSourceUrl": "https://www.ls3p.com/ls3p-charleston/",
+      "locality": "Charleston",
+      "postalCode": "29401",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "mcmillan-pazdan-smith-charleston",
+      "name": "McMillan Pazdan Smith Architecture",
+      "website": "https://www.mcmillanpazdansmith.com/locations/charleston/",
+      "summary": "The Charleston office is named on the practice pages. Office recorded at 850 Morrison Drive, Suite 600, Charleston, SC 29403.",
+      "office": "850 Morrison Drive, Suite 600, Charleston, SC 29403",
+      "officeSourceUrl": "https://www.mcmillanpazdansmith.com/locations/charleston/",
+      "locality": "Charleston",
+      "postalCode": "29403",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "liollio-architecture",
+      "name": "Liollio Architecture",
+      "website": "https://www.liollio.com/",
+      "summary": "Dinos Liollio, AIA (Principal) is named on the practice pages. Office recorded at 1640 Meeting Street Road, Suite 202, Charleston, SC 29405.",
+      "office": "1640 Meeting Street Road, Suite 202, Charleston, SC 29405",
+      "officeSourceUrl": "https://www.liollio.com/contact",
+      "locality": "Charleston",
+      "postalCode": "29405",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "smha-charleston",
+      "name": "Stubbs Muldrow Herin Architects (SMHa)",
+      "website": "https://www.smha.com/",
+      "summary": "Margie Longshore, AIA; Chris Altman, AIA; Billy Connell, AIA; Jeff Johnston, AIA is named on the practice pages. Office recorded at 400 Hibben Street, Suite 100, Mount Pleasant, SC 29464.",
+      "office": "400 Hibben Street, Suite 100, Mount Pleasant, SC 29464",
+      "officeSourceUrl": "https://www.smha.com/",
+      "locality": "Mount Pleasant",
+      "postalCode": "29464",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "bello-garris-architects",
+      "name": "Bello Garris Architects",
+      "website": "https://bellogarris.com/",
+      "summary": "Bello Garris Principals is named on the practice pages. Office recorded at 76 Spring Street, Charleston, SC 29403.",
+      "office": "76 Spring Street, Charleston, SC 29403",
+      "officeSourceUrl": "https://bellogarris.com/project/linguard-mixed-use/",
+      "locality": "Charleston",
+      "postalCode": "29403",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "caplea-coe-architects",
+      "name": "Caplea Coe Architects",
+      "website": "https://www.capleacoe.com/",
+      "summary": "The Charleston office is named on the practice pages. Office recorded at 1643 Means Street, Charleston, SC 29412.",
+      "office": "1643 Means Street, Charleston, SC 29412",
+      "officeSourceUrl": "https://www.capleacoe.com/about",
+      "locality": "Charleston",
+      "postalCode": "29412",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "goff-dantonio-associates",
+      "name": "Goff D'Antonio Associates",
+      "website": "https://www.goffdantonio.com/",
+      "summary": "Goff D'Antonio Partners is named on the practice pages. Office recorded at 34 Radcliffe Street, Charleston, SC 29403.",
+      "office": "34 Radcliffe Street, Charleston, SC 29403",
+      "officeSourceUrl": "https://www.goffdantonio.com/company",
+      "locality": "Charleston",
+      "postalCode": "29403",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "greenbergfarrow-charleston",
+      "name": "GreenbergFarrow",
+      "website": "https://greenbergfarrow.com/",
+      "summary": "The Charleston office is named on the practice pages. Office recorded at 22 Westedge Street, Suite 500, Charleston, SC 29403.",
+      "office": "22 Westedge Street, Suite 500, Charleston, SC 29403",
+      "officeSourceUrl": "https://greenbergfarrow.com/connect/",
+      "locality": "Charleston",
+      "postalCode": "29403",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "kevan-hoertdoerfer-architects",
+      "name": "Kevan Hoertdoerfer Architects",
+      "website": "https://hoertdoerferarchitects.com/",
+      "summary": "Kevan Hoertdoerfer, AIA (Principal) is named on the practice pages. Office recorded at 538 King Street, Charleston, SC 29403.",
+      "office": "538 King Street, Charleston, SC 29403",
+      "officeSourceUrl": "https://www.mapquest.com/us/south-carolina/kevan-hoertdoerfer-architects-350300481",
+      "locality": "Charleston",
+      "postalCode": "29403",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    }
+  ],
+  "categories": [
+    {
+      "id": "residential",
+      "crumb": "Residential",
+      "title": "Best residential architects in Charleston, South Carolina",
+      "card": "Houses, apartments, and residential buildings.",
+      "summary": "Houses, apartments, and residential buildings. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "ls3p-charleston",
+          "evidence": "Courier Square Phase 2, a completed residential project.",
+          "projectName": "Courier Square Phase 2",
+          "projectUrl": "https://www.ls3p.com/portfolio/courier-square-phase-2/"
+        },
+        {
+          "slug": "mcmillan-pazdan-smith-charleston",
+          "evidence": "City of Charleston Lowline Affordable Housing, a completed residential project.",
+          "projectName": "City of Charleston Lowline Affordable Housing",
+          "projectUrl": "https://www.mcmillanpazdansmith.com/project/city-of-charleston-lowline-affordable-housing/"
+        },
+        {
+          "slug": "liollio-architecture",
+          "evidence": "Josiah Smith Tennent House c.1859, a completed residential project.",
+          "projectName": "Josiah Smith Tennent House c.1859",
+          "projectUrl": "https://www.liollio.com/josiah-smith-tennent-house"
+        },
+        {
+          "slug": "bello-garris-architects",
+          "evidence": "Legare Street Residence, a completed residential project.",
+          "projectName": "Legare Street Residence",
+          "projectUrl": "https://bellogarris.com/project/legare-street-residence/"
+        },
+        {
+          "slug": "goff-dantonio-associates",
+          "evidence": "577 Meeting Street, a completed residential project.",
+          "projectName": "577 Meeting Street",
+          "projectUrl": "https://www.goffdantonio.com/work/residential/577-meeting-street"
+        },
+        {
+          "slug": "kevan-hoertdoerfer-architects",
+          "evidence": "SKY Residence, a completed residential project.",
+          "projectName": "SKY Residence",
+          "projectUrl": "https://hoertdoerferarchitects.com/dwell-magazines-big-idea-sky-residence/"
+        }
+      ]
+    },
+    {
+      "id": "commercial",
+      "crumb": "Commercial",
+      "title": "Best commercial architects in Charleston, South Carolina",
+      "card": "Offices, hotels, shops, and workplace buildings.",
+      "summary": "Offices, hotels, shops, and workplace buildings. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "ls3p-charleston",
+          "evidence": "The Nickel Hotel, a completed commercial project.",
+          "projectName": "The Nickel Hotel",
+          "projectUrl": "https://www.ls3p.com/portfolio/the-nickel/"
+        },
+        {
+          "slug": "mcmillan-pazdan-smith-charleston",
+          "evidence": "The Dewberry Hotel, a completed commercial project.",
+          "projectName": "The Dewberry Hotel",
+          "projectUrl": "https://www.mcmillanpazdansmith.com/project/the-dewberry-hotel/"
+        },
+        {
+          "slug": "liollio-architecture",
+          "evidence": "Brighton Park Swim Club at Nexton, a completed commercial project.",
+          "projectName": "Brighton Park Swim Club at Nexton",
+          "projectUrl": "https://www.liollio.com/brighton-park-swim-club"
+        },
+        {
+          "slug": "smha-charleston",
+          "evidence": "The Hub at Point Hope, a completed commercial project.",
+          "projectName": "The Hub at Point Hope",
+          "projectUrl": "https://www.smha.com/the-hub-at-point-hope"
+        },
+        {
+          "slug": "bello-garris-architects",
+          "evidence": "Linguard Mixed Use, a completed commercial project.",
+          "projectName": "Linguard Mixed Use",
+          "projectUrl": "https://bellogarris.com/project/linguard-mixed-use/"
+        },
+        {
+          "slug": "goff-dantonio-associates",
+          "evidence": "102 President Street, a completed commercial project.",
+          "projectName": "102 President Street",
+          "projectUrl": "https://www.goffdantonio.com/work/mixed-use/102-president-street"
+        },
+        {
+          "slug": "kevan-hoertdoerfer-architects",
+          "evidence": "Ink N Ivy, a completed commercial project.",
+          "projectName": "Ink N Ivy",
+          "projectUrl": "https://hoertdoerferarchitects.com/ink-n-ivy/"
+        }
+      ]
+    },
+    {
+      "id": "interior-design",
+      "crumb": "Interior design",
+      "title": "Best interior designers in Charleston, South Carolina",
+      "card": "Practices with a named completed interior project.",
+      "summary": "Practices with a named completed interior project. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "ls3p-charleston",
+          "evidence": "The Nickel Hotel, a completed interior project.",
+          "projectName": "The Nickel Hotel",
+          "projectUrl": "https://www.ls3p.com/portfolio/the-nickel/"
+        },
+        {
+          "slug": "mcmillan-pazdan-smith-charleston",
+          "evidence": "The Dewberry Hotel, a completed interior project.",
+          "projectName": "The Dewberry Hotel",
+          "projectUrl": "https://www.mcmillanpazdansmith.com/project/the-dewberry-hotel/"
+        },
+        {
+          "slug": "bello-garris-architects",
+          "evidence": "Legare Street Residence, a completed interior project.",
+          "projectName": "Legare Street Residence",
+          "projectUrl": "https://bellogarris.com/project/legare-street-residence/"
+        },
+        {
+          "slug": "goff-dantonio-associates",
+          "evidence": "Society Street Building, a completed interior project.",
+          "projectName": "Society Street Building",
+          "projectUrl": "https://www.goffdantonio.com/work/hospitality/society-street-building"
+        },
+        {
+          "slug": "kevan-hoertdoerfer-architects",
+          "evidence": "Ink N Ivy, a completed interior project.",
+          "projectName": "Ink N Ivy",
+          "projectUrl": "https://hoertdoerferarchitects.com/ink-n-ivy/"
+        }
+      ]
+    },
+    {
+      "id": "healthcare",
+      "crumb": "Healthcare",
+      "title": "Best healthcare architects in Charleston, South Carolina",
+      "card": "Clinics, hospitals, and healthcare buildings.",
+      "summary": "Clinics, hospitals, and healthcare buildings. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "ls3p-charleston",
+          "evidence": "MUSC Children's Health R. Keith Summey Medical Pavilion, a completed healthcare project.",
+          "projectName": "MUSC Children's Health R. Keith Summey Medical Pavilion",
+          "projectUrl": "https://www.ls3p.com/portfolio/musc-childrens-health-r-keith-summey-medical-pavilion/"
+        },
+        {
+          "slug": "mcmillan-pazdan-smith-charleston",
+          "evidence": "MUSC Health Clements Ferry Pavilion, a completed healthcare project.",
+          "projectName": "MUSC Health Clements Ferry Pavilion",
+          "projectUrl": "https://www.mcmillanpazdansmith.com/project/musc-health-clements-ferry-pavilion/"
+        },
+        {
+          "slug": "caplea-coe-architects",
+          "evidence": "SC DHEC Public Health & Environmental Lab, a completed healthcare project.",
+          "projectName": "SC DHEC Public Health & Environmental Lab",
+          "projectUrl": "https://www.capleacoe.com/public-health-lab"
+        },
+        {
+          "slug": "greenbergfarrow-charleston",
+          "evidence": "MUSC Concierge and Primary Care, a completed healthcare project.",
+          "projectName": "MUSC Concierge and Primary Care",
+          "projectUrl": "https://greenbergfarrow.com/project/musc-concierge-and-primary-care/"
+        }
+      ]
+    },
+    {
+      "id": "education-civic",
+      "crumb": "Education and civic",
+      "title": "Best education and civic architects in Charleston, South Carolina",
+      "card": "Schools, universities, libraries, and public buildings.",
+      "summary": "Schools, universities, libraries, and public buildings. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "ls3p-charleston",
+          "evidence": "Charleston County Teddie E. Pryor Social Services Building, a completed education or civic project.",
+          "projectName": "Charleston County Teddie E. Pryor Social Services Building",
+          "projectUrl": "https://www.ls3p.com/portfolio/charleston-county-teddie-e-pryor-social-services-building/"
+        },
+        {
+          "slug": "mcmillan-pazdan-smith-charleston",
+          "evidence": "Johns Island Library Renovation, a completed education or civic project.",
+          "projectName": "Johns Island Library Renovation",
+          "projectUrl": "https://www.mcmillanpazdansmith.com/johns-island-library-reopens-shows-off-renovations/"
+        },
+        {
+          "slug": "liollio-architecture",
+          "evidence": "The Citadel Daniel Library, a completed education or civic project.",
+          "projectName": "The Citadel Daniel Library",
+          "projectUrl": "https://www.liollio.com/citadel-daniel-library"
+        },
+        {
+          "slug": "smha-charleston",
+          "evidence": "Mount Pleasant Academy, a completed education or civic project.",
+          "projectName": "Mount Pleasant Academy",
+          "projectUrl": "https://www.smha.com/mount-pleasant-academy"
+        },
+        {
+          "slug": "caplea-coe-architects",
+          "evidence": "Charleston County Consolidated 911 & Emergency Operations Center, a completed education or civic project.",
+          "projectName": "Charleston County Consolidated 911 & Emergency Operations Center",
+          "projectUrl": "https://www.capleacoe.com/charleston-county-eoc"
+        }
+      ]
+    }
+  ]
+}

@@ -37,7 +37,7 @@ describe("published routes", () => {
     expect(sitemap).toContain("https://sianaarchitecture.com/d/architects/springfield-missouri/education-civic");
     expect(prerender).toContain("write(`/d/architects/${firm.slug}`");
     expect(prerender).toContain("category.path");
-    expect(seo).toContain("loadCityGuides()");
+    expect(seo).toContain("listedCityGuides()");
     for (const slug of ["baron-design-associates", "dake-wells-architecture", "andrea-nesbitt-designs"]) {
       expect(sitemap).toContain(`https://sianaarchitecture.com/d/architects/${slug}`);
     }

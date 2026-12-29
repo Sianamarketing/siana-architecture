@@ -1,0 +1,665 @@
+{
+  "slug": "austin-texas",
+  "city": "Austin",
+  "region": "Texas",
+  "regionCode": "TX",
+  "edition": "2026",
+  "checked": "29 December 2026",
+  "title": "Best architects in Austin, Texas",
+  "summary": "22 practices with a recorded office for Austin, Texas are on this guide. Category pages list firms with a named completed project in that kind of work.",
+  "placeLine": "Austin, Texas, with houses, workplaces, clinics, schools, and interiors among the recorded work.",
+  "sourcesNote": "Firms were checked on 29 December 2026. A practice is listed only with a street or office address, a named principal or practice lead, and a named completed project on a project page. Registration is marked not verified unless a license record was checked. A category is listed only with a named completed project. License records can be searched at the Texas Board of Architectural Examiners. Project photographs are not shown.",
+  "licenseSearchUrl": "https://www.tbae.texas.gov/",
+  "licenseSearchLabel": "Texas Board of Architectural Examiners",
+  "listed": true,
+  "shortlist": [
+    "perkins-and-will-austin",
+    "gensler-austin",
+    "hks-austin",
+    "stantec-austin",
+    "kirksey-architecture-austin",
+    "the-beck-group-austin",
+    "bsa-austin",
+    "bgk-architects",
+    "oconnell-robertson"
+  ],
+  "hashRedirects": {
+    "residential": "residential",
+    "commercial": "commercial",
+    "healthcare": "healthcare",
+    "interiors": "interior-design"
+  },
+  "firms": [
+    {
+      "slug": "perkins-and-will-austin",
+      "name": "Perkins&Will",
+      "website": "https://perkinswill.com/studio/austin/",
+      "summary": "The Austin office is named on the practice pages. Office recorded at 310 Comal Street, Suite 100, Austin, TX 78702.",
+      "office": "310 Comal Street, Suite 100, Austin, TX 78702",
+      "officeSourceUrl": "https://perkinswill.com/studio/austin/",
+      "locality": "Austin",
+      "postalCode": "78702",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "gensler-austin",
+      "name": "Gensler",
+      "website": "https://www.gensler.com/offices/austin",
+      "summary": "The Austin office is named on the practice pages. Office recorded at 1011 South Congress Avenue, Building 1, Suite 200, Austin, TX 78704.",
+      "office": "1011 South Congress Avenue, Building 1, Suite 200, Austin, TX 78704",
+      "officeSourceUrl": "https://www.gensler.com/offices/austin",
+      "locality": "Austin",
+      "postalCode": "78704",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "hks-austin",
+      "name": "HKS",
+      "website": "https://www.hksinc.com/our-offices/austin/",
+      "summary": "The Austin office is named on the practice pages. Office recorded at 98 San Jacinto Blvd, Suite 500, Austin, TX 78701.",
+      "office": "98 San Jacinto Blvd, Suite 500, Austin, TX 78701",
+      "officeSourceUrl": "https://www.hksinc.com/our-offices/austin/",
+      "locality": "Austin",
+      "postalCode": "78701",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "stantec-austin",
+      "name": "Stantec",
+      "website": "https://www.stantec.com/en/offices/united-states-locations/texas-offices/austin-6th-street-texas-office",
+      "summary": "The Austin office is named on the practice pages. Office recorded at 200 West 6th Street, Suite 1800, Austin, TX 78701.",
+      "office": "200 West 6th Street, Suite 1800, Austin, TX 78701",
+      "officeSourceUrl": "https://www.stantec.com/en/offices/united-states-locations/texas-offices/austin-6th-street-texas-office",
+      "locality": "Austin",
+      "postalCode": "78701",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "kirksey-architecture-austin",
+      "name": "Kirksey Architecture",
+      "website": "https://www.kirksey.com/contact",
+      "summary": "The Austin office is named on the practice pages. Office recorded at 1023 Springdale Road, Building 11A, Austin, TX 78721.",
+      "office": "1023 Springdale Road, Building 11A, Austin, TX 78721",
+      "officeSourceUrl": "https://www.kirksey.com/contact",
+      "locality": "Austin",
+      "postalCode": "78721",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "the-beck-group-austin",
+      "name": "The Beck Group",
+      "website": "https://www.beckgroup.com/locations/austin/",
+      "summary": "Ryan Therrell, Regional Director is named on the practice pages. Office recorded at 1401 East 6th Street, Building 1, Suite 500, Austin, TX 78702.",
+      "office": "1401 East 6th Street, Building 1, Suite 500, Austin, TX 78702",
+      "officeSourceUrl": "https://www.beckgroup.com/contact/",
+      "locality": "Austin",
+      "postalCode": "78702",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "bsa-austin",
+      "name": "BSA",
+      "website": "https://www.bsadesign.com/healthcare-architecture-firm-in-austin-tx/",
+      "summary": "The Austin office is named on the practice pages. Office recorded at 1600 S. 1st Street, Suite 150, Austin, TX 78704.",
+      "office": "1600 S. 1st Street, Suite 150, Austin, TX 78704",
+      "officeSourceUrl": "https://www.bsadesign.com/healthcare-architecture-firm-in-austin-tx/",
+      "locality": "Austin",
+      "postalCode": "78704",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "bgk-architects",
+      "name": "BGK Architects",
+      "website": "https://www.bgkarchitects.com/",
+      "summary": "The Austin office is named on the practice pages. Office recorded at 1224 East 12th Street, Suite 320, Austin, TX 78702.",
+      "office": "1224 East 12th Street, Suite 320, Austin, TX 78702",
+      "officeSourceUrl": "https://www.bgkarchitects.com/contact",
+      "locality": "Austin",
+      "postalCode": "78702",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "oconnell-robertson",
+      "name": "O'Connell Robertson",
+      "website": "https://oconnellrobertson.com/",
+      "summary": "The Austin office is named on the practice pages. Office recorded at 811 Barton Springs Road, Suite 900, Austin, TX 78704.",
+      "office": "811 Barton Springs Road, Suite 900, Austin, TX 78704",
+      "officeSourceUrl": "https://oconnellrobertson.com/contact-us/",
+      "locality": "Austin",
+      "postalCode": "78704",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "lake-flato-austin",
+      "name": "Lake|Flato Architects",
+      "website": "https://www.lakeflato.com/",
+      "summary": "Ted Flato, FAIA and David Lake, FAIA is named on the practice pages. Office recorded at 1224 East 12th Street, Suite 412, Austin, TX 78702.",
+      "office": "1224 East 12th Street, Suite 412, Austin, TX 78702",
+      "officeSourceUrl": "https://www.lakeflato.com/contact/",
+      "locality": "Austin",
+      "postalCode": "78702",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "miro-rivera-architects",
+      "name": "Miró Rivera Architects",
+      "website": "https://www.mirorivera.com/",
+      "summary": "Juan Miró, FAIA and Miguel Rivera, FAIA is named on the practice pages. Office recorded at 505 Powell Street, Austin, TX 78703.",
+      "office": "505 Powell Street, Austin, TX 78703",
+      "officeSourceUrl": "https://www.mirorivera.com/contact",
+      "locality": "Austin",
+      "postalCode": "78703",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "pfluger-architects",
+      "name": "Pfluger Architects",
+      "website": "https://pflugerarchitects.com/",
+      "summary": "Rory Estes (Austin Studio Leader) is named on the practice pages. Office recorded at 3232 E. Cesar Chavez Street, Suite 2-240, Austin, TX 78702.",
+      "office": "3232 E. Cesar Chavez Street, Suite 2-240, Austin, TX 78702",
+      "officeSourceUrl": "https://pflugerarchitects.com/contact/",
+      "locality": "Austin",
+      "postalCode": "78702",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "mckinney-york-architects",
+      "name": "McKinney York Architects",
+      "website": "https://www.mckinneyyork.com/",
+      "summary": "Heather McKinney, FAIA and Michelle Rossomando, AIA is named on the practice pages. Office recorded at 1301 East 7th Street, Austin, TX 78702.",
+      "office": "1301 East 7th Street, Austin, TX 78702",
+      "officeSourceUrl": "https://www.mckinneyyork.com/contact/",
+      "locality": "Austin",
+      "postalCode": "78702",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "clayton-korte",
+      "name": "Clayton Korte",
+      "website": "https://claytonkorte.com/",
+      "summary": "Paul Clayton, AIA and Brian Korte, FAIA is named on the practice pages. Office recorded at 2201 N. Lamar Boulevard, Austin, TX 78705.",
+      "office": "2201 N. Lamar Boulevard, Austin, TX 78705",
+      "officeSourceUrl": "https://claytonkorte.com/contact/",
+      "locality": "Austin",
+      "postalCode": "78705",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "studio8-architects",
+      "name": "Studio8 Architects",
+      "website": "https://studio8architects.com/",
+      "summary": "The Austin office is named on the practice pages. Office recorded at 206 E. 9th Street, Suite 1800, Austin, TX 78701.",
+      "office": "206 E. 9th Street, Suite 1800, Austin, TX 78701",
+      "officeSourceUrl": "https://aiaaustin.org/architects/studio8-architects/",
+      "locality": "Austin",
+      "postalCode": "78701",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "michael-hsu-office-of-architecture",
+      "name": "Michael Hsu Office of Architecture",
+      "website": "https://hsuoffice.com/",
+      "summary": "Michael Hsu, FAIA (Founder) is named on the practice pages. Office recorded at 826 Houston Street, Suite 100, Austin, TX 78756.",
+      "office": "826 Houston Street, Suite 100, Austin, TX 78756",
+      "officeSourceUrl": "https://hsuoffice.com/contact/",
+      "locality": "Austin",
+      "postalCode": "78756",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "rhode-partners",
+      "name": "Rhode Partners",
+      "website": "https://www.rhodepartners.com/",
+      "summary": "Brett Rhode (Founding Principal) is named on the practice pages. Office recorded at 515 Congress Avenue, Suite 1600, Austin, TX 78701.",
+      "office": "515 Congress Avenue, Suite 1600, Austin, TX 78701",
+      "officeSourceUrl": "https://www.rhodepartners.com/contact",
+      "locality": "Austin",
+      "postalCode": "78701",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "dick-clark-associates",
+      "name": "Dick Clark + Associates",
+      "website": "https://dcarch.com/",
+      "summary": "Mark Vornberg, AIA and Kevin DeBriyn, AIA is named on the practice pages. Office recorded at 2422 E. 7th Street, Suite 300, Austin, TX 78702.",
+      "office": "2422 E. 7th Street, Suite 300, Austin, TX 78702",
+      "officeSourceUrl": "https://dcarch.com/contact/",
+      "locality": "Austin",
+      "postalCode": "78702",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "alterstudio-architecture",
+      "name": "Alterstudio Architecture",
+      "website": "https://alterstudio.net/",
+      "summary": "Kevin Alter, Ernesto Cragnolino, and Tim Whitehill is named on the practice pages. Office recorded at 1801 Lavaca Street, Suite 106, Austin, TX 78701.",
+      "office": "1801 Lavaca Street, Suite 106, Austin, TX 78701",
+      "officeSourceUrl": "https://alterstudio.net/contact",
+      "locality": "Austin",
+      "postalCode": "78701",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "matt-fajkus-architecture",
+      "name": "Matt Fajkus Architecture",
+      "website": "https://www.mfarchitecture.com/",
+      "summary": "Matt Fajkus, AIA (Principal) is named on the practice pages. Office recorded at 708 Colorado Street, Austin, TX 78701.",
+      "office": "708 Colorado Street, Austin, TX 78701",
+      "officeSourceUrl": "https://www.mfarchitecture.com/contact",
+      "locality": "Austin",
+      "postalCode": "78701",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "webber-studio",
+      "name": "Webber + Studio",
+      "website": "https://webberstudio.com/",
+      "summary": "David Webber, AIA (Principal) is named on the practice pages. Office recorded at 1220 Lavaca Street, Austin, TX 78701.",
+      "office": "1220 Lavaca Street, Austin, TX 78701",
+      "officeSourceUrl": "https://webberstudio.com/contact/",
+      "locality": "Austin",
+      "postalCode": "78701",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "a-parallel-architecture",
+      "name": "A Parallel Architecture",
+      "website": "https://www.aparallel.com/",
+      "summary": "Eric Barth and Ryan Burke is named on the practice pages. Office recorded at 1204 E. Cesar Chavez Street, Suite A, Austin, TX 78702.",
+      "office": "1204 E. Cesar Chavez Street, Suite A, Austin, TX 78702",
+      "officeSourceUrl": "https://www.aparallel.com/contact",
+      "locality": "Austin",
+      "postalCode": "78702",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    }
+  ],
+  "categories": [
+    {
+      "id": "residential",
+      "crumb": "Residential",
+      "title": "Best residential architects in Austin, Texas",
+      "card": "Houses, apartments, and residential buildings.",
+      "summary": "Houses, apartments, and residential buildings. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "perkins-and-will-austin",
+          "evidence": "Union on 24th, a completed residential project.",
+          "projectName": "Union on 24th",
+          "projectUrl": "https://perkinswill.com/project/union-on-24th/"
+        },
+        {
+          "slug": "lake-flato-austin",
+          "evidence": "House Zero, a completed residential project.",
+          "projectName": "House Zero",
+          "projectUrl": "https://www.lakeflato.com/project/house-zero/"
+        },
+        {
+          "slug": "miro-rivera-architects",
+          "evidence": "Westridge Residence, a completed residential project.",
+          "projectName": "Westridge Residence",
+          "projectUrl": "https://www.mirorivera.com/westridge-residence"
+        },
+        {
+          "slug": "mckinney-york-architects",
+          "evidence": "Rollingwood Residence, a completed residential project.",
+          "projectName": "Rollingwood Residence",
+          "projectUrl": "https://www.mckinneyyork.com/work/rollingwood-residence/"
+        },
+        {
+          "slug": "clayton-korte",
+          "evidence": "Rolling Hills Residence at Wildcat Hollow, a completed residential project.",
+          "projectName": "Rolling Hills Residence at Wildcat Hollow",
+          "projectUrl": "https://claytonkorte.com/project/wildcat-hollow-residence/"
+        },
+        {
+          "slug": "michael-hsu-office-of-architecture",
+          "evidence": "Greenbelt Residence, a completed residential project.",
+          "projectName": "Greenbelt Residence",
+          "projectUrl": "https://hsuoffice.com/catalogue/greenbelt-residence/"
+        },
+        {
+          "slug": "rhode-partners",
+          "evidence": "Villas on 24th, a completed residential project.",
+          "projectName": "Villas on 24th",
+          "projectUrl": "https://www.rhodepartners.com/villas-on-24th"
+        },
+        {
+          "slug": "dick-clark-associates",
+          "evidence": "007 House, a completed residential project.",
+          "projectName": "007 House",
+          "projectUrl": "https://dcarch.com/work/007-house-folts/"
+        },
+        {
+          "slug": "alterstudio-architecture",
+          "evidence": "Barton Hills Residence, a completed residential project.",
+          "projectName": "Barton Hills Residence",
+          "projectUrl": "https://alterstudio.net/work/barton-hills-residence"
+        },
+        {
+          "slug": "matt-fajkus-architecture",
+          "evidence": "Vaulted House, a completed residential project.",
+          "projectName": "Vaulted House",
+          "projectUrl": "https://www.mfarchitecture.com/work-vaulted-house"
+        },
+        {
+          "slug": "webber-studio",
+          "evidence": "North Hills Drive Residence, a completed residential project.",
+          "projectName": "North Hills Drive Residence",
+          "projectUrl": "https://webberstudio.com/projects/north-hills-drive-residence/"
+        },
+        {
+          "slug": "a-parallel-architecture",
+          "evidence": "Terrace Mountain Residence, a completed residential project.",
+          "projectName": "Terrace Mountain Residence",
+          "projectUrl": "https://www.aparallel.com/residential/projects/terrace-mountain-residence"
+        }
+      ]
+    },
+    {
+      "id": "commercial",
+      "crumb": "Commercial",
+      "title": "Best commercial architects in Austin, Texas",
+      "card": "Offices, hotels, shops, and workplace buildings.",
+      "summary": "Offices, hotels, shops, and workplace buildings. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "perkins-and-will-austin",
+          "evidence": "Orrick Law Office, a completed commercial project.",
+          "projectName": "Orrick Law Office",
+          "projectUrl": "https://perkinswill.com/project/orrick-law-office/"
+        },
+        {
+          "slug": "gensler-austin",
+          "evidence": "Fairmont Austin, a completed commercial project.",
+          "projectName": "Fairmont Austin",
+          "projectUrl": "https://www.gensler.com/projects/fairmont-austin-hotel"
+        },
+        {
+          "slug": "stantec-austin",
+          "evidence": "Ottobock US Headquarters, a completed commercial project.",
+          "projectName": "Ottobock US Headquarters",
+          "projectUrl": "https://www.stantec.com/en/projects/united-states-projects/o/ottobock-us-headquarters"
+        },
+        {
+          "slug": "kirksey-architecture-austin",
+          "evidence": "The Domain, a completed commercial project.",
+          "projectName": "The Domain",
+          "projectUrl": "https://www.kirksey.com/projects/the-domain"
+        },
+        {
+          "slug": "lake-flato-austin",
+          "evidence": "Hotel Magdalena, a completed commercial project.",
+          "projectName": "Hotel Magdalena",
+          "projectUrl": "https://www.lakeflato.com/project/hotel-magdalena/"
+        },
+        {
+          "slug": "clayton-korte",
+          "evidence": "Seaholm Power Plant, a completed commercial project.",
+          "projectName": "Seaholm Power Plant",
+          "projectUrl": "https://claytonkorte.com/project/seaholm-power-plant/"
+        },
+        {
+          "slug": "studio8-architects",
+          "evidence": "7700 Parmer Campus Masterplan, a completed commercial project.",
+          "projectName": "7700 Parmer Campus Masterplan",
+          "projectUrl": "https://studio8architects.com/projects/7700-parmer-campus-masterplan/"
+        },
+        {
+          "slug": "michael-hsu-office-of-architecture",
+          "evidence": "8VC Headquarters, a completed commercial project.",
+          "projectName": "8VC Headquarters",
+          "projectUrl": "https://hsuoffice.com/catalogue/8vc-headquarters/"
+        },
+        {
+          "slug": "rhode-partners",
+          "evidence": "Icon, a completed commercial project.",
+          "projectName": "Icon",
+          "projectUrl": "https://www.rhodepartners.com/icon"
+        },
+        {
+          "slug": "dick-clark-associates",
+          "evidence": "The Oasis, a completed commercial project.",
+          "projectName": "The Oasis",
+          "projectUrl": "https://dcarch.com/work/the-oasis/"
+        }
+      ]
+    },
+    {
+      "id": "interior-design",
+      "crumb": "Interior design",
+      "title": "Best interior designers in Austin, Texas",
+      "card": "Practices with a named completed interior project.",
+      "summary": "Practices with a named completed interior project. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "perkins-and-will-austin",
+          "evidence": "Perkins&Will Austin Studio, a completed interior project.",
+          "projectName": "Perkins&Will Austin Studio",
+          "projectUrl": "https://perkinswill.com/project/our-austin-studio/"
+        },
+        {
+          "slug": "gensler-austin",
+          "evidence": "NVIDIA Austin, a completed interior project.",
+          "projectName": "NVIDIA Austin",
+          "projectUrl": "https://www.gensler.com/projects/nvidia-austin"
+        },
+        {
+          "slug": "stantec-austin",
+          "evidence": "Ottobock US Headquarters, a completed interior project.",
+          "projectName": "Ottobock US Headquarters",
+          "projectUrl": "https://www.stantec.com/en/projects/united-states-projects/o/ottobock-us-headquarters"
+        },
+        {
+          "slug": "lake-flato-austin",
+          "evidence": "Hotel Magdalena, a completed interior project.",
+          "projectName": "Hotel Magdalena",
+          "projectUrl": "https://www.lakeflato.com/project/hotel-magdalena/"
+        },
+        {
+          "slug": "clayton-korte",
+          "evidence": "Cosmic Saltillo, a completed interior project.",
+          "projectName": "Cosmic Saltillo",
+          "projectUrl": "https://claytonkorte.com/project/cosmic-saltillo/"
+        },
+        {
+          "slug": "studio8-architects",
+          "evidence": "Manifold & Gottesman, a completed interior project.",
+          "projectName": "Manifold & Gottesman",
+          "projectUrl": "https://studio8architects.com/bulletin/projects/manifold-gottesman/"
+        },
+        {
+          "slug": "michael-hsu-office-of-architecture",
+          "evidence": "8VC Headquarters, a completed interior project.",
+          "projectName": "8VC Headquarters",
+          "projectUrl": "https://hsuoffice.com/catalogue/8vc-headquarters/"
+        },
+        {
+          "slug": "dick-clark-associates",
+          "evidence": "Lonesome Dove, a completed interior project.",
+          "projectName": "Lonesome Dove",
+          "projectUrl": "https://dcarch.com/work/lonesome-dove/"
+        }
+      ]
+    },
+    {
+      "id": "healthcare",
+      "crumb": "Healthcare",
+      "title": "Best healthcare architects in Austin, Texas",
+      "card": "Clinics, hospitals, and healthcare buildings.",
+      "summary": "Clinics, hospitals, and healthcare buildings. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "hks-austin",
+          "evidence": "Dell Seton Medical Center at The University of Texas, a completed healthcare project.",
+          "projectName": "Dell Seton Medical Center at The University of Texas",
+          "projectUrl": "https://www.hksinc.com/what-we-do/projects/dell-seton-medical-center-at-the-university-of-texas/"
+        },
+        {
+          "slug": "stantec-austin",
+          "evidence": "Texas Children's Hospital North Austin Campus, a completed healthcare project.",
+          "projectName": "Texas Children's Hospital North Austin Campus",
+          "projectUrl": "https://www.stantec.com/en/projects/united-states-projects/t/texas-childrens-hospital-north-austin-campus"
+        },
+        {
+          "slug": "the-beck-group-austin",
+          "evidence": "Ascension Seton Medical Center Women's Hospital, a completed healthcare project.",
+          "projectName": "Ascension Seton Medical Center Women's Hospital",
+          "projectUrl": "https://www.beckgroup.com/projects/ascension-seton-medical-center/"
+        },
+        {
+          "slug": "bsa-austin",
+          "evidence": "Central Health Adaptive Reuse Healthcare Facility, a completed healthcare project.",
+          "projectName": "Central Health Adaptive Reuse Healthcare Facility",
+          "projectUrl": "https://www.bsadesign.com/project/adaptive-reuse-healthcare-design/"
+        },
+        {
+          "slug": "bgk-architects",
+          "evidence": "Central Health Hancock Headquarters & Multi-Service Clinic, a completed healthcare project.",
+          "projectName": "Central Health Hancock Headquarters & Multi-Service Clinic",
+          "projectUrl": "https://www.bgkarchitects.com/central-health-offices-central-clinic"
+        },
+        {
+          "slug": "oconnell-robertson",
+          "evidence": "Central Health Del Valle Campus, a completed healthcare project.",
+          "projectName": "Central Health Del Valle Campus",
+          "projectUrl": "https://oconnellrobertson.com/ocr-projects/central-health-del-valle-campus/"
+        },
+        {
+          "slug": "studio8-architects",
+          "evidence": "People's Community Clinic, a completed healthcare project.",
+          "projectName": "People's Community Clinic",
+          "projectUrl": "https://studio8architects.com/bulletin/peoples-community-clinic-doubles-patient-capacity-at-new-facility/"
+        }
+      ]
+    },
+    {
+      "id": "education-civic",
+      "crumb": "Education and civic",
+      "title": "Best education and civic architects in Austin, Texas",
+      "card": "Schools, universities, libraries, and public buildings.",
+      "summary": "Schools, universities, libraries, and public buildings. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "perkins-and-will-austin",
+          "evidence": "Eastside Early College High School, a completed education or civic project.",
+          "projectName": "Eastside Early College High School",
+          "projectUrl": "https://perkinswill.com/project/eastside-early-college-high-school/"
+        },
+        {
+          "slug": "gensler-austin",
+          "evidence": "Travis County Civil and Family Courts, a completed education or civic project.",
+          "projectName": "Travis County Civil and Family Courts",
+          "projectUrl": "https://www.gensler.com/projects/travis-county-civil-and-family-courthouse"
+        },
+        {
+          "slug": "stantec-austin",
+          "evidence": "Doss Elementary School, a completed education or civic project.",
+          "projectName": "Doss Elementary School",
+          "projectUrl": "https://www.stantec.com/en/projects/united-states-projects/d/doss-elementary-school"
+        },
+        {
+          "slug": "kirksey-architecture-austin",
+          "evidence": "Norman-Sims Elementary, a completed education or civic project.",
+          "projectName": "Norman-Sims Elementary",
+          "projectUrl": "https://www.kirksey.com/articles/norman-sims-elementary-first-project-to-receive-both-cidie-design-and-cidie-experience-certifications"
+        },
+        {
+          "slug": "lake-flato-austin",
+          "evidence": "University of Texas at Austin Harry Ransom Center, a completed education or civic project.",
+          "projectName": "University of Texas at Austin Harry Ransom Center",
+          "projectUrl": "https://www.lakeflato.com/project/ut-austin-harry-ransom-center/"
+        },
+        {
+          "slug": "miro-rivera-architects",
+          "evidence": "AISD Performing Arts Center, a completed education or civic project.",
+          "projectName": "AISD Performing Arts Center",
+          "projectUrl": "https://www.mirorivera.com/aisd-performing-arts-center"
+        },
+        {
+          "slug": "pfluger-architects",
+          "evidence": "San Gabriel Campus, a completed education or civic project.",
+          "projectName": "San Gabriel Campus",
+          "projectUrl": "https://pflugerarchitects.com/portfolio/san-gabriel-campus/"
+        },
+        {
+          "slug": "clayton-korte",
+          "evidence": "Kingsbury Commons at Pease Park, a completed education or civic project.",
+          "projectName": "Kingsbury Commons at Pease Park",
+          "projectUrl": "https://claytonkorte.com/project/kingsbury-commons-at-pease-park/"
+        },
+        {
+          "slug": "studio8-architects",
+          "evidence": "City of Austin Dougherty Arts Center, a completed education or civic project.",
+          "projectName": "City of Austin Dougherty Arts Center",
+          "projectUrl": "https://studio8architects.com/bulletin/projects/the-dougherty-arts-center/"
+        }
+      ]
+    }
+  ]
+}

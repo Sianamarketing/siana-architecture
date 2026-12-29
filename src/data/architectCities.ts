@@ -3,8 +3,9 @@
  * Add a city by dropping in another file that matches city-guide.schema.json.
  * A category is indexed only when it lists at least INDEXABLE_FIRM_COUNT firms.
  */
-import springfield from "@/data/architect-cities/springfield-missouri.json";
 import { profileBySlug, type ArchitectProfile } from "@/data/architectProfiles";
+
+const CITY_MODULES = import.meta.glob("@/data/architect-cities/*.json", { eager: true }) as Record<string, Omit<CityGuide, "path" | "label" | "categories"> & { categories: Omit<CityCategory, "path">[]; listed?: boolean; regionCode?: string }>;
 
 export const INDEXABLE_FIRM_COUNT = 3;
 
@@ -59,6 +60,8 @@ export interface CityGuide {
   sourcesNote: string;
   licenseSearchUrl: string;
   licenseSearchLabel: string;
+  regionCode?: string;
+  listed?: boolean;
   shortlist: string[];
   hashRedirects: Record<string, string>;
   firms: CityFirmRecord[];
@@ -85,7 +88,50 @@ function withPaths(raw: Omit<CityGuide, "path" | "label" | "categories"> & { cat
   };
 }
 
-export const CITY_GUIDES: CityGuide[] = [withPaths(springfield as Omit<CityGuide, "path" | "label" | "categories"> & { categories: Omit<CityCategory, "path">[] })];
+const CITY_ORDER = [
+  "springfield-missouri",
+  "miami-florida",
+  "palm-beach-florida",
+  "brooklyn-new-york",
+  "new-york-new-york",
+  "san-francisco-california",
+  "boston-massachusetts",
+  "dallas-texas",
+  "houston-texas",
+  "tucson-arizona",
+  "phoenix-arizona",
+  "los-angeles-california",
+  "san-diego-california",
+  "seattle-washington",
+  "portland-oregon",
+  "chicago-illinois",
+  "minneapolis-minnesota",
+  "pittsburgh-pennsylvania",
+  "philadelphia-pennsylvania",
+  "washington-dc",
+  "austin-texas",
+  "new-orleans-louisiana",
+  "charleston-south-carolina",
+  "savannah-georgia",
+];
+
+export const CITY_GUIDES: CityGuide[] = Object.entries(CITY_MODULES)
+  .filter(([path]) => !path.endsWith("city-guide.schema.json"))
+  .map(([, raw]) => withPaths(raw))
+  .sort((a, b) => CITY_ORDER.indexOf(a.slug) - CITY_ORDER.indexOf(b.slug));
+
+export function cityIsListed(city: CityGuide): boolean {
+  if (city.listed === false) return false;
+  return city.categories.some(categoryIsIndexable);
+}
+
+export function listedCityGuides(): CityGuide[] {
+  return CITY_GUIDES.filter(cityIsListed);
+}
+
+export function cityHubIsIndexable(city: CityGuide): boolean {
+  return city.categories.some(categoryIsIndexable);
+}
 
 export function cityGuideBySlug(slug: string | undefined): CityGuide | undefined {
   return CITY_GUIDES.find((city) => city.slug === slug);
@@ -100,7 +146,7 @@ export function categoryIsIndexable(category: CityCategory): boolean {
 }
 
 export function indexableCityPaths(): string[] {
-  return CITY_GUIDES.flatMap((city) => [
+  return listedCityGuides().flatMap((city) => [
     city.path,
     ...city.categories.filter(categoryIsIndexable).map((category) => category.path),
   ]);
@@ -132,7 +178,8 @@ export function registrationLine(firm: ArchitectProfile): string | null {
   const architect = firm.registration.find((item) => item.status.startsWith("Missouri registered architect: "));
   if (architect) return architect.status.replace("Missouri registered architect: ", "");
   const credential = firm.registration.find((item) => item.place === "Interior design credentials" || item.place === "Named architect");
-  return credential ? credential.status : firm.registration[0]?.status ?? null;
+  if (credential) return credential.status;
+  return firm.registration[0]?.status ?? null;
 }
 
 export function hashRedirect(city: CityGuide, hash: string): string | null {

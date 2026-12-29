@@ -1,0 +1,835 @@
+{
+  "slug": "san-francisco-california",
+  "city": "San Francisco",
+  "region": "California",
+  "regionCode": "CA",
+  "edition": "2026",
+  "checked": "29 December 2026",
+  "title": "Best architects in San Francisco, California",
+  "summary": "32 practices with a recorded office for San Francisco, California are on this guide. Category pages list firms with a named completed project in that kind of work.",
+  "placeLine": "San Francisco, California, with houses, workplaces, clinics, schools, and interiors among the recorded work.",
+  "sourcesNote": "Firms were checked on 29 December 2026. A practice is listed only with a street or office address, a named principal or practice lead, and a named completed project on a project page. Registration is marked not verified unless a license record was checked. A category is listed only with a named completed project. License records can be searched at the California Architects Board license lookup. Project photographs are not shown.",
+  "licenseSearchUrl": "https://www.cab.ca.gov/consumers/license_lookup.shtml",
+  "licenseSearchLabel": "California Architects Board license lookup",
+  "listed": true,
+  "shortlist": [
+    "walker-warner",
+    "jensen-architects",
+    "schwartz-and-architecture",
+    "john-maniscalco-architecture",
+    "butler-armsden-architects",
+    "studio-o-a",
+    "rapt-studio",
+    "cass-calder-smith",
+    "noz-design"
+  ],
+  "hashRedirects": {
+    "residential": "residential",
+    "commercial": "commercial",
+    "healthcare": "healthcare",
+    "interiors": "interior-design"
+  },
+  "firms": [
+    {
+      "slug": "walker-warner",
+      "name": "Walker Warner",
+      "website": "https://walkerwarner.com/",
+      "summary": "Brooks Walker, Greg Warner, Kathy Scott, and Mike McCabe (Partners) are named on the practice pages. Office recorded at 353 Sacramento Street, Suite 1000, San Francisco, CA 94111.",
+      "office": "353 Sacramento Street, Suite 1000, San Francisco, CA 94111",
+      "officeSourceUrl": "https://walkerwarner.com/about/",
+      "locality": "San Francisco",
+      "postalCode": "94111",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "jensen-architects",
+      "name": "Jensen Architects",
+      "website": "https://jensen-architects.com/",
+      "summary": "Mark Jensen, FAIA (Founder & Principal) is named on the practice pages. Office recorded at 180 Sansome Street, Suite 1500, San Francisco, CA 94104.",
+      "office": "180 Sansome Street, Suite 1500, San Francisco, CA 94104",
+      "officeSourceUrl": "https://jensen-architects.com/contact/",
+      "locality": "San Francisco",
+      "postalCode": "94104",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "schwartz-and-architecture",
+      "name": "S^A | Schwartz and Architecture",
+      "website": "https://www.s-a.us/",
+      "summary": "Neal Schwartz (Principal & CEO) is named on the practice pages. Office recorded at 860 Rhode Island Street, San Francisco, CA 94107.",
+      "office": "860 Rhode Island Street, San Francisco, CA 94107",
+      "officeSourceUrl": "https://www.architectmagazine.com/?p=118480",
+      "locality": "San Francisco",
+      "postalCode": "94107",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "john-maniscalco-architecture",
+      "name": "John Maniscalco Architecture",
+      "website": "https://johnmaniscalco.com/",
+      "summary": "John Patrick Maniscalco (Principal) is named on the practice pages. Office recorded at 442 Grove Street, San Francisco, CA 94102.",
+      "office": "442 Grove Street, San Francisco, CA 94102",
+      "officeSourceUrl": "https://search.dca.ca.gov/profile/600/C/25148/",
+      "locality": "San Francisco",
+      "postalCode": "94102",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "butler-armsden-architects",
+      "name": "Butler Armsden Architects",
+      "website": "https://www.butlerarmsden.com/",
+      "summary": "Chandra Campbell (CEO) and Catherine Armsden (Co-Founder) are named on the practice pages. Office recorded at 1420 Sutter Street, First Floor, San Francisco, CA 94109.",
+      "office": "1420 Sutter Street, First Floor, San Francisco, CA 94109",
+      "officeSourceUrl": "https://www.butlerarmsden.com/contact",
+      "locality": "San Francisco",
+      "postalCode": "94109",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "studio-o-a",
+      "name": "Studio O+A",
+      "website": "https://o-plus-a.com/",
+      "summary": "Primo Orpilla (Co-Founder & Principal) is named on the practice pages. Office recorded at 452 Tehama Street, San Francisco, CA 94103.",
+      "office": "452 Tehama Street, San Francisco, CA 94103",
+      "officeSourceUrl": "https://opengovus.com/san-francisco-business/0352143-01-001",
+      "locality": "San Francisco",
+      "postalCode": "94103",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "rapt-studio",
+      "name": "Rapt Studio",
+      "website": "https://raptstudio.com/",
+      "summary": "David Galullo (CEO & Chief Creative Officer) is named on the practice pages. Office recorded at 201 Post Street, Floor 7, San Francisco, CA 94108.",
+      "office": "201 Post Street, Floor 7, San Francisco, CA 94108",
+      "officeSourceUrl": "https://www.bizprofile.net/ca/san-francisco/rapt-studio-2",
+      "locality": "San Francisco",
+      "postalCode": "94108",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "cass-calder-smith",
+      "name": "Cass Calder Smith Architecture + Interiors",
+      "website": "https://www.casscaldersmith.com/",
+      "summary": "Cass Calder Smith (Founder & Principal) is named on the practice pages. Office recorded at 44 McLea Court, San Francisco, CA 94103.",
+      "office": "44 McLea Court, San Francisco, CA 94103",
+      "officeSourceUrl": "https://prospeo.io/c/cass-calder-smith",
+      "locality": "San Francisco",
+      "postalCode": "94103",
+      "registration": "Interior design credentials: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "noz-design",
+      "name": "Noz Design",
+      "website": "https://nozdesign.com/",
+      "summary": "Noz Nozawa (Founder & Principal) is named on the practice pages. Office recorded at 657 Fillmore Street, San Francisco, CA 94117.",
+      "office": "657 Fillmore Street, San Francisco, CA 94117",
+      "officeSourceUrl": "https://www.homeprosverified.com/california/san-francisco/decorators-designers-1/noz-design",
+      "locality": "San Francisco",
+      "postalCode": "94117",
+      "registration": "Interior design credentials: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "loczi-design",
+      "name": "LOCZI Design",
+      "website": "https://www.loczidesign.com/",
+      "summary": "Paige Loczi (Founder) is named on the practice pages. Office recorded at 2358 Pine Street, San Francisco, CA 94115.",
+      "office": "2358 Pine Street, San Francisco, CA 94115",
+      "officeSourceUrl": "https://www.gardenweb.com/professionals/interior-designers-and-decorators/loczi-design-pfvwus-pf~503390288",
+      "locality": "San Francisco",
+      "postalCode": "94115",
+      "registration": "Interior design credentials: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "ken-fulk",
+      "name": "Ken Fulk Inc.",
+      "website": "https://www.kenfulk.com/",
+      "summary": "Ken Fulk (Founder) is named on the practice pages. Office recorded at 310 7th Street, San Francisco, CA 94103.",
+      "office": "310 7th Street, San Francisco, CA 94103",
+      "officeSourceUrl": "https://opengovus.com/california-corporation/03678549",
+      "locality": "San Francisco",
+      "postalCode": "94103",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "bar-architects-interiors",
+      "name": "BAR Architects & Interiors",
+      "website": "https://www.bararch.com/",
+      "summary": "BAR Architects & Interiors Partnership (San Francisco HQ) is named on the practice pages. Office recorded at 77 Geary Street, Suite 200, San Francisco, CA 94108.",
+      "office": "77 Geary Street, Suite 200, San Francisco, CA 94108",
+      "officeSourceUrl": "https://www.bararch.com/connect",
+      "locality": "San Francisco",
+      "postalCode": "94108",
+      "registration": "Interior design credentials: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "studios-architecture",
+      "name": "STUDIOS Architecture",
+      "website": "https://studios.com/",
+      "summary": "STUDIOS Architecture San Francisco Studio Leadership is named on the practice pages. Office recorded at 501 Folsom Street, 3rd Floor, San Francisco, CA 94105.",
+      "office": "501 Folsom Street, 3rd Floor, San Francisco, CA 94105",
+      "officeSourceUrl": "https://studios.com/contact/",
+      "locality": "San Francisco",
+      "postalCode": "94105",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "gensler",
+      "name": "Gensler",
+      "website": "https://www.gensler.com/",
+      "summary": "Peter Weingarten (San Francisco Office Leadership) is named on the practice pages. Office recorded at 45 Fremont Street, Suite 1500, San Francisco, CA 94105.",
+      "office": "45 Fremont Street, Suite 1500, San Francisco, CA 94105",
+      "officeSourceUrl": "https://craft.co/gensler/locations",
+      "locality": "San Francisco",
+      "postalCode": "94105",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "wrns-studio",
+      "name": "WRNS Studio",
+      "website": "https://wrnsstudio.com/",
+      "summary": "Jeff Warner, John Ruffo, Sam Nunes, and Bryan Shiles (Founding Partners) are named on the practice pages. Office recorded at 501 Second Street, Suite 402, San Francisco, CA 94107.",
+      "office": "501 Second Street, Suite 402, San Francisco, CA 94107",
+      "officeSourceUrl": "https://www.cybo.com/US-biz/wrns-studio",
+      "locality": "San Francisco",
+      "postalCode": "94107",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "ehdd",
+      "name": "EHDD",
+      "website": "https://ehdd.com/",
+      "summary": "Founded by Joseph Esherick, FAIA (San Francisco Principal-led Practice) is named on the practice pages. Office recorded at 300 Montgomery Street, Suite 900, San Francisco, CA 94104.",
+      "office": "300 Montgomery Street, Suite 900, San Francisco, CA 94104",
+      "officeSourceUrl": "https://ehdd.com/contact/",
+      "locality": "San Francisco",
+      "postalCode": "94104",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "leddy-maytum-stacy-architects",
+      "name": "Leddy Maytum Stacy Architects",
+      "website": "https://lmsarch.com/",
+      "summary": "William Leddy, Marsha Maytum, and Richard Stacy (Founding Principals) are named on the practice pages. Office recorded at 1940 Bryant Street, San Francisco, CA 94110.",
+      "office": "1940 Bryant Street, San Francisco, CA 94110",
+      "officeSourceUrl": "https://www.bizprofile.net/ca/san-francisco/leddy-maytum-stacy-architects",
+      "locality": "San Francisco",
+      "postalCode": "94110",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "mark-cavagnero-associates",
+      "name": "Mark Cavagnero Associates",
+      "website": "https://www.cavagnero.com/",
+      "summary": "Mark Cavagnero, FAIA (Founding Principal) is named on the practice pages. Office recorded at 1045 Sansome Street, Suite 200, San Francisco, CA 94111.",
+      "office": "1045 Sansome Street, Suite 200, San Francisco, CA 94111",
+      "officeSourceUrl": "https://www.cavagnero.com/list/",
+      "locality": "San Francisco",
+      "postalCode": "94111",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "som",
+      "name": "Skidmore, Owings & Merrill (SOM)",
+      "website": "https://www.som.com/",
+      "summary": "SOM San Francisco Studio Partners is named on the practice pages. Office recorded at 1 Front Street, San Francisco, CA 94111.",
+      "office": "1 Front Street, San Francisco, CA 94111",
+      "officeSourceUrl": "https://opengovus.com/san-francisco-business/0026325-01-001",
+      "locality": "San Francisco",
+      "postalCode": "94111",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "smithgroup",
+      "name": "SmithGroup",
+      "website": "https://www.smithgroup.com/",
+      "summary": "SmithGroup San Francisco Office Leadership is named on the practice pages. Office recorded at 1 Embarcadero Center, San Francisco, CA 94111.",
+      "office": "1 Embarcadero Center, San Francisco, CA 94111",
+      "officeSourceUrl": "https://www.mapquest.com/us/california/smithgroup-458196264",
+      "locality": "San Francisco",
+      "postalCode": "94111",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "perkins-will",
+      "name": "Perkins&Will",
+      "website": "https://perkinswill.com/",
+      "summary": "Perkins&Will San Francisco Studio Leadership is named on the practice pages. Office recorded at 2 Bryant Street, Suite 300, San Francisco, CA 94105.",
+      "office": "2 Bryant Street, Suite 300, San Francisco, CA 94105",
+      "officeSourceUrl": "https://perkinswill.com/studio/san-francisco/",
+      "locality": "San Francisco",
+      "postalCode": "94105",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "hok",
+      "name": "HOK",
+      "website": "https://www.hok.com/",
+      "summary": "Belinda Young (Regional Leader of Healthcare, San Francisco) is named on the practice pages. Office recorded at 1 Bush Street, Suite 200, San Francisco, CA 94104.",
+      "office": "1 Bush Street, Suite 200, San Francisco, CA 94104",
+      "officeSourceUrl": "https://www.mapquest.com/us/california/hok-office-446529458",
+      "locality": "San Francisco",
+      "postalCode": "94104",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "stantec",
+      "name": "Stantec",
+      "website": "https://www.stantec.com/",
+      "summary": "Stantec San Francisco Architecture Leadership is named on the practice pages. Office recorded at 300 Montgomery Street, San Francisco, CA 94104.",
+      "office": "300 Montgomery Street, San Francisco, CA 94104",
+      "officeSourceUrl": "https://www.stantec.com/en/offices/united-states-locations/california-offices-filtered/san-francisco-california-office",
+      "locality": "San Francisco",
+      "postalCode": "94104",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "hdr",
+      "name": "HDR",
+      "website": "https://www.hdrinc.com/",
+      "summary": "HDR San Francisco Architecture Leadership is named on the practice pages. Office recorded at 201 California Street, Suite 1500, San Francisco, CA 94111.",
+      "office": "201 California Street, Suite 1500, San Francisco, CA 94111",
+      "officeSourceUrl": "https://opengovus.com/sam-entity/LHGNJPD7MRK1",
+      "locality": "San Francisco",
+      "postalCode": "94111",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "hga",
+      "name": "HGA",
+      "website": "https://hga.com/",
+      "summary": "HGA San Francisco Office Leadership is named on the practice pages. Office recorded at 222 Sutter Street, Suite 500, San Francisco, CA 94108.",
+      "office": "222 Sutter Street, Suite 500, San Francisco, CA 94108",
+      "officeSourceUrl": "https://hga.com/locations/",
+      "locality": "San Francisco",
+      "postalCode": "94108",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "nbbj",
+      "name": "NBBJ",
+      "website": "https://www.nbbj.com/",
+      "summary": "NBBJ San Francisco Office Leadership is named on the practice pages. Office recorded at 88 Kearny Street, Floor 9, San Francisco, CA 94108.",
+      "office": "88 Kearny Street, Floor 9, San Francisco, CA 94108",
+      "officeSourceUrl": "https://www.mapquest.com/us/california/nbbj-356341726",
+      "locality": "San Francisco",
+      "postalCode": "94108",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "zgf-architects",
+      "name": "ZGF Architects",
+      "website": "https://www.zgf.com/",
+      "summary": "ZGF San Francisco Partner Group is named on the practice pages. Office recorded at 444 Spear Street, Suite 213, San Francisco, CA 94105.",
+      "office": "444 Spear Street, Suite 213, San Francisco, CA 94105",
+      "officeSourceUrl": "https://www.zgf.com/contact",
+      "locality": "San Francisco",
+      "postalCode": "94105",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "gelfand-partners-architects",
+      "name": "Gelfand Partners Architects",
+      "website": "https://www.gelfand-partners.com/",
+      "summary": "Lisa Gelfand, FAIA (Founding Principal) is named on the practice pages. Office recorded at 165 10th Street, Suite 100, San Francisco, CA 94103.",
+      "office": "165 10th Street, Suite 100, San Francisco, CA 94103",
+      "officeSourceUrl": "https://opengovus.com/san-francisco-business/0310097-03-001",
+      "locality": "San Francisco",
+      "postalCode": "94103",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "feldman-architecture",
+      "name": "Feldman Architecture",
+      "website": "https://feldmanarchitecture.com/",
+      "summary": "San Francisco studio with Stone Villa, a completed house in the Santa Lucia Preserve.",
+      "office": "1648 Pacific Ave, Suite B, San Francisco, CA 94109",
+      "officeSourceUrl": "https://feldmanarchitecture.com/",
+      "locality": "San Francisco",
+      "postalCode": "94109",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "aidlin-darling-design",
+      "name": "Aidlin Darling Design",
+      "website": "https://aidlindarlingdesign.com/",
+      "summary": "San Francisco studio with Trestle Residence, a completed house in Northern California.",
+      "office": "500 3rd Street, Suite 410, San Francisco, CA 94107",
+      "officeSourceUrl": "https://aidlindarlingdesign.com/",
+      "locality": "San Francisco",
+      "postalCode": "94107",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "mork-ulnes-architects",
+      "name": "Mork-Ulnes Architects",
+      "website": "https://www.morkulnes.com/",
+      "summary": "Casper Mork-Ulnes is named on the practice pages. Office recorded at 1045 Sansome Street, Suite 402, San Francisco, CA 94111.",
+      "office": "1045 Sansome Street, Suite 402, San Francisco, CA 94111",
+      "officeSourceUrl": "https://www.morkulnes.com/",
+      "locality": "San Francisco",
+      "postalCode": "94111",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "handel-architects-san-francisco",
+      "name": "Handel Architects (San Francisco)",
+      "website": "https://handelarchitects.com/",
+      "summary": "Handel Architects San Francisco studio is named on the practice pages. Office recorded at 735 Market Street, 2nd Floor, San Francisco, CA 94103.",
+      "office": "735 Market Street, 2nd Floor, San Francisco, CA 94103",
+      "officeSourceUrl": "https://handelarchitects.com/contact",
+      "locality": "San Francisco",
+      "postalCode": "94103",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    }
+  ],
+  "categories": [
+    {
+      "id": "residential",
+      "crumb": "Residential",
+      "title": "Best residential architects in San Francisco, California",
+      "card": "Houses, apartments, and residential buildings.",
+      "summary": "Recorded work includes San Francisco Modern, Paradox House, Dolores Heights Residence, The Carriage House. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "walker-warner",
+          "evidence": "San Francisco Modern, a completed residential project.",
+          "projectName": "San Francisco Modern",
+          "projectUrl": "https://walkerwarner.com/work/view/san-francisco-modern/"
+        },
+        {
+          "slug": "schwartz-and-architecture",
+          "evidence": "Paradox House, a completed residential project.",
+          "projectName": "Paradox House",
+          "projectUrl": "https://residentialdesignmagazine.com/case-study-paradox-house-by-sa-schwartz-and-architecture/"
+        },
+        {
+          "slug": "john-maniscalco-architecture",
+          "evidence": "Dolores Heights Residence, a completed residential project.",
+          "projectName": "Dolores Heights Residence",
+          "projectUrl": "https://www.dezeen.com/2019/04/22/dolores-heights-residence-john-maniscalco-san-francisco/"
+        },
+        {
+          "slug": "butler-armsden-architects",
+          "evidence": "The Carriage House, a completed residential project.",
+          "projectName": "The Carriage House",
+          "projectUrl": "https://www.butlerarmsden.com/portfolio/the-carriage-house"
+        },
+        {
+          "slug": "cass-calder-smith",
+          "evidence": "Healdsburg Residence, a completed residential project.",
+          "projectName": "Healdsburg Residence",
+          "projectUrl": "https://www.casscaldersmith.com/residences/healdsburg-residence"
+        },
+        {
+          "slug": "bar-architects-interiors",
+          "evidence": "SSF Affordable Housing, a completed residential project.",
+          "projectName": "SSF Affordable Housing",
+          "projectUrl": "https://www.bararch.com/ssf-affordable-housing"
+        },
+        {
+          "slug": "leddy-maytum-stacy-architects",
+          "evidence": "Broadway Cove, a completed residential project.",
+          "projectName": "Broadway Cove",
+          "projectUrl": "https://www.archiscene.net/housing/broadway-cove-leddy-maytum-stacy-architects/"
+        },
+        {
+          "slug": "feldman-architecture",
+          "evidence": "Stone Villa, a completed house in the Santa Lucia Preserve near Carmel.",
+          "projectName": "Stone Villa",
+          "projectUrl": "https://feldmanarchitecture.com/project/stone-villa/"
+        },
+        {
+          "slug": "aidlin-darling-design",
+          "evidence": "Trestle Residence, a completed house in Northern California.",
+          "projectName": "Trestle Residence",
+          "projectUrl": "https://aidlindarlingdesign.com/projects/trestle-residence/"
+        },
+        {
+          "slug": "mork-ulnes-architects",
+          "evidence": "The Silver Lining House, a completed house in San Francisco.",
+          "projectName": "The Silver Lining House",
+          "projectUrl": "https://www.morkulnes.com/project/the-silver-lining-house"
+        }
+      ]
+    },
+    {
+      "id": "commercial",
+      "crumb": "Commercial",
+      "title": "Best commercial architects in San Francisco, California",
+      "card": "Offices, hotels, shops, and workplace buildings.",
+      "summary": "Recorded work includes Minnesota Street Project, Abstract Ventures, 147 South Park, Haynes Boone San Francisco. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "jensen-architects",
+          "evidence": "Minnesota Street Project, a completed commercial project.",
+          "projectName": "Minnesota Street Project",
+          "projectUrl": "https://jensen-architects.com/work/minnesota-street-project-2/"
+        },
+        {
+          "slug": "studio-o-a",
+          "evidence": "Abstract Ventures, a completed commercial project.",
+          "projectName": "Abstract Ventures",
+          "projectUrl": "https://o-plus-a.com/project/abstract-ventures/"
+        },
+        {
+          "slug": "cass-calder-smith",
+          "evidence": "147 South Park, a completed commercial project.",
+          "projectName": "147 South Park",
+          "projectUrl": "https://www.architecturepressrelease.com/gold-winner-147-south-park-cass-calder-smith-architecture-interiors/"
+        },
+        {
+          "slug": "studios-architecture",
+          "evidence": "Haynes Boone San Francisco, a completed commercial project.",
+          "projectName": "Haynes Boone San Francisco",
+          "projectUrl": "https://studios.com/haynes-boone-san-francisco.html"
+        },
+        {
+          "slug": "gensler",
+          "evidence": "Gensler San Francisco, a completed commercial project.",
+          "projectName": "Gensler San Francisco",
+          "projectUrl": "https://www.gensler.com/projects/gensler-san-francisco"
+        },
+        {
+          "slug": "wrns-studio",
+          "evidence": "Silicon Valley Campus, a completed commercial project.",
+          "projectName": "Silicon Valley Campus",
+          "projectUrl": "https://wrnsstudio.com/projects/silicon-valley-campus/"
+        },
+        {
+          "slug": "som",
+          "evidence": "49 South Van Ness, a completed commercial project.",
+          "projectName": "49 South Van Ness",
+          "projectUrl": "https://www.architecturalrecord.com/articles/16111-som-integrates-a-city-office-building-into-san-franciscos-urban-fabric"
+        },
+        {
+          "slug": "perkins-will",
+          "evidence": "580 Dubuque, a completed commercial project.",
+          "projectName": "580 Dubuque",
+          "projectUrl": "https://perkinswill.com/project/580-dubuque/"
+        },
+        {
+          "slug": "hok",
+          "evidence": "AstraZeneca South San Francisco Fit-Out, a completed commercial project.",
+          "projectName": "AstraZeneca South San Francisco Fit-Out",
+          "projectUrl": "https://www.hok.com/news/2019-02/astrazeneca-completes-leed-platinum-fit-out-of-leed-gold-building-in-south-san-francisco/"
+        },
+        {
+          "slug": "handel-architects-san-francisco",
+          "evidence": "531 Bryant, a completed office building in San Francisco.",
+          "projectName": "531 Bryant",
+          "projectUrl": "https://handelarchitects.com/project/531-bryant"
+        },
+        {
+          "slug": "mark-cavagnero-associates",
+          "evidence": "Investment Firm, a completed office interior in San Francisco.",
+          "projectName": "Investment Firm",
+          "projectUrl": "https://www.cavagnero.com/project/investment-firm-3/"
+        }
+      ]
+    },
+    {
+      "id": "interior-design",
+      "crumb": "Interior design",
+      "title": "Best interior designers in San Francisco, California",
+      "card": "Practices with a named completed interior project.",
+      "summary": "Recorded work includes Nob Hill Apartment, Slack Headquarters, Greylock Partners San Francisco Headquarters, 147 South Park. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "butler-armsden-architects",
+          "evidence": "Nob Hill Apartment, a completed interior project.",
+          "projectName": "Nob Hill Apartment",
+          "projectUrl": "https://www.butlerarmsden.com/portfolio/nob-hill-apartment"
+        },
+        {
+          "slug": "studio-o-a",
+          "evidence": "Slack Headquarters, a completed interior project.",
+          "projectName": "Slack Headquarters",
+          "projectUrl": "https://www.archdaily.com/922640/slack-headquarters-studio-o-plus-a"
+        },
+        {
+          "slug": "rapt-studio",
+          "evidence": "Greylock Partners San Francisco Headquarters, a completed interior project.",
+          "projectName": "Greylock Partners San Francisco Headquarters",
+          "projectUrl": "https://interiordesign.net/projects/greylock-partners-san-francisco-headquarters-by-rapt-studio/"
+        },
+        {
+          "slug": "cass-calder-smith",
+          "evidence": "147 South Park, a completed interior project.",
+          "projectName": "147 South Park",
+          "projectUrl": "https://www.architecturepressrelease.com/gold-winner-147-south-park-cass-calder-smith-architecture-interiors/"
+        },
+        {
+          "slug": "noz-design",
+          "evidence": "Avery SF, a completed interior project.",
+          "projectName": "Avery SF",
+          "projectUrl": "https://nozdesign.com/avery"
+        },
+        {
+          "slug": "loczi-design",
+          "evidence": "Mission Edwardian Deux, a completed interior project.",
+          "projectName": "Mission Edwardian Deux",
+          "projectUrl": "https://www.loczidesign.com/interior-design-portfolio"
+        },
+        {
+          "slug": "ken-fulk",
+          "evidence": "San Francisco High-Rise Apartment Building, a completed interior project.",
+          "projectName": "San Francisco High-Rise Apartment Building",
+          "projectUrl": "https://www.architecturaldigest.com/gallery/ken-fulk-designs-san-francisco-high-rise-apartment-building-for-silicon-valley-royalty"
+        },
+        {
+          "slug": "bar-architects-interiors",
+          "evidence": "One Hawthorne, a completed interior project.",
+          "projectName": "One Hawthorne",
+          "projectUrl": "https://www.bararch.com/one-hawthorne"
+        },
+        {
+          "slug": "studios-architecture",
+          "evidence": "SFMOMA Select Interiors & Visitor Experience, a completed interior project.",
+          "projectName": "SFMOMA Select Interiors & Visitor Experience",
+          "projectUrl": "https://studios.com/sfmoma-expansion-and-renovation.html"
+        },
+        {
+          "slug": "gensler",
+          "evidence": "San Francisco Visitor Information Center, a completed interior project.",
+          "projectName": "San Francisco Visitor Information Center",
+          "projectUrl": "https://www.gensler.com/projects/san-francisco-visitor-information-center"
+        },
+        {
+          "slug": "perkins-will",
+          "evidence": "South Park Venture Capital Firm, a completed interior project.",
+          "projectName": "South Park Venture Capital Firm",
+          "projectUrl": "https://perkinswill.com/project/south-park-venture-capital-firm/"
+        }
+      ]
+    },
+    {
+      "id": "healthcare",
+      "crumb": "Healthcare",
+      "title": "Best healthcare architects in San Francisco, California",
+      "card": "Clinics, hospitals, and healthcare buildings.",
+      "summary": "Recorded work includes Gateway Life Sciences, California Pacific Medical Center Van Ness Campus, UCSF Nancy Friend Pritzker Psychiatry Building, AstraZeneca West Coast Center. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "wrns-studio",
+          "evidence": "Gateway Life Sciences, a completed healthcare project.",
+          "projectName": "Gateway Life Sciences",
+          "projectUrl": "https://wrnsstudio.com/projects/gateway-life-sciences/"
+        },
+        {
+          "slug": "smithgroup",
+          "evidence": "California Pacific Medical Center Van Ness Campus, a completed healthcare project.",
+          "projectName": "California Pacific Medical Center Van Ness Campus",
+          "projectUrl": "https://www.smithgroup.com/projects/california-pacific-medical-center-van-ness-campus"
+        },
+        {
+          "slug": "perkins-will",
+          "evidence": "UCSF Nancy Friend Pritzker Psychiatry Building, a completed healthcare project.",
+          "projectName": "UCSF Nancy Friend Pritzker Psychiatry Building",
+          "projectUrl": "https://perkinswill.com/projects/health-education/"
+        },
+        {
+          "slug": "hok",
+          "evidence": "AstraZeneca West Coast Center, a completed healthcare project.",
+          "projectName": "AstraZeneca West Coast Center",
+          "projectUrl": "https://www.hok.com/news/2019-02/astrazeneca-completes-leed-platinum-fit-out-of-leed-gold-building-in-south-san-francisco/"
+        },
+        {
+          "slug": "stantec",
+          "evidence": "UCSF Bayfront Medical Building, a completed healthcare project.",
+          "projectName": "UCSF Bayfront Medical Building",
+          "projectUrl": "https://www.stantec.com/en/news/2024/stantec-designed-ucsf-bayfront-medical-building-opens-mission-bay-campus"
+        },
+        {
+          "slug": "hdr",
+          "evidence": "Sutter Health Santa Rosa Oncology and Infusion Clinic, a completed healthcare project.",
+          "projectName": "Sutter Health Santa Rosa Oncology and Infusion Clinic",
+          "projectUrl": "https://www.hdrinc.com/portfolio/sutter-health-santa-rosa-oncology-and-infusion-clinic"
+        },
+        {
+          "slug": "hga",
+          "evidence": "Santa Clara Valley Medical Center Behavioral Health Pavilion, a completed healthcare project.",
+          "projectName": "Santa Clara Valley Medical Center Behavioral Health Pavilion",
+          "projectUrl": "https://hga.com/hga-completes-new-behavioral-health-pavilion-at-santa-clara-valley-medical-center/"
+        },
+        {
+          "slug": "nbbj",
+          "evidence": "Ohana Behavioral Health Campus, a completed healthcare project.",
+          "projectName": "Ohana Behavioral Health Campus",
+          "projectUrl": "https://www.dezeen.com/2024/09/03/nbbj-ohana-behavioral-health-campus-california/"
+        },
+        {
+          "slug": "zgf-architects",
+          "evidence": "UCLA Center for Health Sciences South Tower Seismic Renovation, a completed healthcare project.",
+          "projectName": "UCLA Center for Health Sciences South Tower Seismic Renovation",
+          "projectUrl": "https://www.zgf.com/work/1017-university-of-california-los-angeles-center-for-health-sciences-south-tower-seismic-renovation"
+        }
+      ]
+    },
+    {
+      "id": "education-civic",
+      "crumb": "Education and civic",
+      "title": "Best education and civic architects in San Francisco, California",
+      "card": "Schools, universities, libraries, and public buildings.",
+      "summary": "Recorded work includes Sterne School, Monterey Bay Aquarium, San Francisco University High School Campus Expansion, Gene Friend Recreation Center. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "wrns-studio",
+          "evidence": "Sterne School, a completed education or civic project.",
+          "projectName": "Sterne School",
+          "projectUrl": "https://wrnsstudio.com/projects/sterne-school/"
+        },
+        {
+          "slug": "ehdd",
+          "evidence": "Monterey Bay Aquarium, a completed education or civic project.",
+          "projectName": "Monterey Bay Aquarium",
+          "projectUrl": "https://ehdd.com/project/monterey-bay-aquarium/"
+        },
+        {
+          "slug": "leddy-maytum-stacy-architects",
+          "evidence": "San Francisco University High School Campus Expansion, a completed education or civic project.",
+          "projectName": "San Francisco University High School Campus Expansion",
+          "projectUrl": "https://www.archpaper.com/2026/04/leddy-maytum-stacy-architects-san-francisco-university-high-school-campus/"
+        },
+        {
+          "slug": "mark-cavagnero-associates",
+          "evidence": "Gene Friend Recreation Center, a completed education or civic project.",
+          "projectName": "Gene Friend Recreation Center",
+          "projectUrl": "https://www.archpaper.com/2026/10/mark-cavagnero-associates-and-kuth-ranieri-architects-completed-gene-friend-recreation-center/"
+        },
+        {
+          "slug": "som",
+          "evidence": "San Francisco Civic Center Complex, a completed education or civic project.",
+          "projectName": "San Francisco Civic Center Complex",
+          "projectUrl": "https://www.som.com/projects/san-francisco-civic-center-complex/"
+        },
+        {
+          "slug": "smithgroup",
+          "evidence": "Sunnyvale Civic Center Campus, a completed education or civic project.",
+          "projectName": "Sunnyvale Civic Center Campus",
+          "projectUrl": "https://www.smithgroup.com/our-firm/locations/san-francisco"
+        },
+        {
+          "slug": "perkins-will",
+          "evidence": "Bay Area Metro Center, a completed education or civic project.",
+          "projectName": "Bay Area Metro Center",
+          "projectUrl": "https://perkinswill.com/project/bay-area-metro-center/"
+        },
+        {
+          "slug": "hga",
+          "evidence": "Santa Ana College Health Sciences Building, a completed education or civic project.",
+          "projectName": "Santa Ana College Health Sciences Building",
+          "projectUrl": "https://hga.com/hga-designed-health-sciences-building-elevates-santa-ana-college-with-flexible-spaces-for-practical-pedagogy/"
+        },
+        {
+          "slug": "zgf-architects",
+          "evidence": "UCSD Health Sciences Biomedical Research Facility, a completed education or civic project.",
+          "projectName": "UCSD Health Sciences Biomedical Research Facility",
+          "projectUrl": "https://www.zgf.com/work/1031-university-of-california-san-diego-health-sciences-biomedical-research-facility"
+        },
+        {
+          "slug": "gelfand-partners-architects",
+          "evidence": "San Francisco Schools (Mission High School & SFUSD), a completed education or civic project.",
+          "projectName": "San Francisco Schools (Mission High School & SFUSD)",
+          "projectUrl": "https://www.gelfand-partners.com/projects/mission-high/"
+        }
+      ]
+    }
+  ]
+}

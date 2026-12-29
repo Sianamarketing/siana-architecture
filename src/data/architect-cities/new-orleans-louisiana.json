@@ -1,0 +1,435 @@
+{
+  "slug": "new-orleans-louisiana",
+  "city": "New Orleans",
+  "region": "Louisiana",
+  "regionCode": "LA",
+  "edition": "2026",
+  "checked": "29 December 2026",
+  "title": "Best architects in New Orleans, Louisiana",
+  "summary": "12 practices with a recorded office for New Orleans, Louisiana are on this guide. Category pages list firms with a named completed project in that kind of work.",
+  "placeLine": "New Orleans, Louisiana, with houses, workplaces, clinics, schools, and interiors among the recorded work.",
+  "sourcesNote": "Firms were checked on 29 December 2026. A practice is listed only with a street or office address, a named principal or practice lead, and a named completed project on a project page. Registration is marked not verified unless a license record was checked. A category is listed only with a named completed project. License records can be searched at the Louisiana State Board of Architectural Examiners. Project photographs are not shown.",
+  "licenseSearchUrl": "https://www.lsbae.com/",
+  "licenseSearchLabel": "Louisiana State Board of Architectural Examiners",
+  "listed": true,
+  "shortlist": [
+    "eskewdumezripple",
+    "trapolin-peer-architects",
+    "manning-architects",
+    "mathes-brierre-architects",
+    "sizeler-thompson-brown-architects",
+    "concordia-new-orleans",
+    "office-of-jonathan-tate",
+    "nano-llc",
+    "farouki-farouki"
+  ],
+  "hashRedirects": {
+    "residential": "residential",
+    "commercial": "commercial",
+    "healthcare": "healthcare",
+    "interiors": "interior-design"
+  },
+  "firms": [
+    {
+      "slug": "eskewdumezripple",
+      "name": "EskewDumezRipple",
+      "website": "https://www.eskewdumezripple.com/",
+      "summary": "Steve Dumez, FAIA and Mark Ripple, FAIA is named on the practice pages. Office recorded at 400 Lafayette Street, Suite 300, New Orleans, LA 70130.",
+      "office": "400 Lafayette Street, Suite 300, New Orleans, LA 70130",
+      "officeSourceUrl": "https://www.eskewdumezripple.com/",
+      "locality": "New Orleans",
+      "postalCode": "70130",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "trapolin-peer-architects",
+      "name": "Trapolin-Peer Architects",
+      "website": "https://trapolinpeer.com/",
+      "summary": "Peter Trapolin, FAIA and Gabriel Virdure is named on the practice pages. Office recorded at 850 Tchoupitoulas Street, New Orleans, LA 70130.",
+      "office": "850 Tchoupitoulas Street, New Orleans, LA 70130",
+      "officeSourceUrl": "https://trapolinpeer.com/contact/",
+      "locality": "New Orleans",
+      "postalCode": "70130",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "manning-architects",
+      "name": "Manning Architects",
+      "website": "https://manning.xyz/",
+      "summary": "Raymond Manning, FAIA (Principal) is named on the practice pages. Office recorded at 650 Poydras Street, Suite 1250, New Orleans, LA 70130.",
+      "office": "650 Poydras Street, Suite 1250, New Orleans, LA 70130",
+      "officeSourceUrl": "https://manning.xyz/contact/",
+      "locality": "New Orleans",
+      "postalCode": "70130",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "mathes-brierre-architects",
+      "name": "Mathes Brierre Architects",
+      "website": "https://mathesbrierre.com/",
+      "summary": "The New Orleans office is named on the practice pages. Office recorded at 201 St. Charles Avenue, Suite 2200, New Orleans, LA 70170.",
+      "office": "201 St. Charles Avenue, Suite 2200, New Orleans, LA 70170",
+      "officeSourceUrl": "https://mathesbrierre.com/contact/",
+      "locality": "New Orleans",
+      "postalCode": "70170",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "sizeler-thompson-brown-architects",
+      "name": "Sizeler Thompson Brown Architects",
+      "website": "https://sizeler.com/",
+      "summary": "Sizeler Thompson Brown Partners is named on the practice pages. Office recorded at 300 Lafayette Street, Suite 200, New Orleans, LA 70130.",
+      "office": "300 Lafayette Street, Suite 200, New Orleans, LA 70130",
+      "officeSourceUrl": "https://sizeler.com/contact",
+      "locality": "New Orleans",
+      "postalCode": "70130",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "concordia-new-orleans",
+      "name": "Concordia",
+      "website": "https://concordia.com/",
+      "summary": "Steven B. Bingler (Founder) is named on the practice pages. Office recorded at 1610 Oretha Castle Haley Boulevard, Suite C, New Orleans, LA 70113.",
+      "office": "1610 Oretha Castle Haley Boulevard, Suite C, New Orleans, LA 70113",
+      "officeSourceUrl": "https://concordia.com/contact/",
+      "locality": "New Orleans",
+      "postalCode": "70113",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "office-of-jonathan-tate",
+      "name": "Office of Jonathan Tate (OJT)",
+      "website": "https://officejt.com/",
+      "summary": "Jonathan Tate (Principal) is named on the practice pages. Office recorded at 1075 Race Street, New Orleans, LA 70130.",
+      "office": "1075 Race Street, New Orleans, LA 70130",
+      "officeSourceUrl": "https://opengovus.com/sam-entity/DDSJAUJ22QW5",
+      "locality": "New Orleans",
+      "postalCode": "70130",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "nano-llc",
+      "name": "NANO LLC",
+      "website": "https://nanollc.net/",
+      "summary": "Terri Dreyer and Ian Dreyer is named on the practice pages. Office recorded at 2401 Bienville Street, New Orleans, LA 70119.",
+      "office": "2401 Bienville Street, New Orleans, LA 70119",
+      "officeSourceUrl": "https://nanollc.net/practice/",
+      "locality": "New Orleans",
+      "postalCode": "70119",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "farouki-farouki",
+      "name": "Farouki Farouki",
+      "website": "https://www.faroukifarouki.com/",
+      "summary": "Caroline Farouki and Sabri Farouki is named on the practice pages. Office recorded at 1218 Annunciation Street, Suite A, New Orleans, LA 70130.",
+      "office": "1218 Annunciation Street, Suite A, New Orleans, LA 70130",
+      "officeSourceUrl": "https://www.faroukifarouki.com/contact",
+      "locality": "New Orleans",
+      "postalCode": "70130",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "studio-west-new-orleans",
+      "name": "Studio West",
+      "website": "https://www.studiowest.design/",
+      "summary": "The New Orleans office is named on the practice pages. Office recorded at 2340 Dauphine Street, New Orleans, LA 70117.",
+      "office": "2340 Dauphine Street, New Orleans, LA 70117",
+      "officeSourceUrl": "https://www.studiowest.design/contact",
+      "locality": "New Orleans",
+      "postalCode": "70117",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "campo-architecture-new-orleans",
+      "name": "Campo Architecture & Interior Design",
+      "website": "https://www.jtcampo.com/",
+      "summary": "John T. Campo, AIA (Principal) is named on the practice pages. Office recorded at 400 Poydras Street, Suite 1410, New Orleans, LA 70130.",
+      "office": "400 Poydras Street, Suite 1410, New Orleans, LA 70130",
+      "officeSourceUrl": "https://www.jtcampo.com/contact",
+      "locality": "New Orleans",
+      "postalCode": "70130",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "studio-bka",
+      "name": "Studio BKA Architecture & Interiors",
+      "website": "https://www.studiobka.com/",
+      "summary": "Ben Allen, AIA and Kim Payne Allen is named on the practice pages. Office recorded at 1119 St. Mary Street, New Orleans, LA 70130.",
+      "office": "1119 St. Mary Street, New Orleans, LA 70130",
+      "officeSourceUrl": "https://www.studiobka.com/",
+      "locality": "New Orleans",
+      "postalCode": "70130",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    }
+  ],
+  "categories": [
+    {
+      "id": "residential",
+      "crumb": "Residential",
+      "title": "Best residential architects in New Orleans, Louisiana",
+      "card": "Houses, apartments, and residential buildings.",
+      "summary": "Houses, apartments, and residential buildings. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "eskewdumezripple",
+          "evidence": "Bottleworks Mixed-Use, a completed residential project.",
+          "projectName": "Bottleworks Mixed-Use",
+          "projectUrl": "https://www.eskewdumezripple.com/bottleworks.html"
+        },
+        {
+          "slug": "trapolin-peer-architects",
+          "evidence": "The Julia at St. Charles, a completed residential project.",
+          "projectName": "The Julia at St. Charles",
+          "projectUrl": "https://trapolinpeer.com/projects/the-julia-at-st.-charles/"
+        },
+        {
+          "slug": "office-of-jonathan-tate",
+          "evidence": "Bastion, a completed residential project.",
+          "projectName": "Bastion",
+          "projectUrl": "https://officejt.com/work/bastion-veterans-housing-development-new-orleans-louisiana-us/"
+        },
+        {
+          "slug": "nano-llc",
+          "evidence": "Bayou St. John Residence, a completed residential project.",
+          "projectName": "Bayou St. John Residence",
+          "projectUrl": "https://nanollc.net/portfolio/bayou-st.-john-residence/"
+        },
+        {
+          "slug": "farouki-farouki",
+          "evidence": "NOLA Modern, a completed residential project.",
+          "projectName": "NOLA Modern",
+          "projectUrl": "https://www.faroukifarouki.com/portfolio/nola-modern"
+        },
+        {
+          "slug": "studio-bka",
+          "evidence": "The Rojo House, a completed residential project.",
+          "projectName": "The Rojo House",
+          "projectUrl": "https://www.studiobka.com/the-rojo-house"
+        }
+      ]
+    },
+    {
+      "id": "commercial",
+      "crumb": "Commercial",
+      "title": "Best commercial architects in New Orleans, Louisiana",
+      "card": "Offices, hotels, shops, and workplace buildings.",
+      "summary": "Offices, hotels, shops, and workplace buildings. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "eskewdumezripple",
+          "evidence": "RNGD Headquarters, a completed commercial project.",
+          "projectName": "RNGD Headquarters",
+          "projectUrl": "https://www.eskewdumezripple.com/rngd-headquarters.html"
+        },
+        {
+          "slug": "trapolin-peer-architects",
+          "evidence": "Four Seasons New Orleans, a completed commercial project.",
+          "projectName": "Four Seasons New Orleans",
+          "projectUrl": "https://trapolinpeer.com/projects/four-seasons-new-orleans/"
+        },
+        {
+          "slug": "mathes-brierre-architects",
+          "evidence": "The Virgin Hotel New Orleans, a completed commercial project.",
+          "projectName": "The Virgin Hotel New Orleans",
+          "projectUrl": "https://mathesbrierre.com/virgin-hotel-new-orleans-la/"
+        },
+        {
+          "slug": "nano-llc",
+          "evidence": "1060 St. Charles Avenue, a completed commercial project.",
+          "projectName": "1060 St. Charles Avenue",
+          "projectUrl": "https://nanollc.net/portfolio/1060-st.-charles/"
+        },
+        {
+          "slug": "farouki-farouki",
+          "evidence": "Hotel Henrietta, a completed commercial project.",
+          "projectName": "Hotel Henrietta",
+          "projectUrl": "https://www.faroukifarouki.com/portfolio/hotel-henrietta"
+        },
+        {
+          "slug": "studio-west-new-orleans",
+          "evidence": "Second Line Stages Renovation, a completed commercial project.",
+          "projectName": "Second Line Stages Renovation",
+          "projectUrl": "https://www.studiowest.design/second-line-stages-renovation"
+        },
+        {
+          "slug": "campo-architecture-new-orleans",
+          "evidence": "Residence Inn on St. Charles Avenue, a completed commercial project.",
+          "projectName": "Residence Inn on St. Charles Avenue",
+          "projectUrl": "https://www.jtcampo.com/p-residence-inn-id"
+        },
+        {
+          "slug": "studio-bka",
+          "evidence": "Diamond Street Hotel, a completed commercial project.",
+          "projectName": "Diamond Street Hotel",
+          "projectUrl": "https://www.studiobka.com/diamond"
+        }
+      ]
+    },
+    {
+      "id": "interior-design",
+      "crumb": "Interior design",
+      "title": "Best interior designers in New Orleans, Louisiana",
+      "card": "Practices with a named completed interior project.",
+      "summary": "Practices with a named completed interior project. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "eskewdumezripple",
+          "evidence": "EskewDumezRipple's New Studio, a completed interior project.",
+          "projectName": "EskewDumezRipple's New Studio",
+          "projectUrl": "https://www.eskewdumezripple.com/eskewdumezripple-new-studio.html"
+        },
+        {
+          "slug": "trapolin-peer-architects",
+          "evidence": "The Pontchartrain Hotel, a completed interior project.",
+          "projectName": "The Pontchartrain Hotel",
+          "projectUrl": "https://trapolinpeer.com/projects/pontchartrain/"
+        },
+        {
+          "slug": "nano-llc",
+          "evidence": "Bayou St. John Residence, a completed interior project.",
+          "projectName": "Bayou St. John Residence",
+          "projectUrl": "https://nanollc.net/portfolio/bayou-st.-john-residence/"
+        },
+        {
+          "slug": "farouki-farouki",
+          "evidence": "Hotel Henrietta, a completed interior project.",
+          "projectName": "Hotel Henrietta",
+          "projectUrl": "https://www.faroukifarouki.com/portfolio/hotel-henrietta"
+        },
+        {
+          "slug": "studio-west-new-orleans",
+          "evidence": "Saint-Germain, a completed interior project.",
+          "projectName": "Saint-Germain",
+          "projectUrl": "https://www.studiowest.design/saint-germain"
+        },
+        {
+          "slug": "campo-architecture-new-orleans",
+          "evidence": "Residence Inn on St. Charles Avenue, a completed interior project.",
+          "projectName": "Residence Inn on St. Charles Avenue",
+          "projectUrl": "https://www.jtcampo.com/p-residence-inn-id"
+        },
+        {
+          "slug": "studio-bka",
+          "evidence": "Diamond Street Hotel, a completed interior project.",
+          "projectName": "Diamond Street Hotel",
+          "projectUrl": "https://www.studiobka.com/diamond"
+        }
+      ]
+    },
+    {
+      "id": "healthcare",
+      "crumb": "Healthcare",
+      "title": "Best healthcare architects in New Orleans, Louisiana",
+      "card": "Clinics, hospitals, and healthcare buildings.",
+      "summary": "Clinics, hospitals, and healthcare buildings. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "eskewdumezripple",
+          "evidence": "Veterans Affairs Replacement Medical Center, a completed healthcare project.",
+          "projectName": "Veterans Affairs Replacement Medical Center",
+          "projectUrl": "https://www.eskewdumezripple.com/veterans-affairs-replacement-medical-center.html"
+        },
+        {
+          "slug": "manning-architects",
+          "evidence": "New Orleans East Hospital, a completed healthcare project.",
+          "projectName": "New Orleans East Hospital",
+          "projectUrl": "https://manning.xyz/projects/new-orleans-east-hospital"
+        },
+        {
+          "slug": "mathes-brierre-architects",
+          "evidence": "New Orleans East Community Health Clinic, a completed healthcare project.",
+          "projectName": "New Orleans East Community Health Clinic",
+          "projectUrl": "https://mathesbrierre.com/new-orleans-east-community-health-clinic/"
+        },
+        {
+          "slug": "sizeler-thompson-brown-architects",
+          "evidence": "Slidell Memorial Hospital Cancer Center, a completed healthcare project.",
+          "projectName": "Slidell Memorial Hospital Cancer Center",
+          "projectUrl": "https://sizeler.com/portfolio/slidell-memorial-hospital-cancer-center"
+        }
+      ]
+    },
+    {
+      "id": "education-civic",
+      "crumb": "Education and civic",
+      "title": "Best education and civic architects in New Orleans, Louisiana",
+      "card": "Schools, universities, libraries, and public buildings.",
+      "summary": "Schools, universities, libraries, and public buildings. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "eskewdumezripple",
+          "evidence": "Uptown Hall at Loyola University, a completed education or civic project.",
+          "projectName": "Uptown Hall at Loyola University",
+          "projectUrl": "https://www.eskewdumezripple.com/uptown-hall-at-loyola-university.html"
+        },
+        {
+          "slug": "trapolin-peer-architects",
+          "evidence": "The Sazerac House, a completed education or civic project.",
+          "projectName": "The Sazerac House",
+          "projectUrl": "https://trapolinpeer.com/projects/the-sazerac-house/"
+        },
+        {
+          "slug": "manning-architects",
+          "evidence": "Nora Navra New Orleans Public Library, a completed education or civic project.",
+          "projectName": "Nora Navra New Orleans Public Library",
+          "projectUrl": "https://manning.xyz/projects/nora-navra-new-orleans-public-library"
+        },
+        {
+          "slug": "mathes-brierre-architects",
+          "evidence": "New Orleans Union Passenger Terminal, a completed education or civic project.",
+          "projectName": "New Orleans Union Passenger Terminal",
+          "projectUrl": "https://mathesbrierre.com/union-passenger-terminal/"
+        },
+        {
+          "slug": "sizeler-thompson-brown-architects",
+          "evidence": "Mary McLeod Bethune Elementary School of Literature and Technology, a completed education or civic project.",
+          "projectName": "Mary McLeod Bethune Elementary School of Literature and Technology",
+          "projectUrl": "https://sizeler.com/portfolio/mary-mcleod-bethune-elementary-school-of-literature-and-technology"
+        },
+        {
+          "slug": "concordia-new-orleans",
+          "evidence": "Milton H. Latter Memorial Library Renovations, a completed education or civic project.",
+          "projectName": "Milton H. Latter Memorial Library Renovations",
+          "projectUrl": "https://concordia.com/project/milton-h-latter-library-renovations/"
+        }
+      ]
+    }
+  ]
+}

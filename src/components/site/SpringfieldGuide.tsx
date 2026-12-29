@@ -176,18 +176,20 @@ export function CategoryCards({ city, currentPath, className = "mt-10" }: { city
 }
 
 export function GuideSources({ note, links }: { note: string; links: SourceLink[] }) {
+  const license = links.find((link) => link.href.startsWith("http"));
+  const label = license?.label.replace(/, external$/, "") ?? "";
   return (
     <details className="mt-14 border border-ink/15 px-4 py-3">
       <summary className="cursor-pointer font-body text-ink text-[16px] min-h-11">Sources</summary>
       <p className="mt-3 font-body text-ink-soft text-[15px] leading-relaxed">
-        {note.split("Missouri licensee search").map((part, index) => (
+        {label && note.includes(label) ? note.split(label).map((part, index) => (
           index === 0 ? part : (
             <span key={index}>
-              <a href="https://mopro.mo.gov/license/s/license-search" className="underline underline-offset-4" target="_blank" rel="noopener noreferrer">Missouri licensee search</a>
+              <a href={license!.href} className="underline underline-offset-4" target="_blank" rel="noopener noreferrer">{label}</a>
               {part}
             </span>
           )
-        ))}
+        )) : note}
       </p>
       <ul className="mt-3 space-y-2">
         {links.map((link) => (

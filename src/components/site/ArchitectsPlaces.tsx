@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import UsStateMap from "@/components/site/UsStateMap";
-import { CITY_GUIDES } from "@/data/architectCities";
+import { listedCityGuides } from "@/data/architectCities";
 
 export default function ArchitectsPlaces() {
   return (
@@ -13,7 +13,7 @@ export default function ArchitectsPlaces() {
           <UsStateMap />
         </div>
         <ul className="grid gap-3">
-          {CITY_GUIDES.map((city) => (
+          {listedCityGuides().map((city) => (
             <li key={city.slug}>
               <Link
                 to={city.path}

@@ -1,0 +1,1049 @@
+{
+  "slug": "chicago-illinois",
+  "city": "Chicago",
+  "region": "Illinois",
+  "regionCode": "IL",
+  "edition": "2026",
+  "checked": "29 December 2026",
+  "title": "Best architects in Chicago, Illinois",
+  "summary": "37 practices with a recorded office for Chicago, Illinois are on this guide. Category pages list firms with a named completed project in that kind of work.",
+  "placeLine": "Chicago, Illinois, with houses, workplaces, clinics, schools, and interiors among the recorded work.",
+  "sourcesNote": "Firms were checked on 29 December 2026. A practice is listed only with a street or office address, a named principal or practice lead, and a named completed project on a project page. Registration is marked not verified unless a license record was checked. A category is listed only with a named completed project. License records can be searched at the Illinois DFPR license lookup. Project photographs are not shown.",
+  "licenseSearchUrl": "https://online-dfpr.micropact.com/lookup/licenselookup.aspx",
+  "licenseSearchLabel": "Illinois DFPR license lookup",
+  "listed": true,
+  "shortlist": [
+    "studio-gang",
+    "goettsch-partners",
+    "solomon-cordwell-buenz",
+    "perkins-and-will",
+    "gensler-chicago-illinois",
+    "skidmore-owings-merrill",
+    "cannondesign",
+    "smithgroup-chicago-illinois",
+    "hks-chicago"
+  ],
+  "hashRedirects": {
+    "residential": "residential",
+    "commercial": "commercial",
+    "healthcare": "healthcare",
+    "interiors": "interior-design"
+  },
+  "firms": [
+    {
+      "slug": "studio-gang",
+      "name": "Studio Gang",
+      "website": "https://studiogang.com",
+      "summary": "Jeanne Gang is named on the practice pages. Office recorded at 1520 W Division Street, Chicago, IL 60642.",
+      "office": "1520 W Division Street, Chicago, IL 60642",
+      "officeSourceUrl": "https://studiogang.com/contact/",
+      "locality": "Chicago",
+      "postalCode": "60642",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "goettsch-partners",
+      "name": "Goettsch Partners",
+      "website": "https://www.gpchicago.com",
+      "summary": "James Goettsch is named on the practice pages. Office recorded at 224 South Michigan Avenue, Floor 17, Chicago, IL 60604.",
+      "office": "224 South Michigan Avenue, Floor 17, Chicago, IL 60604",
+      "officeSourceUrl": "https://www.gpchicago.com/profile/contact",
+      "locality": "Chicago",
+      "postalCode": "60604",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "solomon-cordwell-buenz",
+      "name": "Solomon Cordwell Buenz (SCB)",
+      "website": "https://scb.com",
+      "summary": "John Lahey is named on the practice pages. Office recorded at 330 North Wabash Avenue, 25th Floor, Chicago, IL 60611.",
+      "office": "330 North Wabash Avenue, 25th Floor, Chicago, IL 60611",
+      "officeSourceUrl": "https://scb.com/2024/09/20/scb-relocates-to-a-new-chicago-headquarters-at-330-north-wabash-ama-plaza/",
+      "locality": "Chicago",
+      "postalCode": "60611",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "perkins-and-will",
+      "name": "Perkins&Will",
+      "website": "https://perkinswill.com",
+      "summary": "Phil Harrison is named on the practice pages. Office recorded at 410 N. Michigan Avenue, Suite 1600, Chicago, IL 60611.",
+      "office": "410 N. Michigan Avenue, Suite 1600, Chicago, IL 60611",
+      "officeSourceUrl": "https://perkinswill.com/studio/chicago/",
+      "locality": "Chicago",
+      "postalCode": "60611",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "gensler-chicago-illinois",
+      "name": "Gensler",
+      "website": "https://www.gensler.com",
+      "summary": "Meghan Webster is named on the practice pages. Office recorded at 11 East Madison Street, Suite 300, Chicago, IL 60602.",
+      "office": "11 East Madison Street, Suite 300, Chicago, IL 60602",
+      "officeSourceUrl": "https://finder.aiachicago.org/find-an-architect/gensler/",
+      "locality": "Chicago",
+      "postalCode": "60602",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "skidmore-owings-merrill",
+      "name": "Skidmore, Owings & Merrill (SOM)",
+      "website": "https://www.som.com",
+      "summary": "Adam Semel is named on the practice pages. Office recorded at 224 South Michigan Avenue, Suite 1000, Chicago, IL 60604.",
+      "office": "224 South Michigan Avenue, Suite 1000, Chicago, IL 60604",
+      "officeSourceUrl": "https://network.procore.com/p/som-chicago",
+      "locality": "Chicago",
+      "postalCode": "60604",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "cannondesign",
+      "name": "CannonDesign",
+      "website": "https://www.cannondesign.com",
+      "summary": "Brad Lukanic is named on the practice pages. Office recorded at 225 N. Michigan Avenue, Suite 1100, Chicago, IL 60601.",
+      "office": "225 N. Michigan Avenue, Suite 1100, Chicago, IL 60601",
+      "officeSourceUrl": "https://www.cannondesign.com/contact/chicago",
+      "locality": "Chicago",
+      "postalCode": "60601",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "smithgroup-chicago-illinois",
+      "name": "SmithGroup",
+      "website": "https://www.smithgroup.com",
+      "summary": "Russell Sykes is named on the practice pages. Office recorded at 35 E. Wacker Drive, Suite 900, Chicago, IL 60601.",
+      "office": "35 E. Wacker Drive, Suite 900, Chicago, IL 60601",
+      "officeSourceUrl": "https://www.mapquest.com/us/illinois/smithgroup-353913136",
+      "locality": "Chicago",
+      "postalCode": "60601",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "hks-chicago",
+      "name": "HKS",
+      "website": "https://www.hksinc.com",
+      "summary": "Joe Cliggott is named on the practice pages. Office recorded at 125 S. Clark Street, Suite 1100, Chicago, IL 60603.",
+      "office": "125 S. Clark Street, Suite 1100, Chicago, IL 60603",
+      "officeSourceUrl": "https://www.hksinc.com/locations/chicago/",
+      "locality": "Chicago",
+      "postalCode": "60603",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "stantec-chicago",
+      "name": "Stantec",
+      "website": "https://www.stantec.com",
+      "summary": "John Griggs is named on the practice pages. Office recorded at 701 E. 22nd Street, Suite 115, Lombard, IL 60148.",
+      "office": "701 E. 22nd Street, Suite 115, Lombard, IL 60148",
+      "officeSourceUrl": "https://www.stantec.com/en/offices/united-states-locations/illinois-offices-filtered/chicago-lombard-illinois-office",
+      "locality": "Chicago",
+      "postalCode": "60148",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "lamar-johnson-collaborative",
+      "name": "Lamar Johnson Collaborative (LJC)",
+      "website": "https://theljc.com",
+      "summary": "Lamar Johnson is named on the practice pages. Office recorded at 35 E. Wacker Drive, Suite 1300, Chicago, IL 60601.",
+      "office": "35 E. Wacker Drive, Suite 1300, Chicago, IL 60601",
+      "officeSourceUrl": "https://theljc.com/projects/fulton-east",
+      "locality": "Chicago",
+      "postalCode": "60601",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "moody-nolan-chicago",
+      "name": "Moody Nolan",
+      "website": "https://moodynolan.com",
+      "summary": "Jonathan Moody is named on the practice pages. Office recorded at 200 N. LaSalle Street, Suite 2840, Chicago, IL 60601.",
+      "office": "200 N. LaSalle Street, Suite 2840, Chicago, IL 60601",
+      "officeSourceUrl": "https://moodynolan.com/get-in-touch/",
+      "locality": "Chicago",
+      "postalCode": "60601",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "hok-chicago",
+      "name": "HOK",
+      "website": "https://www.hok.com",
+      "summary": "Paul Jacob and Peter Ruggiero is named on the practice pages. Office recorded at 130 E. Randolph Street, 14th Floor, Chicago, IL 60601.",
+      "office": "130 E. Randolph Street, 14th Floor, Chicago, IL 60601",
+      "officeSourceUrl": "https://www.hok.com/studio/chicago/",
+      "locality": "Chicago",
+      "postalCode": "60601",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "eckenhoff-saunders",
+      "name": "Eckenhoff Saunders",
+      "website": "https://esadesign.com",
+      "summary": "Walter Eckenhoff and Kenneth Saunders is named on the practice pages. Office recorded at 130 East Randolph Street, Suite 1850, Chicago, IL 60601.",
+      "office": "130 East Randolph Street, Suite 1850, Chicago, IL 60601",
+      "officeSourceUrl": "https://esadesign.com/contact/",
+      "locality": "Chicago",
+      "postalCode": "60601",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "legat-architects",
+      "name": "Legat Architects",
+      "website": "https://www.legat.com",
+      "summary": "Patrick Brosnan is named on the practice pages. Office recorded at 549 West Randolph Street, Suite 602, Chicago, IL 60661.",
+      "office": "549 West Randolph Street, Suite 602, Chicago, IL 60661",
+      "officeSourceUrl": "https://www.legat.com/contact/",
+      "locality": "Chicago",
+      "postalCode": "60661",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "wight-and-company",
+      "name": "Wight & Company",
+      "website": "https://www.wightco.com",
+      "summary": "Mark Wight is named on the practice pages. Office recorded at 211 North Clinton Street, Suite 300N, Chicago, IL 60661.",
+      "office": "211 North Clinton Street, Suite 300N, Chicago, IL 60661",
+      "officeSourceUrl": "https://finder.aiachicago.org/find-an-architect/wight-company/",
+      "locality": "Chicago",
+      "postalCode": "60661",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "jgma",
+      "name": "JGMA (Juan Gabriel Moreno Architects)",
+      "website": "https://www.jgma.com",
+      "summary": "Juan Gabriel Moreno is named on the practice pages. Office recorded at 223 West Ohio Street, Chicago, IL 60654.",
+      "office": "223 West Ohio Street, Chicago, IL 60654",
+      "officeSourceUrl": "https://finder.aiachicago.org/find-an-architect/jgma/",
+      "locality": "Chicago",
+      "postalCode": "60654",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "wheeler-kearns-architects",
+      "name": "Wheeler Kearns Architects",
+      "website": "https://wkarch.com",
+      "summary": "Dan Wheeler and Larry Kearns is named on the practice pages. Office recorded at 343 S. Dearborn Street, Suite 200, Chicago, IL 60604.",
+      "office": "343 S. Dearborn Street, Suite 200, Chicago, IL 60604",
+      "officeSourceUrl": "https://wkarch.com/contact/",
+      "locality": "Chicago",
+      "postalCode": "60604",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "booth-hansen",
+      "name": "Booth Hansen",
+      "website": "https://www.boothhansen.com",
+      "summary": "Laurence O. Booth is named on the practice pages. Office recorded at 333 South Desplaines Street, Suite 100, Chicago, IL 60661.",
+      "office": "333 South Desplaines Street, Suite 100, Chicago, IL 60661",
+      "officeSourceUrl": "https://www.boothhansen.com/contact",
+      "locality": "Chicago",
+      "postalCode": "60661",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "lbba-architects",
+      "name": "LBBA Architects (Landon Bone Baker Architects)",
+      "website": "https://www.lbba.com",
+      "summary": "Peter Landon, Jeff Bone, and Catherine Baker is named on the practice pages. Office recorded at 1625 W Carroll Avenue, Chicago, IL 60612.",
+      "office": "1625 W Carroll Avenue, Chicago, IL 60612",
+      "officeSourceUrl": "https://www.mapquest.com/us/illinois/lbba-7718053",
+      "locality": "Chicago",
+      "postalCode": "60612",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "ross-barney-architects",
+      "name": "Ross Barney Architects",
+      "website": "https://www.r-barney.com",
+      "summary": "Carol Ross Barney is named on the practice pages. Office recorded at 10 W. Hubbard Street, Chicago, IL 60654.",
+      "office": "10 W. Hubbard Street, Chicago, IL 60654",
+      "officeSourceUrl": "https://chicagoarchitecturebiennial.org/program/studio-visit-ross-barney-architects/",
+      "locality": "Chicago",
+      "postalCode": "60654",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "john-ronan-architects",
+      "name": "John Ronan Architects",
+      "website": "https://www.jrarch.com",
+      "summary": "John Ronan is named on the practice pages. Office recorded at 610 N Fairbanks Court, Chicago, IL 60611.",
+      "office": "610 N Fairbanks Court, Chicago, IL 60611",
+      "officeSourceUrl": "https://www.jrarch.com/contact",
+      "locality": "Chicago",
+      "postalCode": "60611",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "krueck-sexton-partners",
+      "name": "Krueck Sexton Partners",
+      "website": "https://ks.partners",
+      "summary": "Mark Sexton, Ronald Krueck, and Tom Jacobs is named on the practice pages. Office recorded at 217 N Jefferson Street, Suite 200, Chicago, IL 60661.",
+      "office": "217 N Jefferson Street, Suite 200, Chicago, IL 60661",
+      "officeSourceUrl": "https://opengovus.com/sam-entity/JALMMBN5P141",
+      "locality": "Chicago",
+      "postalCode": "60661",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "vinci-hamp-architects",
+      "name": "Vinci | Hamp Architects",
+      "website": "https://vinci-hamp.com",
+      "summary": "John Vinci and Philip Hamp is named on the practice pages. Office recorded at 1147 West Ohio Street, 6th Floor, Chicago, IL 60642.",
+      "office": "1147 West Ohio Street, 6th Floor, Chicago, IL 60642",
+      "officeSourceUrl": "https://vinci-hamp.com/contact/",
+      "locality": "Chicago",
+      "postalCode": "60642",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "valerio-dewalt-train",
+      "name": "Valerio Dewalt Train",
+      "website": "https://www.buildordie.com",
+      "summary": "Joseph Valerio, Randall Mattheis, and David Jennerjahn is named on the practice pages. Office recorded at 500 N. Dearborn Street, 9th Floor, Chicago, IL 60654.",
+      "office": "500 N. Dearborn Street, 9th Floor, Chicago, IL 60654",
+      "officeSourceUrl": "https://www.buildordie.com/contact",
+      "locality": "Chicago",
+      "postalCode": "60654",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "bkl-architecture",
+      "name": "bKL Architecture",
+      "website": "https://bklarchitecture.com",
+      "summary": "Thomas Kerwin is named on the practice pages. Office recorded at 225 N. Columbus Drive, Suite 100, Chicago, IL 60601.",
+      "office": "225 N. Columbus Drive, Suite 100, Chicago, IL 60601",
+      "officeSourceUrl": "https://bklarchitecture.com/contact/",
+      "locality": "Chicago",
+      "postalCode": "60601",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "pappageorge-haymes-partners",
+      "name": "Pappageorge Haymes Partners",
+      "website": "https://www.pappageorgehaymes.com",
+      "summary": "George Pappageorge and David Haymes is named on the practice pages. Office recorded at 640 North LaSalle Street, Suite 400, Chicago, IL 60654.",
+      "office": "640 North LaSalle Street, Suite 400, Chicago, IL 60654",
+      "officeSourceUrl": "https://www.pappageorgehaymes.com/contact/",
+      "locality": "Chicago",
+      "postalCode": "60654",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "epstein-chicago",
+      "name": "Epstein",
+      "website": "https://www.epsteinglobal.com",
+      "summary": "Jim Jirsa is named on the practice pages. Office recorded at 600 W. Fulton Street, Chicago, IL 60661.",
+      "office": "600 W. Fulton Street, Chicago, IL 60661",
+      "officeSourceUrl": "https://www.epsteinglobal.com/contact",
+      "locality": "Chicago",
+      "postalCode": "60661",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "dspace-studio",
+      "name": "dSPACE Studio",
+      "website": "https://www.dspacestudio.com",
+      "summary": "Kevin Toukoumidis is named on the practice pages. Office recorded at 2920 N Lincoln Avenue, Chicago, IL 60657.",
+      "office": "2920 N Lincoln Avenue, Chicago, IL 60657",
+      "officeSourceUrl": "https://www.dspacestudio.com/contact",
+      "locality": "Chicago",
+      "postalCode": "60657",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "moss-design",
+      "name": "moss Design",
+      "website": "https://moss-design.com",
+      "summary": "Matt Nardella and Laura Nardella is named on the practice pages. Office recorded at 2855 West Diversey Avenue, Chicago, IL 60647.",
+      "office": "2855 West Diversey Avenue, Chicago, IL 60647",
+      "officeSourceUrl": "https://finder.aiachicago.org/find-an-architect/moss-design",
+      "locality": "Chicago",
+      "postalCode": "60647",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "kwong-von-glinow",
+      "name": "Kwong Von Glinow",
+      "website": "https://www.kwongvonglinow.com",
+      "summary": "Lap Chi Kwong and Alison Von Glinow is named on the practice pages. Office recorded at 1326 W. Ardmore Avenue, Chicago, IL 60660.",
+      "office": "1326 W. Ardmore Avenue, Chicago, IL 60660",
+      "officeSourceUrl": "https://www.linkedin.com/company/kwongvonglinowdesignoffice",
+      "locality": "Chicago",
+      "postalCode": "60660",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "ia-interior-architects-chicago",
+      "name": "IA Interior Architects",
+      "website": "https://ia.design",
+      "summary": "Carolyn Cirillo is named on the practice pages. Office recorded at 104 S. Michigan Avenue, Suite 1200, Chicago, IL 60603.",
+      "office": "104 S. Michigan Avenue, Suite 1200, Chicago, IL 60603",
+      "officeSourceUrl": "https://www.mapquest.com/us/illinois/ia-interior-architects-357309847",
+      "locality": "Chicago",
+      "postalCode": "60603",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "partners-by-design",
+      "name": "Partners by Design",
+      "website": "https://www.pbdinc.com",
+      "summary": "Ron Carlson and Tom Zurowski is named on the practice pages. Office recorded at 363 West Erie Street, Suite 600, Chicago, IL 60654.",
+      "office": "363 West Erie Street, Suite 600, Chicago, IL 60654",
+      "officeSourceUrl": "https://www.pbdinc.com/contact/",
+      "locality": "Chicago",
+      "postalCode": "60654",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "kuchar",
+      "name": "Kuchar",
+      "website": "https://www.kucharstudio.com",
+      "summary": "Sarah Kuchar-Parkinson is named on the practice pages. Office recorded at 650 W Lake Street, Suite 220, Chicago, IL 60661.",
+      "office": "650 W Lake Street, Suite 220, Chicago, IL 60661",
+      "officeSourceUrl": "https://www.kucharstudio.com/the-gang",
+      "locality": "Chicago",
+      "postalCode": "60661",
+      "registration": "Interior design credentials: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "summer-thornton-design",
+      "name": "Summer Thornton Design",
+      "website": "https://www.summerthorntondesign.com",
+      "summary": "Summer Thornton is named on the practice pages. Office recorded at 826 W. Armitage Avenue, Chicago, IL 60614.",
+      "office": "826 W. Armitage Avenue, Chicago, IL 60614",
+      "officeSourceUrl": "https://www.summerthorntondesign.com/contact",
+      "locality": "Chicago",
+      "postalCode": "60614",
+      "registration": "Interior design credentials: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "soucie-horner-design-collective",
+      "name": "Soucie Horner Design Collective",
+      "website": "https://www.souciehorner.com",
+      "summary": "Shea Soucie and Martin Horner is named on the practice pages. Office recorded at 208 West Kinzie Street, Third Floor, Chicago, IL 60654.",
+      "office": "208 West Kinzie Street, Third Floor, Chicago, IL 60654",
+      "officeSourceUrl": "https://www.souciehorner.com/contact/",
+      "locality": "Chicago",
+      "postalCode": "60654",
+      "registration": "Interior design credentials: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "hdr-chicago",
+      "name": "HDR",
+      "website": "https://www.hdrinc.com",
+      "summary": "Grace Rappe, AIA, Managing Principal is named on the practice pages. Office recorded at 225 West Wacker Drive, Suite 2750, Chicago, IL 60606.",
+      "office": "225 West Wacker Drive, Suite 2750, Chicago, IL 60606",
+      "officeSourceUrl": "https://www.hdrinc.com/locations/US/Illinois/Chicago",
+      "locality": "Chicago",
+      "postalCode": "60606",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    }
+  ],
+  "categories": [
+    {
+      "id": "residential",
+      "crumb": "Residential",
+      "title": "Best residential architects in Chicago, Illinois",
+      "card": "Houses, apartments, and residential buildings.",
+      "summary": "Houses, apartments, and residential buildings. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "studio-gang",
+          "evidence": "The St. Regis Chicago (Vista Tower), a completed residential project.",
+          "projectName": "The St. Regis Chicago (Vista Tower)",
+          "projectUrl": "https://studiogang.com/projects/vista-tower/"
+        },
+        {
+          "slug": "goettsch-partners",
+          "evidence": "One Chicago, a completed residential project.",
+          "projectName": "One Chicago",
+          "projectUrl": "https://www.gpchicago.com/architecture/one-chicago/"
+        },
+        {
+          "slug": "solomon-cordwell-buenz",
+          "evidence": "Tribune Tower Conversion, a completed residential project.",
+          "projectName": "Tribune Tower Conversion",
+          "projectUrl": "https://scb.com/project/tribune-tower-conversion/"
+        },
+        {
+          "slug": "wheeler-kearns-architects",
+          "evidence": "Chicago Residence, a completed residential project.",
+          "projectName": "Chicago Residence",
+          "projectUrl": "https://wkarch.com/catalog/chicago-residence/"
+        },
+        {
+          "slug": "booth-hansen",
+          "evidence": "61 East Banks, a completed residential project.",
+          "projectName": "61 East Banks",
+          "projectUrl": "https://www.boothhansen.com/project/61-banks-street"
+        },
+        {
+          "slug": "lbba-architects",
+          "evidence": "Taylor and Racine Apartments, a completed residential project.",
+          "projectName": "Taylor and Racine Apartments",
+          "projectUrl": "https://www.lbba.com/projects/roosevelt-square-taylor-and-racine"
+        },
+        {
+          "slug": "krueck-sexton-partners",
+          "evidence": "Neighborhood Housing Services of Chicago 2-Flat, a completed residential project.",
+          "projectName": "Neighborhood Housing Services of Chicago 2-Flat",
+          "projectUrl": "https://ks.partners/projects/neighborhood-housing-services-of-chicago-2-flat"
+        },
+        {
+          "slug": "vinci-hamp-architects",
+          "evidence": "Sedgwick Street Residence, a completed residential project.",
+          "projectName": "Sedgwick Street Residence",
+          "projectUrl": "https://vinci-hamp.com/projects/sedgwick-street-residence/"
+        },
+        {
+          "slug": "valerio-dewalt-train",
+          "evidence": "Vue53, a completed residential project.",
+          "projectName": "Vue53",
+          "projectUrl": "https://www.buildordie.com/vue53"
+        },
+        {
+          "slug": "bkl-architecture",
+          "evidence": "Wolf Point West, a completed residential project.",
+          "projectName": "Wolf Point West",
+          "projectUrl": "https://bklarchitecture.com/projects/wolf-point-west/"
+        },
+        {
+          "slug": "pappageorge-haymes-partners",
+          "evidence": "Oak & Larrabee, a completed residential project.",
+          "projectName": "Oak & Larrabee",
+          "projectUrl": "https://www.pappageorgehaymes.com/projects/oak-larrabee/"
+        },
+        {
+          "slug": "epstein-chicago",
+          "evidence": "Wolf Point West, a completed residential project.",
+          "projectName": "Wolf Point West",
+          "projectUrl": "https://www.epsteinglobal.com/projects/wolf-point-west"
+        },
+        {
+          "slug": "dspace-studio",
+          "evidence": "Brickyard (Lincoln Park Residence), a completed residential project.",
+          "projectName": "Brickyard (Lincoln Park Residence)",
+          "projectUrl": "https://www.dspacestudio.com/lincoln-park-residence"
+        },
+        {
+          "slug": "moss-design",
+          "evidence": "Crown House, a completed residential project.",
+          "projectName": "Crown House",
+          "projectUrl": "https://moss-design.com/project/crown-house/"
+        },
+        {
+          "slug": "kwong-von-glinow",
+          "evidence": "Three-Flat, a completed residential project.",
+          "projectName": "Three-Flat",
+          "projectUrl": "https://www.kwongvonglinow.com/projects/three-flat"
+        }
+      ]
+    },
+    {
+      "id": "commercial",
+      "crumb": "Commercial",
+      "title": "Best commercial architects in Chicago, Illinois",
+      "card": "Offices, hotels, shops, and workplace buildings.",
+      "summary": "Offices, hotels, shops, and workplace buildings. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "goettsch-partners",
+          "evidence": "320 South Canal, a completed commercial project.",
+          "projectName": "320 South Canal",
+          "projectUrl": "https://www.gpchicago.com/architecture/320-south-canal"
+        },
+        {
+          "slug": "solomon-cordwell-buenz",
+          "evidence": "77 West Wacker, a completed commercial project.",
+          "projectName": "77 West Wacker",
+          "projectUrl": "https://scb.com/project/77-west-wacker/"
+        },
+        {
+          "slug": "gensler-chicago-illinois",
+          "evidence": "360 North Green, a completed commercial project.",
+          "projectName": "360 North Green",
+          "projectUrl": "https://www.gensler.com/projects/360-north-green"
+        },
+        {
+          "slug": "skidmore-owings-merrill",
+          "evidence": "800 Fulton Market, a completed commercial project.",
+          "projectName": "800 Fulton Market",
+          "projectUrl": "https://www.som.com/projects/800_fulton"
+        },
+        {
+          "slug": "hks-chicago",
+          "evidence": "Salesforce Tower Chicago, a completed commercial project.",
+          "projectName": "Salesforce Tower Chicago",
+          "projectUrl": "https://www.mka.com/projects/salesforce-tower-chicago/"
+        },
+        {
+          "slug": "stantec-chicago",
+          "evidence": "Grant Thornton Chicago, a completed commercial project.",
+          "projectName": "Grant Thornton Chicago",
+          "projectUrl": "https://www.stantec.com/en/projects/united-states-projects/g/grant-thornton-chicago"
+        },
+        {
+          "slug": "lamar-johnson-collaborative",
+          "evidence": "Fulton East, a completed commercial project.",
+          "projectName": "Fulton East",
+          "projectUrl": "https://theljc.com/projects/fulton-east"
+        },
+        {
+          "slug": "wight-and-company",
+          "evidence": "Citigroup, Inc. Regional Office, a completed commercial project.",
+          "projectName": "Citigroup, Inc. Regional Office",
+          "projectUrl": "https://www.wightco.com/work/citigroup-inc/"
+        },
+        {
+          "slug": "jgma",
+          "evidence": "Pioneer Bank Development, a completed commercial project.",
+          "projectName": "Pioneer Bank Development",
+          "projectUrl": "https://www.jgma.com/project/work/pioneer-bank"
+        },
+        {
+          "slug": "ross-barney-architects",
+          "evidence": "McDonald's Chicago Flagship, a completed commercial project.",
+          "projectName": "McDonald's Chicago Flagship",
+          "projectUrl": "https://www.archdaily.com/902882/mcdonalds-chicago-flagship-ross-barney-architects"
+        },
+        {
+          "slug": "vinci-hamp-architects",
+          "evidence": "Tribune Tower, a completed commercial project.",
+          "projectName": "Tribune Tower",
+          "projectUrl": "https://vinci-hamp.com/projects/tribune-tower/"
+        },
+        {
+          "slug": "valerio-dewalt-train",
+          "evidence": "Solverre, a completed commercial project.",
+          "projectName": "Solverre",
+          "projectUrl": "https://www.buildordie.com/solverre"
+        },
+        {
+          "slug": "epstein-chicago",
+          "evidence": "71 S Wacker Office High-Rise (Hyatt Center), a completed commercial project.",
+          "projectName": "71 S Wacker Office High-Rise (Hyatt Center)",
+          "projectUrl": "https://www.epsteinglobal.com/projects/hyatt-center-high-rise-office-building"
+        },
+        {
+          "slug": "ia-interior-architects-chicago",
+          "evidence": "RSM Headquarters Relocation, a completed commercial project.",
+          "projectName": "RSM Headquarters Relocation",
+          "projectUrl": "https://interiorarchitects.com/projects/rsm-headquarters-relocation/"
+        },
+        {
+          "slug": "partners-by-design",
+          "evidence": "Signature Kitchen Suite Showroom, a completed commercial project.",
+          "projectName": "Signature Kitchen Suite Showroom",
+          "projectUrl": "https://www.pbdinc.com/project/lg-sks-kitchen/"
+        }
+      ]
+    },
+    {
+      "id": "interior-design",
+      "crumb": "Interior design",
+      "title": "Best interior designers in Chicago, Illinois",
+      "card": "Practices with a named completed interior project.",
+      "summary": "Practices with a named completed interior project. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "solomon-cordwell-buenz",
+          "evidence": "Hallstar, a completed interior project.",
+          "projectName": "Hallstar",
+          "projectUrl": "https://scb.com/project/hallstar/"
+        },
+        {
+          "slug": "perkins-and-will",
+          "evidence": "Heitman, a completed interior project.",
+          "projectName": "Heitman",
+          "projectUrl": "https://perkinswill.com/project/heitman/"
+        },
+        {
+          "slug": "gensler-chicago-illinois",
+          "evidence": "Greenberg Traurig LLP, Chicago, a completed interior project.",
+          "projectName": "Greenberg Traurig LLP, Chicago",
+          "projectUrl": "https://www.gensler.com/projects/greenberg-traurig-chicago"
+        },
+        {
+          "slug": "skidmore-owings-merrill",
+          "evidence": "800 Fulton Market, a completed interior project.",
+          "projectName": "800 Fulton Market",
+          "projectUrl": "https://www.som.com/projects/800_fulton"
+        },
+        {
+          "slug": "cannondesign",
+          "evidence": "Northwestern Medicine Faculty Office Center, a completed interior project.",
+          "projectName": "Northwestern Medicine Faculty Office Center",
+          "projectUrl": "https://www.cannondesign.com/work/northwestern-medicine-faculty-office-center"
+        },
+        {
+          "slug": "hks-chicago",
+          "evidence": "Duff & Phelps, a completed interior project.",
+          "projectName": "Duff & Phelps",
+          "projectUrl": "https://www.hksinc.com/what-we-do/projects/duff-phelps/"
+        },
+        {
+          "slug": "stantec-chicago",
+          "evidence": "Ann & Robert H. Lurie Children's Hospital of Chicago Workplace Renovation, a completed interior project.",
+          "projectName": "Ann & Robert H. Lurie Children's Hospital of Chicago Workplace Renovation",
+          "projectUrl": "http://stantec.com/en/projects/united-states-projects/a/ann-robert-laurie-childrens-hospital-workplace.html"
+        },
+        {
+          "slug": "lamar-johnson-collaborative",
+          "evidence": "Cresa Global Office, a completed interior project.",
+          "projectName": "Cresa Global Office",
+          "projectUrl": "https://theljc.com/projects/cresa-global-office"
+        },
+        {
+          "slug": "wheeler-kearns-architects",
+          "evidence": "Lookingglass Theatre Lobby, a completed interior project.",
+          "projectName": "Lookingglass Theatre Lobby",
+          "projectUrl": "https://wkarch.com/catalog/lookingglass-theatre-lobby-renovation/"
+        },
+        {
+          "slug": "krueck-sexton-partners",
+          "evidence": "McGrath Family Performing Arts Center, a completed interior project.",
+          "projectName": "McGrath Family Performing Arts Center",
+          "projectUrl": "https://ks.partners/projects/mcgrath-family-performing-arts-center/"
+        },
+        {
+          "slug": "bkl-architecture",
+          "evidence": "Coast Interiors, a completed interior project.",
+          "projectName": "Coast Interiors",
+          "projectUrl": "https://bklarchitecture.com/projects/coast-interiors/"
+        },
+        {
+          "slug": "kwong-von-glinow",
+          "evidence": "SAIC Library, a completed interior project.",
+          "projectName": "SAIC Library",
+          "projectUrl": "https://www.kwongvonglinow.com/projects/saic-library"
+        },
+        {
+          "slug": "ia-interior-architects-chicago",
+          "evidence": "RSM Headquarters Relocation, a completed interior project.",
+          "projectName": "RSM Headquarters Relocation",
+          "projectUrl": "https://interiorarchitects.com/projects/rsm-headquarters-relocation/"
+        },
+        {
+          "slug": "partners-by-design",
+          "evidence": "Signature Kitchen Suite Showroom, a completed interior project.",
+          "projectName": "Signature Kitchen Suite Showroom",
+          "projectUrl": "https://www.pbdinc.com/project/lg-sks-kitchen/"
+        },
+        {
+          "slug": "kuchar",
+          "evidence": "Chicago Lighting Showroom Transformation, a completed interior project.",
+          "projectName": "Chicago Lighting Showroom Transformation",
+          "projectUrl": "https://www.kucharstudio.com/post/where-light-leads-kuchar-transforms-a-lighting-showroom-into-a-design-destination"
+        },
+        {
+          "slug": "summer-thornton-design",
+          "evidence": "New Old House, a completed interior project.",
+          "projectName": "New Old House",
+          "projectUrl": "https://www.summerthorntondesign.com/interiors/new-old-house"
+        },
+        {
+          "slug": "soucie-horner-design-collective",
+          "evidence": "Wolf Point East, a completed interior project.",
+          "projectName": "Wolf Point East",
+          "projectUrl": "https://www.souciehorner.com/project-profile-wolf-point-east/"
+        }
+      ]
+    },
+    {
+      "id": "healthcare",
+      "crumb": "Healthcare",
+      "title": "Best healthcare architects in Chicago, Illinois",
+      "card": "Clinics, hospitals, and healthcare buildings.",
+      "summary": "Clinics, hospitals, and healthcare buildings. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "perkins-and-will",
+          "evidence": "Rush University Campus Transformation Project, a completed healthcare project.",
+          "projectName": "Rush University Campus Transformation Project",
+          "projectUrl": "https://perkinswill.com/project/rush-university-campus-transformation-project/"
+        },
+        {
+          "slug": "gensler-chicago-illinois",
+          "evidence": "Shirley Ryan AbilityLab, a completed healthcare project.",
+          "projectName": "Shirley Ryan AbilityLab",
+          "projectUrl": "https://www.gensler.com/projects/shirley-ryan-abilitylab"
+        },
+        {
+          "slug": "cannondesign",
+          "evidence": "Rush Oak Brook Surgery Center, a completed healthcare project.",
+          "projectName": "Rush Oak Brook Surgery Center",
+          "projectUrl": "https://www.cannondesign.com/work/rush-oak-brook-surgery-center"
+        },
+        {
+          "slug": "smithgroup-chicago-illinois",
+          "evidence": "Advocate Illinois Masonic Medical Center, Center for Advanced Care, a completed healthcare project.",
+          "projectName": "Advocate Illinois Masonic Medical Center, Center for Advanced Care",
+          "projectUrl": "https://www.smithgroup.com/projects/advocate-illinois-masonic-medical-center-center-for-advanced-care"
+        },
+        {
+          "slug": "hks-chicago",
+          "evidence": "Ann and Robert H. Lurie Children's Hospital of Chicago Outpatient Center, a completed healthcare project.",
+          "projectName": "Ann and Robert H. Lurie Children's Hospital of Chicago Outpatient Center",
+          "projectUrl": "https://www.hksinc.com/what-we-do/projects/ann-and-robert-h-lurie-childrens-hospital-of-chicago-outpatient-center/"
+        },
+        {
+          "slug": "stantec-chicago",
+          "evidence": "Prentice Women's Hospital, a completed healthcare project.",
+          "projectName": "Prentice Women's Hospital",
+          "projectUrl": "https://www.stantec.com/en/projects/united-states-projects/p/prentice-womens-hospital"
+        },
+        {
+          "slug": "lamar-johnson-collaborative",
+          "evidence": "Bronzeville Outpatient Center, a completed healthcare project.",
+          "projectName": "Bronzeville Outpatient Center",
+          "projectUrl": "https://theljc.com/projects/bronzeville-outpatient-center"
+        },
+        {
+          "slug": "moody-nolan-chicago",
+          "evidence": "Mile Square Health Center, a completed healthcare project.",
+          "projectName": "Mile Square Health Center",
+          "projectUrl": "https://moodynolan.com/projects/mile-square-health-center-chicago/"
+        },
+        {
+          "slug": "hok-chicago",
+          "evidence": "Joliet Inpatient Treatment Center, a completed healthcare project.",
+          "projectName": "Joliet Inpatient Treatment Center",
+          "projectUrl": "https://www.hok.com/projects/view/idoc-joliet-inpatient-treatment-center/"
+        },
+        {
+          "slug": "eckenhoff-saunders",
+          "evidence": "Howard Brown Health Halsted, a completed healthcare project.",
+          "projectName": "Howard Brown Health Halsted",
+          "projectUrl": "https://esadesign.com/portfolio/howard-brown-health/"
+        },
+        {
+          "slug": "legat-architects",
+          "evidence": "UI Health Welcome Atrium, a completed healthcare project.",
+          "projectName": "UI Health Welcome Atrium",
+          "projectUrl": "https://www.legat.com/project/ui-health-welcome-atrium/"
+        },
+        {
+          "slug": "jgma",
+          "evidence": "Humboldt Park Health Wellness Center, a completed healthcare project.",
+          "projectName": "Humboldt Park Health Wellness Center",
+          "projectUrl": "https://www.jgma.com/project/heal/humboldt-park-health-wellness-center"
+        },
+        {
+          "slug": "hdr-chicago",
+          "evidence": "Shirley Ryan AbilityLab, a completed healthcare project.",
+          "projectName": "Shirley Ryan AbilityLab",
+          "projectUrl": "https://www.hdrinc.com/portfolio/shirley-ryan-abilitylab"
+        }
+      ]
+    },
+    {
+      "id": "education-civic",
+      "crumb": "Education and civic",
+      "title": "Best education and civic architects in Chicago, Illinois",
+      "card": "Schools, universities, libraries, and public buildings.",
+      "summary": "Schools, universities, libraries, and public buildings. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "studio-gang",
+          "evidence": "University of Chicago Campus North Residential Commons, a completed education or civic project.",
+          "projectName": "University of Chicago Campus North Residential Commons",
+          "projectUrl": "https://studiogang.com/projects/university-of-chicago-campus-north-residential-commons/"
+        },
+        {
+          "slug": "solomon-cordwell-buenz",
+          "evidence": "Health Sciences Campus, Loyola University Chicago, a completed education or civic project.",
+          "projectName": "Health Sciences Campus, Loyola University Chicago",
+          "projectUrl": "https://scb.com/project/loyola-health-sciences-campus/"
+        },
+        {
+          "slug": "perkins-and-will",
+          "evidence": "Damen Green Line Station, a completed education or civic project.",
+          "projectName": "Damen Green Line Station",
+          "projectUrl": "https://perkinswill.com/project/damen-green-line-station/"
+        },
+        {
+          "slug": "gensler-chicago-illinois",
+          "evidence": "Ironworkers Local 63 Training Center, a completed education or civic project.",
+          "projectName": "Ironworkers Local 63 Training Center",
+          "projectUrl": "https://www.gensler.com/projects/ironworkers-local-63-training-center"
+        },
+        {
+          "slug": "skidmore-owings-merrill",
+          "evidence": "Wild Mile, a completed education or civic project.",
+          "projectName": "Wild Mile",
+          "projectUrl": "https://www.som.com/projects/wild-mile/"
+        },
+        {
+          "slug": "legat-architects",
+          "evidence": "John Hancock College Preparatory High School, a completed education or civic project.",
+          "projectName": "John Hancock College Preparatory High School",
+          "projectUrl": "https://www.legat.com/project/john-hancock-college-preparatory-high-school/"
+        },
+        {
+          "slug": "wight-and-company",
+          "evidence": "Chinatown Branch Library, a completed education or civic project.",
+          "projectName": "Chinatown Branch Library",
+          "projectUrl": "https://www.wightco.com/work/chinatown-library/"
+        },
+        {
+          "slug": "jgma",
+          "evidence": "Northeastern Illinois University El Centro, a completed education or civic project.",
+          "projectName": "Northeastern Illinois University El Centro",
+          "projectUrl": "https://www.jgma.com/project/learn/neiu"
+        },
+        {
+          "slug": "booth-hansen",
+          "evidence": "Computer Design Research and Learning Center at UIC, a completed education or civic project.",
+          "projectName": "Computer Design Research and Learning Center at UIC",
+          "projectUrl": "https://www.boothhansen.com/project/computer-design-research-and-learning-at-university-of-illinois-chicago"
+        },
+        {
+          "slug": "lbba-architects",
+          "evidence": "National Public Housing Museum, a completed education or civic project.",
+          "projectName": "National Public Housing Museum",
+          "projectUrl": "https://www.lbba.com/projects/10/national-public-housing-museum"
+        },
+        {
+          "slug": "ross-barney-architects",
+          "evidence": "Chicago Riverwalk, a completed education or civic project.",
+          "projectName": "Chicago Riverwalk",
+          "projectUrl": "https://www.archdaily.com/798541/chicago-riverwalk-opens-to-public-returning-the-city-to-the-river"
+        },
+        {
+          "slug": "john-ronan-architects",
+          "evidence": "Poetry Foundation, a completed education or civic project.",
+          "projectName": "Poetry Foundation",
+          "projectUrl": "https://www.jrarch.com/poetry-foundation"
+        },
+        {
+          "slug": "krueck-sexton-partners",
+          "evidence": "Spertus Institute for Jewish Learning & Leadership, a completed education or civic project.",
+          "projectName": "Spertus Institute for Jewish Learning & Leadership",
+          "projectUrl": "https://ks.partners/projects/spertus-institute-for-jewish-learning-leadership/"
+        },
+        {
+          "slug": "vinci-hamp-architects",
+          "evidence": "Art Institute of Chicago: Renovations and Reinstallations, a completed education or civic project.",
+          "projectName": "Art Institute of Chicago: Renovations and Reinstallations",
+          "projectUrl": "https://vinci-hamp.com/projects/art-institute-chicago-renovations-reinstallations/"
+        },
+        {
+          "slug": "hdr-chicago",
+          "evidence": "Loyola University Gentile Arena Renovations, a completed education or civic project.",
+          "projectName": "Loyola University Gentile Arena Renovations",
+          "projectUrl": "https://www.hdrinc.com/portfolio/loyola-university-gentile-arena-renovations"
+        }
+      ]
+    }
+  ]
+}

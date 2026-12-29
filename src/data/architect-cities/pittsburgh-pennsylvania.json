@@ -1,0 +1,759 @@
+{
+  "slug": "pittsburgh-pennsylvania",
+  "city": "Pittsburgh",
+  "region": "Pennsylvania",
+  "regionCode": "PA",
+  "edition": "2026",
+  "checked": "29 December 2026",
+  "title": "Best architects in Pittsburgh, Pennsylvania",
+  "summary": "24 practices with a recorded office for Pittsburgh, Pennsylvania are on this guide. Category pages list firms with a named completed project in that kind of work.",
+  "placeLine": "Pittsburgh, Pennsylvania, with houses, workplaces, clinics, schools, and interiors among the recorded work.",
+  "sourcesNote": "Firms were checked on 29 December 2026. A practice is listed only with a street or office address, a named principal or practice lead, and a named completed project on a project page. Registration is marked not verified unless a license record was checked. A category is listed only with a named completed project. License records can be searched at the Pennsylvania PALS license search. Project photographs are not shown.",
+  "licenseSearchUrl": "https://www.pals.pa.gov/#/page/search",
+  "licenseSearchLabel": "Pennsylvania PALS license search",
+  "listed": true,
+  "shortlist": [
+    "ikm-architecture",
+    "r3a-architecture",
+    "perkins-eastman-pittsburgh",
+    "gbbn-pittsburgh",
+    "bohlin-cywinski-jackson-pittsburgh",
+    "ae7-pittsburgh",
+    "dla-plus-architecture",
+    "stantec-pittsburgh",
+    "ae-works-pittsburgh"
+  ],
+  "hashRedirects": {
+    "residential": "residential",
+    "commercial": "commercial",
+    "healthcare": "healthcare",
+    "interiors": "interior-design"
+  },
+  "firms": [
+    {
+      "slug": "ikm-architecture",
+      "name": "IKM Architecture",
+      "website": "https://ikminc.com",
+      "summary": "John Schrott is named on the practice pages. Office recorded at 11 Stanwix Street, Suite 2200, Pittsburgh, PA 15222.",
+      "office": "11 Stanwix Street, Suite 2200, Pittsburgh, PA 15222",
+      "officeSourceUrl": "https://ikminc.com/contact-us/",
+      "locality": "Pittsburgh",
+      "postalCode": "15222",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "r3a-architecture",
+      "name": "R3A Architecture (Renaissance 3 Architects)",
+      "website": "https://www.r3a.com",
+      "summary": "Deepak Wadhwani is named on the practice pages. Office recorded at 48 S 14th Street, Pittsburgh, PA 15203.",
+      "office": "48 S 14th Street, Pittsburgh, PA 15203",
+      "officeSourceUrl": "https://opengovus.com/sam-entity/F646GBANGM13",
+      "locality": "Pittsburgh",
+      "postalCode": "15203",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "perkins-eastman-pittsburgh",
+      "name": "Perkins Eastman",
+      "website": "https://www.perkinseastman.com",
+      "summary": "Jeff Young is named on the practice pages. Office recorded at 1100 Liberty Avenue, Suite D1, Pittsburgh, PA 15222.",
+      "office": "1100 Liberty Avenue, Suite D1, Pittsburgh, PA 15222",
+      "officeSourceUrl": "https://www.mapquest.com/us/pennsylvania/perkins-eastman-architects-pc-443696363",
+      "locality": "Pittsburgh",
+      "postalCode": "15222",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "gbbn-pittsburgh",
+      "name": "GBBN",
+      "website": "https://www.gbbn.com",
+      "summary": "Anne Chen is named on the practice pages. Office recorded at 5411 Penn Avenue, Pittsburgh, PA 15206.",
+      "office": "5411 Penn Avenue, Pittsburgh, PA 15206",
+      "officeSourceUrl": "https://www.gbbn.com/contact/",
+      "locality": "Pittsburgh",
+      "postalCode": "15206",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "bohlin-cywinski-jackson-pittsburgh",
+      "name": "Bohlin Cywinski Jackson",
+      "website": "https://www.bcj.com",
+      "summary": "Robert Pfaffmann / Jon Jackson (Pittsburgh studio) is named on the practice pages. Office recorded at 611 William Penn Place, Suite 1300, Pittsburgh, PA 15219.",
+      "office": "611 William Penn Place, Suite 1300, Pittsburgh, PA 15219",
+      "officeSourceUrl": "https://www.allbiz.com/business/bohlin-cywinski-jackson_3c-412-765-3890",
+      "locality": "Pittsburgh",
+      "postalCode": "15219",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "ae7-pittsburgh",
+      "name": "AE7",
+      "website": "https://ae7.com",
+      "summary": "Jeff Davis is named on the practice pages. Office recorded at 2840 Liberty Avenue, Suite 403, Pittsburgh, PA 15222.",
+      "office": "2840 Liberty Avenue, Suite 403, Pittsburgh, PA 15222",
+      "officeSourceUrl": "https://opencorpdata.com/us-or/184714096",
+      "locality": "Pittsburgh",
+      "postalCode": "15222",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "dla-plus-architecture",
+      "name": "DLA+ Architecture & Interior Design",
+      "website": "https://www.dlaplus.com",
+      "summary": "Dennis Astorino is named on the practice pages. Office recorded at 650 Ridge Road, Suite 300, Pittsburgh, PA 15205.",
+      "office": "650 Ridge Road, Suite 300, Pittsburgh, PA 15205",
+      "officeSourceUrl": "https://www.dlaplus.com/pages/UPMC-West",
+      "locality": "Pittsburgh",
+      "postalCode": "15205",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "stantec-pittsburgh",
+      "name": "Stantec",
+      "website": "https://www.stantec.com",
+      "summary": "The Pittsburgh office is named on the practice pages. Office recorded at 600 Grant Street, Suite 4940, Pittsburgh, PA 15219.",
+      "office": "600 Grant Street, Suite 4940, Pittsburgh, PA 15219",
+      "officeSourceUrl": "https://www.stantec.com/en/offices/united-states-locations/pennsylvania-offices/pittsburgh-pennsylvania.html",
+      "locality": "Pittsburgh",
+      "postalCode": "15219",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "ae-works-pittsburgh",
+      "name": "AE Works",
+      "website": "https://aeworks.com",
+      "summary": "Michael Cherock is named on the practice pages. Office recorded at 209 9th Street, Suite 400, Pittsburgh, PA 15222.",
+      "office": "209 9th Street, Suite 400, Pittsburgh, PA 15222",
+      "officeSourceUrl": "https://www.bizjournals.com/pittsburgh/news/2024/03/21/ae-works-wtw-architects-merger-pittsburgh-design.html",
+      "locality": "Pittsburgh",
+      "postalCode": "15222",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "bostwick-design-partnership-pittsburgh",
+      "name": "Bostwick Design Partnership",
+      "website": "https://bostwickdesign.com",
+      "summary": "Robert Bostwick is named on the practice pages. Office recorded at 6016 Centre Avenue, Pittsburgh, PA 15206.",
+      "office": "6016 Centre Avenue, Pittsburgh, PA 15206",
+      "officeSourceUrl": "https://bostwickdesign.com/contact/",
+      "locality": "Pittsburgh",
+      "postalCode": "15206",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "lga-partners",
+      "name": "LGA Partners",
+      "website": "https://lga-partners.com",
+      "summary": "Paulette Soroka is named on the practice pages. Office recorded at 1425 Forbes Avenue, Pittsburgh, PA 15219.",
+      "office": "1425 Forbes Avenue, Pittsburgh, PA 15219",
+      "officeSourceUrl": "https://lga-partners.com/portfolio-items/pittsburgh-office/",
+      "locality": "Pittsburgh",
+      "postalCode": "15219",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "draw-collective",
+      "name": "DRAW Collective",
+      "website": "https://drawcollective.com",
+      "summary": "Robert Shoop is named on the practice pages. Office recorded at 470 Washington Road, Pittsburgh, PA 15228.",
+      "office": "470 Washington Road, Pittsburgh, PA 15228",
+      "officeSourceUrl": "https://www.yelp.com/biz/draw-collective-pittsburgh",
+      "locality": "Pittsburgh",
+      "postalCode": "15228",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "cannondesign-pittsburgh",
+      "name": "CannonDesign",
+      "website": "https://www.cannondesign.com",
+      "summary": "The Pittsburgh office is named on the practice pages. Office recorded at 2740 Smallman Street, Suite 205, Pittsburgh, PA 15222.",
+      "office": "2740 Smallman Street, Suite 205, Pittsburgh, PA 15222",
+      "officeSourceUrl": "https://www.cannondesign.com/contact/pittsburgh",
+      "locality": "Pittsburgh",
+      "postalCode": "15222",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "gensler-pittsburgh",
+      "name": "Gensler",
+      "website": "https://www.gensler.com",
+      "summary": "The Pittsburgh office is named on the practice pages. Office recorded at 525 William Penn Place, Suite 3100, Pittsburgh, PA 15219.",
+      "office": "525 William Penn Place, Suite 3100, Pittsburgh, PA 15219",
+      "officeSourceUrl": "https://www.gensler.com/offices/pittsburgh",
+      "locality": "Pittsburgh",
+      "postalCode": "15219",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "strada-pittsburgh",
+      "name": "Strada",
+      "website": "https://stradallc.com",
+      "summary": "Ed Shriver and Alan Cuteri is named on the practice pages. Office recorded at 11 Stanwix Street, Pittsburgh, PA 15222.",
+      "office": "11 Stanwix Street, Pittsburgh, PA 15222",
+      "officeSourceUrl": "https://www.bizjournals.com/pittsburgh/news/2024/09/27/strada-architecture-11-stanwix-office-downtown.html",
+      "locality": "Pittsburgh",
+      "postalCode": "15222",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "desmone",
+      "name": "Desmone",
+      "website": "https://desmone.com",
+      "summary": "Eric Booth is named on the practice pages. Office recorded at 3400 Butler Street, Pittsburgh, PA 15201.",
+      "office": "3400 Butler Street, Pittsburgh, PA 15201",
+      "officeSourceUrl": "https://bisprofiles.com/fl/desmone-associates-f20000001154",
+      "locality": "Pittsburgh",
+      "postalCode": "15201",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "indovina-associates-architects",
+      "name": "Indovina Associates Architects",
+      "website": "https://www.indovina.net",
+      "summary": "Rob Indovina is named on the practice pages. Office recorded at 5880 Ellsworth Avenue, Pittsburgh, PA 15232.",
+      "office": "5880 Ellsworth Avenue, Pittsburgh, PA 15232",
+      "officeSourceUrl": "https://www.whereorg.com/indovina-associates-architects-14339016",
+      "locality": "Pittsburgh",
+      "postalCode": "15232",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "rothschild-doyno-collaborative",
+      "name": "Rothschild Doyno Collaborative",
+      "website": "https://www.rdcollab.com",
+      "summary": "Daniel Rothschild and Kenneth Doyno is named on the practice pages. Office recorded at 2847 Penn Avenue, Pittsburgh, PA 15222.",
+      "office": "2847 Penn Avenue, Pittsburgh, PA 15222",
+      "officeSourceUrl": "https://www.allbiz.com/business/rothschild-doyno-collaborative-412-224-6500",
+      "locality": "Pittsburgh",
+      "postalCode": "15222",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "fisher-architecture",
+      "name": "Fisher ARCHitecture",
+      "website": "https://fisherarch.com",
+      "summary": "Eric Fisher is named on the practice pages. Office recorded at 928 S Aiken Avenue, Pittsburgh, PA 15232.",
+      "office": "928 S Aiken Avenue, Pittsburgh, PA 15232",
+      "officeSourceUrl": "https://opengovus.com/sam-entity/K3LBEVZWK8Q8",
+      "locality": "Pittsburgh",
+      "postalCode": "15232",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "margittai-architects",
+      "name": "Margittai Architects",
+      "website": "https://margittai.com",
+      "summary": "Tibor Margittai is named on the practice pages. Office recorded at 2110 Sarah Street, Pittsburgh, PA 15203.",
+      "office": "2110 Sarah Street, Pittsburgh, PA 15203",
+      "officeSourceUrl": "https://www.allbiz.com/business/margittai-architects-412-488-3809",
+      "locality": "Pittsburgh",
+      "postalCode": "15203",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "studio-st-germain",
+      "name": "Studio St.Germain",
+      "website": "https://www.studiostgermain.com",
+      "summary": "Nathan St. Germain is named on the practice pages. Office recorded at 435 Beaver Street, Sewickley, PA 15143.",
+      "office": "435 Beaver Street, Sewickley, PA 15143",
+      "officeSourceUrl": "https://www.studiostgermain.com/contact",
+      "locality": "Sewickley",
+      "postalCode": "15143",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "studio-darc-architects",
+      "name": "studio d'ARC Architects",
+      "website": "https://www.studiodarc.com",
+      "summary": "Gerard Damiani is named on the practice pages. Office recorded at South Side, Pittsburgh, PA 15203.",
+      "office": "South Side, Pittsburgh, PA 15203",
+      "officeSourceUrl": "https://www.allbiz.com/business/studio-darc-architects-412-381-2645",
+      "locality": "Pittsburgh",
+      "postalCode": "15203",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "wildman-chalmers-design",
+      "name": "Wildman Chalmers Design",
+      "website": "https://www.wildmanchalmers.com",
+      "summary": "Heather Wildman and Chad Chalmers is named on the practice pages. Office recorded at 1622 Lowrie Street, Pittsburgh, PA 15212.",
+      "office": "1622 Lowrie Street, Pittsburgh, PA 15212",
+      "officeSourceUrl": "https://www.mapquest.com/us/pennsylvania/wildman-chalmers-design-377302042",
+      "locality": "Pittsburgh",
+      "postalCode": "15212",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "weisshouse-pittsburgh",
+      "name": "Weisshouse",
+      "website": "https://weisshouse.com",
+      "summary": "Stacy Weiss is named on the practice pages. Office recorded at 324 S Highland Avenue, Pittsburgh, PA 15206.",
+      "office": "324 S Highland Avenue, Pittsburgh, PA 15206",
+      "officeSourceUrl": "https://weisshouse.com/pages/projects-1",
+      "locality": "Pittsburgh",
+      "postalCode": "15206",
+      "registration": "Interior design credentials: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    }
+  ],
+  "categories": [
+    {
+      "id": "residential",
+      "crumb": "Residential",
+      "title": "Best residential architects in Pittsburgh, Pennsylvania",
+      "card": "Houses, apartments, and residential buildings.",
+      "summary": "Houses, apartments, and residential buildings. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "gbbn-pittsburgh",
+          "evidence": "5th & Dinwiddie East, a completed residential project.",
+          "projectName": "5th & Dinwiddie East",
+          "projectUrl": "https://www.gbbn.com/work/bridging-the-gap-development-5th-dinwiddie-east/"
+        },
+        {
+          "slug": "bohlin-cywinski-jackson-pittsburgh",
+          "evidence": "Penn Lincoln Apartments, a completed residential project.",
+          "projectName": "Penn Lincoln Apartments",
+          "projectUrl": "https://www.bcj.com/projects/mixed-use/penn-lincoln-apartments/"
+        },
+        {
+          "slug": "ae7-pittsburgh",
+          "evidence": "Ninth and Penn Mixed-Use, a completed residential project.",
+          "projectName": "Ninth and Penn Mixed-Use",
+          "projectUrl": "https://ae7.com/projects/ninth-and-penn-mixed-use/"
+        },
+        {
+          "slug": "lga-partners",
+          "evidence": "Uptown Flats, a completed residential project.",
+          "projectName": "Uptown Flats",
+          "projectUrl": "https://lga-partners.com/portfolio-items/uptown-flats/"
+        },
+        {
+          "slug": "strada-pittsburgh",
+          "evidence": "Terminal 21, a completed residential project.",
+          "projectName": "Terminal 21",
+          "projectUrl": "https://stradallc.com/projects/terminal-21/"
+        },
+        {
+          "slug": "desmone",
+          "evidence": "The Park, a completed residential project.",
+          "projectName": "The Park",
+          "projectUrl": "https://desmone.com/work/the-park/"
+        },
+        {
+          "slug": "indovina-associates-architects",
+          "evidence": "Mulberry Lofts, a completed residential project.",
+          "projectName": "Mulberry Lofts",
+          "projectUrl": "https://www.indovina.net/mulberry"
+        },
+        {
+          "slug": "rothschild-doyno-collaborative",
+          "evidence": "Penn at 29th, a completed residential project.",
+          "projectName": "Penn at 29th",
+          "projectUrl": "https://www.rdcollab.com/places/penn-at-29th/"
+        },
+        {
+          "slug": "fisher-architecture",
+          "evidence": "Fisher House, a completed residential project.",
+          "projectName": "Fisher House",
+          "projectUrl": "https://fisherarch.com/portfolio/fisher-house/"
+        },
+        {
+          "slug": "margittai-architects",
+          "evidence": "South Side Slopes Residence, a completed residential project.",
+          "projectName": "South Side Slopes Residence",
+          "projectUrl": "https://margittai.com/south-side-slopes-residence/"
+        },
+        {
+          "slug": "studio-st-germain",
+          "evidence": "Wilkinsburg Passive House, a completed residential project.",
+          "projectName": "Wilkinsburg Passive House",
+          "projectUrl": "https://www.studiostgermain.com/case-studies/wilkinsburg-passive-house"
+        },
+        {
+          "slug": "studio-darc-architects",
+          "evidence": "Pittsburgh Industrial Residence, a completed residential project.",
+          "projectName": "Pittsburgh Industrial Residence",
+          "projectUrl": "https://www.architecturalrecord.com/articles/16721-pittsburghs-legacy-of-heavy-industry-endures-in-a-rugged-house-by-studio-darc"
+        },
+        {
+          "slug": "wildman-chalmers-design",
+          "evidence": "Mid-Century Modern Renovation & Addition, Squirrel Hill, a completed residential project.",
+          "projectName": "Mid-Century Modern Renovation & Addition, Squirrel Hill",
+          "projectUrl": "https://nextpittsburgh.com/city-design/these-are-the-winners-of-the-2025-design-pittsburgh-awards/"
+        }
+      ]
+    },
+    {
+      "id": "commercial",
+      "crumb": "Commercial",
+      "title": "Best commercial architects in Pittsburgh, Pennsylvania",
+      "card": "Offices, hotels, shops, and workplace buildings.",
+      "summary": "Offices, hotels, shops, and workplace buildings. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "ikm-architecture",
+          "evidence": "Confidential Corporate Client Office, a completed commercial project.",
+          "projectName": "Confidential Corporate Client Office",
+          "projectUrl": "https://ikminc.com/projects/confidential-corporate-client-office/"
+        },
+        {
+          "slug": "r3a-architecture",
+          "evidence": "RIDC Mill 19 Buildings A + B, a completed commercial project.",
+          "projectName": "RIDC Mill 19 Buildings A + B",
+          "projectUrl": "https://www.r3a.com/work/ridc-mill-19-buildings-a-b/"
+        },
+        {
+          "slug": "perkins-eastman-pittsburgh",
+          "evidence": "Nova Place, a completed commercial project.",
+          "projectName": "Nova Place",
+          "projectUrl": "https://www.perkinseastman.com/projects/nova-place/"
+        },
+        {
+          "slug": "bohlin-cywinski-jackson-pittsburgh",
+          "evidence": "Global Technology Company Pittsburgh, a completed commercial project.",
+          "projectName": "Global Technology Company Pittsburgh",
+          "projectUrl": "https://www.bcj.com/projects/corporate/global-technology-company/"
+        },
+        {
+          "slug": "ae7-pittsburgh",
+          "evidence": "Wood Street Revitalization, a completed commercial project.",
+          "projectName": "Wood Street Revitalization",
+          "projectUrl": "https://ae7.com/projects/pnc-wood-street/"
+        },
+        {
+          "slug": "dla-plus-architecture",
+          "evidence": "District 15 Office Building, a completed commercial project.",
+          "projectName": "District 15 Office Building",
+          "projectUrl": "https://www.dlaplus.com/pages/district-15"
+        },
+        {
+          "slug": "stantec-pittsburgh",
+          "evidence": "Buchanan Ingersoll & Rooney PC, a completed commercial project.",
+          "projectName": "Buchanan Ingersoll & Rooney PC",
+          "projectUrl": "https://www.stantec.com/en/projects/united-states-projects/b/buchanan-ingersoll-rooney"
+        },
+        {
+          "slug": "gensler-pittsburgh",
+          "evidence": "FNB Financial Center, a completed commercial project.",
+          "projectName": "FNB Financial Center",
+          "projectUrl": "https://www.gensler.com/projects/fnb-financial-center"
+        },
+        {
+          "slug": "strada-pittsburgh",
+          "evidence": "Market Square Place, a completed commercial project.",
+          "projectName": "Market Square Place",
+          "projectUrl": "https://stradallc.com/projects/market-square-place/"
+        },
+        {
+          "slug": "desmone",
+          "evidence": "Westinghouse @ 51 Bridge Street, a completed commercial project.",
+          "projectName": "Westinghouse @ 51 Bridge Street",
+          "projectUrl": "https://desmone.com/work/westinghouse-51-bridge-street/"
+        },
+        {
+          "slug": "indovina-associates-architects",
+          "evidence": "Rockwell Park, a completed commercial project.",
+          "projectName": "Rockwell Park",
+          "projectUrl": "https://www.indovina.net/rockwell-park"
+        },
+        {
+          "slug": "rothschild-doyno-collaborative",
+          "evidence": "TechMill 41, a completed commercial project.",
+          "projectName": "TechMill 41",
+          "projectUrl": "https://www.rdcollab.com/places/techmill-41/"
+        }
+      ]
+    },
+    {
+      "id": "interior-design",
+      "crumb": "Interior design",
+      "title": "Best interior designers in Pittsburgh, Pennsylvania",
+      "card": "Practices with a named completed interior project.",
+      "summary": "Practices with a named completed interior project. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "ikm-architecture",
+          "evidence": "Confidential Corporate Client Office, a completed interior project.",
+          "projectName": "Confidential Corporate Client Office",
+          "projectUrl": "https://ikminc.com/projects/confidential-corporate-client-office/"
+        },
+        {
+          "slug": "r3a-architecture",
+          "evidence": "R3A Architecture Office Interior Renovation, a completed interior project.",
+          "projectName": "R3A Architecture Office Interior Renovation",
+          "projectUrl": "https://www.r3a.com/work/r3a-architecture-office-interior-renovation/"
+        },
+        {
+          "slug": "perkins-eastman-pittsburgh",
+          "evidence": "Dickie McCamey & Chilcote Pittsburgh Headquarters, a completed interior project.",
+          "projectName": "Dickie McCamey & Chilcote Pittsburgh Headquarters",
+          "projectUrl": "https://www.perkinseastman.com/projects/dickie-mccamey-chilcote-pittsburgh-headquarters/"
+        },
+        {
+          "slug": "gbbn-pittsburgh",
+          "evidence": "Richard King Mellon Foundation Headquarters, a completed interior project.",
+          "projectName": "Richard King Mellon Foundation Headquarters",
+          "projectUrl": "https://nextpittsburgh.com/city-design/these-are-the-winners-of-the-2025-design-pittsburgh-awards/"
+        },
+        {
+          "slug": "ae7-pittsburgh",
+          "evidence": "City of Pittsburgh Offices, a completed interior project.",
+          "projectName": "City of Pittsburgh Offices",
+          "projectUrl": "https://ae7.com/projects/city-of-pittsburgh-offices-both-id-and-civic/"
+        },
+        {
+          "slug": "dla-plus-architecture",
+          "evidence": "La Prima Espresso AC Marriott, a completed interior project.",
+          "projectName": "La Prima Espresso AC Marriott",
+          "projectUrl": "https://www.dlaplus.com/pages/la-prima-espresso-ac-marriott"
+        },
+        {
+          "slug": "stantec-pittsburgh",
+          "evidence": "Buchanan Ingersoll & Rooney PC, a completed interior project.",
+          "projectName": "Buchanan Ingersoll & Rooney PC",
+          "projectUrl": "https://www.stantec.com/en/projects/united-states-projects/b/buchanan-ingersoll-rooney"
+        },
+        {
+          "slug": "lga-partners",
+          "evidence": "LGA Partners Pittsburgh Office, a completed interior project.",
+          "projectName": "LGA Partners Pittsburgh Office",
+          "projectUrl": "https://lga-partners.com/portfolio-items/pittsburgh-office/"
+        },
+        {
+          "slug": "gensler-pittsburgh",
+          "evidence": "Fairmont Pittsburgh, a completed interior project.",
+          "projectName": "Fairmont Pittsburgh",
+          "projectUrl": "https://www.gensler.com/projects/fairmont-pittsburgh"
+        },
+        {
+          "slug": "strada-pittsburgh",
+          "evidence": "Kimpton Hotel Monaco, a completed interior project.",
+          "projectName": "Kimpton Hotel Monaco",
+          "projectUrl": "https://stradallc.com/projects/kimpton-hotel-monaco/"
+        },
+        {
+          "slug": "wildman-chalmers-design",
+          "evidence": "Mid-Century Modern Renovation & Addition, Squirrel Hill, a completed interior project.",
+          "projectName": "Mid-Century Modern Renovation & Addition, Squirrel Hill",
+          "projectUrl": "https://nextpittsburgh.com/city-design/these-are-the-winners-of-the-2025-design-pittsburgh-awards/"
+        },
+        {
+          "slug": "weisshouse-pittsburgh",
+          "evidence": "Pittsburgh Magazine Home of the Year, a completed interior project.",
+          "projectName": "Pittsburgh Magazine Home of the Year",
+          "projectUrl": "https://weisshouse.com/blogs/projects/pittsburgh-magazines-home-of-the-year"
+        }
+      ]
+    },
+    {
+      "id": "healthcare",
+      "crumb": "Healthcare",
+      "title": "Best healthcare architects in Pittsburgh, Pennsylvania",
+      "card": "Clinics, hospitals, and healthcare buildings.",
+      "summary": "Clinics, hospitals, and healthcare buildings. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "ikm-architecture",
+          "evidence": "UPMC Mercy Pavilion, a completed healthcare project.",
+          "projectName": "UPMC Mercy Pavilion",
+          "projectUrl": "https://ikminc.com/projects/upmc-mercy-pavilion/"
+        },
+        {
+          "slug": "perkins-eastman-pittsburgh",
+          "evidence": "UPMC Clinical Laboratory Building, a completed healthcare project.",
+          "projectName": "UPMC Clinical Laboratory Building",
+          "projectUrl": "https://perkinseastman.com/projects/upmc-clinical-laboratory-building/"
+        },
+        {
+          "slug": "gbbn-pittsburgh",
+          "evidence": "UPMC Shadyside Renovation, a completed healthcare project.",
+          "projectName": "UPMC Shadyside Renovation",
+          "projectUrl": "https://www.gbbn.com/work/upmc-shadyside-renovation/"
+        },
+        {
+          "slug": "ae7-pittsburgh",
+          "evidence": "AHN Downtown Medical Center, a completed healthcare project.",
+          "projectName": "AHN Downtown Medical Center",
+          "projectUrl": "https://ae7.com/projects/ahn-downtown-medical-center/"
+        },
+        {
+          "slug": "dla-plus-architecture",
+          "evidence": "UPMC West Medical Center, a completed healthcare project.",
+          "projectName": "UPMC West Medical Center",
+          "projectUrl": "https://www.dlaplus.com/pages/UPMC-West"
+        },
+        {
+          "slug": "stantec-pittsburgh",
+          "evidence": "UPMC West Mifflin Outpatient Center, a completed healthcare project.",
+          "projectName": "UPMC West Mifflin Outpatient Center",
+          "projectUrl": "https://www.stantec.com/en/projects/united-states-projects/u/umpc-west-mifflin-outpatient-center"
+        },
+        {
+          "slug": "ae-works-pittsburgh",
+          "evidence": "Allegheny Health Network Pediatric Orthopaedic Institute, a completed healthcare project.",
+          "projectName": "Allegheny Health Network Pediatric Orthopaedic Institute",
+          "projectUrl": "https://aeworks.com/projects/ahn-pediatric-orthopaedic-institute"
+        },
+        {
+          "slug": "bostwick-design-partnership-pittsburgh",
+          "evidence": "Presbyterian Hospital Hybrid OR, a completed healthcare project.",
+          "projectName": "Presbyterian Hospital Hybrid OR",
+          "projectUrl": "https://bostwickdesign.com/architecture-projects/presbyterian-hospital-hybrid-or/"
+        },
+        {
+          "slug": "lga-partners",
+          "evidence": "Imaging Center, a completed healthcare project.",
+          "projectName": "Imaging Center",
+          "projectUrl": "https://lga-partners.com/portfolio-items/imaging-center/"
+        },
+        {
+          "slug": "draw-collective",
+          "evidence": "6 Main Med-Surg Nursing Unit Renovation, a completed healthcare project.",
+          "projectName": "6 Main Med-Surg Nursing Unit Renovation",
+          "projectUrl": "https://drawcollective.com/portfolio/ihs-6-main-nursing-unit-renovation/"
+        }
+      ]
+    },
+    {
+      "id": "education-civic",
+      "crumb": "Education and civic",
+      "title": "Best education and civic architects in Pittsburgh, Pennsylvania",
+      "card": "Schools, universities, libraries, and public buildings.",
+      "summary": "Schools, universities, libraries, and public buildings. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "r3a-architecture",
+          "evidence": "University of Pittsburgh Crawford Hall, a completed education or civic project.",
+          "projectName": "University of Pittsburgh Crawford Hall",
+          "projectUrl": "https://www.r3a.com/work/pitt-crawford-hall/"
+        },
+        {
+          "slug": "perkins-eastman-pittsburgh",
+          "evidence": "Children's Museum of Pittsburgh, a completed education or civic project.",
+          "projectName": "Children's Museum of Pittsburgh",
+          "projectUrl": "https://www.perkinseastman.com/projects/childrens-museum-of-pittsburgh/"
+        },
+        {
+          "slug": "gbbn-pittsburgh",
+          "evidence": "Hillman Library Renovation, University of Pittsburgh, a completed education or civic project.",
+          "projectName": "Hillman Library Renovation, University of Pittsburgh",
+          "projectUrl": "https://www.dezeen.com/2026/04/17/hillman-library-renovation-gbbn-university-pittsburgh/"
+        },
+        {
+          "slug": "bohlin-cywinski-jackson-pittsburgh",
+          "evidence": "Carnegie Mellon University Margaret Morrison Street Neighborhood Commons, a completed education or civic project.",
+          "projectName": "Carnegie Mellon University Margaret Morrison Street Neighborhood Commons",
+          "projectUrl": "https://www.bcj.com/projects/academic/carnegie-mellon-university-margaret-morrison-street-neighborhood-commons/"
+        },
+        {
+          "slug": "ae7-pittsburgh",
+          "evidence": "Lincoln Place Firehouse & Medic Station, a completed education or civic project.",
+          "projectName": "Lincoln Place Firehouse & Medic Station",
+          "projectUrl": "https://ae7.com/projects/lincoln-place-firehouse-medic-station/"
+        },
+        {
+          "slug": "stantec-pittsburgh",
+          "evidence": "Victor K. Phillips Nursing and Allied Health Building, a completed education or civic project.",
+          "projectName": "Victor K. Phillips Nursing and Allied Health Building",
+          "projectUrl": "https://nextpittsburgh.com/city-design/these-are-the-winners-of-the-2025-design-pittsburgh-awards/"
+        },
+        {
+          "slug": "ae-works-pittsburgh",
+          "evidence": "Duquesne University College of Osteopathic Medicine, a completed education or civic project.",
+          "projectName": "Duquesne University College of Osteopathic Medicine",
+          "projectUrl": "https://aeworks.com/news/ducom-completion"
+        },
+        {
+          "slug": "cannondesign-pittsburgh",
+          "evidence": "Ehrman Crest Elementary and Middle School, a completed education or civic project.",
+          "projectName": "Ehrman Crest Elementary and Middle School",
+          "projectUrl": "https://www.cannondesign.com/work/seneca-valley-school-district-ehrman-crest-elementary-and-middle-school"
+        },
+        {
+          "slug": "strada-pittsburgh",
+          "evidence": "State College Family Services Center, a completed education or civic project.",
+          "projectName": "State College Family Services Center",
+          "projectUrl": "https://nextpittsburgh.com/city-design/these-are-the-winners-of-the-2025-design-pittsburgh-awards/"
+        },
+        {
+          "slug": "rothschild-doyno-collaborative",
+          "evidence": "City Mission Women's Shelter, a completed education or civic project.",
+          "projectName": "City Mission Women's Shelter",
+          "projectUrl": "https://www.rdcollab.com/places/city-mission-womens-shelter/"
+        }
+      ]
+    }
+  ]
+}

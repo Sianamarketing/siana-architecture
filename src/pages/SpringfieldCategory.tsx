@@ -2,22 +2,22 @@ import { Link, useParams } from "react-router-dom";
 import NotFound from "@/pages/NotFound";
 import { CategoryCards, CategoryFirmList, GuideShell, GuideSources } from "@/components/site/SpringfieldGuide";
 import {
-  SPRINGFIELD_PLACE,
-  categoryById,
-  categoryFirms,
   categoryIsIndexable,
+  categoryRows,
   categorySourceLinks,
-  categorySourcesNote,
-} from "@/data/architectPlaces";
+  cityCategory,
+  cityGuideBySlug,
+} from "@/data/architectCities";
 
 const SITE = "https://sianaarchitecture.com";
 
 export default function SpringfieldCategory() {
-  const { category: categoryId } = useParams();
-  const category = categoryById(categoryId);
-  if (!category) return <NotFound />;
+  const { city: citySlug, category: categoryId } = useParams();
+  const city = cityGuideBySlug(citySlug);
+  const category = city ? cityCategory(city, categoryId) : undefined;
+  if (!city || !category) return <NotFound />;
 
-  const rows = categoryFirms(category);
+  const rows = categoryRows(city, category);
   const jsonLd = {
     "@context": "https://schema.org",
     "@graph": [
@@ -26,7 +26,7 @@ export default function SpringfieldCategory() {
         itemListElement: [
           { "@type": "ListItem", position: 1, name: "Directory", item: `${SITE}/d/` },
           { "@type": "ListItem", position: 2, name: "Architects", item: `${SITE}/d/architects` },
-          { "@type": "ListItem", position: 3, name: "Springfield, Missouri", item: `${SITE}${SPRINGFIELD_PLACE.path}` },
+          { "@type": "ListItem", position: 3, name: city.label, item: `${SITE}${city.path}` },
           { "@type": "ListItem", position: 4, name: category.crumb, item: `${SITE}${category.path}` },
         ],
       },
@@ -54,21 +54,22 @@ export default function SpringfieldCategory() {
       title={category.title}
       summary={category.summary}
       path={category.path}
+      edition={city.edition}
       crumbs={[
         { label: "Directory", to: "/d/" },
         { label: "Architects", to: "/d/architects" },
-        { label: "Springfield, Missouri", to: SPRINGFIELD_PLACE.path },
+        { label: city.label, to: city.path },
         { label: category.crumb },
       ]}
       jsonLd={jsonLd}
       robots={categoryIsIndexable(category) ? undefined : "noindex, follow"}
     >
       <p className="mt-6">
-        <Link to={SPRINGFIELD_PLACE.path} className="font-body text-ink text-[15px] underline underline-offset-4">Back to Springfield, Missouri</Link>
+        <Link to={city.path} className="font-body text-ink text-[15px] underline underline-offset-4">Back to {city.label}</Link>
       </p>
       <CategoryFirmList rows={rows} label={category.title} />
-      <CategoryCards currentPath={category.path} className="mt-14" />
-      <GuideSources note={categorySourcesNote(category)} links={categorySourceLinks(category)} />
+      <CategoryCards city={city} currentPath={category.path} className="mt-14" />
+      <GuideSources note={city.sourcesNote} links={categorySourceLinks(city, category)} />
     </GuideShell>
   );
 }

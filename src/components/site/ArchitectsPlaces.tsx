@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import UsStateMap from "@/components/site/UsStateMap";
-import { SPRINGFIELD_PLACE } from "@/data/architectPlaces";
+import { CITY_GUIDES } from "@/data/architectCities";
 
 export default function ArchitectsPlaces() {
   return (
@@ -13,15 +13,17 @@ export default function ArchitectsPlaces() {
           <UsStateMap />
         </div>
         <ul className="grid gap-3">
-          <li>
-            <Link
-              to={SPRINGFIELD_PLACE.path}
-              className="block border border-ink/15 bg-paper px-4 py-4 hover:border-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[hsl(var(--accent))]"
-            >
-              <span className="block text-ink" style={{ fontSize: "1.35rem", lineHeight: 1.15 }}>Springfield, Missouri</span>
-              <span className="mt-2 block font-body text-ink-soft text-[15px]">Senior housing, hotels, clinics, and houses.</span>
-            </Link>
-          </li>
+          {CITY_GUIDES.map((city) => (
+            <li key={city.slug}>
+              <Link
+                to={city.path}
+                className="block border border-ink/15 bg-paper px-4 py-4 hover:border-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[hsl(var(--accent))]"
+              >
+                <span className="block text-ink" style={{ fontSize: "1.35rem", lineHeight: 1.15 }}>{city.label}</span>
+                <span className="mt-2 block font-body text-ink-soft text-[15px]">{city.placeLine}</span>
+              </Link>
+            </li>
+          ))}
         </ul>
       </div>
     </section>

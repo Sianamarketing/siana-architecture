@@ -1,0 +1,90 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://sianaarchitecture.com/schemas/city-guide.json",
+  "title": "Architect city guide",
+  "description": "One file per city. Research JSON under directory-research can be mapped into this shape. A category is indexed only when it lists at least 3 firms.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["slug", "city", "region", "edition", "checked", "title", "summary", "shortlist", "firms", "categories"],
+  "properties": {
+    "slug": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" },
+    "city": { "type": "string" },
+    "region": { "type": "string" },
+    "edition": { "type": "string" },
+    "checked": { "type": "string" },
+    "title": { "type": "string" },
+    "summary": { "type": "string" },
+    "placeLine": { "type": "string" },
+    "sourcesNote": { "type": "string" },
+    "licenseSearchUrl": { "type": "string" },
+    "licenseSearchLabel": { "type": "string" },
+    "shortlist": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Firm slugs for the hub shortlist, in display order."
+    },
+    "hashRedirects": {
+      "type": "object",
+      "additionalProperties": { "type": "string" },
+      "description": "Old hub hash, without #, mapped to a category id."
+    },
+    "firms": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/firm" }
+    },
+    "categories": {
+      "type": "array",
+      "minItems": 5,
+      "maxItems": 5,
+      "items": { "$ref": "#/$defs/category" }
+    }
+  },
+  "$defs": {
+    "firm": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["slug", "name", "website", "summary", "office", "registration", "checked"],
+      "properties": {
+        "slug": { "type": "string" },
+        "name": { "type": "string" },
+        "website": { "type": "string" },
+        "summary": { "type": "string" },
+        "office": { "type": "string" },
+        "officeSourceUrl": { "type": "string" },
+        "locality": { "type": "string" },
+        "postalCode": { "type": "string" },
+        "registration": { "type": "string" },
+        "registrationStatus": { "enum": ["verified", "unverified"] },
+        "licenseNumber": { "type": ["string", "null"] },
+        "credentialsNote": { "type": "string" },
+        "checked": { "type": "string" }
+      }
+    },
+    "category": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "crumb", "title", "card", "summary", "firms"],
+      "properties": {
+        "id": { "enum": ["residential", "commercial", "interior-design", "healthcare", "education-civic"] },
+        "crumb": { "type": "string" },
+        "title": { "type": "string" },
+        "card": { "type": "string" },
+        "summary": { "type": "string" },
+        "firms": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["slug", "evidence", "projectName", "projectUrl"],
+            "properties": {
+              "slug": { "type": "string" },
+              "evidence": { "type": "string" },
+              "projectName": { "type": "string" },
+              "projectUrl": { "type": "string" }
+            }
+          }
+        }
+      }
+    }
+  }
+}

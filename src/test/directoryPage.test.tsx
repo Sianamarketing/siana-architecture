@@ -7,6 +7,7 @@ import DirectoryCategory from "@/pages/DirectoryCategory";
 import ArchitectProfile from "@/pages/ArchitectProfile";
 import ArchitectPlace from "@/pages/ArchitectPlace";
 import SpringfieldCategory from "@/pages/SpringfieldCategory";
+import ArchitectSlug from "@/pages/ArchitectSlug";
 
 function DirectoryLegacyRedirect() {
   const [params] = useSearchParams();
@@ -59,9 +60,8 @@ function renderAt(path: string) {
         <Routes>
           <Route path="/d" element={<Directory />} />
           <Route path="/d/" element={<Directory />} />
-          <Route path="/d/architects/springfield-missouri" element={<ArchitectPlace />} />
-          <Route path="/d/architects/springfield-missouri/:category" element={<SpringfieldCategory />} />
-          <Route path="/d/architects/:profileSlug" element={<ArchitectProfile />} />
+          <Route path="/d/architects/:city/:category" element={<SpringfieldCategory />} />
+          <Route path="/d/architects/:city" element={<ArchitectSlug />} />
           <Route path="/d/:slug" element={<DirectoryCategory />} />
           <Route path="/directory" element={<DirectoryLegacyRedirect />} />
         </Routes>
@@ -165,9 +165,7 @@ describe("directory page", () => {
     expect(screen.getByRole("link", { name: /Interior design/ })).toHaveAttribute("href", "/d/architects/springfield-missouri/interior-design");
     expect(screen.getByRole("link", { name: /Healthcare/ })).toHaveAttribute("href", "/d/architects/springfield-missouri/healthcare");
     expect(screen.getByRole("link", { name: /Education and civic/ })).toHaveAttribute("href", "/d/architects/springfield-missouri/education-civic");
-    expect(screen.getAllByText("4 firms")).toHaveLength(2);
-    expect(screen.getByText("8 firms")).toBeInTheDocument();
-    expect(screen.getAllByText("2 firms")).toHaveLength(2);
+    expect(screen.getAllByText("10 firms")).toHaveLength(5);
     expect(screen.queryByRole("heading", { name: "Homes and residential buildings" })).not.toBeInTheDocument();
     expect(screen.queryByRole("heading", { name: "Commercial and public-facing projects" })).not.toBeInTheDocument();
     expect(screen.queryByRole("heading", { name: "Practice types and specialist briefs" })).not.toBeInTheDocument();
@@ -184,12 +182,14 @@ describe("directory page", () => {
     expect(screen.getByRole("link", { name: "Back to Springfield, Missouri" })).toHaveAttribute("href", "/d/architects/springfield-missouri");
     const table = screen.getByRole("table");
     const names = within(table).getAllByRole("rowheader").map((cell) => cell.textContent?.replace(/\s+/g, " ").trim());
-    expect(names).toEqual([
+    expect(names.slice(0, 4)).toEqual([
       "Baron Design & Associates, LLC",
       "Arkifex Studios",
       "hdesigngroup",
       "N·FORM Architecture",
     ]);
+    expect(names).toHaveLength(10);
+    expect(names).toContain("Burkholder Architecture");
     expect(within(table).getByText("The Preston, senior independent living in Springfield.")).toBeInTheDocument();
     expect(screen.getByRole("link", { name: /Commercial/ })).toHaveAttribute("href", "/d/architects/springfield-missouri/commercial");
     expect(screen.queryByRole("link", { name: /^Residential/ })).not.toBeInTheDocument();
@@ -199,15 +199,14 @@ describe("directory page", () => {
     expect(document.querySelector('meta[name="robots"][content="noindex, follow"]')).toBeNull();
   });
 
-  it("keeps a thin Springfield category reachable and marked noindex", async () => {
+  it("indexes the Springfield interior design category once it has ten firms", async () => {
     renderAt("/d/architects/springfield-missouri/interior-design");
-    expect(await screen.findByRole("heading", { name: "Best interior design architects in Springfield, Missouri" })).toBeInTheDocument();
+    expect(await screen.findByRole("heading", { name: "Best interior designers in Springfield, Missouri" })).toBeInTheDocument();
     expect(screen.getAllByText("Interior design at Moxy Springfield Downtown.").length).toBeGreaterThan(0);
+    expect(screen.getAllByText("Andrea Nesbitt Designs").length).toBeGreaterThan(0);
     await waitFor(() => {
-      expect(document.querySelector('meta[name="robots"][content="noindex, follow"]')).toBeTruthy();
+      expect(document.querySelector('meta[name="robots"][content="noindex, follow"]')).toBeNull();
     });
-    expect(screen.queryByText("Burkholder Architecture")).not.toBeInTheDocument();
-    expect(screen.queryByText("Andrea Nesbitt Designs")).not.toBeInTheDocument();
   });
 
   it("sends an old Springfield section hash to the category page", async () => {

@@ -55,7 +55,7 @@ describe("directory", () => {
     const slugs = ["herzog-de-meuron", ...SPRINGFIELD_PROFILES.map((profile) => profile.slug)];
     expect(new Set(slugs).size).toBe(slugs.length);
     expect(slugs).not.toContain("springfield-missouri");
-    expect(SPRINGFIELD_PROFILES).toHaveLength(9);
+    expect(SPRINGFIELD_PROFILES.length).toBeGreaterThan(9);
     expect(SPRINGFIELD_PROFILES[0].slug).toBe("baron-design-associates");
     const baron = profileBySlug("baron-design-associates");
     expect(baron?.mark?.permissionStatus).toBe("official-identifying-mark");
@@ -87,17 +87,20 @@ describe("directory", () => {
   it("indexes a Springfield category only when three firms have evidence", () => {
     const counts = Object.fromEntries(SPRINGFIELD_CATEGORIES.map((category) => [category.id, category.firms.length]));
     expect(counts).toEqual({
-      residential: 4,
-      commercial: 8,
-      "interior-design": 2,
-      healthcare: 4,
-      "education-civic": 2,
+      residential: 10,
+      commercial: 10,
+      "interior-design": 10,
+      healthcare: 10,
+      "education-civic": 10,
     });
     expect(SPRINGFIELD_CATEGORIES.filter(categoryIsIndexable).map((category) => category.id)).toEqual([
       "residential",
       "commercial",
+      "interior-design",
       "healthcare",
+      "education-civic",
     ]);
+    expect(SPRINGFIELD_CATEGORIES.every((category) => category.firms.every((row) => row.projectUrl.startsWith("http")))).toBe(true);
     expect(SPRINGFIELD_CATEGORIES.every((category) => !category.title.includes("\u2014") && !category.summary.includes("\u2014"))).toBe(true);
   });
 

@@ -5,13 +5,12 @@ import SiteLayout from "@/components/site/SiteLayout";
 import SEO from "@/components/site/SEO";
 import FirmMark from "@/components/site/FirmMark";
 import {
-  SPRINGFIELD_CATEGORIES,
-  SPRINGFIELD_PLACE,
   documentTitle,
   registrationLine,
+  type CityCategory,
+  type CityGuide,
   type SourceLink,
-  type SpringfieldCategory,
-} from "@/data/architectPlaces";
+} from "@/data/architectCities";
 import type { ArchitectProfile } from "@/data/architectProfiles";
 
 const SITE = "https://sianaarchitecture.com";
@@ -21,6 +20,7 @@ export function GuideShell({
   title,
   summary,
   path,
+  edition,
   crumbs,
   jsonLd,
   robots,
@@ -29,6 +29,7 @@ export function GuideShell({
   title: string;
   summary: string;
   path: string;
+  edition: string;
   crumbs: { label: string; to?: string }[];
   jsonLd: unknown;
   robots?: string;
@@ -36,7 +37,7 @@ export function GuideShell({
 }) {
   return (
     <SiteLayout>
-      <SEO title={documentTitle(title)} description={summary} canonical={`${SITE}${path}`} robots={robots} />
+      <SEO title={documentTitle(title, edition)} description={summary} canonical={`${SITE}${path}`} robots={robots} />
       <Helmet>
         <script type="application/ld+json">{JSON.stringify(jsonLd)}</script>
       </Helmet>
@@ -145,18 +146,18 @@ export function CategoryFirmList({
   );
 }
 
-export function CategoryCards({ currentPath, className = "mt-10" }: { currentPath: string; className?: string }) {
-  const cards = SPRINGFIELD_CATEGORIES.filter((category) => category.path !== currentPath);
-  const heading = currentPath === SPRINGFIELD_PLACE.path ? "Categories" : "Other categories";
+export function CategoryCards({ city, currentPath, className = "mt-10" }: { city: CityGuide; currentPath: string; className?: string }) {
+  const cards = city.categories.filter((category) => category.path !== currentPath);
+  const heading = currentPath === city.path ? "Categories" : "Other categories";
   return (
     <nav aria-label={heading} className={className}>
       <h2 className="text-ink" style={{ fontWeight: 400, fontSize: "clamp(1.7rem, 3vw, 2.4rem)" }}>{heading}</h2>
       <ul className="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-3">
-        {currentPath !== SPRINGFIELD_PLACE.path && (
+        {currentPath !== city.path && (
           <li>
-            <Link to={SPRINGFIELD_PLACE.path} className="block h-full border border-ink/15 px-4 py-4 hover:border-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[hsl(var(--accent))]">
-              <span className="block text-ink" style={{ fontSize: "1.2rem", lineHeight: 1.2 }}>Best architects in Springfield, Missouri</span>
-              <span className="mt-2 block font-body text-ink-soft text-[15px] leading-snug">The Springfield hub and the overall shortlist.</span>
+            <Link to={city.path} className="block h-full border border-ink/15 px-4 py-4 hover:border-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[hsl(var(--accent))]">
+              <span className="block text-ink" style={{ fontSize: "1.2rem", lineHeight: 1.2 }}>{city.title}</span>
+              <span className="mt-2 block font-body text-ink-soft text-[15px] leading-snug">The {city.city} hub and the overall shortlist.</span>
             </Link>
           </li>
         )}
@@ -203,7 +204,7 @@ export function GuideSources({ note, links }: { note: string; links: SourceLink[
   );
 }
 
-function firmCountLabel(category: SpringfieldCategory): string {
+function firmCountLabel(category: CityCategory): string {
   const count = category.firms.length;
   return count === 1 ? "1 firm" : `${count} firms`;
 }

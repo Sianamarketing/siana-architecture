@@ -5,6 +5,7 @@ import SiteLayout from "@/components/site/SiteLayout";
 import SEO from "@/components/site/SEO";
 import NotFound from "@/pages/NotFound";
 import ProjectFeature from "@/components/site/ProjectFeature";
+import EditorialProfile from "@/components/site/EditorialProfile";
 import { profileBySlug, profileStructuredData, type ArchitectProfile, type ProfileImage, type SelectedProject } from "@/data/architectProfiles";
 
 function navFor(profile: ArchitectProfile): [string, string][] {
@@ -44,6 +45,7 @@ export default function ArchitectProfile() {
     return () => window.removeEventListener("scroll", onScroll);
   }, [slug]);
   if (!profile) return <NotFound />;
+  if (profile.editorial) return <EditorialProfile profile={profile} />;
   const rows = profile.projectPresentation === "rows";
 
   const photos = profile.projects.filter((project) => project.image);

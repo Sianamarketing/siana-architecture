@@ -16,12 +16,51 @@ export type CityCategoryId =
   | "healthcare"
   | "education-civic";
 
+export type PracticeTag = "Boutique" | "Local" | "National";
+
+export interface EditorialImage {
+  src: string;
+  alt: string;
+  author: string;
+  license: string;
+  licenseUrl: string;
+  sourceUrl: string;
+}
+
+export interface EditorialProject {
+  name: string;
+  location: string;
+  year: string;
+  summary: string;
+  sourceUrl: string;
+  image?: EditorialImage | null;
+}
+
+export interface HomepageScreenshot {
+  src: string;
+  width: number;
+  height: number;
+  captured: string;
+}
+
+export interface FirmEditorial {
+  practiceTag: PracticeTag;
+  hook: string;
+  about: string;
+  style: string;
+  services: string[];
+  sourceUrl: string;
+  homepageScreenshot?: HomepageScreenshot | null;
+  projects: EditorialProject[];
+}
+
 export interface CityFirmRecord {
   slug: string;
   name: string;
   website: string;
   summary: string;
   office: string;
+  officeSourceUrl?: string;
   locality?: string;
   postalCode?: string;
   registration: string;
@@ -29,6 +68,7 @@ export interface CityFirmRecord {
   licenseNumber: string | null;
   credentialsNote?: string;
   checked: string;
+  editorial?: FirmEditorial;
 }
 
 export interface CityCategoryFirm {
@@ -44,6 +84,8 @@ export interface CityCategory {
   title: string;
   card: string;
   summary: string;
+  intro?: string;
+  methodology?: string;
   firms: CityCategoryFirm[];
   path: string;
 }
@@ -168,6 +210,15 @@ export function categoryRows(city: CityGuide, category: CityCategory): { firm: A
     const firm = profileBySlug(row.slug);
     return firm ? [{ firm, evidence: row.evidence }] : [];
   });
+}
+
+/** A category uses the editorial card layout only when every listed firm has editorial copy. */
+export function categoryIsEditorial(city: CityGuide, category: CityCategory): boolean {
+  return category.firms.length > 0 && category.firms.every((row) => Boolean(cityFirm(city, row.slug)?.editorial));
+}
+
+export function editorialHero(editorial: FirmEditorial): EditorialProject | undefined {
+  return editorial.projects.find((project) => project.image) ?? editorial.projects[0];
 }
 
 export function documentTitle(title: string, edition: string): string {

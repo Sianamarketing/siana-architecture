@@ -5,16 +5,52 @@
  */
 import type { ArchitectProfile, SelectedProject } from "@/data/architectProfiles";
 
+interface EditorialImageJson {
+  src: string;
+  alt: string;
+  author: string;
+  license: string;
+  licenseUrl: string;
+  sourceUrl: string;
+}
+
+interface EditorialProjectJson {
+  name: string;
+  location: string;
+  year: string;
+  summary: string;
+  sourceUrl: string;
+  image?: EditorialImageJson | null;
+}
+
+interface FirmEditorialJson {
+  practiceTag: "Boutique" | "Local" | "National";
+  hook: string;
+  about: string;
+  style: string;
+  services: string[];
+  sourceUrl: string;
+  homepageScreenshot?: {
+    src: string;
+    width: number;
+    height: number;
+    captured: string;
+  } | null;
+  projects: EditorialProjectJson[];
+}
+
 interface CityFirmJson {
   slug: string;
   name: string;
   website: string;
   summary: string;
   office: string;
+  officeSourceUrl?: string;
   locality?: string;
   postalCode?: string;
   registration: string;
   checked: string;
+  editorial?: FirmEditorialJson;
 }
 
 interface CityJson {
@@ -48,9 +84,94 @@ function projectFromRow(city: CityJson, row: { projectName: string; projectUrl: 
   };
 }
 
+function imageFromEditorial(image: EditorialImageJson | null | undefined): SelectedProject["image"] {
+  if (!image) return null;
+  return {
+    src: image.src,
+    alt: image.alt,
+    author: image.author,
+    license: image.license,
+    licenseUrl: image.licenseUrl,
+    sourceUrl: image.sourceUrl,
+    attribution: `${image.author}, ${image.license}`,
+    permissionStatus: "commons-licensed",
+  };
+}
+
 function profileFromCity(city: CityJson, firm: CityFirmJson): ArchitectProfile {
   const label = `${city.city}, ${city.region}`;
   const path = `/d/architects/${city.slug}`;
+  if (firm.editorial) {
+    const editorial = firm.editorial;
+    const projects: SelectedProject[] = editorial.projects.map((project) => ({
+      name: project.name,
+      city: project.location,
+      country: "United States",
+      year: project.year,
+      status: "Completed",
+      use: "Healthcare",
+      client: null,
+      collaborators: null,
+      projectPath: null,
+      sourceUrl: project.sourceUrl,
+      sourceLabel: project.name,
+      image: imageFromEditorial(project.image),
+      summary: project.summary,
+    }));
+    return {
+      slug: firm.slug,
+      creditName: firm.name,
+      name: firm.name,
+      legalName: firm.name,
+      founded: "Not stated",
+      based: label,
+      website: firm.website,
+      summary: editorial.hook,
+      overview: [editorial.about],
+      approach: [editorial.style],
+      sectors: ["Healthcare"],
+      practiceModel: editorial.practiceTag,
+      peopleNote: "A staff count is stated only when the practice publishes one.",
+      services: editorial.services,
+      seniorPartners: [],
+      offices: [{ city: label, country: "United States", role: firm.office }],
+      registration: [
+        { place: "Named architect", status: "Not verified", note: "License records were not rechecked for this guide." },
+      ],
+      principals: [],
+      mark: null,
+      facts: [
+        { label: "Office", value: firm.office },
+        { label: "Practice", value: editorial.practiceTag },
+        { label: "Registration", value: "Not verified" },
+      ],
+      experience: editorial.hook,
+      projects,
+      awards: [],
+      sources: [
+        { label: firm.name, url: firm.website },
+        { label: `${firm.name}, source`, url: editorial.sourceUrl },
+        ...(firm.officeSourceUrl ? [{ label: `${firm.name}, office`, url: firm.officeSourceUrl }] : []),
+        { label: city.licenseSearchLabel, url: city.licenseSearchUrl },
+        ...editorial.projects.map((project) => ({ label: project.name, url: project.sourceUrl })),
+        ...editorial.projects.flatMap((project) =>
+          project.image ? [{ label: `${project.name}, photograph`, url: project.image.sourceUrl }] : [],
+        ),
+      ],
+      checked: firm.checked,
+      projectPresentation: "rows",
+      sourcesNote: `Checked ${firm.checked}. Registration: Not verified. A project photograph is shown only with a checked free license.`,
+      guide: { label, path },
+      address: {
+        street: firm.office,
+        locality: firm.locality || city.city,
+        region: city.regionCode || "",
+        postalCode: firm.postalCode || "",
+        country: "US",
+      },
+      editorial,
+    };
+  }
   const projects = city.categories.flatMap((category) =>
     category.firms.filter((row) => row.slug === firm.slug).map((row) => projectFromRow(city, row)),
   );

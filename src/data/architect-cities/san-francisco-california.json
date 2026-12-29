@@ -8,7 +8,7 @@
   "title": "Best architects in San Francisco, California",
   "summary": "32 practices with a recorded office for San Francisco, California are on this guide. Category pages list firms with a named completed project in that kind of work.",
   "placeLine": "San Francisco, California, with houses, workplaces, clinics, schools, and interiors among the recorded work.",
-  "sourcesNote": "Firms were checked on 29 December 2026. A practice is listed only with a street or office address, a named principal or practice lead, and a named completed project on a project page. Registration is marked not verified unless a license record was checked. A category is listed only with a named completed project. License records can be searched at the California Architects Board license lookup. Project photographs are not shown.",
+  "sourcesNote": "Firms were checked on 29 December 2026. A firm is listed only with a street or office address, a named principal or lead, and a named completed project on a project page. Registration is marked not verified unless a license record was checked. A category is listed only with a named completed project. License records can be searched at the California Architects Board license lookup. On the healthcare page, each card shows a screenshot of that homepage when the page loaded. A project photograph is shown only when a free license for that named project was checked. Other category pages do not show project photographs.",
   "licenseSearchUrl": "https://www.cab.ca.gov/consumers/license_lookup.shtml",
   "licenseSearchLabel": "California Architects Board license lookup",
   "listed": true,
@@ -230,15 +230,51 @@
       "slug": "wrns-studio",
       "name": "WRNS Studio",
       "website": "https://wrnsstudio.com/",
-      "summary": "Jeff Warner, John Ruffo, Sam Nunes, and Bryan Shiles (Founding Partners) are named on the practice pages. Office recorded at 501 Second Street, Suite 402, San Francisco, CA 94107.",
+      "summary": "WRNS Studio designed outpatient pavilions and a behavioral health hospital for El Camino Health in Mountain View.",
       "office": "501 Second Street, Suite 402, San Francisco, CA 94107",
-      "officeSourceUrl": "https://www.cybo.com/US-biz/wrns-studio",
+      "officeSourceUrl": "https://wrnsstudio.com/contact/",
       "locality": "San Francisco",
       "postalCode": "94107",
       "registration": "Architect registration: Not verified.",
       "registrationStatus": "unverified",
       "licenseNumber": null,
-      "checked": "29 December 2026"
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "WRNS Studio designed outpatient pavilions and a behavioral health hospital for El Camino Health in Mountain View.",
+        "about": "WRNS Studio works from 501 Second Street in San Francisco, with further offices in Seattle, Honolulu, and New York. Jeff Warner, John Ruffo, Sam Nunes, and Bryan Shiles established WRNS Studio in 2005. WRNS Studio lists health among its project types.",
+        "style": "WRNS Studio plans healthcare buildings as calm campus pieces. At Sobrato Pavilion, WRNS Studio used a plinth and tower, courtyards, and a facade related to the existing hospital. Taube Pavilion uses warm materials, courtyards, and a residential feel for inpatient and outpatient behavioral health.",
+        "services": [
+          "Architecture",
+          "Planning",
+          "Interior design"
+        ],
+        "sourceUrl": "https://wrnsstudio.com/about/",
+        "projects": [
+          {
+            "name": "Sobrato Pavilion at El Camino Health",
+            "location": "Mountain View, California",
+            "year": "2019",
+            "summary": "WRNS Studio completed a medical office building with outpatient clinics, endoscopy, breast health, and a lab, connected to the hospital campus.",
+            "sourceUrl": "https://wrnsstudio.com/projects/sobrato-pavilion/",
+            "image": null
+          },
+          {
+            "name": "Taube Pavilion at El Camino Health",
+            "location": "Mountain View, California",
+            "year": "2019",
+            "summary": "WRNS Studio completed a behavioral health pavilion with inpatient suites, outpatient services, and therapy courtyards.",
+            "sourceUrl": "https://wrnsstudio.com/projects/taube-pavilion/",
+            "image": null
+          }
+        ],
+        "homepageScreenshot": {
+          "src": "/directory/san-francisco-california-healthcare-wrns-studio.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        }
+      }
     },
     {
       "slug": "ehdd",
@@ -300,21 +336,59 @@
       "slug": "smithgroup",
       "name": "SmithGroup",
       "website": "https://www.smithgroup.com/",
-      "summary": "SmithGroup San Francisco Office Leadership is named on the practice pages. Office recorded at 1 Embarcadero Center, San Francisco, CA 94111.",
-      "office": "1 Embarcadero Center, San Francisco, CA 94111",
-      "officeSourceUrl": "https://www.mapquest.com/us/california/smithgroup-458196264",
+      "summary": "SmithGroup designed two completed replacement hospitals in San Francisco for Sutter Health.",
+      "office": "301 Battery Street, 4th Floor, San Francisco, CA 94111",
+      "officeSourceUrl": "https://www.smithgroup.com/our-firm/locations/san-francisco",
       "locality": "San Francisco",
       "postalCode": "94111",
       "registration": "Architect registration: Not verified.",
       "registrationStatus": "unverified",
       "licenseNumber": null,
-      "checked": "29 December 2026"
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "National",
+        "hook": "SmithGroup designed two completed replacement hospitals in San Francisco for Sutter Health.",
+        "about": "SmithGroup keeps a San Francisco office at 301 Battery Street. SmithGroup traces its history to Sheldon Smith in 1853. SmithGroup works in health, science, education, and cities as an integrated design office.",
+        "style": "SmithGroup planned the San Francisco hospitals as clear urban buildings. CPMC Van Ness places adult acute care and women's and children's care in one block-long hospital, with gardens and a calm interior palette. Mission Bernal is a smaller neighborhood hospital with a street stair, plaza, and daylit lobby.",
+        "services": [
+          "Architecture",
+          "Medical planning",
+          "Interior design",
+          "Strategic and master planning",
+          "Programming"
+        ],
+        "sourceUrl": "https://www.smithgroup.com/company-fact-sheet",
+        "projects": [
+          {
+            "name": "California Pacific Medical Center Van Ness Campus",
+            "location": "San Francisco, California",
+            "year": "2019",
+            "summary": "SmithGroup completed a 274-bed hospital that brings adult acute care and women's and children's services into one building. SmithGroup recorded the opening year on its project news page.",
+            "sourceUrl": "https://www.smithgroup.com/projects/california-pacific-medical-center-van-ness-campus",
+            "image": null
+          },
+          {
+            "name": "California Pacific Medical Center Mission Bernal Campus",
+            "location": "San Francisco, California",
+            "year": "2018",
+            "summary": "SmithGroup completed a 120-bed replacement hospital with emergency, surgery, obstetrics, and acute care. Sutter Health recorded the opening on 25 August 2018.",
+            "sourceUrl": "https://www.smithgroup.com/projects/california-pacific-medical-center-bernal-campus",
+            "image": null
+          }
+        ],
+        "homepageScreenshot": {
+          "src": "/directory/san-francisco-california-healthcare-smithgroup.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        }
+      }
     },
     {
       "slug": "perkins-will",
       "name": "Perkins&Will",
       "website": "https://perkinswill.com/",
-      "summary": "Perkins&Will San Francisco Studio Leadership is named on the practice pages. Office recorded at 2 Bryant Street, Suite 300, San Francisco, CA 94105.",
+      "summary": "Perkins&Will was architect of record for a completed UCSF psychiatry building and a children's hospital expansion.",
       "office": "2 Bryant Street, Suite 300, San Francisco, CA 94105",
       "officeSourceUrl": "https://perkinswill.com/studio/san-francisco/",
       "locality": "San Francisco",
@@ -322,83 +396,347 @@
       "registration": "Architect registration: Not verified.",
       "registrationStatus": "unverified",
       "licenseNumber": null,
-      "checked": "29 December 2026"
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "National",
+        "hook": "Perkins&Will was architect of record for a completed UCSF psychiatry building and a children's hospital expansion.",
+        "about": "Perkins&Will keeps its San Francisco office at 2 Bryant Street. Lawrence Perkins and Philip Will founded Perkins&Will in Chicago in 1935. Perkins&Will works across healthcare, education, and civic projects.",
+        "style": "Perkins&Will aims for daylight and a less institutional arrival in healthcare buildings. The Pritzker Psychiatry Building uses a central atrium, street-facing entries, and a roof terrace. Perkins&Will describes Lucile Packard Children's Hospital Stanford as a family-centered expansion connected to the existing hospital.",
+        "services": [
+          "Architecture",
+          "Interior design",
+          "Healthcare planning"
+        ],
+        "sourceUrl": "https://perkinswill.com/our-legacy/",
+        "projects": [
+          {
+            "name": "UCSF Nancy Friend Pritzker Psychiatry Building",
+            "location": "San Francisco, California",
+            "year": "2022",
+            "summary": "Perkins&Will completed an outpatient psychiatry building with clinic space, research space, and separate entries for adults and for families with children. Perkins&Will was architect of record with ZGF as design architect.",
+            "sourceUrl": "https://perkinswill.com/project/ucsf-nancy-friend-pritzker-psychiatry-building/",
+            "image": null
+          },
+          {
+            "name": "Lucile Packard Children's Hospital Stanford",
+            "location": "Palo Alto, California",
+            "year": "2017",
+            "summary": "Perkins&Will completed a children's hospital expansion designed to connect to the existing hospital while care continued.",
+            "sourceUrl": "https://perkinswill.com/project/lucile-packard-childrens-hospital-stanford/",
+            "image": null
+          }
+        ]
+      }
     },
     {
       "slug": "hok",
       "name": "HOK",
       "website": "https://www.hok.com/",
-      "summary": "Belinda Young (Regional Leader of Healthcare, San Francisco) is named on the practice pages. Office recorded at 1 Bush Street, Suite 200, San Francisco, CA 94104.",
-      "office": "1 Bush Street, Suite 200, San Francisco, CA 94104",
-      "officeSourceUrl": "https://www.mapquest.com/us/california/hok-office-446529458",
+      "summary": "HOK designed a completed replacement hospital in Redwood City and a pediatric specialty clinic in Sunnyvale.",
+      "office": "One Bush Street, Suite 200, San Francisco, CA 94104",
+      "officeSourceUrl": "https://www.hok.com/studios/san-francisco/",
       "locality": "San Francisco",
       "postalCode": "94104",
       "registration": "Architect registration: Not verified.",
       "registrationStatus": "unverified",
       "licenseNumber": null,
-      "checked": "29 December 2026"
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "National",
+        "hook": "HOK designed a completed replacement hospital in Redwood City and a pediatric specialty clinic in Sunnyvale.",
+        "about": "HOK keeps its San Francisco office at One Bush Street. George Hellmuth, Gyo Obata, and George Kassabaum founded HOK in St. Louis in 1955. HOK now has about 1,800 people. HOK opened a San Francisco office in 1966.",
+        "style": "HOK plans healthcare work for compact sites and clear patient routes. Kaiser Permanente Redwood City Hospital is a seven-story replacement hospital with private rooms and a healing garden. The Sunnyvale pediatric clinic uses color, pattern, and standardized exam rooms.",
+        "services": [
+          "Architecture",
+          "Interiors",
+          "Planning",
+          "Healthcare design"
+        ],
+        "sourceUrl": "https://www.hok.com/about/",
+        "projects": [
+          {
+            "name": "Kaiser Permanente Redwood City Hospital",
+            "location": "Redwood City, California",
+            "year": "2014",
+            "summary": "HOK completed a 149-bed replacement hospital with neurological care, surgery, and an enclosed healing garden. Kaiser Permanente recorded the opening in December 2014.",
+            "sourceUrl": "https://www.hok.com/projects/view/kaiser-permanente-redwood-city-hospital/",
+            "image": null
+          },
+          {
+            "name": "Stanford Children's Health Specialty Services",
+            "location": "Sunnyvale, California",
+            "year": "Year not stated",
+            "summary": "HOK completed an outpatient clinic for children, adolescents, and fertility care, with standardized clinic modules and exam rooms.",
+            "sourceUrl": "https://www.hok.com/projects/view/stanford-childrens-health/",
+            "image": null
+          }
+        ],
+        "homepageScreenshot": {
+          "src": "/directory/san-francisco-california-healthcare-hok.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        }
+      }
     },
     {
       "slug": "stantec",
       "name": "Stantec",
       "website": "https://www.stantec.com/",
-      "summary": "Stantec San Francisco Architecture Leadership is named on the practice pages. Office recorded at 300 Montgomery Street, San Francisco, CA 94104.",
-      "office": "300 Montgomery Street, San Francisco, CA 94104",
+      "summary": "Stantec designed the Mission Bay hospital campus and later outpatient buildings for UCSF.",
+      "office": "300 Montgomery Street, Suite 1200, San Francisco, CA 94104",
       "officeSourceUrl": "https://www.stantec.com/en/offices/united-states-locations/california-offices-filtered/san-francisco-california-office",
       "locality": "San Francisco",
       "postalCode": "94104",
       "registration": "Architect registration: Not verified.",
       "registrationStatus": "unverified",
       "licenseNumber": null,
-      "checked": "29 December 2026"
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "National",
+        "hook": "Stantec designed the Mission Bay hospital campus and later outpatient buildings for UCSF.",
+        "about": "Stantec keeps its San Francisco office at 300 Montgomery Street, Suite 1200. Don Stanley founded Stantec in Edmonton in 1954. In San Francisco, Stantec has designed hospitals and outpatient buildings for UCSF Health.",
+        "style": "Stantec gave the Mission Bay buildings a shared campus language of glass, gardens, and separate entries for children's, women's, and cancer care. Later buildings, including Bayfront and the Bakar cancer building, continue that outpatient sequence with more glass on the upper floors and quieter clinical rooms inside.",
+        "services": [
+          "Architecture",
+          "Medical planning",
+          "Interior design",
+          "Landscape architecture",
+          "Sustainability consulting"
+        ],
+        "sourceUrl": "https://www.stantec.com/en/about/our-evolution",
+        "projects": [
+          {
+            "name": "UCSF Medical Center at Mission Bay",
+            "location": "San Francisco, California",
+            "year": "2015",
+            "summary": "Stantec completed a hospital complex for children's, women's, and cancer care, with shared diagnostic space and terrace gardens. Independent project coverage records completion in 2015.",
+            "sourceUrl": "https://www.stantec.com/en/projects/united-states-projects/u/ucsf-medical-center-at-mission-bay-and-benioff-childrens-hospital",
+            "image": {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/UCSF_Benioff_Children%27s_Hospital%2C_Mission_Bay_%28July_2020%29_-2.jpg/1280px-UCSF_Benioff_Children%27s_Hospital%2C_Mission_Bay_%28July_2020%29_-2.jpg",
+              "alt": "UCSF Benioff Children's Hospital at Mission Bay, San Francisco, seen across Hospital Street.",
+              "author": "HaeB",
+              "license": "CC BY-SA 4.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+              "sourceUrl": "https://commons.wikimedia.org/wiki/File:UCSF_Benioff_Children%27s_Hospital,_Mission_Bay_(July_2020)_-2.jpg"
+            }
+          },
+          {
+            "name": "UCSF Bakar Precision Cancer Medicine Building",
+            "location": "San Francisco, California",
+            "year": "2019",
+            "summary": "Stantec completed an outpatient cancer building with clinics, infusion, radiology, and radiation oncology, connected to the Mission Bay hospital.",
+            "sourceUrl": "https://www.stantec.com/en/projects/united-states-projects/u/ucsf-precision-cancer-medicine-building",
+            "image": {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/UCSF_Bakar_Precision_Cancer_Medical_Building_Entrance_1.jpg/1280px-UCSF_Bakar_Precision_Cancer_Medical_Building_Entrance_1.jpg",
+              "alt": "The entrance to the UCSF Bakar Precision Cancer Medicine Building in Mission Bay, San Francisco.",
+              "author": "9yz",
+              "license": "CC BY 4.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+              "sourceUrl": "https://commons.wikimedia.org/wiki/File:UCSF_Bakar_Precision_Cancer_Medical_Building_Entrance_1.jpg"
+            }
+          },
+          {
+            "name": "UCSF Bayfront Medical Building",
+            "location": "San Francisco, California",
+            "year": "2024",
+            "summary": "Stantec completed an outpatient clinic with urgent care, imaging, surgery, and multispecialty clinics. Stantec recorded the opening in September 2024.",
+            "sourceUrl": "https://www.stantec.com/en/news/2024/stantec-designed-ucsf-bayfront-medical-building-opens-mission-bay-campus",
+            "image": {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/UCSF_Bayfront_Medical_Building.jpg/1280px-UCSF_Bayfront_Medical_Building.jpg",
+              "alt": "The Third Street facade of the UCSF Bayfront Medical Building in Mission Bay, San Francisco.",
+              "author": "9yz",
+              "license": "CC BY 4.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+              "sourceUrl": "https://commons.wikimedia.org/wiki/File:UCSF_Bayfront_Medical_Building.jpg"
+            }
+          }
+        ],
+        "homepageScreenshot": {
+          "src": "/directory/san-francisco-california-healthcare-stantec.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        }
+      }
     },
     {
       "slug": "hdr",
       "name": "HDR",
       "website": "https://www.hdrinc.com/",
-      "summary": "HDR San Francisco Architecture Leadership is named on the practice pages. Office recorded at 201 California Street, Suite 1500, San Francisco, CA 94111.",
+      "summary": "HDR completed outpatient clinics and an integrated care center in the Bay Area from its San Francisco office.",
       "office": "201 California Street, Suite 1500, San Francisco, CA 94111",
-      "officeSourceUrl": "https://opengovus.com/sam-entity/LHGNJPD7MRK1",
+      "officeSourceUrl": "https://www.hdrinc.com/locations/US/California/San%20Francisco",
       "locality": "San Francisco",
       "postalCode": "94111",
       "registration": "Architect registration: Not verified.",
       "registrationStatus": "unverified",
       "licenseNumber": null,
-      "checked": "29 December 2026"
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "National",
+        "hook": "HDR completed outpatient clinics and an integrated care center in the Bay Area from its San Francisco office.",
+        "about": "HDR keeps its San Francisco office at 201 California Street. H. H. Henningson founded HDR in Omaha in 1917. HDR describes itself as an employee-owned architecture and engineering office.",
+        "style": "HDR plans clinic work around patient navigation and repeatable rooms. At the Santa Rosa infusion clinic, HDR separated waiting from the infusion bays and kept the existing building in use during construction. HealthRIGHT360 places primary care, dental care, and behavioral health in one adapted building.",
+        "services": [
+          "Architecture",
+          "Engineering",
+          "Medical planning",
+          "Healthcare design"
+        ],
+        "sourceUrl": "https://www.hdrinc.com/about-us/history",
+        "projects": [
+          {
+            "name": "Sutter Health Santa Rosa Oncology and Infusion Clinic",
+            "location": "Santa Rosa, California",
+            "year": "Year not stated",
+            "summary": "HDR completed an expansion of an oncology and infusion clinic, with infusion bays, private rooms, and a clear path from reception.",
+            "sourceUrl": "https://www.hdrinc.com/portfolio/sutter-health-santa-rosa-oncology-and-infusion-clinic",
+            "image": null
+          },
+          {
+            "name": "UCSF Benioff Children's Hospital Oakland Pediatric Outpatient Center",
+            "location": "Oakland, California",
+            "year": "Year not stated",
+            "summary": "HDR completed an outpatient center with exam rooms, treatment space, and a rehabilitation gym, linked to the existing hospital.",
+            "sourceUrl": "https://www.hdrinc.com/portfolio/ucsf-benioff-childrens-hospital-oakland-pediatric-outpatient-center",
+            "image": null
+          },
+          {
+            "name": "HealthRIGHT360 Integrated Care Center",
+            "location": "San Francisco, California",
+            "year": "Year not stated",
+            "summary": "HDR completed a clinic in an adapted building, with primary care, dental care, and outpatient mental health services.",
+            "sourceUrl": "https://www.hdrinc.com/portfolio/healthright360-integrated-care-center",
+            "image": null
+          }
+        ],
+        "homepageScreenshot": {
+          "src": "/directory/san-francisco-california-healthcare-hdr.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        }
+      }
     },
     {
       "slug": "hga",
       "name": "HGA",
       "website": "https://hga.com/",
-      "summary": "HGA San Francisco Office Leadership is named on the practice pages. Office recorded at 222 Sutter Street, Suite 500, San Francisco, CA 94108.",
+      "summary": "HGA completed a free clinic in San Francisco and outpatient care centers in Santa Clara County.",
       "office": "222 Sutter Street, Suite 500, San Francisco, CA 94108",
-      "officeSourceUrl": "https://hga.com/locations/",
+      "officeSourceUrl": "https://hga.com/locations/san-francisco/",
       "locality": "San Francisco",
       "postalCode": "94108",
       "registration": "Architect registration: Not verified.",
       "registrationStatus": "unverified",
       "licenseNumber": null,
-      "checked": "29 December 2026"
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "National",
+        "hook": "HGA completed a free clinic in San Francisco and outpatient care centers in Santa Clara County.",
+        "about": "HGA keeps its San Francisco office at 222 Sutter Street. HGA describes itself as a collective of over 1,000 architects, engineers, interior designers, planners, researchers, and strategists. HGA traces its start to a shared office in 1954.",
+        "style": "HGA works from a small historic clinic to a full behavioral health pavilion. At Clinic by the Bay, HGA kept the brick facade and older tile, then added a street-level entry and exam rooms. The Santa Clara behavioral health pavilion separates public services on the ground floor from inpatient units above.",
+        "services": [
+          "Architecture",
+          "Interior design",
+          "Medical planning",
+          "Engineering"
+        ],
+        "sourceUrl": "https://hga.com/locations/san-francisco/",
+        "projects": [
+          {
+            "name": "Clinic by the Bay",
+            "location": "San Francisco, California",
+            "year": "2024",
+            "summary": "HGA completed a free clinic in the former Alemany Emergency Hospital, with exam rooms, consultation rooms, and a dental suite.",
+            "sourceUrl": "https://hga.com/hga-designed-medical-facility-for-clinic-by-the-bay-opens-to-serve-the-medically-underserved-in-san-francisco/",
+            "image": null
+          },
+          {
+            "name": "Sutter Health East Santa Clara Care Center",
+            "location": "Santa Clara, California",
+            "year": "2025",
+            "summary": "HGA completed an outpatient campus adapted from office buildings, with primary care, specialty clinics, imaging, and ambulatory surgery.",
+            "sourceUrl": "https://hga.com/projects/sutter-health-east-santa-clara-care-center/",
+            "image": null
+          },
+          {
+            "name": "Santa Clara Valley Medical Center Behavioral Health Pavilion",
+            "location": "San Jose, California",
+            "year": "2026",
+            "summary": "HGA completed a behavioral health pavilion with inpatient units for children, adolescents, and adults, plus urgent care and pharmacy.",
+            "sourceUrl": "https://hga.com/hga-completes-new-behavioral-health-pavilion-at-santa-clara-valley-medical-center/",
+            "image": null
+          }
+        ]
+      }
     },
     {
       "slug": "nbbj",
       "name": "NBBJ",
       "website": "https://www.nbbj.com/",
-      "summary": "NBBJ San Francisco Office Leadership is named on the practice pages. Office recorded at 88 Kearny Street, Floor 9, San Francisco, CA 94108.",
-      "office": "88 Kearny Street, Floor 9, San Francisco, CA 94108",
-      "officeSourceUrl": "https://www.mapquest.com/us/california/nbbj-356341726",
+      "summary": "NBBJ completed UCSF clinics and a behavioral health campus for children and adolescents.",
+      "office": "215 Leidesdorff Street, 4th Floor, San Francisco, CA 94111",
+      "officeSourceUrl": "https://www.nbbj.com/our-story/locations/san-francisco",
       "locality": "San Francisco",
-      "postalCode": "94108",
+      "postalCode": "94111",
       "registration": "Architect registration: Not verified.",
       "registrationStatus": "unverified",
       "licenseNumber": null,
-      "checked": "29 December 2026"
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "National",
+        "hook": "NBBJ completed UCSF clinics and a behavioral health campus for children and adolescents.",
+        "about": "NBBJ keeps its San Francisco office at 215 Leidesdorff Street. NBBJ was founded in 1943. NBBJ works in healthcare, workplace, science, and civic buildings.",
+        "style": "NBBJ uses curved walls, daylight, and graphics drawn from landscape in clinic interiors. The Pediatric Stad Center joins waiting, play, and circulation in one shared room. Ohana uses low curved buildings, timber, and gardens for outpatient and residential behavioral health.",
+        "services": [
+          "Architecture",
+          "Interior design",
+          "Planning",
+          "Lighting design",
+          "Environmental graphics"
+        ],
+        "sourceUrl": "https://www.nbbj.com/our-story/locations/san-francisco",
+        "projects": [
+          {
+            "name": "UCSF Pediatric Stad Center",
+            "location": "San Francisco, California",
+            "year": "Year not stated",
+            "summary": "NBBJ completed a pediatric clinic for pain management, palliative care, and physical therapy, with a shared waiting and play space.",
+            "sourceUrl": "https://www.nbbj.com/work/ucsf-pediatric-stad-center",
+            "image": null
+          },
+          {
+            "name": "UCSF Connie Frank Transplant Center",
+            "location": "San Francisco, California",
+            "year": "Year not stated",
+            "summary": "NBBJ completed a renovation of a transplant clinic, keeping the existing concrete arches and adding a clearer reception and waiting area.",
+            "sourceUrl": "https://www.nbbj.com/work/ucsf-connie-frank-transplant-center-renovations",
+            "image": null
+          },
+          {
+            "name": "Montage Health Ohana Campus",
+            "location": "Monterey, California",
+            "year": "2023",
+            "summary": "NBBJ completed a behavioral health campus with an outpatient clinic and a residential program for children and adolescents. The American Institute of Architects records substantial completion in 2023.",
+            "sourceUrl": "https://www.nbbj.com/work/ohana-center-for-health",
+            "image": null
+          }
+        ],
+        "homepageScreenshot": {
+          "src": "/directory/san-francisco-california-healthcare-nbbj.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        }
+      }
     },
     {
       "slug": "zgf-architects",
       "name": "ZGF Architects",
       "website": "https://www.zgf.com/",
-      "summary": "ZGF San Francisco Partner Group is named on the practice pages. Office recorded at 444 Spear Street, Suite 213, San Francisco, CA 94105.",
+      "summary": "ZGF Architects was design architect for a completed UCSF psychiatry building.",
       "office": "444 Spear Street, Suite 213, San Francisco, CA 94105",
       "officeSourceUrl": "https://www.zgf.com/contact",
       "locality": "San Francisco",
@@ -406,7 +744,45 @@
       "registration": "Architect registration: Not verified.",
       "registrationStatus": "unverified",
       "licenseNumber": null,
-      "checked": "29 December 2026"
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "National",
+        "hook": "ZGF Architects was design architect for a completed UCSF psychiatry building.",
+        "about": "ZGF Architects keeps its San Francisco office at 444 Spear Street. ZGF Architects began in Oregon and now has offices across North America. Healthcare, laboratories, and civic buildings are part of the work ZGF Architects takes on.",
+        "style": "ZGF Architects tries to make clinical buildings feel open and specific to their place. The Pritzker Psychiatry Building uses a glass atrium, a roof garden, and materials tied to the Bay Area. The Lennar cancer center converts an office building into an outpatient clinic with daylight, gardens, and family waiting rooms.",
+        "services": [
+          "Architecture",
+          "Interior design",
+          "Space planning",
+          "Medical planning",
+          "Environmental graphics"
+        ],
+        "sourceUrl": "https://www.zgf.com/about",
+        "projects": [
+          {
+            "name": "UCSF Nancy Friend Pritzker Psychiatry Building",
+            "location": "San Francisco, California",
+            "year": "2022",
+            "summary": "ZGF Architects completed an outpatient mental health building for children and adults, with clinic rooms, research space, and a roof garden. ZGF Architects was design architect with Perkins&Will.",
+            "sourceUrl": "https://www.zgf.com/work/428-university-of-california-san-francisco-nancy-friend-pritzker-psychiatry-building",
+            "image": null
+          },
+          {
+            "name": "Lennar Foundation Cancer Center",
+            "location": "Irvine, California",
+            "year": "2022",
+            "summary": "ZGF Architects completed an outpatient cancer clinic adapted from an office building, with infusion, radiation therapy, and ambulatory surgery.",
+            "sourceUrl": "https://www.zgf.com/work/4561-lennar-foundation-cancer-center",
+            "image": null
+          }
+        ],
+        "homepageScreenshot": {
+          "src": "/directory/san-francisco-california-healthcare-zgf-architects.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        }
+      }
     },
     {
       "slug": "gelfand-partners-architects",
@@ -477,6 +853,410 @@
       "registrationStatus": "unverified",
       "licenseNumber": null,
       "checked": "29 December 2026"
+    },
+    {
+      "slug": "fong-chan-architects",
+      "name": "Fong & Chan Architects",
+      "website": "http://www.fca-arch.com/",
+      "summary": "Fong & Chan Architects designed Zuckerberg San Francisco General Hospital, the city's Level 1 trauma hospital.",
+      "office": "1361 Bush Street, San Francisco, CA 94109",
+      "officeSourceUrl": "http://www.fca-arch.com/contact",
+      "locality": "San Francisco",
+      "postalCode": "94109",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "Fong & Chan Architects designed Zuckerberg San Francisco General Hospital, the city's Level 1 trauma hospital.",
+        "about": "Fong & Chan Architects works from 1361 Bush Street in San Francisco. Fong & Chan Architects has worked since 1982, and more than 80 percent of its projects fall under HCAI jurisdiction. David G. Fong and Chiu Lin Tse-Chan are named as founders on independent project coverage.",
+        "style": "Fong & Chan Architects plans hospital work around clinical flow, daylight, and seismic safety. At Zuckerberg San Francisco General Hospital, Fong & Chan Architects describes private rooms with broad glazing and a base-isolated structure so the hospital can keep operating after a major earthquake.",
+        "services": [
+          "Architecture",
+          "Interior design",
+          "Planning",
+          "Master planning",
+          "Construction management"
+        ],
+        "sourceUrl": "http://www.fca-arch.com/healthcare",
+        "projects": [
+          {
+            "name": "Zuckerberg San Francisco General Hospital",
+            "location": "San Francisco, California",
+            "year": "2016",
+            "summary": "Fong & Chan Architects completed an acute care hospital and Level 1 trauma center. Fong & Chan Architects records architecture, interiors, master planning, and a base-isolated foundation.",
+            "sourceUrl": "http://www.fca-arch.com/healthcare/sfgh-rebuild",
+            "image": {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Zuckerberg_San_Francisco_General_Hospital.jpg/1280px-Zuckerberg_San_Francisco_General_Hospital.jpg",
+              "alt": "The facade of Zuckerberg San Francisco General Hospital, completed in 2016.",
+              "author": "9yz",
+              "license": "CC BY-SA 4.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+              "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zuckerberg_San_Francisco_General_Hospital.jpg"
+            }
+          },
+          {
+            "name": "Washington Hospital Critical Care and Emergency Replacement Hospital",
+            "location": "Fremont, California",
+            "year": "2018",
+            "summary": "Fong & Chan Architects completed an acute care hospital with an emergency department, cardiac center, intensive care, surgery, and patient rooms. Fong & Chan Architects records a base-isolated structure.",
+            "sourceUrl": "http://www.fca-arch.com/healthcare/whhs-phase-ii",
+            "image": null
+          },
+          {
+            "name": "Lucile Packard Children's Hospital Bass Center Clinic and Infusion Center",
+            "location": "Palo Alto, California",
+            "year": "Year not stated",
+            "summary": "Fong & Chan Architects completed a renovation of a pediatric clinic and infusion center, with exam rooms, infusion rooms, and a procedure room.",
+            "sourceUrl": "http://www.fca-arch.com/healthcare/lpch-30",
+            "image": null
+          }
+        ],
+        "homepageScreenshot": {
+          "src": "/directory/san-francisco-california-healthcare-fong-chan-architects.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        }
+      }
+    },
+    {
+      "slug": "ratcliff",
+      "name": "Ratcliff",
+      "website": "https://www.ratcliffarch.com/",
+      "summary": "Ratcliff designed completed clinics and outpatient centers for county, university, and community health systems.",
+      "office": "5856 Doyle Street, Emeryville, CA 94608",
+      "officeSourceUrl": "https://www.ratcliffarch.com/healthcare",
+      "locality": "Emeryville",
+      "postalCode": "94608",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "Ratcliff designed completed clinics and outpatient centers for county, university, and community health systems.",
+        "about": "Ratcliff works from 5856 Doyle Street in Emeryville. Walter Ratcliff began work in 1906. Dan Wetherell is principal and CEO. Ratcliff has more than 65 architects, planners, interior designers, and staff.",
+        "style": "Ratcliff favors daylight, clear clinic pods, and a calm interior in healthcare projects. Valley Health Center Downtown uses a perimeter corridor and exam rooms grouped by service, with primary care, pediatrics, women's health, and behavioral health in one building.",
+        "services": [
+          "Architecture",
+          "Healthcare planning",
+          "Interior design"
+        ],
+        "sourceUrl": "https://www.ratcliffarch.com/history",
+        "projects": [
+          {
+            "name": "Valley Health Center Downtown",
+            "location": "San Jose, California",
+            "year": "2016",
+            "summary": "Ratcliff completed a three-story clinic with urgent care, exam rooms, laboratory, pharmacy, and radiology for Santa Clara County.",
+            "sourceUrl": "https://www.ratcliffarch.com/projects/county-of-santa-clara-valley-health-center",
+            "image": null
+          },
+          {
+            "name": "UCSF Health Outpatient Center",
+            "location": "Burlingame, California",
+            "year": "2025",
+            "summary": "Ratcliff completed an outpatient center for ambulatory surgery, imaging, and cancer care, fitted into an existing shell building.",
+            "sourceUrl": "https://www.ratcliffarch.com/projects/ucsf-outpatient-center",
+            "image": null
+          },
+          {
+            "name": "John Muir Health Medical Office Building",
+            "location": "Pleasant Hill, California",
+            "year": "2021",
+            "summary": "Ratcliff completed a conversion of a retail building into clinics for primary care, pediatrics, and specialty services.",
+            "sourceUrl": "https://www.ratcliffarch.com/projects/john-muir-health-mob-tenant-improvement",
+            "image": null
+          }
+        ],
+        "homepageScreenshot": {
+          "src": "/directory/san-francisco-california-healthcare-ratcliff.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        }
+      }
+    },
+    {
+      "slug": "shelterwerk",
+      "name": "Shelterwerk",
+      "website": "https://shelterwerk.com/",
+      "summary": "Shelterwerk turns existing storefronts and offices into neighborhood clinics.",
+      "office": "1904 Franklin Street, Suite 601, Oakland, CA 94612",
+      "officeSourceUrl": "https://shelterwerk.com/contact/",
+      "locality": "Oakland",
+      "postalCode": "94612",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "Shelterwerk turns existing storefronts and offices into neighborhood clinics.",
+        "about": "Shelterwerk works from 1904 Franklin Street in Oakland as an architecture and interior design office. Heather Sanders-Jacob is principal, and Shelterwerk lists a small team. Shelterwerk covers houses, commercial interiors, and community buildings in the Bay Area.",
+        "style": "Shelterwerk keeps the existing shell and reorganizes the plan for staff and patients. CityHealth Montclair exposes columns, raises the sense of ceiling height, and sets exam rooms in a circular layout. Illustra Dermatology uses a tighter palette of marble, gold, and deep blue.",
+        "services": [
+          "Architecture",
+          "Interior design",
+          "Medical offices",
+          "Permit coordination"
+        ],
+        "sourceUrl": "https://shelterwerk.com/about/",
+        "projects": [
+          {
+            "name": "CityHealth Montclair",
+            "location": "Oakland, California",
+            "year": "Year not stated",
+            "summary": "Shelterwerk completed a clinic in a former vacant storefront, with exam rooms arranged for staff flow and patient privacy.",
+            "sourceUrl": "https://shelterwerk.com/project/cityhealth-montclair/",
+            "image": null
+          },
+          {
+            "name": "Illustra Dermatology",
+            "location": "Orinda, California",
+            "year": "Year not stated",
+            "summary": "Shelterwerk completed a clinic adapted from a vacant office, with four exam rooms, a lab, and staff space.",
+            "sourceUrl": "https://shelterwerk.com/project/illustra-dermatology/",
+            "image": null
+          }
+        ],
+        "homepageScreenshot": {
+          "src": "/directory/san-francisco-california-healthcare-shelterwerk.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        }
+      }
+    },
+    {
+      "slug": "studio-banaa",
+      "name": "Studio BANAA",
+      "website": "https://www.studiobanaa.com/",
+      "summary": "Studio BANAA designs clinics and medical spas that replace the standard exam-room corridor.",
+      "office": "2169 Folsom Street, S106, San Francisco, CA 94110",
+      "officeSourceUrl": "https://www.studiobanaa.com/contact-us/",
+      "locality": "San Francisco",
+      "postalCode": "94110",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "Studio BANAA designs clinics and medical spas that replace the standard exam-room corridor.",
+        "about": "Studio BANAA works from 2169 Folsom Street in San Francisco. Studio BANAA has designed spaces for healing, beauty, and wellness since 2015. Nastaran Mousavi and Dane Bunton founded Studio BANAA and keep an intentionally compact team.",
+        "style": "Studio BANAA uses warm color, curved forms, and a less rigid plan in clinic interiors. At V&Co, treatment rooms sit as separate pods around an extended lobby. Studio BANAA describes East Bay Ophthalmology as bold and restrained, with daylight and views of trees.",
+        "services": [
+          "Architecture",
+          "Interior design",
+          "Feasibility studies",
+          "Clinic and medical spa design"
+        ],
+        "sourceUrl": "https://www.studiobanaa.com/about-us/",
+        "projects": [
+          {
+            "name": "V&Co Medical Spa",
+            "location": "San Jose, California",
+            "year": "Year not stated",
+            "summary": "Studio BANAA completed a medical spa with treatment rooms set as pods around a shared lobby, rather than along a single corridor.",
+            "sourceUrl": "https://www.studiobanaa.com/projects/vco-medical-spa/",
+            "image": null
+          },
+          {
+            "name": "East Bay Ophthalmology",
+            "location": "Pinole, California",
+            "year": "Year not stated",
+            "summary": "Studio BANAA completed an outpatient eye clinic planned for daylight, views, and a restrained interior.",
+            "sourceUrl": "https://www.studiobanaa.com/projects/east-bay-ophthalmology/",
+            "image": null
+          }
+        ],
+        "homepageScreenshot": {
+          "src": "/directory/san-francisco-california-healthcare-studio-banaa.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        }
+      }
+    },
+    {
+      "slug": "revel-architecture-design",
+      "name": "Revel Architecture & Design",
+      "website": "https://revelers.com/",
+      "summary": "Revel Architecture & Design completed clinics, dental offices, and imaging suites for hospital systems and independent practices.",
+      "office": "417 Montgomery Street, Floor 7, San Francisco, CA 94104",
+      "officeSourceUrl": "https://revelers.com/contact/",
+      "locality": "San Francisco",
+      "postalCode": "94104",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "Revel Architecture & Design completed clinics, dental offices, and imaging suites for hospital systems and independent practices.",
+        "about": "Revel Architecture & Design keeps a San Francisco office at 417 Montgomery Street, with further offices in East Palo Alto, Los Angeles, and Austin. Revel Architecture & Design works in healthcare, workplace, and commercial interiors.",
+        "style": "Revel Architecture & Design plans clinic work as practical and light-filled. At the Santa Clara primary care clinic, Revel Architecture & Design replaced private offices with a shared staff room so more of the floor can be exam rooms. The Hayes Valley dental clinic uses white finishes and the existing structure to soften a clinical visit.",
+        "services": [
+          "Architecture",
+          "Interior design",
+          "Healthcare design",
+          "Medical office planning"
+        ],
+        "sourceUrl": "https://revelers.com/about/",
+        "projects": [
+          {
+            "name": "Stanford Health Care Primary Care Clinic",
+            "location": "Santa Clara, California",
+            "year": "Year not stated",
+            "summary": "Revel Architecture & Design completed a primary care clinic with exam rooms, radiology, a blood-draw lab, and physical therapy.",
+            "sourceUrl": "https://revelers.com/work/healthcare/stanford-health-care-santa-clara-clinic/",
+            "image": null
+          },
+          {
+            "name": "California Pacific Medical Clinic MRI and Radiology Clinic",
+            "location": "San Francisco, California",
+            "year": "Year not stated",
+            "summary": "Revel Architecture & Design completed an imaging clinic with exam rooms, radiology, and blood draw, planned around shielding and patient comfort.",
+            "sourceUrl": "https://revelers.com/work/healthcare/cpmc-mri-radiology-clinic/",
+            "image": null
+          },
+          {
+            "name": "The Dentist Group",
+            "location": "San Francisco, California",
+            "year": "Year not stated",
+            "summary": "Revel Architecture & Design completed a dental clinic in Hayes Valley, with operatories, offices, and a light-filled waiting area.",
+            "sourceUrl": "https://revelers.com/work/healthcare/the-dentist-group/",
+            "image": null
+          }
+        ],
+        "homepageScreenshot": {
+          "src": "/directory/san-francisco-california-healthcare-revel-architecture-design.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        }
+      }
+    },
+    {
+      "slug": "msa-architecture-design",
+      "name": "MSA architecture + design",
+      "website": "https://www.msasf.com/",
+      "summary": "MSA architecture + design plans clinics, medical offices, and county health centers across the Bay Area.",
+      "office": "360 22nd Street, Suite 800, Oakland, CA 94612",
+      "officeSourceUrl": "https://www.msasf.com/contact",
+      "locality": "Oakland",
+      "postalCode": "94612",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "MSA architecture + design plans clinics, medical offices, and county health centers across the Bay Area.",
+        "about": "MSA architecture + design works from 360 22nd Street in Oakland. MSA architecture + design began in 1976 as Madeline Speer Associates, moved west, and took its current name in 2014. MSA architecture + design moved to Oakland in 2016 and describes itself as woman-owned.",
+        "style": "MSA architecture + design follows the client's clinical program and brand in healthcare interiors. Spring Fertility uses a clear reception, exam rooms, and work areas. Country Hills Antioch Medical Center splits children's mental health and adult health services into two sides of one building.",
+        "services": [
+          "Architecture",
+          "Interior design",
+          "Healthcare planning",
+          "Programming"
+        ],
+        "sourceUrl": "https://www.msasf.com/msa-about",
+        "projects": [
+          {
+            "name": "Spring Fertility SOMA clinic",
+            "location": "San Francisco, California",
+            "year": "Year not stated",
+            "summary": "MSA architecture + design completed a fertility clinic in the Salesforce Transit Center, with reception, exam rooms, and staff space.",
+            "sourceUrl": "https://www.msasf.com/hc-spring-fertility-2",
+            "image": null
+          },
+          {
+            "name": "Mabrie Facial Cosmetic",
+            "location": "San Francisco, California",
+            "year": "Year not stated",
+            "summary": "MSA architecture + design completed a medical office near Union Square, with exam rooms, a procedure room, and reception. MSA architecture + design says the commission began in 2015.",
+            "sourceUrl": "https://www.msasf.com/hc-mabrie-facial-cosmetic",
+            "image": null
+          },
+          {
+            "name": "Country Hills Antioch Medical Center",
+            "location": "Antioch, California",
+            "year": "Year not stated",
+            "summary": "MSA architecture + design completed a county health center that places children's mental health and adult health services in one building.",
+            "sourceUrl": "https://www.msasf.com/hc-country-hills-antioch-medical-center",
+            "image": null
+          }
+        ],
+        "homepageScreenshot": {
+          "src": "/directory/san-francisco-california-healthcare-msa-architecture-design.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        }
+      }
+    },
+    {
+      "slug": "kmd-architects",
+      "name": "KMD Architects",
+      "website": "https://www.kmdarchitects.com/",
+      "summary": "KMD Architects completed medical office buildings and a psychiatric hospital relocation in San Francisco.",
+      "office": "1015 Battery Street, San Francisco, CA 94111",
+      "officeSourceUrl": "https://www.kmdarchitects.com/contact",
+      "locality": "San Francisco",
+      "postalCode": "94111",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "National",
+        "hook": "KMD Architects completed medical office buildings and a psychiatric hospital relocation in San Francisco.",
+        "about": "KMD Architects keeps its San Francisco office at 1015 Battery Street, with further offices in Seattle, Los Angeles, Mexico City, and Seoul. Herbert McLaughlin founded KMD Architects in 1963. Healthcare is one of the areas KMD Architects names on its site.",
+        "style": "KMD Architects plans healthcare work around outpatient flow and a calmer interior. Kaiser Mission Bay uses repeated clinic floors, telehealth rooms, and neighborhood murals. The UCSF Osher building uses a terrace garden and wood on the facade. The Langley Porter relocation uses bright interiors and warm wood in a ligature-resistant inpatient unit.",
+        "services": [
+          "Medical planning",
+          "Architecture",
+          "Interior design",
+          "Programming"
+        ],
+        "sourceUrl": "https://www.kmdarchitects.com/about",
+        "projects": [
+          {
+            "name": "Kaiser Permanente Mission Bay Medical Offices",
+            "location": "San Francisco, California",
+            "year": "2016",
+            "summary": "KMD Architects completed a medical office building with pediatrics, general medicine, radiology, obstetrics, pharmacy, and laboratory services.",
+            "sourceUrl": "https://www.kmdarchitects.com/kaiser-mission-bay",
+            "image": null
+          },
+          {
+            "name": "UCSF Medical Office Building and Osher Center",
+            "location": "San Francisco, California",
+            "year": "2010",
+            "summary": "KMD Architects completed an outpatient building on the Mount Zion campus, including the Osher Center for Integrative Medicine.",
+            "sourceUrl": "https://www.kmdarchitects.com/ucsf-osher",
+            "image": null
+          },
+          {
+            "name": "UCSF Langley Porter Psychiatric Hospital Relocation",
+            "location": "San Francisco, California",
+            "year": "2023",
+            "summary": "KMD Architects completed a relocation of a 30-bed inpatient psychiatric unit, with partial hospitalization and intensive outpatient programs.",
+            "sourceUrl": "https://www.kmdarchitects.com/ucsf-lpphc",
+            "image": null
+          }
+        ],
+        "homepageScreenshot": {
+          "src": "/directory/san-francisco-california-healthcare-kmd-architects.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        }
+      }
     }
   ],
   "categories": [
@@ -704,63 +1484,107 @@
       "crumb": "Healthcare",
       "title": "Best healthcare architects in San Francisco, California",
       "card": "Clinics, hospitals, and healthcare buildings.",
-      "summary": "Recorded work includes Gateway Life Sciences, California Pacific Medical Center Van Ness Campus, UCSF Nancy Friend Pritzker Psychiatry Building, AstraZeneca West Coast Center. A firm is listed only with a named completed project in this category.",
+      "summary": "Hospitals, clinics, and medical offices by San Francisco and Bay Area firms, with national firms listed only when they keep a San Francisco office.",
       "firms": [
         {
+          "slug": "fong-chan-architects",
+          "evidence": "Zuckerberg San Francisco General Hospital, a completed healthcare project by Fong & Chan Architects.",
+          "projectName": "Zuckerberg San Francisco General Hospital",
+          "projectUrl": "http://www.fca-arch.com/healthcare/sfgh-rebuild"
+        },
+        {
+          "slug": "ratcliff",
+          "evidence": "Valley Health Center Downtown, a completed healthcare project by Ratcliff.",
+          "projectName": "Valley Health Center Downtown",
+          "projectUrl": "https://www.ratcliffarch.com/projects/county-of-santa-clara-valley-health-center"
+        },
+        {
           "slug": "wrns-studio",
-          "evidence": "Gateway Life Sciences, a completed healthcare project.",
-          "projectName": "Gateway Life Sciences",
-          "projectUrl": "https://wrnsstudio.com/projects/gateway-life-sciences/"
+          "evidence": "Sobrato Pavilion at El Camino Health, a completed healthcare project by WRNS Studio.",
+          "projectName": "Sobrato Pavilion at El Camino Health",
+          "projectUrl": "https://wrnsstudio.com/projects/sobrato-pavilion/"
+        },
+        {
+          "slug": "msa-architecture-design",
+          "evidence": "Spring Fertility SOMA clinic, a completed healthcare project by MSA architecture + design.",
+          "projectName": "Spring Fertility SOMA clinic",
+          "projectUrl": "https://www.msasf.com/hc-spring-fertility-2"
+        },
+        {
+          "slug": "revel-architecture-design",
+          "evidence": "Stanford Health Care Primary Care Clinic, a completed healthcare project by Revel Architecture & Design.",
+          "projectName": "Stanford Health Care Primary Care Clinic",
+          "projectUrl": "https://revelers.com/work/healthcare/stanford-health-care-santa-clara-clinic/"
+        },
+        {
+          "slug": "studio-banaa",
+          "evidence": "V&Co Medical Spa, a completed healthcare project by Studio BANAA.",
+          "projectName": "V&Co Medical Spa",
+          "projectUrl": "https://www.studiobanaa.com/projects/vco-medical-spa/"
+        },
+        {
+          "slug": "shelterwerk",
+          "evidence": "CityHealth Montclair, a completed healthcare project by Shelterwerk.",
+          "projectName": "CityHealth Montclair",
+          "projectUrl": "https://shelterwerk.com/project/cityhealth-montclair/"
+        },
+        {
+          "slug": "kmd-architects",
+          "evidence": "Kaiser Permanente Mission Bay Medical Offices, a completed healthcare project by KMD Architects.",
+          "projectName": "Kaiser Permanente Mission Bay Medical Offices",
+          "projectUrl": "https://www.kmdarchitects.com/kaiser-mission-bay"
         },
         {
           "slug": "smithgroup",
-          "evidence": "California Pacific Medical Center Van Ness Campus, a completed healthcare project.",
+          "evidence": "California Pacific Medical Center Van Ness Campus, a completed healthcare project by SmithGroup.",
           "projectName": "California Pacific Medical Center Van Ness Campus",
           "projectUrl": "https://www.smithgroup.com/projects/california-pacific-medical-center-van-ness-campus"
         },
         {
           "slug": "perkins-will",
-          "evidence": "UCSF Nancy Friend Pritzker Psychiatry Building, a completed healthcare project.",
+          "evidence": "UCSF Nancy Friend Pritzker Psychiatry Building, a completed healthcare project by Perkins&Will.",
           "projectName": "UCSF Nancy Friend Pritzker Psychiatry Building",
-          "projectUrl": "https://perkinswill.com/projects/health-education/"
+          "projectUrl": "https://perkinswill.com/project/ucsf-nancy-friend-pritzker-psychiatry-building/"
         },
         {
           "slug": "hok",
-          "evidence": "AstraZeneca West Coast Center, a completed healthcare project.",
-          "projectName": "AstraZeneca West Coast Center",
-          "projectUrl": "https://www.hok.com/news/2019-02/astrazeneca-completes-leed-platinum-fit-out-of-leed-gold-building-in-south-san-francisco/"
+          "evidence": "Kaiser Permanente Redwood City Hospital, a completed healthcare project by HOK.",
+          "projectName": "Kaiser Permanente Redwood City Hospital",
+          "projectUrl": "https://www.hok.com/projects/view/kaiser-permanente-redwood-city-hospital/"
         },
         {
           "slug": "stantec",
-          "evidence": "UCSF Bayfront Medical Building, a completed healthcare project.",
-          "projectName": "UCSF Bayfront Medical Building",
-          "projectUrl": "https://www.stantec.com/en/news/2024/stantec-designed-ucsf-bayfront-medical-building-opens-mission-bay-campus"
+          "evidence": "UCSF Medical Center at Mission Bay, a completed healthcare project by Stantec.",
+          "projectName": "UCSF Medical Center at Mission Bay",
+          "projectUrl": "https://www.stantec.com/en/projects/united-states-projects/u/ucsf-medical-center-at-mission-bay-and-benioff-childrens-hospital"
         },
         {
           "slug": "hdr",
-          "evidence": "Sutter Health Santa Rosa Oncology and Infusion Clinic, a completed healthcare project.",
+          "evidence": "Sutter Health Santa Rosa Oncology and Infusion Clinic, a completed healthcare project by HDR.",
           "projectName": "Sutter Health Santa Rosa Oncology and Infusion Clinic",
           "projectUrl": "https://www.hdrinc.com/portfolio/sutter-health-santa-rosa-oncology-and-infusion-clinic"
         },
         {
           "slug": "hga",
-          "evidence": "Santa Clara Valley Medical Center Behavioral Health Pavilion, a completed healthcare project.",
-          "projectName": "Santa Clara Valley Medical Center Behavioral Health Pavilion",
-          "projectUrl": "https://hga.com/hga-completes-new-behavioral-health-pavilion-at-santa-clara-valley-medical-center/"
+          "evidence": "Clinic by the Bay, a completed healthcare project by HGA.",
+          "projectName": "Clinic by the Bay",
+          "projectUrl": "https://hga.com/hga-designed-medical-facility-for-clinic-by-the-bay-opens-to-serve-the-medically-underserved-in-san-francisco/"
         },
         {
           "slug": "nbbj",
-          "evidence": "Ohana Behavioral Health Campus, a completed healthcare project.",
-          "projectName": "Ohana Behavioral Health Campus",
-          "projectUrl": "https://www.dezeen.com/2024/09/03/nbbj-ohana-behavioral-health-campus-california/"
+          "evidence": "UCSF Pediatric Stad Center, a completed healthcare project by NBBJ.",
+          "projectName": "UCSF Pediatric Stad Center",
+          "projectUrl": "https://www.nbbj.com/work/ucsf-pediatric-stad-center"
         },
         {
           "slug": "zgf-architects",
-          "evidence": "UCLA Center for Health Sciences South Tower Seismic Renovation, a completed healthcare project.",
-          "projectName": "UCLA Center for Health Sciences South Tower Seismic Renovation",
-          "projectUrl": "https://www.zgf.com/work/1017-university-of-california-los-angeles-center-for-health-sciences-south-tower-seismic-renovation"
+          "evidence": "UCSF Nancy Friend Pritzker Psychiatry Building, a completed healthcare project by ZGF Architects.",
+          "projectName": "UCSF Nancy Friend Pritzker Psychiatry Building",
+          "projectUrl": "https://www.zgf.com/work/428-university-of-california-san-francisco-nancy-friend-pritzker-psychiatry-building"
         }
-      ]
+      ],
+      "intro": "This page lists firms with a recorded office and a named completed healthcare project. The work includes hospitals, outpatient clinics, behavioral health buildings, medical offices, and dental clinics. Local and boutique firms are listed first, then national firms with a San Francisco office.",
+      "methodology": "A firm is listed only with a street address on that homepage or another checked office record, and with a named completed healthcare project on a project page. National firms stay on the list only when they publish a San Francisco office. Boutique means a small Bay Area office. Local means headquarters in the Bay Area. The order is editorial, not a score. Registration is marked not verified. A card image is a screenshot of that homepage when the page loaded. If the homepage was blocked, the card uses that name in type. A project photograph appears only when a Wikimedia Commons file for that named project was checked for a free license. If no free photograph was found, the project uses the project name in type."
     },
     {
       "id": "education-civic",

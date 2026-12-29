@@ -24,6 +24,7 @@ export function GuideShell({
   crumbs,
   jsonLd,
   robots,
+  wide,
   children,
 }: {
   title: string;
@@ -33,6 +34,7 @@ export function GuideShell({
   crumbs: { label: string; to?: string }[];
   jsonLd: unknown;
   robots?: string;
+  wide?: boolean;
   children: ReactNode;
 }) {
   return (
@@ -42,7 +44,7 @@ export function GuideShell({
         <script type="application/ld+json">{JSON.stringify(jsonLd)}</script>
       </Helmet>
       <div className="vogue-titles home-paper pb-16" style={{ paddingTop: 76 }}>
-        <div className="mx-auto max-w-[1040px] px-6 lg:px-10 py-8">
+        <div className={`mx-auto px-6 lg:px-10 py-8 ${wide ? "max-w-[1180px]" : "max-w-[1040px]"}`}>
           <nav aria-label="Breadcrumb" className="font-mono uppercase text-warm-gray" style={{ fontSize: 12, letterSpacing: "0.14em" }}>
             {crumbs.map((crumb, index) => (
               <span key={`${crumb.label}-${index}`}>

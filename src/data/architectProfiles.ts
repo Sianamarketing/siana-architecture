@@ -88,6 +88,36 @@ export interface ArchitectProfile {
   experience?: string;
   /** Reversed official marks sit on ink so the white drawing stays visible. */
   markOnInk?: boolean;
+  /** Present when a city guide stores About, Style, Services, and named projects for this firm. */
+  editorial?: {
+    practiceTag: "Boutique" | "Local" | "National";
+    hook: string;
+    about: string;
+    style: string;
+    services: string[];
+    sourceUrl: string;
+    homepageScreenshot?: {
+      src: string;
+      width: number;
+      height: number;
+      captured: string;
+    } | null;
+    projects: {
+      name: string;
+      location: string;
+      year: string;
+      summary: string;
+      sourceUrl: string;
+      image?: {
+        src: string;
+        alt: string;
+        author: string;
+        license: string;
+        licenseUrl: string;
+        sourceUrl: string;
+      } | null;
+    }[];
+  };
 }
 
 const cc = (version: "4.0" | "3.0" | "2.0", sa = true) =>

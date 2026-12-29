@@ -247,7 +247,7 @@ describe("directory page", () => {
     expect(document.body.textContent).toMatch(/An official mark is not shown/);
   });
 
-  it("opens San Francisco healthcare as editorial cards and keeps other categories as a list", async () => {
+  it("opens San Francisco healthcare as editorial cards", async () => {
     renderAt("/d/architects/san-francisco-california/healthcare");
     expect(await screen.findByRole("heading", { name: "Best healthcare architects in San Francisco, California" })).toBeInTheDocument();
     expect(screen.getByText("How this list was checked")).toBeInTheDocument();
@@ -284,11 +284,29 @@ describe("directory page", () => {
     expect(document.body.textContent).not.toMatch(/\u2014/);
   });
 
-  it("keeps the San Francisco residential category on the existing list", async () => {
+  it("opens San Francisco residential as editorial cards", async () => {
     renderAt("/d/architects/san-francisco-california/residential");
     expect(await screen.findByRole("heading", { name: "Best residential architects in San Francisco, California" })).toBeInTheDocument();
-    expect(screen.getByRole("table")).toBeInTheDocument();
-    expect(screen.queryByText("How this list was checked")).not.toBeInTheDocument();
+    expect(screen.getByText("How this list was checked")).toBeInTheDocument();
+    expect(screen.getAllByRole("link", { name: "View profile" }).length).toBeGreaterThanOrEqual(10);
+    expect(screen.queryByRole("table")).not.toBeInTheDocument();
+    expect(document.body.textContent).not.toMatch(/\u2014/);
+    expect(document.body.textContent).not.toMatch(/\b(the practice|the firm|the studio)\b/i);
+  });
+
+  it("opens Boston, Washington, and Seattle category pages as editorial cards", async () => {
+    for (const [path, heading] of [
+      ["/d/architects/boston-massachusetts/healthcare", "Best healthcare architects in Boston, Massachusetts"],
+      ["/d/architects/washington-dc/residential", "Best residential architects in Washington, DC"],
+      ["/d/architects/seattle-washington/education-civic", "Best education and civic architects in Seattle, Washington"],
+    ] as const) {
+      const view = renderAt(path);
+      expect(await screen.findByRole("heading", { name: heading })).toBeInTheDocument();
+      expect(screen.getByText("How this list was checked")).toBeInTheDocument();
+      expect(screen.getAllByRole("link", { name: "View profile" }).length).toBeGreaterThanOrEqual(10);
+      expect(screen.queryByRole("table")).not.toBeInTheDocument();
+      view.unmount();
+    }
   });
 
   it("opens New York healthcare as editorial cards", async () => {

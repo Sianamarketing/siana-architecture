@@ -19,7 +19,13 @@ export function loadCityGuides() {
         path: `/d/architects/${city.slug}/${category.id}`,
         indexable: category.firms.length >= INDEXABLE_FIRM_COUNT,
       })),
+      listed: city.listed !== false && city.categories.some((category) => category.firms.length >= INDEXABLE_FIRM_COUNT),
+      hubIndexable: city.categories.some((category) => category.firms.length >= INDEXABLE_FIRM_COUNT),
     }));
+}
+
+export function listedCityGuides() {
+  return loadCityGuides().filter((city) => city.listed);
 }
 
 export function cityFirm(city, slug) {

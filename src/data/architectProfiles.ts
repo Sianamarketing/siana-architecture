@@ -4,6 +4,7 @@
  * Checked 8 November 2026.
  */
 import { SPRINGFIELD_PROFILES } from "@/data/springfieldProfiles";
+import { CITY_GUIDE_PROFILES } from "@/data/cityGuideProfiles";
 
 export interface ProfileImage {
   src: string;
@@ -450,7 +451,7 @@ export const ARCHITECT_PROFILES: ArchitectProfile[] = [
   },
 ];
 
-const PRACTICE_PROFILES = [...ARCHITECT_PROFILES, ...SPRINGFIELD_PROFILES];
+const PRACTICE_PROFILES = [...ARCHITECT_PROFILES, ...SPRINGFIELD_PROFILES, ...CITY_GUIDE_PROFILES];
 
 export function profileForCredit(name: string): ArchitectProfile | null {
   const trimmed = name.trim();

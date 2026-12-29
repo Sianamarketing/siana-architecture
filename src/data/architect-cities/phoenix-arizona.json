@@ -1,0 +1,565 @@
+{
+  "slug": "phoenix-arizona",
+  "city": "Phoenix",
+  "region": "Arizona",
+  "regionCode": "AZ",
+  "edition": "2026",
+  "checked": "29 December 2026",
+  "title": "Best architects in Phoenix, Arizona",
+  "summary": "20 practices with a recorded office for Phoenix, Arizona are on this guide. Category pages list firms with a named completed project in that kind of work.",
+  "placeLine": "Phoenix, Arizona, with houses, workplaces, clinics, schools, and interiors among the recorded work.",
+  "sourcesNote": "Firms were checked on 29 December 2026. A practice is listed only with a street or office address, a named principal or practice lead, and a named completed project on a project page. Registration is marked not verified unless a license record was checked. A category is listed only with a named completed project. License records can be searched at the Arizona Board of Technical Registration search. Project photographs are not shown.",
+  "licenseSearchUrl": "https://btr.az.gov/public/registered-professional-search",
+  "licenseSearchLabel": "Arizona Board of Technical Registration search",
+  "listed": true,
+  "shortlist": [
+    "jones-studio",
+    "debartolo-architects",
+    "wendell-burnette-architects",
+    "180-degrees-design-build",
+    "dfdg-architecture",
+    "phx-architecture",
+    "phoenix-design-one",
+    "mackenzie-collier-interiors",
+    "sps-architects"
+  ],
+  "hashRedirects": {
+    "residential": "residential",
+    "commercial": "commercial",
+    "healthcare": "healthcare",
+    "interiors": "interior-design"
+  },
+  "firms": [
+    {
+      "slug": "jones-studio",
+      "name": "Jones Studio",
+      "website": "https://jonesstudioinc.com/",
+      "summary": "Principals Jacob Benyi, Brian Farling and Eddie Jones are named on the practice pages. Office recorded at 205 S. Wilson St., Tempe, Arizona 85281.",
+      "office": "205 S. Wilson St., Tempe, Arizona 85281",
+      "officeSourceUrl": "https://jonesstudioinc.com/contact/",
+      "locality": "Phoenix",
+      "postalCode": "85281",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "debartolo-architects",
+      "name": "debartolo architects",
+      "website": "https://debartoloarchitects.com/",
+      "summary": "Jack DeBartolo 3, FAIA is named on the practice pages. Office recorded at 1334 East Van Buren Street, Phoenix, Arizona 85006.",
+      "office": "1334 East Van Buren Street, Phoenix, Arizona 85006",
+      "officeSourceUrl": "https://debartoloarchitects.com/",
+      "locality": "Phoenix",
+      "postalCode": "85006",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "wendell-burnette-architects",
+      "name": "Wendell Burnette Architects",
+      "website": "https://www.wendellburnettearchitects.com/",
+      "summary": "Wendell Burnette (founder) is named on the practice pages. Office recorded at 5102 N. Central Avenue, Phoenix, Arizona 85012.",
+      "office": "5102 N. Central Avenue, Phoenix, Arizona 85012",
+      "officeSourceUrl": "https://www.wendellburnettearchitects.com/contact/",
+      "locality": "Phoenix",
+      "postalCode": "85012",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "180-degrees-design-build",
+      "name": "180 Degrees Design + Build",
+      "website": "https://www.180degreesinc.com/",
+      "summary": "James Trahan, AIA (Partner, Principal); John Anderson, AIA; Troy Vincent, AIA is named on the practice pages. Office recorded at 4955 N 7th Ave, Phoenix, AZ 85013.",
+      "office": "4955 N 7th Ave, Phoenix, AZ 85013",
+      "officeSourceUrl": "https://www.180degreesinc.com/contact",
+      "locality": "Phoenix",
+      "postalCode": "85013",
+      "registration": "Interior design credentials: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "dfdg-architecture",
+      "name": "DFDG Architecture",
+      "website": "https://dfdg.com/",
+      "summary": "Darrin Orndorff (Principal); Becky Tomasek (Principal, Interior Design) is named on the practice pages. Office recorded at 4545 East McKinley Street, Phoenix, AZ 85008.",
+      "office": "4545 East McKinley Street, Phoenix, AZ 85008",
+      "officeSourceUrl": "https://dfdg.com/contact",
+      "locality": "Phoenix",
+      "postalCode": "85008",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "phx-architecture",
+      "name": "PHX Architecture",
+      "website": "https://www.phxarch.com/",
+      "summary": "Ron Skoog, AIA (Principal) is named on the practice pages. Office recorded at 15990 N. Greenway-Hayden Loop, Suite C-100, Scottsdale, AZ 85260.",
+      "office": "15990 N. Greenway-Hayden Loop, Suite C-100, Scottsdale, AZ 85260",
+      "officeSourceUrl": "https://www.phxarch.com/contact-us/",
+      "locality": "Scottsdale",
+      "postalCode": "15990",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "phoenix-design-one",
+      "name": "Phoenix Design One (PDO)",
+      "website": "https://p-d-o.com/",
+      "summary": "Kerri Swischuk (Managing Principal) is named on the practice pages. Office recorded at 2502 E Camelback Road, Suite 215, Phoenix, AZ 85016.",
+      "office": "2502 E Camelback Road, Suite 215, Phoenix, AZ 85016",
+      "officeSourceUrl": "https://p-d-o.com/contact/",
+      "locality": "Phoenix",
+      "postalCode": "85016",
+      "registration": "Interior design credentials: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "mackenzie-collier-interiors",
+      "name": "Mackenzie Collier Interiors",
+      "website": "https://www.mackenziecollierinteriors.com/",
+      "summary": "Mackenzie Collier (Founder) is named on the practice pages. Office recorded at 734 W. Polk St., Phoenix, AZ 85007.",
+      "office": "734 W. Polk St., Phoenix, AZ 85007",
+      "officeSourceUrl": "https://www.mackenziecollierinteriors.com/contact",
+      "locality": "Phoenix",
+      "postalCode": "85007",
+      "registration": "Interior design credentials: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "sps-architects",
+      "name": "SPS+ Architects",
+      "website": "https://www.spsplusarchitects.com/",
+      "summary": "Mark Davenport (Partner in Charge); Richard Begay (Partner) is named on the practice pages. Office recorded at 8681 E Via de Negocio, Scottsdale, AZ 85258.",
+      "office": "8681 E Via de Negocio, Scottsdale, AZ 85258",
+      "officeSourceUrl": "https://www.spsplusarchitects.com/contact-us",
+      "locality": "Scottsdale",
+      "postalCode": "85258",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "cawley-architects",
+      "name": "Cawley Architects",
+      "website": "https://cawleyarchitects.com/",
+      "summary": "Lynette Dreitz Fort (CEO); Rafael Macias (President) is named on the practice pages. Office recorded at 730 North 52nd Street, Suite 203, Phoenix, AZ 85008.",
+      "office": "730 North 52nd Street, Suite 203, Phoenix, AZ 85008",
+      "officeSourceUrl": "https://cawleyarchitects.com/contact/",
+      "locality": "Phoenix",
+      "postalCode": "85008",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "orb-architecture",
+      "name": "ORB Architecture",
+      "website": "https://orbarch.com/",
+      "summary": "Rich Barber (Principal/Architect) is named on the practice pages. Office recorded at 2944 N 44th St, Suite 101, Phoenix, AZ 85018.",
+      "office": "2944 N 44th St, Suite 101, Phoenix, AZ 85018",
+      "officeSourceUrl": "https://orbarch.com/contact-us-and-careers/",
+      "locality": "Phoenix",
+      "postalCode": "85018",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "douglas-fredrikson-architects",
+      "name": "Douglas Fredrikson Architects",
+      "website": "https://dfarchitects.com/",
+      "summary": "Douglas W. Fredrikson, AIA (Design Principal) is named on the practice pages. Office recorded at 727 E Bethany Home Rd, Unit D123, Phoenix, AZ 85014.",
+      "office": "727 E Bethany Home Rd, Unit D123, Phoenix, AZ 85014",
+      "officeSourceUrl": "https://dfarchitects.com/",
+      "locality": "Phoenix",
+      "postalCode": "85014",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "swaback",
+      "name": "SWABACK Architects + Planners",
+      "website": "https://www.swaback.com/",
+      "summary": "Vernon D. Swaback, FAIA (Founding Partner); John E. Sather, AIA (Managing Partner) is named on the practice pages. Office recorded at 7550 E McDonald Drive, Scottsdale, Arizona 85250.",
+      "office": "7550 E McDonald Drive, Scottsdale, Arizona 85250",
+      "officeSourceUrl": "https://swaback.com/contact/",
+      "locality": "Phoenix",
+      "postalCode": "85250",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "triarc-architecture-and-design",
+      "name": "triARC architecture and design",
+      "website": "https://triarcdesign.com/",
+      "summary": "Jill Hamblen, AIA (Visionary/Owner) is named on the practice pages. Office recorded at 3333 E Indian School Rd, Phoenix, Arizona 85018.",
+      "office": "3333 E Indian School Rd, Phoenix, Arizona 85018",
+      "officeSourceUrl": "https://triarcdesign.com/work/adelante-healthcare/",
+      "locality": "Phoenix",
+      "postalCode": "85018",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "dpa-architects-z",
+      "name": "DPA Architects_Z",
+      "website": "https://dpaarchitectz.com/",
+      "summary": "John S. Szafran, AIA is named on the practice pages. Office recorded at 7272 East Indian School Road, Suite 214, Scottsdale, Arizona 85251.",
+      "office": "7272 East Indian School Road, Suite 214, Scottsdale, Arizona 85251",
+      "officeSourceUrl": "https://dpaarchitectz.com/contact/",
+      "locality": "Phoenix",
+      "postalCode": "85251",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "jacobi-interiors",
+      "name": "Jacobi Interiors Inc.",
+      "website": "https://jacobiinteriors.com/",
+      "summary": "Leighann Jacobi (Owner and Principal Designer) are named on the practice pages. Office recorded at 2610 E Mohawk Ln #112, Phoenix, AZ 85050.",
+      "office": "2610 E Mohawk Ln #112, Phoenix, AZ 85050",
+      "officeSourceUrl": "https://jacobiinteriors.com/contact-us/",
+      "locality": "Phoenix",
+      "postalCode": "85050",
+      "registration": "Interior design credentials: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "dwl-architects-planners",
+      "name": "DWL Architects + Planners",
+      "website": "https://www.dwlarchitects.com/",
+      "summary": "Phoenix practice with Sloan Park, the Chicago Cubs spring training facility in Mesa.",
+      "office": "2333 N Central Ave, Phoenix, AZ 85004",
+      "officeSourceUrl": "https://www.dwlarchitects.com/",
+      "locality": "Phoenix",
+      "postalCode": "85004",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "arrington-watkins-architects",
+      "name": "Arrington Watkins Architects",
+      "website": "https://www.awarch.com/",
+      "summary": "Phoenix practice with the Ak-Chin Indian Community Multi-Purpose Justice Complex in Maricopa.",
+      "office": "3003 N Central Ave, Suite 2400, Phoenix, AZ 85012",
+      "officeSourceUrl": "https://www.awarch.com/",
+      "locality": "Phoenix",
+      "postalCode": "85012",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "cotton-architecture-design",
+      "name": "Cotton Architecture + Design",
+      "website": "https://www.cottonarchitecture.com/",
+      "summary": "Phoenix practice with the Phoenix Heart Ambulatory Surgery Center in Glendale.",
+      "office": "106 E. Buchanan Street, Phoenix, AZ 85004",
+      "officeSourceUrl": "https://www.cottonarchitecture.com/",
+      "locality": "Phoenix",
+      "postalCode": "85004",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "the-ranch-mine",
+      "name": "The Ranch Mine",
+      "website": "https://www.theranchmine.com/",
+      "summary": "Phoenix studio with Canal House, a completed house on the Arizona Canal.",
+      "office": "4340 E Indian School Rd, Suite 21552, Phoenix, AZ 85018",
+      "officeSourceUrl": "https://www.theranchmine.com/",
+      "locality": "Phoenix",
+      "postalCode": "85018",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    }
+  ],
+  "categories": [
+    {
+      "id": "residential",
+      "crumb": "Residential",
+      "title": "Best residential architects in Phoenix, Arizona",
+      "card": "Houses, apartments, and residential buildings.",
+      "summary": "Recorded work includes Camelback Casita, Desert Wash, Desert Courtyard House, Spiegel Residence. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "jones-studio",
+          "evidence": "Camelback Casita, a completed residential project.",
+          "projectName": "Camelback Casita",
+          "projectUrl": "https://jonesstudioinc.com/project/camelback-casita/"
+        },
+        {
+          "slug": "debartolo-architects",
+          "evidence": "Desert Wash, a completed residential project.",
+          "projectName": "Desert Wash",
+          "projectUrl": "https://debartoloarchitects.com/work/desert-wash"
+        },
+        {
+          "slug": "wendell-burnette-architects",
+          "evidence": "Desert Courtyard House, a completed residential project.",
+          "projectName": "Desert Courtyard House",
+          "projectUrl": "https://www.wendellburnettearchitects.com/project/desert-courtyard-house/"
+        },
+        {
+          "slug": "180-degrees-design-build",
+          "evidence": "Spiegel Residence, a completed residential project.",
+          "projectName": "Spiegel Residence",
+          "projectUrl": "https://www.180degreesinc.com/projects/spiegel-residence"
+        },
+        {
+          "slug": "phx-architecture",
+          "evidence": "Lost Canyon, a completed residential project.",
+          "projectName": "Lost Canyon",
+          "projectUrl": "https://www.phxarch.com/projects/residential/"
+        },
+        {
+          "slug": "cawley-architects",
+          "evidence": "1111 Missouri, a completed residential project.",
+          "projectName": "1111 Missouri",
+          "projectUrl": "https://cawleyarchitects.com/project/1111-missouri/"
+        },
+        {
+          "slug": "orb-architecture",
+          "evidence": "Broadstone Uptown, a completed residential project.",
+          "projectName": "Broadstone Uptown",
+          "projectUrl": "https://orbarch.com/urban-living/"
+        },
+        {
+          "slug": "douglas-fredrikson-architects",
+          "evidence": "Saguaro Ridge, a completed residential project.",
+          "projectName": "Saguaro Ridge",
+          "projectUrl": "https://dfarchitects.com/2021/04/saguaro-ridge/"
+        },
+        {
+          "slug": "swaback",
+          "evidence": "Scottsdale Hillside Residence, a completed residential project.",
+          "projectName": "Scottsdale Hillside Residence",
+          "projectUrl": "https://swaback.com/project-categories/custom-residences/"
+        },
+        {
+          "slug": "the-ranch-mine",
+          "evidence": "Canal House, a completed residential project.",
+          "projectName": "Canal House",
+          "projectUrl": "https://www.theranchmine.com/projects/canal-house"
+        }
+      ]
+    },
+    {
+      "id": "commercial",
+      "crumb": "Commercial",
+      "title": "Best commercial architects in Phoenix, Arizona",
+      "card": "Offices, hotels, shops, and workplace buildings.",
+      "summary": "Recorded work includes 5102 N Central WBA Studio / Main Street Shops, Newmark, Cedic Market - Shops, Papago Golf Club. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "wendell-burnette-architects",
+          "evidence": "5102 N Central WBA Studio / Main Street Shops, a completed commercial project.",
+          "projectName": "5102 N Central WBA Studio / Main Street Shops",
+          "projectUrl": "https://www.wendellburnettearchitects.com/restaurants-retail-commercial/"
+        },
+        {
+          "slug": "phoenix-design-one",
+          "evidence": "Newmark, a completed commercial project.",
+          "projectName": "Newmark",
+          "projectUrl": "https://p-d-o.com/project/newmark/"
+        },
+        {
+          "slug": "sps-architects",
+          "evidence": "Cedic Market - Shops, a completed commercial project.",
+          "projectName": "Cedic Market - Shops",
+          "projectUrl": "https://www.spsplusarchitects.com/commercial-retail-portfolio/cedic-market"
+        },
+        {
+          "slug": "douglas-fredrikson-architects",
+          "evidence": "Papago Golf Club, a completed commercial project.",
+          "projectName": "Papago Golf Club",
+          "projectUrl": "https://dfarchitects.com/2021/06/papago/"
+        }
+      ]
+    },
+    {
+      "id": "interior-design",
+      "crumb": "Interior design",
+      "title": "Best interior designers in Phoenix, Arizona",
+      "card": "Practices with a named completed interior project.",
+      "summary": "Recorded work includes Mayo Clinic Integrated Education and Research Building, Newmark, Dreamy Desert Getaway, Camelback Pediatrics. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "dfdg-architecture",
+          "evidence": "Mayo Clinic Integrated Education and Research Building, a completed interior project.",
+          "projectName": "Mayo Clinic Integrated Education and Research Building",
+          "projectUrl": "https://dfdg.com/our-work/project/mayo-clinic-integrated-education-and-research-building"
+        },
+        {
+          "slug": "phoenix-design-one",
+          "evidence": "Newmark, a completed interior project.",
+          "projectName": "Newmark",
+          "projectUrl": "https://p-d-o.com/project/newmark/"
+        },
+        {
+          "slug": "mackenzie-collier-interiors",
+          "evidence": "Dreamy Desert Getaway, a completed interior project.",
+          "projectName": "Dreamy Desert Getaway",
+          "projectUrl": "https://www.mackenziecollierinteriors.com/residential-portfolio/dreamy-desert-getaway"
+        },
+        {
+          "slug": "jacobi-interiors",
+          "evidence": "Camelback Pediatrics, a completed interior project.",
+          "projectName": "Camelback Pediatrics",
+          "projectUrl": "https://jacobiinteriors.com/camelback-pediatrics-2/"
+        }
+      ]
+    },
+    {
+      "id": "healthcare",
+      "crumb": "Healthcare",
+      "title": "Best healthcare architects in Phoenix, Arizona",
+      "card": "Clinics, hospitals, and healthcare buildings.",
+      "summary": "Recorded work includes Southwest Breast and Aesthetics, Mayo Clinic Integrated Education and Research Building, Adelante Healthcare - West Phoenix, Adelante Healthcare. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "wendell-burnette-architects",
+          "evidence": "Southwest Breast and Aesthetics, a completed healthcare project.",
+          "projectName": "Southwest Breast and Aesthetics",
+          "projectUrl": "https://www.wendellburnettearchitects.com/project/southwest-breast-and-aesthetics/"
+        },
+        {
+          "slug": "dfdg-architecture",
+          "evidence": "Mayo Clinic Integrated Education and Research Building, a completed healthcare project.",
+          "projectName": "Mayo Clinic Integrated Education and Research Building",
+          "projectUrl": "https://dfdg.com/our-work/project/mayo-clinic-integrated-education-and-research-building"
+        },
+        {
+          "slug": "cawley-architects",
+          "evidence": "Adelante Healthcare - West Phoenix, a completed healthcare project.",
+          "projectName": "Adelante Healthcare - West Phoenix",
+          "projectUrl": "https://cawleyarchitects.com/project/adelante-healthcare-west-phoenix/"
+        },
+        {
+          "slug": "triarc-architecture-and-design",
+          "evidence": "Adelante Healthcare, a completed healthcare project.",
+          "projectName": "Adelante Healthcare",
+          "projectUrl": "https://triarcdesign.com/work/adelante-healthcare/"
+        },
+        {
+          "slug": "dpa-architects-z",
+          "evidence": "HonorHealth Shea Campus tenant improvements, a completed healthcare project.",
+          "projectName": "HonorHealth Shea Campus tenant improvements",
+          "projectUrl": "https://dpaarchitectz.com/portfolio/honor-health/"
+        },
+        {
+          "slug": "jacobi-interiors",
+          "evidence": "Wing Orthodontics, a completed healthcare project.",
+          "projectName": "Wing Orthodontics",
+          "projectUrl": "https://jacobiinteriors.com/wing-orthodo/"
+        },
+        {
+          "slug": "cotton-architecture-design",
+          "evidence": "Phoenix Heart Ambulatory Surgery Center, a completed healthcare project.",
+          "projectName": "Phoenix Heart Ambulatory Surgery Center",
+          "projectUrl": "https://www.cottonarchitecture.com/healthcare/phx-hrt-asc"
+        }
+      ]
+    },
+    {
+      "id": "education-civic",
+      "crumb": "Education and civic",
+      "title": "Best education and civic architects in Phoenix, Arizona",
+      "card": "Schools, universities, libraries, and public buildings.",
+      "summary": "Recorded work includes ASU Beus Center for Law & Society, Chapel (Phoenix First Assembly), Palo Verde Library / Maryvale Community Center, Episcopal Church of the Epiphany. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "jones-studio",
+          "evidence": "ASU Beus Center for Law & Society, a completed education or civic project.",
+          "projectName": "ASU Beus Center for Law & Society",
+          "projectUrl": "https://jonesstudioinc.com/project/asu-beus-center-for-law-society-bcls/"
+        },
+        {
+          "slug": "debartolo-architects",
+          "evidence": "Chapel (Phoenix First Assembly), a completed education or civic project.",
+          "projectName": "Chapel (Phoenix First Assembly)",
+          "projectUrl": "https://debartoloarchitects.com/work/chapel"
+        },
+        {
+          "slug": "wendell-burnette-architects",
+          "evidence": "Palo Verde Library / Maryvale Community Center, a completed education or civic project.",
+          "projectName": "Palo Verde Library / Maryvale Community Center",
+          "projectUrl": "https://www.wendellburnettearchitects.com/civic-cultural-medical/"
+        },
+        {
+          "slug": "180-degrees-design-build",
+          "evidence": "Episcopal Church of the Epiphany, a completed education or civic project.",
+          "projectName": "Episcopal Church of the Epiphany",
+          "projectUrl": "https://www.180degreesinc.com/civic-cultural"
+        },
+        {
+          "slug": "dfdg-architecture",
+          "evidence": "Desert Sage Library, a completed education or civic project.",
+          "projectName": "Desert Sage Library",
+          "projectUrl": "https://dfdg.com/our-work/project-category/library"
+        },
+        {
+          "slug": "sps-architects",
+          "evidence": "Geneva Epps Mosely Middle School, a completed education or civic project.",
+          "projectName": "Geneva Epps Mosely Middle School",
+          "projectUrl": "https://www.spsplusarchitects.com/k12-education"
+        },
+        {
+          "slug": "swaback",
+          "evidence": "All Saints Episcopal Day School, a completed education or civic project.",
+          "projectName": "All Saints Episcopal Day School",
+          "projectUrl": "https://swaback.com/project-categories/university-campus/"
+        },
+        {
+          "slug": "dwl-architects-planners",
+          "evidence": "Sloan Park, a completed education or civic project.",
+          "projectName": "Sloan Park",
+          "projectUrl": "https://www.dwlarchitects.com/portfolio/chicago-cubs-spring-training-facility-sloan-park/"
+        },
+        {
+          "slug": "arrington-watkins-architects",
+          "evidence": "Ak-Chin Indian Community Multi-Purpose Justice Complex, a completed education or civic project.",
+          "projectName": "Ak-Chin Indian Community Multi-Purpose Justice Complex",
+          "projectUrl": "https://www.awarch.com/portfolio-posts/ak-chin-indian-community-multi-purpose-justice-complex/"
+        }
+      ]
+    }
+  ]
+}

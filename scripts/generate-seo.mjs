@@ -19,7 +19,7 @@ import { writeFileSync, readFileSync, existsSync, mkdirSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { dirname, resolve } from "node:path";
 import { CODE_REPORTS } from "../src/lib/codeReports.mjs";
-import { loadCityGuides } from "./architectCities.mjs";
+import { listedCityGuides, loadCityGuides } from "./architectCities.mjs";
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const PUBLIC = resolve(ROOT, "public");
@@ -91,7 +91,7 @@ function buildSitemap({ cities, projects, journal, resources }) {
     urlEntry("/for-architects/resources", TODAY, "weekly", "0.6"),
     urlEntry("/for-architects/get-your-work-seen", TODAY, "monthly", "0.4"),
     urlEntry("/d/architects/herzog-de-meuron", TODAY, "monthly", "0.5"),
-    ...loadCityGuides().flatMap((city) => [
+    ...listedCityGuides().flatMap((city) => [
       urlEntry(city.path, TODAY, "monthly", "0.5"),
       ...city.categories.filter((category) => category.indexable).map((category) => urlEntry(category.path, TODAY, "monthly", "0.5")),
       ...city.firms.map((firm) => urlEntry(`/d/architects/${firm.slug}`, TODAY, "monthly", "0.5")),
@@ -160,7 +160,7 @@ function buildLlms({ cities, projects, journal, resources }) {
     `- [Resources](${SITE_URL}/for-architects/resources): Competitions, grants, and a project template.\n` +
     `- [Architects](${SITE_URL}/d/architects): Credits on published buildings.\n` +
     `- [Herzog & de Meuron](${SITE_URL}/d/architects/herzog-de-meuron): Practice profile.\n` +
-    loadCityGuides().flatMap((city) => [
+    listedCityGuides().flatMap((city) => [
       `- [${city.label}](${SITE_URL}${city.path}): ${city.title}, with a shortlist and category guides.\n`,
       ...city.categories.filter((category) => category.indexable).map((category) => `- [${category.title}](${SITE_URL}${category.path}): ${category.card}\n`),
       ...city.firms.map((firm) => `- [${firm.name}](${SITE_URL}/d/architects/${firm.slug}): ${city.label} profile.\n`),

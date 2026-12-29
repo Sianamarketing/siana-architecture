@@ -1,0 +1,439 @@
+{
+  "slug": "houston-texas",
+  "city": "Houston",
+  "region": "Texas",
+  "regionCode": "TX",
+  "edition": "2026",
+  "checked": "29 December 2026",
+  "title": "Best architects in Houston, Texas",
+  "summary": "17 practices with a recorded office for Houston, Texas are on this guide. Category pages list firms with a named completed project in that kind of work.",
+  "placeLine": "Houston, Texas, with houses, workplaces, clinics, schools, and interiors among the recorded work.",
+  "sourcesNote": "Firms were checked on 29 December 2026. A practice is listed only with a street or office address, a named principal or practice lead, and a named completed project on a project page. Registration is marked not verified unless a license record was checked. A category is listed only with a named completed project. License records can be searched at the Texas Board of Architectural Examiners. Project photographs are not shown.",
+  "licenseSearchUrl": "https://www.tbae.texas.gov/",
+  "licenseSearchLabel": "Texas Board of Architectural Examiners",
+  "listed": true,
+  "shortlist": [
+    "dillon-kyle-architects",
+    "schaum-architects",
+    "carlos-jimenez-studio",
+    "mirador-group",
+    "kirksey-architecture",
+    "jackson-ryan-architects",
+    "heitkamp-swift-architects",
+    "shepley-bulfinch-houston",
+    "perkins-will-houston"
+  ],
+  "hashRedirects": {
+    "residential": "residential",
+    "commercial": "commercial",
+    "healthcare": "healthcare",
+    "interiors": "interior-design"
+  },
+  "firms": [
+    {
+      "slug": "dillon-kyle-architects",
+      "name": "Dillon Kyle Architects",
+      "website": "https://www.dkarc.com/",
+      "summary": "Dillon Kyle, FAIA (Founder & Principal) is named on the practice pages. Office recorded at 1500 West Alabama Street, Houston, TX 77006.",
+      "office": "1500 West Alabama Street, Houston, TX 77006",
+      "officeSourceUrl": "https://www.buildzoom.com/contractor/dillon-kyle-architecture-inc",
+      "locality": "Houston",
+      "postalCode": "77006",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "schaum-architects",
+      "name": "SCHAUM Architects",
+      "website": "https://www.schaumarchitects.com/",
+      "summary": "Troy Schaum (Founder & Principal) is named on the practice pages. Office recorded at 4916 Kelvin Drive, Suite 12, Houston, TX 77005.",
+      "office": "4916 Kelvin Drive, Suite 12, Houston, TX 77005",
+      "officeSourceUrl": "https://www.mapquest.com/us/texas/schaum-shieh-422879999",
+      "locality": "Houston",
+      "postalCode": "77005",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "carlos-jimenez-studio",
+      "name": "Carlos Jim\u00e9nez Studio",
+      "website": "https://carlosjimenezstudio.com/",
+      "summary": "Carlos Jim\u00e9nez (Founder & Rice University Professor) is named on the practice pages. Office recorded at Montrose Studio, Houston, TX 77006.",
+      "office": "Montrose Studio, Houston, TX 77006",
+      "officeSourceUrl": "https://engineerwarehouse.com/pages/best-architecture-firms-houston",
+      "locality": "Houston",
+      "postalCode": "77006",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "mirador-group",
+      "name": "Mirador Group",
+      "website": "https://miradorgroup.com/",
+      "summary": "Mirador Group Principals (Houston Architecture & Interiors) is named on the practice pages. Office recorded at 5100 Westheimer Road / Bellaire Studio, Houston, TX.",
+      "office": "5100 Westheimer Road / Bellaire Studio, Houston, TX",
+      "officeSourceUrl": "https://www.linkedin.com/company/mirador-group-inc-",
+      "locality": "Houston",
+      "postalCode": "",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "kirksey-architecture",
+      "name": "Kirksey Architecture",
+      "website": "https://www.kirksey.com/",
+      "summary": "Kirksey Executive Leadership (Houston HQ) is named on the practice pages. Office recorded at 6909 Portwest Drive, Houston, TX 77024.",
+      "office": "6909 Portwest Drive, Houston, TX 77024",
+      "officeSourceUrl": "https://www.kirksey.com/contact",
+      "locality": "Houston",
+      "postalCode": "77024",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "jackson-ryan-architects",
+      "name": "Jackson & Ryan Architects",
+      "website": "https://www.jacksonryan.com/",
+      "summary": "Jackson & Ryan Principals (Rice Village Studio) is named on the practice pages. Office recorded at 2370 Rice Boulevard, Suite 210, Houston, TX 77005.",
+      "office": "2370 Rice Boulevard, Suite 210, Houston, TX 77005",
+      "officeSourceUrl": "https://engineerwarehouse.com/pages/best-architecture-firms-houston",
+      "locality": "Houston",
+      "postalCode": "77005",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "heitkamp-swift-architects",
+      "name": "Heitkamp Swift Architects",
+      "website": "https://www.heitkampswift.com/",
+      "summary": "Mark Heitkamp, AIA and Allen Swift, RA (Principals) are named on the practice pages. Office recorded at 1165 Brittmoore Road, Houston, TX 77043.",
+      "office": "1165 Brittmoore Road, Houston, TX 77043",
+      "officeSourceUrl": "https://www.zoominfo.com/c/heitkamp-swift-architects/348725238",
+      "locality": "Houston",
+      "postalCode": "77043",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "shepley-bulfinch-houston",
+      "name": "Shepley Bulfinch (Houston)",
+      "website": "https://shepleybulfinch.com/location/houston/",
+      "summary": "Shepley Bulfinch Houston Studio Leadership is named on the practice pages. Office recorded at Houston Studio (Texas Medical Center / Downtown), Houston, TX.",
+      "office": "Houston Studio (Texas Medical Center / Downtown), Houston, TX",
+      "officeSourceUrl": "https://shepleybulfinch.com/location/houston/",
+      "locality": "Houston",
+      "postalCode": "",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "perkins-will-houston",
+      "name": "Perkins&Will (Houston)",
+      "website": "https://perkinswill.com/studio/houston/",
+      "summary": "Perkins&Will Houston Studio Leadership is named on the practice pages. Office recorded at 1001 McKinney Street, 19th Floor, Houston, TX 77002.",
+      "office": "1001 McKinney Street, 19th Floor, Houston, TX 77002",
+      "officeSourceUrl": "https://perkinswill.com/studio/houston/",
+      "locality": "Houston",
+      "postalCode": "77002",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "hok-houston",
+      "name": "HOK (Houston)",
+      "website": "https://www.hok.com/studios/houston/",
+      "summary": "HOK Houston Studio Leadership is named on the practice pages. Office recorded at 3200 Southwest Freeway, Suite 900, Houston, TX 77027.",
+      "office": "3200 Southwest Freeway, Suite 900, Houston, TX 77027",
+      "officeSourceUrl": "https://www.hok.com/studios/houston/",
+      "locality": "Houston",
+      "postalCode": "77027",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "hdr-houston",
+      "name": "HDR (Houston)",
+      "website": "https://www.hdrinc.com/ca/locations/US/Texas/Houston",
+      "summary": "HDR Houston Architecture Leadership is named on the practice pages. Office recorded at 4828 Loop Central Drive, Suite 700, Houston, TX 77081.",
+      "office": "4828 Loop Central Drive, Suite 700, Houston, TX 77081",
+      "officeSourceUrl": "https://www.hdrinc.com/ca/locations/US/Texas/Houston",
+      "locality": "Houston",
+      "postalCode": "77081",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "bsa-lifestructures-houston",
+      "name": "BSA LifeStructures (Houston)",
+      "website": "https://www.bsadesign.com/healthcare-architecture-firm-in-houston/",
+      "summary": "BSA LifeStructures Houston Studio Leadership is named on the practice pages. Office recorded at Houston Studio, Houston, TX.",
+      "office": "Houston Studio, Houston, TX",
+      "officeSourceUrl": "https://www.bsadesign.com/article/bsa-expands-its-presence-with-new-houston-studio/",
+      "locality": "Houston",
+      "postalCode": "",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "gensler-houston",
+      "name": "Gensler (Houston)",
+      "website": "https://www.gensler.com/offices/houston",
+      "summary": "Gensler Houston Office Leadership is named on the practice pages. Office recorded at 909 Fannin Street, 2 Houston Center, Houston, TX 77010.",
+      "office": "909 Fannin Street, 2 Houston Center, Houston, TX 77010",
+      "officeSourceUrl": "https://www.gensler.com/offices/houston",
+      "locality": "Houston",
+      "postalCode": "77010",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "rottet-studio",
+      "name": "Rottet Studio",
+      "website": "https://www.rottetstudio.com/",
+      "summary": "Lauren Rottet, FAIA (Founding Principal) is named on the practice pages. Office recorded at 65 Briar Hollow Lane, Houston, TX 77027.",
+      "office": "65 Briar Hollow Lane, Houston, TX 77027",
+      "officeSourceUrl": "https://www.rottetstudio.com/locations",
+      "locality": "Houston",
+      "postalCode": "77027",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "nina-magon-studio",
+      "name": "Nina Magon Studio",
+      "website": "https://ninamagon.com/",
+      "summary": "Nina Magon (Founder & Principal) is named on the practice pages. Office recorded at Houston Headquarters, Houston, TX.",
+      "office": "Houston Headquarters, Houston, TX",
+      "officeSourceUrl": "https://ninamagon.com/about/",
+      "locality": "Houston",
+      "postalCode": "",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "marie-flanigan-interiors",
+      "name": "Marie Flanigan Interiors",
+      "website": "https://www.marieflanigan.com/",
+      "summary": "Marie Flanigan (Founder & Principal) is named on the practice pages. Office recorded at 3201 Allen Parkway, Suite 200, Houston, TX 77019.",
+      "office": "3201 Allen Parkway, Suite 200, Houston, TX 77019",
+      "officeSourceUrl": "https://www.allbiz.com/business/marie-flanigan-interiors-832-388-5330",
+      "locality": "Houston",
+      "postalCode": "77019",
+      "registration": "Interior design credentials: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "hks-houston",
+      "name": "HKS (Houston)",
+      "website": "https://www.hksinc.com/our-offices/houston/",
+      "summary": "Houston studio with the Alkek Tower expansion at MD Anderson Cancer Center.",
+      "office": "600 Travis Street, Downtown Houston, TX 77002",
+      "officeSourceUrl": "https://www.hksinc.com/our-offices/houston/",
+      "locality": "Houston",
+      "postalCode": "77002",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    }
+  ],
+  "categories": [
+    {
+      "id": "residential",
+      "crumb": "Residential",
+      "title": "Best residential architects in Houston, Texas",
+      "card": "Houses, apartments, and residential buildings.",
+      "summary": "Recorded work includes The Birdsall Residences, Willard Street House. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "dillon-kyle-architects",
+          "evidence": "The Birdsall Residences, a completed residential project.",
+          "projectName": "The Birdsall Residences",
+          "projectUrl": "https://www.papercitymag.com/home-design/birdsall-residences-houston-high-rise-the-ro-architect-dillon-kyle/"
+        },
+        {
+          "slug": "carlos-jimenez-studio",
+          "evidence": "Crowley House, a completed house on Willard Street in Houston.",
+          "projectName": "Crowley House",
+          "projectUrl": "https://carlosjimenezstudio.com/crowley-house"
+        }
+      ]
+    },
+    {
+      "id": "commercial",
+      "crumb": "Commercial",
+      "title": "Best commercial architects in Houston, Texas",
+      "card": "Offices, hotels, shops, and workplace buildings.",
+      "summary": "Recorded work includes Electrolit Houston Headquarters, JLL Houston Headquarters, 2 Houston Center Repositioning. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "schaum-architects",
+          "evidence": "Electrolit Houston Headquarters, a completed commercial project.",
+          "projectName": "Electrolit Houston Headquarters",
+          "projectUrl": "https://www.azuremagazine.com/article/schaum-architects-electrolit-houston/"
+        },
+        {
+          "slug": "hok-houston",
+          "evidence": "JLL Houston Headquarters, a completed commercial project.",
+          "projectName": "JLL Houston Headquarters",
+          "projectUrl": "https://www.hok.com/projects/view/jll-houston-headquarters/"
+        },
+        {
+          "slug": "gensler-houston",
+          "evidence": "2 Houston Center Repositioning, a completed commercial project.",
+          "projectName": "2 Houston Center Repositioning",
+          "projectUrl": "https://www.gensler.com/projects/houston-center-repositioning"
+        }
+      ]
+    },
+    {
+      "id": "interior-design",
+      "crumb": "Interior design",
+      "title": "Best interior designers in Houston, Texas",
+      "card": "Practices with a named completed interior project.",
+      "summary": "Recorded work includes MV Lease Space Houston, 1001 McKinney Street Houston Studio Interiors, Gensler Houston Office, Rottet Studio Houston Headquarters. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "mirador-group",
+          "evidence": "MV Lease Space Houston, a completed interior project.",
+          "projectName": "MV Lease Space Houston",
+          "projectUrl": "https://www.zabalist.com/projects/TABS2025013165"
+        },
+        {
+          "slug": "perkins-will-houston",
+          "evidence": "1001 McKinney Street Houston Studio Interiors, a completed interior project.",
+          "projectName": "1001 McKinney Street Houston Studio Interiors",
+          "projectUrl": "https://perkinswill.com/news/perkinswill-houston-evolves-with-new-studio-space-blending-historic-downtown-location-with-forward-thinking-design/"
+        },
+        {
+          "slug": "gensler-houston",
+          "evidence": "Gensler Houston Office, a completed interior project.",
+          "projectName": "Gensler Houston Office",
+          "projectUrl": "https://www.gensler.com/projects/gensler-houston"
+        },
+        {
+          "slug": "rottet-studio",
+          "evidence": "Rottet Studio Houston Headquarters, a completed interior project.",
+          "projectName": "Rottet Studio Houston Headquarters",
+          "projectUrl": "https://www.archpaper.com/2024/01/rottet-studio-midcentury-home-new-office-houston/"
+        },
+        {
+          "slug": "nina-magon-studio",
+          "evidence": "Marlowe Houston, a completed interior project.",
+          "projectName": "Marlowe Houston",
+          "projectUrl": "https://ninamagon.com/hospitality/marlowe/"
+        },
+        {
+          "slug": "marie-flanigan-interiors",
+          "evidence": "Marie Flanigan Interiors Allen Parkway Headquarters, a completed interior project.",
+          "projectName": "Marie Flanigan Interiors Allen Parkway Headquarters",
+          "projectUrl": "https://www.marieflanigan.com/post/marie-flanigan-interiors-headquarters-reveal"
+        }
+      ]
+    },
+    {
+      "id": "healthcare",
+      "crumb": "Healthcare",
+      "title": "Best healthcare architects in Houston, Texas",
+      "card": "Clinics, hospitals, and healthcare buildings.",
+      "summary": "Recorded work includes The Menninger Clinic, UTMB, MD Anderson & Houston Physicians' Hospital Projects, University of Houston Health and Biomedical Sciences Buildings 1 & 2, Healgen Scientific Headquarters. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "kirksey-architecture",
+          "evidence": "The Menninger Clinic, a completed healthcare project.",
+          "projectName": "The Menninger Clinic",
+          "projectUrl": "https://www.kirksey.com/projects/the-menninger-clinic"
+        },
+        {
+          "slug": "heitkamp-swift-architects",
+          "evidence": "UTMB, MD Anderson & Houston Physicians' Hospital Projects, a completed healthcare project.",
+          "projectName": "UTMB, MD Anderson & Houston Physicians' Hospital Projects",
+          "projectUrl": "https://www.bsadesign.com/article/the-top-healthcare-architecture-firms-in-houston-of-2026/"
+        },
+        {
+          "slug": "shepley-bulfinch-houston",
+          "evidence": "University of Houston Health and Biomedical Sciences Buildings 1 & 2, a completed healthcare project.",
+          "projectName": "University of Houston Health and Biomedical Sciences Buildings 1 & 2",
+          "projectUrl": "https://shepleybulfinch.com/projects/university-of-houston-health-and-biomedical-sciences-buildings-1-2/"
+        },
+        {
+          "slug": "hdr-houston",
+          "evidence": "Healgen Scientific Headquarters, a completed healthcare project.",
+          "projectName": "Healgen Scientific Headquarters",
+          "projectUrl": "https://www.hdrinc.com/portfolio/healgen-scientific-headquarters"
+        },
+        {
+          "slug": "bsa-lifestructures-houston",
+          "evidence": "Houston Methodist Cinco Ranch Comprehensive Care Center, a completed healthcare project.",
+          "projectName": "Houston Methodist Cinco Ranch Comprehensive Care Center",
+          "projectUrl": "https://www.ashe.org/ahs-2025-bsa"
+        },
+        {
+          "slug": "hks-houston",
+          "evidence": "Alkek Tower expansion at MD Anderson Cancer Center in Houston.",
+          "projectName": "MD Anderson Cancer Center Alkek Tower Expansion",
+          "projectUrl": "https://www.hksinc.com/what-we-do/projects/university-of-texas-md-anderson-cancer-center-alkek-tower-expansion/"
+        }
+      ]
+    },
+    {
+      "id": "education-civic",
+      "crumb": "Education and civic",
+      "title": "Best education and civic architects in Houston, Texas",
+      "card": "Schools, universities, libraries, and public buildings.",
+      "summary": "Recorded work includes UTHealth Houston School of Public Health, River Oaks Baptist Church School, UH Health and Biomedical Sciences Buildings 1 & 2. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "kirksey-architecture",
+          "evidence": "UTHealth Houston School of Public Health, a completed education or civic project.",
+          "projectName": "UTHealth Houston School of Public Health",
+          "projectUrl": "https://www.kirksey.com/portfolio/projects/uthealth-houston-school-of-public-health"
+        },
+        {
+          "slug": "jackson-ryan-architects",
+          "evidence": "River Oaks Baptist Church School, a completed education or civic project.",
+          "projectName": "River Oaks Baptist Church School",
+          "projectUrl": "https://www.jacksonryan.com/our-work/religious/river-oaks-baptist-church-school"
+        },
+        {
+          "slug": "shepley-bulfinch-houston",
+          "evidence": "UH Health and Biomedical Sciences Buildings 1 & 2, a completed education or civic project.",
+          "projectName": "UH Health and Biomedical Sciences Buildings 1 & 2",
+          "projectUrl": "https://shepleybulfinch.com/projects/university-of-houston-health-and-biomedical-sciences-buildings-1-2/"
+        }
+      ]
+    }
+  ]
+}

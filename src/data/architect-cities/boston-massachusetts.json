@@ -1,0 +1,589 @@
+{
+  "slug": "boston-massachusetts",
+  "city": "Boston",
+  "region": "Massachusetts",
+  "regionCode": "MA",
+  "edition": "2026",
+  "checked": "29 December 2026",
+  "title": "Best architects in Boston, Massachusetts",
+  "summary": "23 practices with a recorded office for Boston, Massachusetts are on this guide. Category pages list firms with a named completed project in that kind of work.",
+  "placeLine": "Boston, Massachusetts, with houses, workplaces, clinics, schools, and interiors among the recorded work.",
+  "sourcesNote": "Firms were checked on 29 December 2026. A practice is listed only with a street or office address, a named principal or practice lead, and a named completed project on a project page. Registration is marked not verified unless a license record was checked. A category is listed only with a named completed project. License records can be searched at the Massachusetts license search. Project photographs are not shown.",
+  "licenseSearchUrl": "https://checkahealthlicense.mass.gov/",
+  "licenseSearchLabel": "Massachusetts license search",
+  "listed": true,
+  "shortlist": [
+    "butz-klug-architecture",
+    "foley-fiore-architecture",
+    "lda-architecture-interiors",
+    "cbt-architects",
+    "elkus-manfredi-architects",
+    "finegold-alexander-architects",
+    "gensler-boston",
+    "payette",
+    "sasaki"
+  ],
+  "hashRedirects": {
+    "residential": "residential",
+    "commercial": "commercial",
+    "healthcare": "healthcare",
+    "interiors": "interior-design"
+  },
+  "firms": [
+    {
+      "slug": "butz-klug-architecture",
+      "name": "BUTZ + KLUG Architecture",
+      "website": "https://www.bkarch.com/",
+      "summary": "BUTZ + KLUG Architecture Principals (South End Studio) is named on the practice pages. Office recorded at 157 West Newton Street, Boston, MA 02118.",
+      "office": "157 West Newton Street, Boston, MA 02118",
+      "officeSourceUrl": "https://www.homebuilderdigest.com/the-best-residential-architects-in-boston-massachusetts/",
+      "locality": "Boston",
+      "postalCode": "02118",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "foley-fiore-architecture",
+      "name": "Foley Fiore Architecture",
+      "website": "https://www.foleyfiore.com/",
+      "summary": "David Foley and Paul Fiore (Principals) are named on the practice pages. Office recorded at 316 Cambridge Street, Cambridge, MA 02141.",
+      "office": "316 Cambridge Street, Cambridge, MA 02141",
+      "officeSourceUrl": "https://www.contractorsup.com/210340/foley-fiore-architecture",
+      "locality": "Cambridge",
+      "postalCode": "02141",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "lda-architecture-interiors",
+      "name": "LDa Architecture & Interiors",
+      "website": "https://lda-architects.com/",
+      "summary": "LDa Architecture & Interiors Principals (SoWa Studio) is named on the practice pages. Office recorded at 500 Harrison Avenue, Suite 3F, Boston, MA 02118.",
+      "office": "500 Harrison Avenue, Suite 3F, Boston, MA 02118",
+      "officeSourceUrl": "https://lda-architects.com/contact/",
+      "locality": "Boston",
+      "postalCode": "02118",
+      "registration": "Interior design credentials: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "cbt-architects",
+      "name": "CBT Architects",
+      "website": "https://cbtarchitects.com/",
+      "summary": "CBT Principals Partnership (Boston HQ) is named on the practice pages. Office recorded at 110 Canal Street / Constitution Wharf, Boston, MA 02114.",
+      "office": "110 Canal Street / Constitution Wharf, Boston, MA 02114",
+      "officeSourceUrl": "https://www.cbtarchitects.com/firm/who-we-are",
+      "locality": "Boston",
+      "postalCode": "02114",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "elkus-manfredi-architects",
+      "name": "Elkus Manfredi Architects",
+      "website": "https://www.elkus-manfredi.com/",
+      "summary": "David P. Manfredi, FAIA (CEO & Founding Principal) is named on the practice pages. Office recorded at 25 Drydock Avenue, Boston, MA 02210.",
+      "office": "25 Drydock Avenue, Boston, MA 02210",
+      "officeSourceUrl": "https://www.hotelspeconline.com/company/design/4002",
+      "locality": "Boston",
+      "postalCode": "02210",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "finegold-alexander-architects",
+      "name": "Finegold Alexander Architects",
+      "website": "https://www.faainc.com/",
+      "summary": "Finegold Alexander Principals (Boston HQ) is named on the practice pages. Office recorded at 77 North Washington Street, Boston, MA 02114.",
+      "office": "77 North Washington Street, Boston, MA 02114",
+      "officeSourceUrl": "https://www.thebluebook.com/iProView/252204/finegold-alexander-architects/architects/locations-contacts/",
+      "locality": "Boston",
+      "postalCode": "02114",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "gensler-boston",
+      "name": "Gensler (Boston)",
+      "website": "https://www.gensler.com/offices/boston",
+      "summary": "Jared Krieger and Fran Noval (Co-Managing Directors / Principals) are named on the practice pages. Office recorded at 1 Beacon Street, Boston, MA 02108.",
+      "office": "1 Beacon Street, Boston, MA 02108",
+      "officeSourceUrl": "https://www.bizjournals.com/boston/subscriber-only/2025/03/27/largest-architectural-firms.html",
+      "locality": "Boston",
+      "postalCode": "02108",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "payette",
+      "name": "Payette",
+      "website": "https://www.payette.com/",
+      "summary": "Payette Associates Principals (Boston HQ) is named on the practice pages. Office recorded at 290 Congress Street, Floor 5, Boston, MA 02210.",
+      "office": "290 Congress Street, Floor 5, Boston, MA 02210",
+      "officeSourceUrl": "https://opengovus.com/sam-entity/LCEHGQN16F67",
+      "locality": "Boston",
+      "postalCode": "02210",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "sasaki",
+      "name": "Sasaki",
+      "website": "https://www.sasaki.com/",
+      "summary": "Sasaki Managing Principals (Downtown Boston HQ) is named on the practice pages. Office recorded at 110 Chauncy Street, Suite 200, Boston, MA 02111.",
+      "office": "110 Chauncy Street, Suite 200, Boston, MA 02111",
+      "officeSourceUrl": "https://www.sasaki.com/contact/",
+      "locality": "Boston",
+      "postalCode": "02111",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "smma",
+      "name": "SMMA (Symmes Maini & McKee Associates)",
+      "website": "https://smma.com/",
+      "summary": "SMMA Board of Principals (Cambridge HQ) is named on the practice pages. Office recorded at 1000 Massachusetts Avenue, Cambridge, MA 02138.",
+      "office": "1000 Massachusetts Avenue, Cambridge, MA 02138",
+      "officeSourceUrl": "https://www.allbiz.com/business/symmes-maini-mckee-associates-617-547-5400",
+      "locality": "Cambridge",
+      "postalCode": "02138",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "margulies-perruzzi",
+      "name": "Margulies Perruzzi",
+      "website": "https://mparchitectsboston.com/",
+      "summary": "Edward Marcey (Healthcare Studio Leader) & Founding Principals is named on the practice pages. Office recorded at 308 Congress Street, Floor 4, Boston, MA 02210.",
+      "office": "308 Congress Street, Floor 4, Boston, MA 02210",
+      "officeSourceUrl": "https://opengovus.com/sam-entity/VRF2AH96AWQ3",
+      "locality": "Boston",
+      "postalCode": "02210",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "william-rawn-associates",
+      "name": "William Rawn Associates",
+      "website": "https://rawnarch.com/",
+      "summary": "William Rawn, FAIA (Founder & Principal) is named on the practice pages. Office recorded at 27 School Street, Second Floor, Boston, MA 02108.",
+      "office": "27 School Street, Second Floor, Boston, MA 02108",
+      "officeSourceUrl": "https://opengovus.com/sam-entity/G44SU1ZFLNH8",
+      "locality": "Boston",
+      "postalCode": "02108",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "goody-clancy",
+      "name": "Goody Clancy",
+      "website": "https://www.goodyclancy.com/",
+      "summary": "Dominick Roveto (President) is named on the practice pages. Office recorded at 420 Boylston Street, Boston, MA 02116.",
+      "office": "420 Boylston Street, Boston, MA 02116",
+      "officeSourceUrl": "https://www.cisleads.com/company/details/427509",
+      "locality": "Boston",
+      "postalCode": "02116",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "bruner-cott",
+      "name": "Bruner/Cott Architects",
+      "website": "https://brunercott.com/",
+      "summary": "Bruner/Cott Principals (Boston HQ) is named on the practice pages. Office recorded at 225 Friend Street, Suite 701, Boston, MA 02114.",
+      "office": "225 Friend Street, Suite 701, Boston, MA 02114",
+      "officeSourceUrl": "https://www.glonstruct.com/US/Boston/289374324486446/Bruner-Cott-Architects",
+      "locality": "Boston",
+      "postalCode": "02114",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "e4h-environments-for-health",
+      "name": "E4H Environments for Health Architecture",
+      "website": "https://e4harchitecture.com/",
+      "summary": "E4H / MOREgroup Healthcare Leadership (Boston Office) is named on the practice pages. Office recorded at 21 Drydock Avenue, Suite 630W, Boston, MA 02210.",
+      "office": "21 Drydock Avenue, Suite 630W, Boston, MA 02210",
+      "officeSourceUrl": "https://www.mapquest.com/us/massachusetts/e-4-h-environments-354546516",
+      "locality": "Boston",
+      "postalCode": "02210",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "isgenuity",
+      "name": "Isgenuity",
+      "website": "https://www.isgenuity.com/",
+      "summary": "Isgenuity Principals (South End Boston HQ) is named on the practice pages. Office recorded at 500 Harrison Avenue, Suite 5F, Boston, MA 02118.",
+      "office": "500 Harrison Avenue, Suite 5F, Boston, MA 02118",
+      "officeSourceUrl": "https://prospeo.io/c/isgenuity",
+      "locality": "Boston",
+      "postalCode": "02118",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "ellenzweig",
+      "name": "Ellenzweig",
+      "website": "https://www.ellenzweig.com/",
+      "summary": "Ellenzweig Associates Principals (Boston HQ) is named on the practice pages. Office recorded at 230 Congress Street, Floor 8, Boston, MA 02110.",
+      "office": "230 Congress Street, Floor 8, Boston, MA 02110",
+      "officeSourceUrl": "https://opengovus.com/sam-entity/LSK7PHJHHWQ8",
+      "locality": "Boston",
+      "postalCode": "02110",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "cannondesign-boston",
+      "name": "CannonDesign (Boston)",
+      "website": "https://www.cannondesign.com/contact/boston",
+      "summary": "CannonDesign Boston Office Leadership is named on the practice pages. Office recorded at 99 Summer Street, Boston, MA 02110.",
+      "office": "99 Summer Street, Boston, MA 02110",
+      "officeSourceUrl": "https://www.cannondesign.com/contact/boston",
+      "locality": "Boston",
+      "postalCode": "02110",
+      "registration": "Interior design credentials: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "perkins-will-boston",
+      "name": "Perkins&Will (Boston)",
+      "website": "https://perkinswill.com/studio/boston/",
+      "summary": "Perkins&Will Boston Studio Leadership is named on the practice pages. Office recorded at 225 Franklin Street, Suite 1100, Boston, MA 02110.",
+      "office": "225 Franklin Street, Suite 1100, Boston, MA 02110",
+      "officeSourceUrl": "https://perkinswill.com/studio/boston/",
+      "locality": "Boston",
+      "postalCode": "02110",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "nbbj-boston",
+      "name": "NBBJ (Boston)",
+      "website": "https://www.nbbj.com/",
+      "summary": "NBBJ Boston Studio Leadership is named on the practice pages. Office recorded at One Beacon Street, Suite 5200, Boston, MA 02108.",
+      "office": "One Beacon Street, Suite 5200, Boston, MA 02108",
+      "officeSourceUrl": "https://network.procore.com/p/nbbj-boston",
+      "locality": "Boston",
+      "postalCode": "02108",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "stantec-boston",
+      "name": "Stantec (Boston)",
+      "website": "https://www.stantec.com/en/offices/united-states-locations/massachusetts-offices-filtered/boston-massachusetts-office",
+      "summary": "Stantec Boston Architecture Leadership is named on the practice pages. Office recorded at 40 Water Street, Boston, MA 02109.",
+      "office": "40 Water Street, Boston, MA 02109",
+      "officeSourceUrl": "https://www.stantec.com/en/offices/united-states-locations/massachusetts-offices-filtered/boston-massachusetts-office",
+      "locality": "Boston",
+      "postalCode": "02109",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "duffy-design-group",
+      "name": "Duffy Design Group",
+      "website": "https://duffydesigngroup.com/",
+      "summary": "Dennis Duffy (Founder & Principal) is named on the practice pages. Office recorded at 11 Elkins Street, Suite 460, Boston, MA 02127.",
+      "office": "11 Elkins Street, Suite 460, Boston, MA 02127",
+      "officeSourceUrl": "https://prospeo.io/c/duffy-design-group",
+      "locality": "Boston",
+      "postalCode": "02127",
+      "registration": "Interior design credentials: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "eric-roseff-designs",
+      "name": "Eric Roseff Designs",
+      "website": "https://ericroseffdesigns.com/",
+      "summary": "Eric Roseff (Founder & Principal) is named on the practice pages. Office recorded at 17 Saxton Street, Boston, MA 02125.",
+      "office": "17 Saxton Street, Boston, MA 02125",
+      "officeSourceUrl": "https://www.yelp.com/biz/eric-roseff-designs-boston",
+      "locality": "Boston",
+      "postalCode": "02125",
+      "registration": "Interior design credentials: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    }
+  ],
+  "categories": [
+    {
+      "id": "residential",
+      "crumb": "Residential",
+      "title": "Best residential architects in Boston, Massachusetts",
+      "card": "Houses, apartments, and residential buildings.",
+      "summary": "Recorded work includes West Brookline Street, Newton Residence, Boston Back Bay Brownstone, 2 Clarendon Square. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "butz-klug-architecture",
+          "evidence": "West Brookline Street, a completed residential project.",
+          "projectName": "West Brookline Street",
+          "projectUrl": "https://archinect.com/bkarch/project/west-brookline-street"
+        },
+        {
+          "slug": "foley-fiore-architecture",
+          "evidence": "Newton Residence, a completed residential project.",
+          "projectName": "Newton Residence",
+          "projectUrl": "https://www.foleyfiore.com/newton-residence/"
+        },
+        {
+          "slug": "lda-architecture-interiors",
+          "evidence": "Boston Back Bay Brownstone, a completed residential project.",
+          "projectName": "Boston Back Bay Brownstone",
+          "projectUrl": "https://www.bostonmagazine.com/property/2024/11/15/lda-architecture-and-interiors/"
+        },
+        {
+          "slug": "finegold-alexander-architects",
+          "evidence": "2 Clarendon Square, a completed residential project.",
+          "projectName": "2 Clarendon Square",
+          "projectUrl": "https://www.faainc.com/project/select-development-projects"
+        }
+      ]
+    },
+    {
+      "id": "commercial",
+      "crumb": "Commercial",
+      "title": "Best commercial architects in Boston, Massachusetts",
+      "card": "Offices, hotels, shops, and workplace buildings.",
+      "summary": "Recorded work includes HRE-S Centerpoint, Boston Community Hub, One Post Office Square Repositioning, Sasaki Studio at 110 Chauncy. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "cbt-architects",
+          "evidence": "HRE-S Centerpoint, a completed commercial project.",
+          "projectName": "HRE-S Centerpoint",
+          "projectUrl": "https://cbtarchitects.com/client/hre-s-centerpoint"
+        },
+        {
+          "slug": "elkus-manfredi-architects",
+          "evidence": "Boston Community Hub, a completed commercial project.",
+          "projectName": "Boston Community Hub",
+          "projectUrl": "https://interiordesign.net/projects/elkus-manfredi-architects-community-hub-boston/"
+        },
+        {
+          "slug": "gensler-boston",
+          "evidence": "One Post Office Square Repositioning, a completed commercial project.",
+          "projectName": "One Post Office Square Repositioning",
+          "projectUrl": "https://www.gensler.com/projects/one-post-office-square"
+        },
+        {
+          "slug": "sasaki",
+          "evidence": "Sasaki Studio at 110 Chauncy, a completed commercial project.",
+          "projectName": "Sasaki Studio at 110 Chauncy",
+          "projectUrl": "https://www.sasaki.com/projects/sasaki-studio-110-chauncy/"
+        },
+        {
+          "slug": "margulies-perruzzi",
+          "evidence": "Boston Scores Headquarters (Phase One), a completed commercial project.",
+          "projectName": "Boston Scores Headquarters (Phase One)",
+          "projectUrl": "https://www.citybiz.co/article/465166/margulies-perruzzi-completes-phase-one-of-new-hq-for-boston-scores/"
+        },
+        {
+          "slug": "perkins-will-boston",
+          "evidence": "View Boston, a completed commercial project.",
+          "projectName": "View Boston",
+          "projectUrl": "https://perkinswill.com/project/view-boston/"
+        },
+        {
+          "slug": "stantec-boston",
+          "evidence": "250-290 Binney Street Kendall Square MXD Commercial Towers, a completed commercial project.",
+          "projectName": "250-290 Binney Street Kendall Square MXD Commercial Towers",
+          "projectUrl": "https://www.stantec.com/en/projects/united-states-projects/-/250-290-binney-street"
+        }
+      ]
+    },
+    {
+      "id": "interior-design",
+      "crumb": "Interior design",
+      "title": "Best interior designers in Boston, Massachusetts",
+      "card": "Practices with a named completed interior project.",
+      "summary": "Recorded work includes Boston Back Bay Brownstone Interiors, Elkus Manfredi Boston Community Hub Interiors, Commercial Law Firm, Boston, 150 Byron Street Boston Scores Interiors. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "lda-architecture-interiors",
+          "evidence": "Boston Back Bay Brownstone Interiors, a completed interior project.",
+          "projectName": "Boston Back Bay Brownstone Interiors",
+          "projectUrl": "https://www.bostonmagazine.com/property/2024/11/15/lda-architecture-and-interiors/"
+        },
+        {
+          "slug": "elkus-manfredi-architects",
+          "evidence": "Elkus Manfredi Boston Community Hub Interiors, a completed interior project.",
+          "projectName": "Elkus Manfredi Boston Community Hub Interiors",
+          "projectUrl": "https://interiordesign.net/projects/elkus-manfredi-architects-community-hub-boston/"
+        },
+        {
+          "slug": "gensler-boston",
+          "evidence": "Commercial Law Firm, Boston, a completed interior project.",
+          "projectName": "Commercial Law Firm, Boston",
+          "projectUrl": "https://www.gensler.com/projects/commercial-law-firm-boston"
+        },
+        {
+          "slug": "margulies-perruzzi",
+          "evidence": "150 Byron Street Boston Scores Interiors, a completed interior project.",
+          "projectName": "150 Byron Street Boston Scores Interiors",
+          "projectUrl": "https://www.citybiz.co/article/465166/margulies-perruzzi-completes-phase-one-of-new-hq-for-boston-scores/"
+        },
+        {
+          "slug": "perkins-will-boston",
+          "evidence": "View Boston Interior Architecture, a completed interior project.",
+          "projectName": "View Boston Interior Architecture",
+          "projectUrl": "https://perkinswill.com/project/view-boston/"
+        },
+        {
+          "slug": "duffy-design-group",
+          "evidence": "Duffy Design Group Boston Residential & Commercial Interiors, a completed interior project.",
+          "projectName": "Duffy Design Group Boston Residential & Commercial Interiors",
+          "projectUrl": "https://www.expertise.com/home-improvement/interior-design/massachusetts/boston"
+        },
+        {
+          "slug": "eric-roseff-designs",
+          "evidence": "Back Bay Historic Home Renovation, a completed interior project.",
+          "projectName": "Back Bay Historic Home Renovation",
+          "projectUrl": "https://www.modernluxury.com/eric-roseff-interior-design-home-feature/"
+        }
+      ]
+    },
+    {
+      "id": "healthcare",
+      "crumb": "Healthcare",
+      "title": "Best healthcare architects in Boston, Massachusetts",
+      "card": "Clinics, hospitals, and healthcare buildings.",
+      "summary": "Recorded work includes Boston Children's Hospital Office Fit-Out, MGH West Sports Medicine Clinic, Boston Children's Hospital at Two Brookline Place, Northeastern University Clinical Simulation Center. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "payette",
+          "evidence": "Boston Children's Hospital Office Fit-Out, a completed healthcare project.",
+          "projectName": "Boston Children's Hospital Office Fit-Out",
+          "projectUrl": "https://www.payette.com/tours/ydc-tour-boston-childrens-hospital-office-fit-out/embed/"
+        },
+        {
+          "slug": "e4h-environments-for-health",
+          "evidence": "MGH West Sports Medicine Clinic, a completed healthcare project.",
+          "projectName": "MGH West Sports Medicine Clinic",
+          "projectUrl": "https://archinect.com/e4h_/project/mgh-west-sports-medicine-clinic"
+        },
+        {
+          "slug": "isgenuity",
+          "evidence": "Boston Children's Hospital at Two Brookline Place, a completed healthcare project.",
+          "projectName": "Boston Children's Hospital at Two Brookline Place",
+          "projectUrl": "https://www.isgenuity.com/boston-childrens-brookline"
+        },
+        {
+          "slug": "ellenzweig",
+          "evidence": "Northeastern University Clinical Simulation Center, a completed healthcare project.",
+          "projectName": "Northeastern University Clinical Simulation Center",
+          "projectUrl": "https://www.ellenzweig.com/our-projects/northeastern-university/"
+        },
+        {
+          "slug": "cannondesign-boston",
+          "evidence": "Boston Children's Hospital Hale Family Building, a completed healthcare project.",
+          "projectName": "Boston Children's Hospital Hale Family Building",
+          "projectUrl": "https://www.cannondesign.com/work/boston-childrens-hospital-hale-family-building"
+        },
+        {
+          "slug": "perkins-will-boston",
+          "evidence": "Spaulding Rehabilitation Hospital, a completed healthcare project.",
+          "projectName": "Spaulding Rehabilitation Hospital",
+          "projectUrl": "https://perkinswill.com/project/spaulding-rehabilitation-hospital/"
+        },
+        {
+          "slug": "nbbj-boston",
+          "evidence": "Massachusetts General Hospital Phillip and Susan Ragon Building, a completed healthcare project.",
+          "projectName": "Massachusetts General Hospital Phillip and Susan Ragon Building",
+          "projectUrl": "https://www.nbbj.com/news/aia-healthcare-design-awards-honors-two-nbbj-projects"
+        }
+      ]
+    },
+    {
+      "id": "education-civic",
+      "crumb": "Education and civic",
+      "title": "Best education and civic architects in Boston, Massachusetts",
+      "card": "Schools, universities, libraries, and public buildings.",
+      "summary": "Recorded work includes Eliot Innovation School at 173 Salem Street, Providence College Academic Facilities, Boston Public Library Johnson Building Transformation & Klarman Hall, Trinity Church Preservation & Renewal. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "finegold-alexander-architects",
+          "evidence": "Eliot Innovation School at 173 Salem Street, a completed education or civic project.",
+          "projectName": "Eliot Innovation School at 173 Salem Street",
+          "projectUrl": "https://www.faainc.com/project/eliot-innovation-school-173-salem-street"
+        },
+        {
+          "slug": "smma",
+          "evidence": "Providence College Academic Facilities, a completed education or civic project.",
+          "projectName": "Providence College Academic Facilities",
+          "projectUrl": "https://www.allbiz.com/business/symmes-maini-mckee-associates-617-547-5400"
+        },
+        {
+          "slug": "william-rawn-associates",
+          "evidence": "Boston Public Library Johnson Building Transformation & Klarman Hall, a completed education or civic project.",
+          "projectName": "Boston Public Library Johnson Building Transformation & Klarman Hall",
+          "projectUrl": "https://rawnarch.com/project-categories/renovations-additions/all-renovations-additions.html"
+        },
+        {
+          "slug": "goody-clancy",
+          "evidence": "Trinity Church Preservation & Renewal, a completed education or civic project.",
+          "projectName": "Trinity Church Preservation & Renewal",
+          "projectUrl": "https://www.goodyclancy.com/project/trinity-church/"
+        },
+        {
+          "slug": "bruner-cott",
+          "evidence": "Boston University School of Law, a completed education or civic project.",
+          "projectName": "Boston University School of Law",
+          "projectUrl": "https://archinect.com/brunercott/project/boston-university-school-of-law"
+        },
+        {
+          "slug": "ellenzweig",
+          "evidence": "Northeastern University Bouve College of Health Sciences, a completed education or civic project.",
+          "projectName": "Northeastern University Bouve College of Health Sciences",
+          "projectUrl": "https://www.ellenzweig.com/our-projects/northeastern-university/"
+        }
+      ]
+    }
+  ]
+}

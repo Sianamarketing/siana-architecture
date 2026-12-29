@@ -1,0 +1,521 @@
+{
+  "slug": "dallas-texas",
+  "city": "Dallas",
+  "region": "Texas",
+  "regionCode": "TX",
+  "edition": "2026",
+  "checked": "29 December 2026",
+  "title": "Best architects in Dallas, Texas",
+  "summary": "19 practices with a recorded office for Dallas, Texas are on this guide. Category pages list firms with a named completed project in that kind of work.",
+  "placeLine": "Dallas, Texas, with houses, workplaces, clinics, schools, and interiors among the recorded work.",
+  "sourcesNote": "Firms were checked on 29 December 2026. A practice is listed only with a street or office address, a named principal or practice lead, and a named completed project on a project page. Registration is marked not verified unless a license record was checked. A category is listed only with a named completed project. License records can be searched at the Texas Board of Architectural Examiners. Project photographs are not shown.",
+  "licenseSearchUrl": "https://www.tbae.texas.gov/",
+  "licenseSearchLabel": "Texas Board of Architectural Examiners",
+  "listed": true,
+  "shortlist": [
+    "maestri-studio",
+    "buchanan-architecture",
+    "nimmo-architecture",
+    "bernbaum-magadini-architects",
+    "cunningham-architects",
+    "hks",
+    "corgan",
+    "perkins-will-dallas",
+    "gff"
+  ],
+  "hashRedirects": {
+    "residential": "residential",
+    "commercial": "commercial",
+    "healthcare": "healthcare",
+    "interiors": "interior-design"
+  },
+  "firms": [
+    {
+      "slug": "maestri-studio",
+      "name": "Maestri Studio",
+      "website": "https://www.maestristudio.com/",
+      "summary": "Eddie Maestri, AIA (Founder & Principal) is named on the practice pages. Office recorded at 4016 Swiss Avenue, Dallas, TX 75204.",
+      "office": "4016 Swiss Avenue, Dallas, TX 75204",
+      "officeSourceUrl": "https://www.maestristudio.com/contact",
+      "locality": "Dallas",
+      "postalCode": "75204",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "buchanan-architecture",
+      "name": "Buchanan Architecture",
+      "website": "https://www.buchananarchitecture.com/",
+      "summary": "Russell Buchanan, FAIA (Founder & Principal) is named on the practice pages. Office recorded at 3835 San Jacinto Street, Suite 1, Dallas, TX 75204.",
+      "office": "3835 San Jacinto Street, Suite 1, Dallas, TX 75204",
+      "officeSourceUrl": "https://www.zabalist.com/projects/firm/buchanan-architecture",
+      "locality": "Dallas",
+      "postalCode": "75204",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "nimmo-architecture",
+      "name": "NIMMO Architecture",
+      "website": "https://www.nimmoarchitecture.com/",
+      "summary": "Joshua Nimmo, AIA (Founder & Principal) is named on the practice pages. Office recorded at 1401 North Carroll Avenue, Dallas, TX 75204.",
+      "office": "1401 North Carroll Avenue, Dallas, TX 75204",
+      "officeSourceUrl": "https://firmania.com/dallas/nimmo-architecture-13559887",
+      "locality": "Dallas",
+      "postalCode": "75204",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "bernbaum-magadini-architects",
+      "name": "Bernbaum/Magadini Architects",
+      "website": "https://www.bmarchitects.com/",
+      "summary": "Bruce Bernbaum and Patricia Magadini (Co-Founders) are named on the practice pages. Office recorded at 4645 North Central Expressway, Suite 220, Dallas, TX 75205.",
+      "office": "4645 North Central Expressway, Suite 220, Dallas, TX 75205",
+      "officeSourceUrl": "https://firmania.com/dallas/bernbaum-magadini-architects-3897973",
+      "locality": "Dallas",
+      "postalCode": "75205",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "cunningham-architects",
+      "name": "Cunningham Architects",
+      "website": "https://www.cunninghamarchitects.com/",
+      "summary": "Gary Cunningham, FAIA (Founder & Principal) is named on the practice pages. Office recorded at 1609 Dragon Street, Dallas, TX 75207.",
+      "office": "1609 Dragon Street, Dallas, TX 75207",
+      "officeSourceUrl": "https://www.cunninghamarchitects.com/studio",
+      "locality": "Dallas",
+      "postalCode": "75207",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "hks",
+      "name": "HKS",
+      "website": "https://www.hksinc.com/",
+      "summary": "HKS Executive Leadership (Dallas Global HQ) is named on the practice pages. Office recorded at 350 North St. Paul Street, Suite 100, Dallas, TX 75201.",
+      "office": "350 North St. Paul Street, Suite 100, Dallas, TX 75201",
+      "officeSourceUrl": "https://www.hksinc.com/our-offices/dallas/",
+      "locality": "Dallas",
+      "postalCode": "75201",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "corgan",
+      "name": "Corgan",
+      "website": "https://www.corgan.com/",
+      "summary": "Corgan Executive Leadership (Dallas HQ) is named on the practice pages. Office recorded at 401 North Houston Street, Dallas, TX 75202.",
+      "office": "401 North Houston Street, Dallas, TX 75202",
+      "officeSourceUrl": "https://www.corgan.com/locations/dallas",
+      "locality": "Dallas",
+      "postalCode": "75202",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "perkins-will-dallas",
+      "name": "Perkins&Will (Dallas)",
+      "website": "https://perkinswill.com/studio/dallas/",
+      "summary": "Perkins&Will Dallas Studio Leadership is named on the practice pages. Office recorded at 2218 Bryan Street, Suite 200, Dallas, TX 75201.",
+      "office": "2218 Bryan Street, Suite 200, Dallas, TX 75201",
+      "officeSourceUrl": "https://perkinswill.com/studio/dallas/",
+      "locality": "Dallas",
+      "postalCode": "75201",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "gff",
+      "name": "GFF",
+      "website": "https://gff.com/",
+      "summary": "GFF Design Principals (Victory Park Dallas HQ) is named on the practice pages. Office recorded at 2401 Victory Park Lane, Dallas, TX 75219.",
+      "office": "2401 Victory Park Lane, Dallas, TX 75219",
+      "officeSourceUrl": "https://gff.com/dallas/",
+      "locality": "Dallas",
+      "postalCode": "75219",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "omniplan-architects",
+      "name": "OMNIPLAN Architects",
+      "website": "https://www.omniplan.com/",
+      "summary": "OMNIPLAN Principals (Uptown Dallas HQ) is named on the practice pages. Office recorded at 1845 Woodall Rodgers Freeway, Suite 1600, Dallas, TX 75201.",
+      "office": "1845 Woodall Rodgers Freeway, Suite 1600, Dallas, TX 75201",
+      "officeSourceUrl": "https://www.glonstruct.com/US/Dallas/89253356549/OMNIPLAN",
+      "locality": "Dallas",
+      "postalCode": "75201",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "boka-powell",
+      "name": "BOKA Powell",
+      "website": "https://www.bokapowell.com/",
+      "summary": "BOKA Powell Principals (Dallas HQ) is named on the practice pages. Office recorded at 8080 Park Lane, Suite 800, Dallas, TX 75231.",
+      "office": "8080 Park Lane, Suite 800, Dallas, TX 75231",
+      "officeSourceUrl": "https://www.bokapowell.com/projects/boka-powell-8080-park-lane",
+      "locality": "Dallas",
+      "postalCode": "75231",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "merriman-anderson-architects",
+      "name": "Merriman Anderson Architects",
+      "website": "https://merriman-maa.com/",
+      "summary": "Jerry Merriman (Founding Principal) is named on the practice pages. Office recorded at 300 North Field Street, Dallas, TX 75202.",
+      "office": "300 North Field Street, Dallas, TX 75202",
+      "officeSourceUrl": "https://merriman-maa.com/contact/",
+      "locality": "Dallas",
+      "postalCode": "75202",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "gensler-dallas",
+      "name": "Gensler (Dallas)",
+      "website": "https://www.gensler.com/offices/dallas",
+      "summary": "Gensler Dallas Office Leadership is named on the practice pages. Office recorded at 5646 Milton Street, Meadows Building, Dallas, TX 75206.",
+      "office": "5646 Milton Street, Meadows Building, Dallas, TX 75206",
+      "officeSourceUrl": "https://engineerwarehouse.com/pages/best-architecture-firms-dallas",
+      "locality": "Dallas",
+      "postalCode": "75206",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "the-beck-group",
+      "name": "The Beck Group",
+      "website": "https://www.beckgroup.com/dallas/",
+      "summary": "The Beck Group Executive Leadership (Dallas HQ) is named on the practice pages. Office recorded at 1601 Elm Street, Suite 2800, Dallas, TX 75201.",
+      "office": "1601 Elm Street, Suite 2800, Dallas, TX 75201",
+      "officeSourceUrl": "https://www.beckgroup.com/projects/1601-elm-street-office/",
+      "locality": "Dallas",
+      "postalCode": "75201",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "hok-dallas",
+      "name": "HOK (Dallas)",
+      "website": "https://www.hok.com/studios/dallas/",
+      "summary": "HOK Dallas Studio Leadership is named on the practice pages. Office recorded at 717 North Harwood Street, Suite 2850, Dallas, TX 75201.",
+      "office": "717 North Harwood Street, Suite 2850, Dallas, TX 75201",
+      "officeSourceUrl": "https://www.hok.com/studios/dallas/",
+      "locality": "Dallas",
+      "postalCode": "75201",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "stantec-dallas",
+      "name": "Stantec (Dallas, incorporating Page)",
+      "website": "https://www.stantec.com/en/offices/united-states-locations/texas-offices/dallas-main-street-texas-office",
+      "summary": "Stantec Dallas Architecture Leadership is named on the practice pages. Office recorded at 1800 Main Street, Suite 123, Dallas, TX 75201.",
+      "office": "1800 Main Street, Suite 123, Dallas, TX 75201",
+      "officeSourceUrl": "https://www.stantec.com/en/offices/united-states-locations/texas-offices/dallas-main-street-texas-office",
+      "locality": "Dallas",
+      "postalCode": "75201",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "entos-design",
+      "name": "Entos Design",
+      "website": "https://entosdesign.com/",
+      "summary": "Entos Design Leadership (Dallas HQ) is named on the practice pages. Office recorded at 5400 Lyndon B. Johnson Freeway, Suite 125, Dallas, TX 75240.",
+      "office": "5400 Lyndon B. Johnson Freeway, Suite 125, Dallas, TX 75240",
+      "officeSourceUrl": "https://prospeo.io/c/entos-design",
+      "locality": "Dallas",
+      "postalCode": "75240",
+      "registration": "Interior design credentials: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "chad-dorsey-design",
+      "name": "Chad Dorsey Design",
+      "website": "https://www.chaddorsey.com/",
+      "summary": "Chad Dorsey (Founder & Principal) is named on the practice pages. Office recorded at 1215 Slocum Street, Dallas, TX 75207.",
+      "office": "1215 Slocum Street, Dallas, TX 75207",
+      "officeSourceUrl": "https://firmania.com/dallas/chad-dorsey-design-llc-12024062",
+      "locality": "Dallas",
+      "postalCode": "75207",
+      "registration": "Interior design credentials: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "jan-showers-associates",
+      "name": "Jan Showers & Associates",
+      "website": "https://janshowers.com/",
+      "summary": "Jan Showers (Founder & Principal) is named on the practice pages. Office recorded at 1308 Slocum Street, Dallas, TX 75207.",
+      "office": "1308 Slocum Street, Dallas, TX 75207",
+      "officeSourceUrl": "https://addresspage.com/us/business/jan-showers-and-assoc-inc-53406276",
+      "locality": "Dallas",
+      "postalCode": "75207",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    }
+  ],
+  "categories": [
+    {
+      "id": "residential",
+      "crumb": "Residential",
+      "title": "Best residential architects in Dallas, Texas",
+      "card": "Houses, apartments, and residential buildings.",
+      "summary": "Recorded work includes 1980s Dallas Home Renovation, Casa Linder, East Dallas Sculptural Minimalist Residence, Park Cities Contemporary Residences. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "maestri-studio",
+          "evidence": "1980s Dallas Home Renovation, a completed residential project.",
+          "projectName": "1980s Dallas Home Renovation",
+          "projectUrl": "https://www.housebeautiful.com/design-inspiration/house-tours/a74604085/digital-home-tour-eddie-maestri-dallas-tx/"
+        },
+        {
+          "slug": "buchanan-architecture",
+          "evidence": "Casa Linder, a completed residential project.",
+          "projectName": "Casa Linder",
+          "projectUrl": "https://residentialdesignmagazine.com/case-study-casa-linder-by-buchanan-architecture/"
+        },
+        {
+          "slug": "nimmo-architecture",
+          "evidence": "East Dallas Sculptural Minimalist Residence, a completed residential project.",
+          "projectName": "East Dallas Sculptural Minimalist Residence",
+          "projectUrl": "https://www.europesays.com/us/413157/"
+        },
+        {
+          "slug": "bernbaum-magadini-architects",
+          "evidence": "Park Cities Contemporary Residences, a completed residential project.",
+          "projectName": "Park Cities Contemporary Residences",
+          "projectUrl": "https://www.bizjournals.com/dallas/news/2023/05/30/bernbaum-magadini-architects.html"
+        },
+        {
+          "slug": "merriman-anderson-architects",
+          "evidence": "Merriman Anderson Downtown Dallas Adaptive Reuse, a completed residential project.",
+          "projectName": "Merriman Anderson Downtown Dallas Adaptive Reuse",
+          "projectUrl": "https://www.dallasnews.com/business/real-estate/2025/08/05/how-merriman-anderson-architects-bet-on-downtown-and-won/"
+        }
+      ]
+    },
+    {
+      "id": "commercial",
+      "crumb": "Commercial",
+      "title": "Best commercial architects in Dallas, Texas",
+      "card": "Offices, hotels, shops, and workplace buildings.",
+      "summary": "Recorded work includes Shady Brook Office Building, HKS Dallas Headquarters, Worldwide Express Headquarters, Old Dallas High School Restoration. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "cunningham-architects",
+          "evidence": "Shady Brook Office Building, a completed commercial project.",
+          "projectName": "Shady Brook Office Building",
+          "projectUrl": "https://www.archpaper.com/2024/01/cunningham-architects-shady-brook-office-building-accoya-wood-screens/"
+        },
+        {
+          "slug": "hks",
+          "evidence": "HKS Dallas Headquarters, a completed commercial project.",
+          "projectName": "HKS Dallas Headquarters",
+          "projectUrl": "https://www.hksinc.com/our-news/articles/hks-dallas-headquarters-is-certified-leed-platinum-uniquely-positioned-to-achieve-a-rare-dual-certification/"
+        },
+        {
+          "slug": "corgan",
+          "evidence": "Worldwide Express Headquarters, a completed commercial project.",
+          "projectName": "Worldwide Express Headquarters",
+          "projectUrl": "https://www.corgan.com/projects/worldwide-express-headquarters"
+        },
+        {
+          "slug": "perkins-will-dallas",
+          "evidence": "Old Dallas High School Restoration, a completed commercial project.",
+          "projectName": "Old Dallas High School Restoration",
+          "projectUrl": "https://perkinswill.com/project/old-dallas-high-school/"
+        },
+        {
+          "slug": "boka-powell",
+          "evidence": "International Plaza III, a completed commercial project.",
+          "projectName": "International Plaza III",
+          "projectUrl": "https://www.bokapowell.com/projects/international-plaza-iii"
+        },
+        {
+          "slug": "gensler-dallas",
+          "evidence": "Neiman Marcus Group Dallas Hub, a completed commercial project.",
+          "projectName": "Neiman Marcus Group Dallas Hub",
+          "projectUrl": "https://www.gensler.com/projects/neiman-marcus-group-dallas-hub"
+        },
+        {
+          "slug": "the-beck-group",
+          "evidence": "Old Parkland West Campus, a completed commercial project.",
+          "projectName": "Old Parkland West Campus",
+          "projectUrl": "https://www.beckgroup.com/projects/old-parkland/"
+        }
+      ]
+    },
+    {
+      "id": "interior-design",
+      "crumb": "Interior design",
+      "title": "Best interior designers in Dallas, Texas",
+      "card": "Practices with a named completed interior project.",
+      "summary": "Recorded work includes Dallas Home Interior Renovation, Southwest Transplant Alliance Headquarters, O'Melveny Dallas Office, 1601 Elm Street Office. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "maestri-studio",
+          "evidence": "Dallas Home Interior Renovation, a completed interior project.",
+          "projectName": "Dallas Home Interior Renovation",
+          "projectUrl": "https://www.housebeautiful.com/design-inspiration/house-tours/a74604085/digital-home-tour-eddie-maestri-dallas-tx/"
+        },
+        {
+          "slug": "corgan",
+          "evidence": "Southwest Transplant Alliance Headquarters, a completed interior project.",
+          "projectName": "Southwest Transplant Alliance Headquarters",
+          "projectUrl": "https://www.corgan.com/projects/southwest-transplant-alliance-headquarters"
+        },
+        {
+          "slug": "gensler-dallas",
+          "evidence": "O'Melveny Dallas Office, a completed interior project.",
+          "projectName": "O'Melveny Dallas Office",
+          "projectUrl": "https://www.workdesign.com/how-gensler-transformed-omelvenys-dallas-office-into-a-hub-of-collaboration-and-culture/"
+        },
+        {
+          "slug": "the-beck-group",
+          "evidence": "1601 Elm Street Office, a completed interior project.",
+          "projectName": "1601 Elm Street Office",
+          "projectUrl": "https://www.beckgroup.com/projects/1601-elm-street-office/"
+        },
+        {
+          "slug": "entos-design",
+          "evidence": "Entos Design Dallas Workplace & Interiors, a completed interior project.",
+          "projectName": "Entos Design Dallas Workplace & Interiors",
+          "projectUrl": "https://www.scottandreid.com/project/entos-design/"
+        },
+        {
+          "slug": "chad-dorsey-design",
+          "evidence": "Bluffview Dallas House, a completed interior project.",
+          "projectName": "Bluffview Dallas House",
+          "projectUrl": "https://www.vogue.com.au/vogue-living/interiors/chad-dorsey-design-bluffview-dallas-house/image-gallery/1de3478badda8aa249b8e2872c8163b7"
+        },
+        {
+          "slug": "jan-showers-associates",
+          "evidence": "Hollow Way Residence, a completed interior project.",
+          "projectName": "Hollow Way Residence",
+          "projectUrl": "https://janshowers.com/pages/hollow-way"
+        }
+      ]
+    },
+    {
+      "id": "healthcare",
+      "crumb": "Healthcare",
+      "title": "Best healthcare architects in Dallas, Texas",
+      "card": "Clinics, hospitals, and healthcare buildings.",
+      "summary": "Recorded work includes Dallas State Hospital, Parkland Health System Hospital, UT Southwestern Medical Center at RedBird, Methodist Medical Office Building Pavilion 1. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "hks",
+          "evidence": "Dallas State Hospital, a completed healthcare project.",
+          "projectName": "Dallas State Hospital",
+          "projectUrl": "https://www.hksinc.com/what-we-do/projects/dallas-state-hospital/"
+        },
+        {
+          "slug": "corgan",
+          "evidence": "Parkland Health System Hospital, a completed healthcare project.",
+          "projectName": "Parkland Health System Hospital",
+          "projectUrl": "https://www.corgan.com/projects/parkland-health-system-hospital"
+        },
+        {
+          "slug": "perkins-will-dallas",
+          "evidence": "UT Southwestern Medical Center at RedBird, a completed healthcare project.",
+          "projectName": "UT Southwestern Medical Center at RedBird",
+          "projectUrl": "https://www.architectmagazine.com/project-gallery/ut-southwestern-medical-center-at-redbird_o/"
+        },
+        {
+          "slug": "boka-powell",
+          "evidence": "Methodist Medical Office Building Pavilion 1, a completed healthcare project.",
+          "projectName": "Methodist Medical Office Building Pavilion 1",
+          "projectUrl": "https://www.bokapowell.com/projects/methodist-medical-office-building-pavillion-1"
+        },
+        {
+          "slug": "hok-dallas",
+          "evidence": "Medical City Dallas Heart and Spine Hospital Vertical Expansion, a completed healthcare project.",
+          "projectName": "Medical City Dallas Heart and Spine Hospital Vertical Expansion",
+          "projectUrl": "https://www.enr.com/articles/63833-best-project-healthcare-medical-city-dallas-heart-and-spine-hospital-vertical-expansion"
+        }
+      ]
+    },
+    {
+      "id": "education-civic",
+      "crumb": "Education and civic",
+      "title": "Best education and civic architects in Dallas, Texas",
+      "card": "Schools, universities, libraries, and public buildings.",
+      "summary": "Recorded work includes Old Dallas High School, St. Monica Catholic School Renovation, Highland Park Presbyterian Church, SMU Frances Anne Moody Hall. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "perkins-will-dallas",
+          "evidence": "Old Dallas High School, a completed education or civic project.",
+          "projectName": "Old Dallas High School",
+          "projectUrl": "https://perkinswill.com/project/old-dallas-high-school/"
+        },
+        {
+          "slug": "gff",
+          "evidence": "St. Monica Catholic School Renovation, a completed education or civic project.",
+          "projectName": "St. Monica Catholic School Renovation",
+          "projectUrl": "https://gff.com/work/st-monica-catholic-school-renovation/"
+        },
+        {
+          "slug": "omniplan-architects",
+          "evidence": "Highland Park Presbyterian Church, a completed education or civic project.",
+          "projectName": "Highland Park Presbyterian Church",
+          "projectUrl": "https://www.omniplan.com/work/case-studies/highland-park-presbyterian-church.html"
+        },
+        {
+          "slug": "the-beck-group",
+          "evidence": "SMU Frances Anne Moody Hall, a completed education or civic project.",
+          "projectName": "SMU Frances Anne Moody Hall",
+          "projectUrl": "https://www.beckgroup.com/projects/southern-methodist-university-frances-anne-moody-hall/"
+        },
+        {
+          "slug": "stantec-dallas",
+          "evidence": "University of North Texas at Dallas STEM Building, a completed education or civic project.",
+          "projectName": "University of North Texas at Dallas STEM Building",
+          "projectUrl": "https://www.stantec.com/en/projects/united-states-projects/u/university-north-texas-dallas-stem-building"
+        }
+      ]
+    }
+  ]
+}

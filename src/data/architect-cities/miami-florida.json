@@ -1,0 +1,789 @@
+{
+  "slug": "miami-florida",
+  "city": "Miami",
+  "region": "Florida",
+  "regionCode": "FL",
+  "edition": "2026",
+  "checked": "29 December 2026",
+  "title": "Best architects in Miami, Florida",
+  "summary": "27 practices with a recorded office for Miami, Florida are on this guide. Category pages list firms with a named completed project in that kind of work.",
+  "placeLine": "Miami, Florida, with houses, workplaces, clinics, schools, and interiors among the recorded work.",
+  "sourcesNote": "Firms were checked on 29 December 2026. A practice is listed only with a street or office address, a named principal or practice lead, and a named completed project on a project page. Registration is marked not verified unless a license record was checked. A category is listed only with a named completed project. License records can be searched at the Florida license search. Project photographs are not shown.",
+  "licenseSearchUrl": "https://www.myfloridalicense.com/wl11.asp",
+  "licenseSearchLabel": "Florida license search",
+  "listed": true,
+  "shortlist": [
+    "arquitectonica",
+    "perkins-and-will-miami",
+    "zyscovich",
+    "oppenheim-architecture",
+    "kobi-karp-architecture-interior-design",
+    "strang-design",
+    "touzet-studio",
+    "shulman-associates",
+    "hok-miami"
+  ],
+  "hashRedirects": {
+    "residential": "residential",
+    "commercial": "commercial",
+    "healthcare": "healthcare",
+    "interiors": "interior-design"
+  },
+  "firms": [
+    {
+      "slug": "arquitectonica",
+      "name": "Arquitectonica",
+      "website": "https://arquitectonica.com",
+      "summary": "Bernardo Fort-Brescia and Laurinda Spear are named on the practice pages. Office recorded at 2900 Oak Avenue, Miami, FL 33133.",
+      "office": "2900 Oak Avenue, Miami, FL 33133",
+      "officeSourceUrl": "https://arquitectonica.com/architecture/offices/",
+      "locality": "Miami",
+      "postalCode": "33133",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "perkins-and-will-miami",
+      "name": "Perkins&Will (Miami)",
+      "website": "https://perkinswill.com/studio/miami/",
+      "summary": "Miami Studio Leadership is named on the practice pages. Office recorded at 2800 Ponce De Leon Blvd, Suite 1300, Coral Gables, FL 33134.",
+      "office": "2800 Ponce De Leon Blvd, Suite 1300, Coral Gables, FL 33134",
+      "officeSourceUrl": "https://perkinswill.com/studio/miami/",
+      "locality": "Coral Gables",
+      "postalCode": "33134",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "zyscovich",
+      "name": "Zyscovich",
+      "website": "https://zyscovich.com/",
+      "summary": "Bernard Zyscovich is named on the practice pages. Office recorded at 100 N Biscayne Blvd, 27th Floor, Miami, FL 33132.",
+      "office": "100 N Biscayne Blvd, 27th Floor, Miami, FL 33132",
+      "officeSourceUrl": "https://www.zyscovich.com/contact/",
+      "locality": "Miami",
+      "postalCode": "33132",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "oppenheim-architecture",
+      "name": "Oppenheim Architecture",
+      "website": "https://oppenoffice.com/",
+      "summary": "Chad Oppenheim is named on the practice pages. Office recorded at 245 NE 37th Street, Suite 102, Miami, FL 33137.",
+      "office": "245 NE 37th Street, Suite 102, Miami, FL 33137",
+      "officeSourceUrl": "https://oppenoffice.com/contact/",
+      "locality": "Miami",
+      "postalCode": "33137",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "kobi-karp-architecture-interior-design",
+      "name": "Kobi Karp Architecture & Interior Design",
+      "website": "https://www.kobikarp.com/",
+      "summary": "Kobi Karp is named on the practice pages. Office recorded at 571 NW 28th St, Miami, FL 33127.",
+      "office": "571 NW 28th St, Miami, FL 33127",
+      "officeSourceUrl": "https://www.kobikarp.com/contact/",
+      "locality": "Miami",
+      "postalCode": "33127",
+      "registration": "Interior design credentials: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "strang-design",
+      "name": "Strang Design",
+      "website": "https://www.strang.design/",
+      "summary": "Max Strang is named on the practice pages. Office recorded at 2900 SW 28th Terrace, 6th Floor, Miami, FL 33133.",
+      "office": "2900 SW 28th Terrace, 6th Floor, Miami, FL 33133",
+      "officeSourceUrl": "https://www.strang.design/contact",
+      "locality": "Miami",
+      "postalCode": "33133",
+      "registration": "Interior design credentials: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "touzet-studio",
+      "name": "Touzet Studio",
+      "website": "https://www.touzetstudio.com/",
+      "summary": "Carlos Prio-Touzet and Jacqueline Gonzalez Touzet are named on the practice pages. Office recorded at 65 NW 24th St, Suite 108, Miami, FL 33127.",
+      "office": "65 NW 24th St, Suite 108, Miami, FL 33127",
+      "officeSourceUrl": "https://opengovus.com/miami-dade-county-business/5435987",
+      "locality": "Miami",
+      "postalCode": "33127",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "shulman-associates",
+      "name": "Shulman + Associates",
+      "website": "https://www.shulman-design.com/",
+      "summary": "Allan Shulman is named on the practice pages. Office recorded at Miami, FL 33137.",
+      "office": "Miami, FL 33137",
+      "officeSourceUrl": "https://www.thebluebook.com/iProView/244523/shulman-assocs/architects/locations-contacts/",
+      "locality": "Miami",
+      "postalCode": "33137",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "hok-miami",
+      "name": "HOK (Miami)",
+      "website": "https://www.hok.com/studios/miami/",
+      "summary": "Peter Glasson and Francesca R. Oliveira are named on the practice pages. Office recorded at 124 Giralda Avenue, Suite 100, Coral Gables, FL 33134.",
+      "office": "124 Giralda Avenue, Suite 100, Coral Gables, FL 33134",
+      "officeSourceUrl": "https://www.hok.com/studios/miami/",
+      "locality": "Coral Gables",
+      "postalCode": "33134",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "gensler-miami",
+      "name": "Gensler (Miami)",
+      "website": "https://www.gensler.com/offices/miami",
+      "summary": "Alana Lopez is named on the practice pages. Office recorded at 545wyn, Miami, FL.",
+      "office": "545wyn, Miami, FL",
+      "officeSourceUrl": "https://www.gensler.com/projects/gensler-miami",
+      "locality": "Miami",
+      "postalCode": "",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "stantec-miami",
+      "name": "Stantec (Miami)",
+      "website": "https://www.stantec.com/en/offices/united-states-locations/florida-offices-filtered/miami-florida-office",
+      "summary": "Miami Office Leadership is named on the practice pages. Office recorded at One Biscayne Tower, Suite 1670, 2 South Biscayne Boulevard, Miami, FL 33131.",
+      "office": "One Biscayne Tower, Suite 1670, 2 South Biscayne Boulevard, Miami, FL 33131",
+      "officeSourceUrl": "https://www.stantec.com/en/offices/united-states-locations/florida-offices-filtered/miami-florida-office",
+      "locality": "Miami",
+      "postalCode": "33131",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "hks-miami",
+      "name": "HKS (Miami)",
+      "website": "https://www.hksinc.com/our-offices/miami/",
+      "summary": "Jonathan Borrell is named on the practice pages. Office recorded at 2020 Salzedo St, 4th Floor, Coral Gables, FL 33134.",
+      "office": "2020 Salzedo St, 4th Floor, Coral Gables, FL 33134",
+      "officeSourceUrl": "https://www.hksinc.com/our-offices/miami/",
+      "locality": "Coral Gables",
+      "postalCode": "33134",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "gresham-smith-miami",
+      "name": "Gresham Smith (Miami)",
+      "website": "https://www.greshamsmith.com/",
+      "summary": "Betty Oropesa is named on the practice pages. Office recorded at Two Alhambra Plaza, Suite 1200, Coral Gables, FL 33134.",
+      "office": "Two Alhambra Plaza, Suite 1200, Coral Gables, FL 33134",
+      "officeSourceUrl": "https://www.greshamsmith.com/firm/offices",
+      "locality": "Coral Gables",
+      "postalCode": "33134",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "leo-a-daly-miami",
+      "name": "LEO A DALY (Miami)",
+      "website": "https://leoadaly.com/locations/miami/",
+      "summary": "Bill Hanser is named on the practice pages. Office recorded at 5201 Waterford District Drive, Suite 370, Miami, FL 33126.",
+      "office": "5201 Waterford District Drive, Suite 370, Miami, FL 33126",
+      "officeSourceUrl": "https://leoadaly.com/locations/miami/",
+      "locality": "Miami",
+      "postalCode": "33126",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "bermello-ajamil-woolpert",
+      "name": "Bermello Ajamil, a Woolpert Company",
+      "website": "https://bermelloajamil.com/",
+      "summary": "Coral Gables Leadership is named on the practice pages. Office recorded at 4711 S Le Jeune Rd, Coral Gables, FL 33146.",
+      "office": "4711 S Le Jeune Rd, Coral Gables, FL 33146",
+      "officeSourceUrl": "https://opengovus.com/sam-entity/MPM8QV92BXQ7",
+      "locality": "Coral Gables",
+      "postalCode": "33146",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "wolfberg-alvarez",
+      "name": "Wolfberg Alvarez",
+      "website": "https://wolfbergalvarez.com/",
+      "summary": "Wolfberg Alvarez Leadership is named on the practice pages. Office recorded at 5757 Waterford District Drive, Suite 300, Miami, FL 33126.",
+      "office": "5757 Waterford District Drive, Suite 300, Miami, FL 33126",
+      "officeSourceUrl": "https://wolfbergalvarez.com/contact/",
+      "locality": "Miami",
+      "postalCode": "33126",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "re-chisholm-architects",
+      "name": "R.E. Chisholm Architects",
+      "website": "https://www.chisholmarchitects.com/",
+      "summary": "Robert E. Chisholm is named on the practice pages. Office recorded at 782 NW 42nd Ave, Suite 650, Miami, FL 33126.",
+      "office": "782 NW 42nd Ave, Suite 650, Miami, FL 33126",
+      "officeSourceUrl": "https://en.wikipedia.org/wiki/R.E._Chisholm_Architects",
+      "locality": "Miami",
+      "postalCode": "33126",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "aecom-coral-gables",
+      "name": "AECOM (Coral Gables)",
+      "website": "https://aecom.com/",
+      "summary": "Claire Tronel is named on the practice pages. Office recorded at 800 Douglas Entrance, 2nd Floor North Tower, Coral Gables, FL 33134.",
+      "office": "800 Douglas Entrance, 2nd Floor North Tower, Coral Gables, FL 33134",
+      "officeSourceUrl": "https://www.thebluebook.com/iProView/326007/aecom/architects/locations-contacts/",
+      "locality": "Coral Gables",
+      "postalCode": "33134",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "saltz-michelson-architects",
+      "name": "Saltz Michelson Architects",
+      "website": "https://www.saltzmichelson.com/",
+      "summary": "Saltz Michelson Leadership is named on the practice pages. Office recorded at 3501 Griffin Road, Fort Lauderdale, FL 33312.",
+      "office": "3501 Griffin Road, Fort Lauderdale, FL 33312",
+      "officeSourceUrl": "https://www.glonstruct.com/US/Fort-Lauderdale/190206791388190/Saltz-Michelson-Architects",
+      "locality": "Fort Lauderdale",
+      "postalCode": "33312",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "brillhart-architecture",
+      "name": "Brillhart Architecture",
+      "website": "https://brillhartarchitecture.com/",
+      "summary": "Jacob Brillhart and Melissa Brillhart are named on the practice pages. Office recorded at 853 NE 79th Street, Miami, FL 33138.",
+      "office": "853 NE 79th Street, Miami, FL 33138",
+      "officeSourceUrl": "https://brillhartarchitecture.com/contact/",
+      "locality": "Miami",
+      "postalCode": "33138",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "choeff-levy-fischman",
+      "name": "Choeff Levy Fischman",
+      "website": "https://clfarchitects.com/",
+      "summary": "Ralph Choeff is named on the practice pages. Office recorded at 2750 NW 3rd Avenue, Suite 1, Miami, FL 33127.",
+      "office": "2750 NW 3rd Avenue, Suite 1, Miami, FL 33127",
+      "officeSourceUrl": "https://www.myfloridalicense.com/LicenseDetail.asp?id=575110A4CCC324DEE837A1E6A71331A7",
+      "locality": "Miami",
+      "postalCode": "33127",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "nichols-architects",
+      "name": "Nichols Architects",
+      "website": "https://www.nicholsarch.com/",
+      "summary": "Nichols Architects Leadership is named on the practice pages. Office recorded at 2 Alhambra Plaza, Suite 1020, Coral Gables, FL 33134.",
+      "office": "2 Alhambra Plaza, Suite 1020, Coral Gables, FL 33134",
+      "officeSourceUrl": "https://www.nicholsarch.com/about",
+      "locality": "Coral Gables",
+      "postalCode": "33134",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "perez-and-perez-architects-planners",
+      "name": "Perez & Perez Architects Planners",
+      "website": "https://www.perezperez.com/",
+      "summary": "Perez & Perez Leadership is named on the practice pages. Office recorded at 2121 Douglas Rd, 3rd Floor, Miami, FL 33145.",
+      "office": "2121 Douglas Rd, 3rd Floor, Miami, FL 33145",
+      "officeSourceUrl": "https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResultDetail?inquirytype=EntityName&directionType=Initial&searchNameOrder=PEREZPEREZARCHITECTSPLANNERS%20M000070&aggregateId=domp-m00007-47ccd797-0ab0-4c57-b02e-da5b89cec074&searchTerm=PEREZ%20%26%20PEREZ%20ARCHITECTS%20PLANNERS&listNameOrder=PEREZPEREZARCHITECTSPLANNERS%20M000070",
+      "locality": "Miami",
+      "postalCode": "33145",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "b-and-g-design",
+      "name": "B+G Design",
+      "website": "https://www.bandgdesign.com/",
+      "summary": "Brett Sugerman and Giselle Loor are named on the practice pages. Office recorded at 1040 Biscayne Blvd, Miami, FL 33132.",
+      "office": "1040 Biscayne Blvd, Miami, FL 33132",
+      "officeSourceUrl": "https://www.bandgdesign.com/contact/",
+      "locality": "Miami",
+      "postalCode": "33132",
+      "registration": "Interior design credentials: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "dkor-interiors",
+      "name": "DKOR Interiors",
+      "website": "https://www.dkorinteriors.com/",
+      "summary": "Ivonne Ronderos is named on the practice pages. Office recorded at 2079 NE 155th Street, North Miami, FL 33162.",
+      "office": "2079 NE 155th Street, North Miami, FL 33162",
+      "officeSourceUrl": "https://www.dkorinteriors.com/contact-us/",
+      "locality": "North Miami",
+      "postalCode": "33162",
+      "registration": "Interior design credentials: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "pepe-calderin-design",
+      "name": "Pepe Calderin Design",
+      "website": "https://pepecalderindesign.com/",
+      "summary": "Pepe Calderin is named on the practice pages. Office recorded at 1000 Quayside Terrace #1906, Miami, FL 33138.",
+      "office": "1000 Quayside Terrace #1906, Miami, FL 33138",
+      "officeSourceUrl": "https://www.allbiz.com/business/pepe-calderin-design_1Q-305-757-5535",
+      "locality": "Miami",
+      "postalCode": "33138",
+      "registration": "Interior design credentials: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "britto-charette",
+      "name": "Britto Charette",
+      "website": "https://www.brittocharette.com/",
+      "summary": "Jay Britto and David Charette are named on the practice pages. Office recorded at 291 NE 47th St, Miami, FL 33137.",
+      "office": "291 NE 47th St, Miami, FL 33137",
+      "officeSourceUrl": "https://www.pageorama.com/?p=davidcharette80",
+      "locality": "Miami",
+      "postalCode": "33137",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    }
+  ],
+  "categories": [
+    {
+      "id": "residential",
+      "crumb": "Residential",
+      "title": "Best residential architects in Miami, Florida",
+      "card": "Houses, apartments, and residential buildings.",
+      "summary": "Recorded work includes Five Park Miami Beach, Midtown 2 Residential, Ten Museum Park, Flow Brickell Residences. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "arquitectonica",
+          "evidence": "Five Park Miami Beach, a completed residential project.",
+          "projectName": "Five Park Miami Beach",
+          "projectUrl": "https://arquitectonica.com/architecture/discover-five-park-miami-beachs-tallest-building/"
+        },
+        {
+          "slug": "zyscovich",
+          "evidence": "Midtown 2 Residential, a completed residential project.",
+          "projectName": "Midtown 2 Residential",
+          "projectUrl": "https://midtownmiami.com/midtown2/residential"
+        },
+        {
+          "slug": "oppenheim-architecture",
+          "evidence": "Ten Museum Park, a completed residential project.",
+          "projectName": "Ten Museum Park",
+          "projectUrl": "https://oppenoffice.com/works/ten-museum-park/"
+        },
+        {
+          "slug": "kobi-karp-architecture-interior-design",
+          "evidence": "Flow Brickell Residences, a completed residential project.",
+          "projectName": "Flow Brickell Residences",
+          "projectUrl": "https://www.kobikarp.com/projects/residential-multifamily/flow-brickell-3/"
+        },
+        {
+          "slug": "strang-design",
+          "evidence": "Van der Vlugt Residence, a completed residential project.",
+          "projectName": "Van der Vlugt Residence",
+          "projectUrl": "https://www.strang.design/projects/van-der-vlugt"
+        },
+        {
+          "slug": "touzet-studio",
+          "evidence": "Grove Central, a completed residential project.",
+          "projectName": "Grove Central",
+          "projectUrl": "https://www.touzetstudio.com/projects/grove-central"
+        },
+        {
+          "slug": "re-chisholm-architects",
+          "evidence": "Princeton Landings Apartments, a completed residential project.",
+          "projectName": "Princeton Landings Apartments",
+          "projectUrl": "https://www.chisholmarchitects.com/multi-unit-mixed-use-1/princeton-landings-apartments"
+        },
+        {
+          "slug": "brillhart-architecture",
+          "evidence": "Miami Pavilion Residence, a completed residential project.",
+          "projectName": "Miami Pavilion Residence",
+          "projectUrl": "https://www.architecturalrecord.com/articles/17721-in-miami-brillhart-architecture-wraps-a-series-of-pavilions-around-a-junglelike-setting"
+        },
+        {
+          "slug": "choeff-levy-fischman",
+          "evidence": "North Bay Road Residence, a completed residential project.",
+          "projectName": "North Bay Road Residence",
+          "projectUrl": "https://clfarchitects.com/2025-structures-awards-best-custom-single-family-home/"
+        },
+        {
+          "slug": "nichols-architects",
+          "evidence": "W Pompano Beach Hotel & Residences, a completed residential project.",
+          "projectName": "W Pompano Beach Hotel & Residences",
+          "projectUrl": "https://www.nicholsarch.com/posts/w-pompano-beach-hotel-residences-breaks-ground/"
+        }
+      ]
+    },
+    {
+      "id": "commercial",
+      "crumb": "Commercial",
+      "title": "Best commercial architects in Miami, Florida",
+      "card": "Offices, hotels, shops, and workplace buildings.",
+      "summary": "Recorded work includes Cisneros Group Headquarters, El Dorado International Airport, Wynwood Walk, 1 Hotel South Beach. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "perkins-and-will-miami",
+          "evidence": "Cisneros Group Headquarters, a completed commercial project.",
+          "projectName": "Cisneros Group Headquarters",
+          "projectUrl": "https://perkinswill.com/project/cisneros-group-headquarters/"
+        },
+        {
+          "slug": "zyscovich",
+          "evidence": "El Dorado International Airport, a completed commercial project.",
+          "projectName": "El Dorado International Airport",
+          "projectUrl": "https://zyscovich.com/el-dorado-international-airport-leed-platinum/"
+        },
+        {
+          "slug": "oppenheim-architecture",
+          "evidence": "Wynwood Walk, a completed commercial project.",
+          "projectName": "Wynwood Walk",
+          "projectUrl": "https://www.oppenoffice.com/works/wynwood-walk/"
+        },
+        {
+          "slug": "kobi-karp-architecture-interior-design",
+          "evidence": "1 Hotel South Beach, a completed commercial project.",
+          "projectName": "1 Hotel South Beach",
+          "projectUrl": "https://www.kobikarp.com/projects/hospitality/1-hotel-south-beach-3/"
+        },
+        {
+          "slug": "touzet-studio",
+          "evidence": "NoLi, Miami Beach, a completed commercial project.",
+          "projectName": "NoLi, Miami Beach",
+          "projectUrl": "https://www.touzetstudio.com/projects/noli-miami-beach"
+        },
+        {
+          "slug": "shulman-associates",
+          "evidence": "Jugofresh Wynwood Walls, a completed commercial project.",
+          "projectName": "Jugofresh Wynwood Walls",
+          "projectUrl": "http://www.shulman-design.com/jugofresh-wynwood-walls"
+        },
+        {
+          "slug": "hok-miami",
+          "evidence": "Royal Caribbean Group Campus Headquarters Expansion, a completed commercial project.",
+          "projectName": "Royal Caribbean Group Campus Headquarters Expansion",
+          "projectUrl": "https://www.hok.com/news/2026-06/construction-tops-out-on-hok-designed-new-royal-caribbean-group-campus-headquarters-expansion-in-miami/"
+        },
+        {
+          "slug": "gensler-miami",
+          "evidence": "Gensler Miami at 545wyn, a completed commercial project.",
+          "projectName": "Gensler Miami at 545wyn",
+          "projectUrl": "https://www.gensler.com/projects/gensler-miami"
+        },
+        {
+          "slug": "stantec-miami",
+          "evidence": "Vivex Biologics Headquarters, a completed commercial project.",
+          "projectName": "Vivex Biologics Headquarters",
+          "projectUrl": "https://www.stantec.com/en/news/2021/stantec-completes-interior-design-vivex-biologics-headquarters"
+        },
+        {
+          "slug": "hks-miami",
+          "evidence": "HKS Miami Office, a completed commercial project.",
+          "projectName": "HKS Miami Office",
+          "projectUrl": "https://www.usgbc.org/projects/hks-miami-office"
+        },
+        {
+          "slug": "leo-a-daly-miami",
+          "evidence": "2000 Wynwood, a completed commercial project.",
+          "projectName": "2000 Wynwood",
+          "projectUrl": "https://leoadaly.com/news/2000-wynwood-miami-breaks-ground"
+        },
+        {
+          "slug": "wolfberg-alvarez",
+          "evidence": "BRAMAN Showroom, a completed commercial project.",
+          "projectName": "BRAMAN Showroom",
+          "projectUrl": "https://wolfbergalvarez.com/projects/braman-showroom/"
+        },
+        {
+          "slug": "re-chisholm-architects",
+          "evidence": "Norwegian Cruise Line Headquarters, a completed commercial project.",
+          "projectName": "Norwegian Cruise Line Headquarters",
+          "projectUrl": "https://www.chisholmarchitects.com/corporate-retail-1/norwegian-cruise-line-headquarters"
+        },
+        {
+          "slug": "saltz-michelson-architects",
+          "evidence": "Pompano Citi Centre, a completed commercial project.",
+          "projectName": "Pompano Citi Centre",
+          "projectUrl": "https://www.saltzmichelson.com/pompano-citi-centre"
+        },
+        {
+          "slug": "nichols-architects",
+          "evidence": "Miami Worldcenter Block E Retail, a completed commercial project.",
+          "projectName": "Miami Worldcenter Block E Retail",
+          "projectUrl": "https://www.nicholsarch.com/project/miami-worldcenter-block-e-phase-i/"
+        }
+      ]
+    },
+    {
+      "id": "interior-design",
+      "crumb": "Interior design",
+      "title": "Best interior designers in Miami, Florida",
+      "card": "Practices with a named completed interior project.",
+      "summary": "Recorded work includes Perkins&Will Miami Office, 1 Hotel South Beach, Terra Corporate Offices, Mary Street, Miami Center for Architecture & Design. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "perkins-and-will-miami",
+          "evidence": "Perkins&Will Miami Office, a completed interior project.",
+          "projectName": "Perkins&Will Miami Office",
+          "projectUrl": "https://www.architectmagazine.com/project-gallery/perkins-will-miami-office_o/"
+        },
+        {
+          "slug": "kobi-karp-architecture-interior-design",
+          "evidence": "1 Hotel South Beach, a completed interior project.",
+          "projectName": "1 Hotel South Beach",
+          "projectUrl": "https://www.kobikarp.com/projects/hospitality/1-hotel-south-beach-3/"
+        },
+        {
+          "slug": "touzet-studio",
+          "evidence": "Terra Corporate Offices, Mary Street, a completed interior project.",
+          "projectName": "Terra Corporate Offices, Mary Street",
+          "projectUrl": "https://www.touzetstudio.com/projects/terra-corporate-offices-mary-street"
+        },
+        {
+          "slug": "shulman-associates",
+          "evidence": "Miami Center for Architecture & Design, a completed interior project.",
+          "projectName": "Miami Center for Architecture & Design",
+          "projectUrl": "http://www.shulman-design.com/miami-center-for-architecture-design"
+        },
+        {
+          "slug": "gensler-miami",
+          "evidence": "Gensler Miami, a completed interior project.",
+          "projectName": "Gensler Miami",
+          "projectUrl": "https://www.gensler.com/projects/gensler-miami"
+        },
+        {
+          "slug": "stantec-miami",
+          "evidence": "Vivex Biologics Headquarters, a completed interior project.",
+          "projectName": "Vivex Biologics Headquarters",
+          "projectUrl": "https://www.stantec.com/en/news/2021/stantec-completes-interior-design-vivex-biologics-headquarters"
+        },
+        {
+          "slug": "gresham-smith-miami",
+          "evidence": "Baptist Health South Florida Plantation Medical Office Building, a completed interior project.",
+          "projectName": "Baptist Health South Florida Plantation Medical Office Building",
+          "projectUrl": "https://www.greshamsmith.com/projects/baptist-health-south-florida-plantation-medical-office-building/"
+        },
+        {
+          "slug": "b-and-g-design",
+          "evidence": "Park Grove Residence, a completed interior project.",
+          "projectName": "Park Grove Residence",
+          "projectUrl": "https://bandgdesign.com/beyond-design/park-grove-well-curated-residence-featured-in-florida-design-miami/"
+        },
+        {
+          "slug": "dkor-interiors",
+          "evidence": "Gables Estates Waterfront Residence, a completed interior project.",
+          "projectName": "Gables Estates Waterfront Residence",
+          "projectUrl": "https://dkorinteriors.com/portfolio-item/gables-estates-waterfront-residence/"
+        },
+        {
+          "slug": "pepe-calderin-design",
+          "evidence": "Akoya Penthouse, a completed interior project.",
+          "projectName": "Akoya Penthouse",
+          "projectUrl": "https://pepecalderindesign.com/portfolio/akoya-penthouse/"
+        },
+        {
+          "slug": "britto-charette",
+          "evidence": "Brookville Residence, a completed interior project.",
+          "projectName": "Brookville Residence",
+          "projectUrl": "https://www.brittocharette.com/id-best-of-year/"
+        }
+      ]
+    },
+    {
+      "id": "healthcare",
+      "crumb": "Healthcare",
+      "title": "Best healthcare architects in Miami, Florida",
+      "card": "Clinics, hospitals, and healthcare buildings.",
+      "summary": "Recorded work includes Nicklaus Children's Hospital Kenneth C. Griffin Surgical Tower and Garden, University of Miami Sylvester West Proton Center, Miami Cardiac and Vascular Institute, Baptist Health South Florida Plantation Medical Office Building. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "perkins-and-will-miami",
+          "evidence": "Nicklaus Children's Hospital Kenneth C. Griffin Surgical Tower and Garden, a completed healthcare project.",
+          "projectName": "Nicklaus Children's Hospital Kenneth C. Griffin Surgical Tower and Garden",
+          "projectUrl": "https://perkinswill.com/project/nicklaus-childrens-hospital-kenneth-c-griffin-surgical-tower-and-garden/"
+        },
+        {
+          "slug": "stantec-miami",
+          "evidence": "University of Miami Sylvester West Proton Center, a completed healthcare project.",
+          "projectName": "University of Miami Sylvester West Proton Center",
+          "projectUrl": "https://www.stantec.com/en/projects/united-states-projects/u/university-of-miami-sylvester-west-proton-center"
+        },
+        {
+          "slug": "hks-miami",
+          "evidence": "Miami Cardiac and Vascular Institute, a completed healthcare project.",
+          "projectName": "Miami Cardiac and Vascular Institute",
+          "projectUrl": "https://www.hksinc.com/what-we-do/projects/miami-cardiac-and-vascular-institute/"
+        },
+        {
+          "slug": "gresham-smith-miami",
+          "evidence": "Baptist Health South Florida Plantation Medical Office Building, a completed healthcare project.",
+          "projectName": "Baptist Health South Florida Plantation Medical Office Building",
+          "projectUrl": "https://www.greshamsmith.com/projects/baptist-health-south-florida-plantation-medical-office-building/"
+        },
+        {
+          "slug": "bermello-ajamil-woolpert",
+          "evidence": "Nicklaus Children's Hospital East Pavilion, a completed healthcare project.",
+          "projectName": "Nicklaus Children's Hospital East Pavilion",
+          "projectUrl": "https://woolpert.com/projects/nicklaus-childrens-hospital-east-pavilion/"
+        },
+        {
+          "slug": "wolfberg-alvarez",
+          "evidence": "Florida Lions Eye Bank Laboratory, a completed healthcare project.",
+          "projectName": "Florida Lions Eye Bank Laboratory",
+          "projectUrl": "https://wolfbergalvarez.com/projects/florida-lions-eye-bank-laboratory/"
+        },
+        {
+          "slug": "aecom-coral-gables",
+          "evidence": "Jackson Memorial Hospital, a completed healthcare project.",
+          "projectName": "Jackson Memorial Hospital",
+          "projectUrl": "https://aecom.com/ae/projects/jackson-memorial-hospital/"
+        }
+      ]
+    },
+    {
+      "id": "education-civic",
+      "crumb": "Education and civic",
+      "title": "Best education and civic architects in Miami, Florida",
+      "card": "Schools, universities, libraries, and public buildings.",
+      "summary": "Recorded work includes University of Miami Donna E. Shalala Student Center, Miami Dade College Academic Support Center, Kendall Square K-8 Center, Miami Center for Architecture & Design. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "arquitectonica",
+          "evidence": "University of Miami Donna E. Shalala Student Center, a completed education or civic project.",
+          "projectName": "University of Miami Donna E. Shalala Student Center",
+          "projectUrl": "https://arquitectonica.com/architecture/project/university-of-miami-student-center/"
+        },
+        {
+          "slug": "perkins-and-will-miami",
+          "evidence": "Miami Dade College Academic Support Center, a completed education or civic project.",
+          "projectName": "Miami Dade College Academic Support Center",
+          "projectUrl": "https://perkinswill.com/project/miami-dade-college-academic-support-center/"
+        },
+        {
+          "slug": "zyscovich",
+          "evidence": "Kendall Square K-8 Center, a completed education or civic project.",
+          "projectName": "Kendall Square K-8 Center",
+          "projectUrl": "https://www.linkconstructiongroup.net/kendall-square-k-8-center"
+        },
+        {
+          "slug": "shulman-associates",
+          "evidence": "Miami Center for Architecture & Design, a completed education or civic project.",
+          "projectName": "Miami Center for Architecture & Design",
+          "projectUrl": "http://www.shulman-design.com/miami-center-for-architecture-design"
+        },
+        {
+          "slug": "stantec-miami",
+          "evidence": "FIU and Baptist Health South Florida Health Sciences and Clinical Facility, a completed education or civic project.",
+          "projectName": "FIU and Baptist Health South Florida Health Sciences and Clinical Facility",
+          "projectUrl": "https://www.stantec.com/en/projects/united-states-projects/f/fiu-baptist-health-south-florida-health-sciences-clinical-facility"
+        },
+        {
+          "slug": "hks-miami",
+          "evidence": "University of Miami Medical Education and Research Building, a completed education or civic project.",
+          "projectName": "University of Miami Medical Education and Research Building",
+          "projectUrl": "https://www.hksinc.com/what-we-do/projects/university-of-miami-medical-education-and-research-building/"
+        },
+        {
+          "slug": "leo-a-daly-miami",
+          "evidence": "Miami-Dade College School of Justice Tactical Training Facility, a completed education or civic project.",
+          "projectName": "Miami-Dade College School of Justice Tactical Training Facility",
+          "projectUrl": "https://leoadaly.com/project/miami-dade-college-school-of-justice-tactical-training-facility"
+        },
+        {
+          "slug": "wolfberg-alvarez",
+          "evidence": "MAST @ FIU, a completed education or civic project.",
+          "projectName": "MAST @ FIU",
+          "projectUrl": "https://wolfbergalvarez.com/projects/mast-academi-fiu/"
+        },
+        {
+          "slug": "re-chisholm-architects",
+          "evidence": "Belen Prep Master Plan + Sports Complex, a completed education or civic project.",
+          "projectName": "Belen Prep Master Plan + Sports Complex",
+          "projectUrl": "https://www.chisholmarchitects.com/institutional"
+        },
+        {
+          "slug": "aecom-coral-gables",
+          "evidence": "City of Coral Gables Public Safety Building, a completed education or civic project.",
+          "projectName": "City of Coral Gables Public Safety Building",
+          "projectUrl": "https://publications.aecom.com/social-infrastructure/miami"
+        },
+        {
+          "slug": "saltz-michelson-architects",
+          "evidence": "Lauderhill Transit Center, a completed education or civic project.",
+          "projectName": "Lauderhill Transit Center",
+          "projectUrl": "https://www.saltzmichelson.com/transit"
+        },
+        {
+          "slug": "perez-and-perez-architects-planners",
+          "evidence": "Epiphany School Expansion, a completed education or civic project.",
+          "projectName": "Epiphany School Expansion",
+          "projectUrl": "https://perezperez.com/projects/epiphany-school-expansion/"
+        }
+      ]
+    }
+  ]
+}

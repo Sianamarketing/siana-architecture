@@ -26,7 +26,7 @@ import { CODE_REPORTS, jsonLdForPracticePost } from "../src/lib/codeReports.mjs"
 import { expandReportShortcodes } from "../src/lib/reportEmbed.mjs";
 import { prepareArticleHeadings } from "../src/lib/articleToc.mjs";
 import { forArchitectsPages, loadForArchitectsDefaults, mergeForArchitectsContent } from "./forArchitectsPrerender.mjs";
-import { cityFirm, loadCityGuides } from "./architectCities.mjs";
+import { cityFirm, listedCityGuides, loadCityGuides } from "./architectCities.mjs";
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const DIST = resolve(ROOT, "dist");
@@ -330,14 +330,14 @@ async function main() {
       path: `/d/${slug}`,
       title: `${label} - Directory - Siana Architecture`,
       description: architects
-        ? loadCityGuides().map((city) => city.placeLine).join(" ")
+        ? listedCityGuides().map((city) => city.placeLine).join(" ")
         : `${label} has no listings yet.`,
       image: OG_DEFAULT,
       content:
         `<nav>Directory / ${label}</nav>` +
         `<h1>${label}</h1>` +
         (architects
-          ? loadCityGuides().map((city) => `<p>${esc(city.placeLine)}</p><p><a href="${city.path}">${esc(city.title)}</a></p>`).join("") + `<p><a href="/d/">Back to Directory</a></p>`
+          ? listedCityGuides().map((city) => `<p>${esc(city.placeLine)}</p><p><a href="${city.path}">${esc(city.title)}</a></p>`).join("") + `<p><a href="/d/">Back to Directory</a></p>`
           : `<p>No listings yet.</p><p><a href="/d/">Back to Directory</a></p>`),
     }));
     n++;
@@ -349,6 +349,7 @@ async function main() {
       title: `${city.title} in ${city.edition} - Siana Architecture`,
       description: city.summary,
       image: OG_DEFAULT,
+      robots: city.hubIndexable ? undefined : "noindex, follow",
       jsonld: {
         "@context": "https://schema.org",
         "@type": "ItemList",
@@ -439,7 +440,7 @@ async function main() {
                 "@type": "PostalAddress",
                 streetAddress: firm.office,
                 addressLocality: firm.locality || city.city,
-                addressRegion: "MO",
+                addressRegion: city.regionCode || "MO",
                 postalCode: firm.postalCode || "",
                 addressCountry: "US",
               },

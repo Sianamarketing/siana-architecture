@@ -1,0 +1,504 @@
+{
+  "slug": "brooklyn-new-york",
+  "city": "Brooklyn",
+  "region": "New York",
+  "regionCode": "NY",
+  "edition": "2026",
+  "checked": "29 December 2026",
+  "title": "Best architects in Brooklyn, New York",
+  "summary": "17 practices with a recorded office for Brooklyn, New York are on this guide. Category pages list firms with a named completed project in that kind of work.",
+  "placeLine": "Brooklyn, New York, with houses, workplaces, clinics, schools, and interiors among the recorded work.",
+  "sourcesNote": "Firms were checked on 29 December 2026. A practice is listed only with a street or office address, a named principal or practice lead, and a named completed project on a project page. Registration is marked not verified unless a license record was checked. A category is listed only with a named completed project. License records can be searched at the New York license verification search. Project photographs are not shown.",
+  "licenseSearchUrl": "https://www.op.nysed.gov/verification-search",
+  "licenseSearchLabel": "New York license verification search",
+  "listed": true,
+  "shortlist": [
+    "bjarke-ingels-group-brooklyn",
+    "snohetta-brooklyn",
+    "narchitects",
+    "barker-associates-architecture-office",
+    "the-brooklyn-studio",
+    "garrison-architects",
+    "grt-architects",
+    "bernheimer-architecture",
+    "elizabeth-roberts-architects"
+  ],
+  "hashRedirects": {
+    "residential": "residential",
+    "commercial": "commercial",
+    "healthcare": "healthcare",
+    "interiors": "interior-design"
+  },
+  "firms": [
+    {
+      "slug": "bjarke-ingels-group-brooklyn",
+      "name": "BIG (Bjarke Ingels Group)",
+      "website": "https://big.dk/",
+      "summary": "Bjarke Ingels is named on the practice pages. Office recorded at 45 Main Street, Brooklyn, NY 11201.",
+      "office": "45 Main Street, Brooklyn, NY 11201",
+      "officeSourceUrl": "https://commercialobserver.com/2025/12/bjarke-ingels-group-renews-50k-sf-lease-at-45-main-street/",
+      "locality": "Brooklyn",
+      "postalCode": "11201",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "snohetta-brooklyn",
+      "name": "Snohetta",
+      "website": "https://www.snohetta.com/",
+      "summary": "Snohetta New York Partners is named on the practice pages. Office recorded at 55 Washington Street, Brooklyn, NY 11201.",
+      "office": "55 Washington Street, Brooklyn, NY 11201",
+      "officeSourceUrl": "https://www.dezeen.com/2026/06/05/snohetta-converts-former-dumbo-factory-space-into-new-york-headquarters/",
+      "locality": "Brooklyn",
+      "postalCode": "11201",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "narchitects",
+      "name": "nARCHITECTS",
+      "website": "https://narchitects.com/",
+      "summary": "Eric Bunge and Mimi Hoang are named on the practice pages. Office recorded at 68 Jay Street, Suite 317, Brooklyn, NY 11201.",
+      "office": "68 Jay Street, Suite 317, Brooklyn, NY 11201",
+      "officeSourceUrl": "https://narchitects.com/contact/",
+      "locality": "Brooklyn",
+      "postalCode": "11201",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "barker-associates-architecture-office",
+      "name": "Barker Associates Architecture Office (BAAO)",
+      "website": "https://www.baaostudio.com/",
+      "summary": "Alexandra Barker is named on the practice pages. Office recorded at 61 9th St, Suite C8, Brooklyn, NY 11215.",
+      "office": "61 9th St, Suite C8, Brooklyn, NY 11215",
+      "officeSourceUrl": "https://www.arkitectureonweb.com/en/-/firms/barker-associates-architecture-office-profile",
+      "locality": "Brooklyn",
+      "postalCode": "11215",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "the-brooklyn-studio",
+      "name": "The Brooklyn Studio (formerly CWB Architects)",
+      "website": "https://brooklyn.studio/",
+      "summary": "Brendan Coburn, Kimberly Neuhaus, Jason Boutin, and Jesse Fearins are named on the practice pages. Office recorded at 45 Main St #824, Brooklyn, NY 11201.",
+      "office": "45 Main St #824, Brooklyn, NY 11201",
+      "officeSourceUrl": "https://www.allbiz.com/business/cwb-architects-718-624-1700",
+      "locality": "Brooklyn",
+      "postalCode": "11201",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "garrison-architects",
+      "name": "Garrison Architects",
+      "website": "https://www.garrisonarchitects.com/",
+      "summary": "James Garrison is named on the practice pages. Office recorded at 45 Main St, Suite 1026, Brooklyn, NY 11201.",
+      "office": "45 Main St, Suite 1026, Brooklyn, NY 11201",
+      "officeSourceUrl": "https://governmentbidders.com/government-bidders/contractor-5144720-GARRISON-ARCHITECTS.htm",
+      "locality": "Brooklyn",
+      "postalCode": "11201",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "grt-architects",
+      "name": "GRT Architects",
+      "website": "https://www.grtarchitects.com/",
+      "summary": "GRT Architects Partners is named on the practice pages. Office recorded at 61 Greenpoint Ave, Suite 509, Brooklyn, NY 11222.",
+      "office": "61 Greenpoint Ave, Suite 509, Brooklyn, NY 11222",
+      "officeSourceUrl": "https://www.grtarchitects.com/about",
+      "locality": "Brooklyn",
+      "postalCode": "11222",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "bernheimer-architecture",
+      "name": "Bernheimer Architecture",
+      "website": "https://www.bernheimerarchitecture.com/",
+      "summary": "Andrew Bernheimer is named on the practice pages. Office recorded at 32 Court St, Brooklyn, NY 11201.",
+      "office": "32 Court St, Brooklyn, NY 11201",
+      "officeSourceUrl": "https://www.mapquest.com/us/new-york/bernheimer-architecture-378102003",
+      "locality": "Brooklyn",
+      "postalCode": "11201",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "elizabeth-roberts-architects",
+      "name": "Elizabeth Roberts Architects",
+      "website": "https://www.elizabethroberts.com/",
+      "summary": "Elizabeth Roberts is named on the practice pages. Office recorded at Brooklyn, NY.",
+      "office": "Brooklyn, NY",
+      "officeSourceUrl": "https://www.dezeen.com/2026/03/29/elizabeth-roberts-architects-degraw-street-office-brooklyn-arts-sciences/",
+      "locality": "Brooklyn",
+      "postalCode": "",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "so-il",
+      "name": "SO-IL",
+      "website": "https://so-il.org/",
+      "summary": "Jing Liu and Florian Idenburg are named on the practice pages. Office recorded at Brooklyn, NY.",
+      "office": "Brooklyn, NY",
+      "officeSourceUrl": "https://www.ribaj.com/intelligence/so-il-interview-new-york-housing-culture/",
+      "locality": "Brooklyn",
+      "postalCode": "",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "alloy-brooklyn",
+      "name": "Alloy",
+      "website": "https://www.alloyllc.com/",
+      "summary": "Alloy Leadership is named on the practice pages. Office recorded at DUMBO, Brooklyn, NY.",
+      "office": "DUMBO, Brooklyn, NY",
+      "officeSourceUrl": "https://www.world-architects.com/en/architecture-news/insight/studio-visit-alloy",
+      "locality": "Brooklyn",
+      "postalCode": "",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "situ-brooklyn",
+      "name": "SITU",
+      "website": "https://situ.nyc/",
+      "summary": "Brad Samuels is named on the practice pages. Office recorded at Brooklyn Navy Yard, Brooklyn, NY.",
+      "office": "Brooklyn Navy Yard, Brooklyn, NY",
+      "officeSourceUrl": "https://situ.nyc/research/contact",
+      "locality": "Brooklyn",
+      "postalCode": "",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "home-studios-brooklyn",
+      "name": "Home Studios",
+      "website": "https://www.homestudios.nyc/",
+      "summary": "Oliver Haslegrave is named on the practice pages. Office recorded at 61 Greenpoint Ave, Suite 225, Brooklyn, NY 11222.",
+      "office": "61 Greenpoint Ave, Suite 225, Brooklyn, NY 11222",
+      "officeSourceUrl": "https://www.zoominfo.com/c/home-studios/441245467",
+      "locality": "Brooklyn",
+      "postalCode": "11222",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "white-arrow-brooklyn",
+      "name": "White Arrow",
+      "website": "https://www.whitearrow.com/",
+      "summary": "Keren Richter and Thomas Richter are named on the practice pages. Office recorded at Brooklyn, NY.",
+      "office": "Brooklyn, NY",
+      "officeSourceUrl": "https://www.houzz.com/professionals/interior-designers-and-decorators/white-arrow-llc-pfvwus-pf~1511133234",
+      "locality": "Brooklyn",
+      "postalCode": "",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "the-brooklyn-home-company",
+      "name": "The Brooklyn Home Company",
+      "website": "https://www.thebrooklynhomecompany.com/",
+      "summary": "Bill Caleo and Lyndsay Caleo Karol are named on the practice pages. Office recorded at Brooklyn, NY.",
+      "office": "Brooklyn, NY",
+      "officeSourceUrl": "https://www.architecturaldigest.com/story/best-brooklyn-interior-designers-on-the-ad-pro-directory",
+      "locality": "Brooklyn",
+      "postalCode": "",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "fxcollaborative-brooklyn",
+      "name": "FXCollaborative",
+      "website": "https://www.fxcollaborative.com/",
+      "summary": "FXCollaborative Partners is named on the practice pages. Office recorded at 1 Willoughby Square, Floor 8, Brooklyn, NY 11201.",
+      "office": "1 Willoughby Square, Floor 8, Brooklyn, NY 11201",
+      "officeSourceUrl": "https://opengovus.com/sam-entity/PW9GAEJ83ZD7",
+      "locality": "Brooklyn",
+      "postalCode": "11201",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "architecture-research-office-brooklyn",
+      "name": "Architecture Research Office (ARO)",
+      "website": "https://www.aro.net/",
+      "summary": "Stephen Cassell, Kim Yao, and Adam Yarinsky are named on the practice pages. Office recorded at 1 Willoughby Square, Suite 1200, 235 Duffield Street, Brooklyn, NY 11201.",
+      "office": "1 Willoughby Square, Suite 1200, 235 Duffield Street, Brooklyn, NY 11201",
+      "officeSourceUrl": "https://www.aro.net/contact-aro/",
+      "locality": "Brooklyn",
+      "postalCode": "11201",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    }
+  ],
+  "categories": [
+    {
+      "id": "residential",
+      "crumb": "Residential",
+      "title": "Best residential architects in Brooklyn, New York",
+      "card": "Houses, apartments, and residential buildings.",
+      "summary": "Recorded work includes Park Edge, Brooklyn Heights Townhouses, The Seventy-Six, Utica Crescent. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "narchitects",
+          "evidence": "Park Edge, a completed residential project.",
+          "projectName": "Park Edge",
+          "projectUrl": "https://narchitects.com/work/dean-street-park-edge/"
+        },
+        {
+          "slug": "the-brooklyn-studio",
+          "evidence": "Brooklyn Heights Townhouses, a completed residential project.",
+          "projectName": "Brooklyn Heights Townhouses",
+          "projectUrl": "https://brooklyn.studio/projects/brooklyn-heights-townhouses/"
+        },
+        {
+          "slug": "garrison-architects",
+          "evidence": "The Seventy-Six, a completed residential project.",
+          "projectName": "The Seventy-Six",
+          "projectUrl": "https://www.garrisonarchitects.com/theseventysix"
+        },
+        {
+          "slug": "bernheimer-architecture",
+          "evidence": "Utica Crescent, a completed residential project.",
+          "projectName": "Utica Crescent",
+          "projectUrl": "https://www.bernheimerarchitecture.com/projects-multi-family"
+        },
+        {
+          "slug": "so-il",
+          "evidence": "450 Union Street (Anagram Gowanus), a completed residential project.",
+          "projectName": "450 Union Street (Anagram Gowanus)",
+          "projectUrl": "https://www.fieldcondition.com/blog/tag/Architect%3A+SO-IL"
+        },
+        {
+          "slug": "alloy-brooklyn",
+          "evidence": "505 State Street, a completed residential project.",
+          "projectName": "505 State Street",
+          "projectUrl": "https://www.alloyllc.com/work/505-state-street"
+        },
+        {
+          "slug": "the-brooklyn-home-company",
+          "evidence": "1845 Greek Revival Townhouse, a completed residential project.",
+          "projectName": "1845 Greek Revival Townhouse",
+          "projectUrl": "https://www.architecturaldigest.com/story/best-brooklyn-interior-designers-on-the-ad-pro-directory"
+        },
+        {
+          "slug": "fxcollaborative-brooklyn",
+          "evidence": "Court Square Development, a completed residential project.",
+          "projectName": "Court Square Development",
+          "projectUrl": "https://www.fxcollaborative.com/projects/277/"
+        }
+      ]
+    },
+    {
+      "id": "commercial",
+      "crumb": "Commercial",
+      "title": "Best commercial architects in Brooklyn, New York",
+      "card": "Offices, hotels, shops, and workplace buildings.",
+      "summary": "Recorded work includes MADE Bush Terminal, Restoration Plaza, Alba LA / Cucina Alba, Degraw Street Office. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "narchitects",
+          "evidence": "MADE Bush Terminal, a completed commercial project.",
+          "projectName": "MADE Bush Terminal",
+          "projectUrl": "https://narchitects.com/office/"
+        },
+        {
+          "slug": "garrison-architects",
+          "evidence": "Restoration Plaza, a completed commercial project.",
+          "projectName": "Restoration Plaza",
+          "projectUrl": "https://www.garrisonarchitects.com/restorationplaza"
+        },
+        {
+          "slug": "grt-architects",
+          "evidence": "Alba LA / Cucina Alba, a completed commercial project.",
+          "projectName": "Alba LA / Cucina Alba",
+          "projectUrl": "https://www.grtarchitects.com/projects/alba-la"
+        },
+        {
+          "slug": "elizabeth-roberts-architects",
+          "evidence": "Degraw Street Office, a completed commercial project.",
+          "projectName": "Degraw Street Office",
+          "projectUrl": "https://www.dezeen.com/2026/03/29/elizabeth-roberts-architects-degraw-street-office-brooklyn-arts-sciences/"
+        },
+        {
+          "slug": "alloy-brooklyn",
+          "evidence": "505 State Street (The Alloy Block), a completed commercial project.",
+          "projectName": "505 State Street (The Alloy Block)",
+          "projectUrl": "https://www.alloyllc.com/work/505-state-street"
+        },
+        {
+          "slug": "situ-brooklyn",
+          "evidence": "Yard Work, a completed commercial project.",
+          "projectName": "Yard Work",
+          "projectUrl": "https://situ.nyc/studio/projects/yard-work"
+        },
+        {
+          "slug": "home-studios-brooklyn",
+          "evidence": "Theodora, a completed commercial project.",
+          "projectName": "Theodora",
+          "projectUrl": "https://www.homestudios.nyc/theodora"
+        },
+        {
+          "slug": "fxcollaborative-brooklyn",
+          "evidence": "495 Eleventh, a completed commercial project.",
+          "projectName": "495 Eleventh",
+          "projectUrl": "https://www.fxcollaborative.com/projects/271/495-eleventh"
+        }
+      ]
+    },
+    {
+      "id": "interior-design",
+      "crumb": "Interior design",
+      "title": "Best interior designers in Brooklyn, New York",
+      "card": "Practices with a named completed interior project.",
+      "summary": "Recorded work includes Snohetta New York Headquarters (55 Washington St), Mi Casita Preschool and Cultural Center, Clinton Hill Italianate, Degraw Street Office. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "snohetta-brooklyn",
+          "evidence": "Snohetta New York Headquarters (55 Washington St), a completed interior project.",
+          "projectName": "Snohetta New York Headquarters (55 Washington St)",
+          "projectUrl": "https://www.dezeen.com/2026/06/05/snohetta-converts-former-dumbo-factory-space-into-new-york-headquarters/"
+        },
+        {
+          "slug": "barker-associates-architecture-office",
+          "evidence": "Mi Casita Preschool and Cultural Center, a completed interior project.",
+          "projectName": "Mi Casita Preschool and Cultural Center",
+          "projectUrl": "https://www.baaostudio.com/architecture-interiors/mi-casita-preschool-and-cultural-center"
+        },
+        {
+          "slug": "the-brooklyn-studio",
+          "evidence": "Clinton Hill Italianate, a completed interior project.",
+          "projectName": "Clinton Hill Italianate",
+          "projectUrl": "https://brooklyn.studio/projects/clinton-hill-italianate/"
+        },
+        {
+          "slug": "elizabeth-roberts-architects",
+          "evidence": "Degraw Street Office, a completed interior project.",
+          "projectName": "Degraw Street Office",
+          "projectUrl": "https://www.architonic.com/en/pr/degraw-street-office/20359576"
+        },
+        {
+          "slug": "home-studios-brooklyn",
+          "evidence": "Theodora, a completed interior project.",
+          "projectName": "Theodora",
+          "projectUrl": "https://www.homestudios.nyc/theodora"
+        },
+        {
+          "slug": "white-arrow-brooklyn",
+          "evidence": "Brooklyn Heights Townhouse, a completed interior project.",
+          "projectName": "Brooklyn Heights Townhouse",
+          "projectUrl": "https://www.brownstoner.com/interiors-renovation/brooklyn-heights-interior-decoration-white-arrow/"
+        },
+        {
+          "slug": "the-brooklyn-home-company",
+          "evidence": "1845 Greek Revival Townhouse, a completed interior project.",
+          "projectName": "1845 Greek Revival Townhouse",
+          "projectUrl": "https://www.architecturaldigest.com/story/best-brooklyn-interior-designers-on-the-ad-pro-directory"
+        },
+        {
+          "slug": "architecture-research-office-brooklyn",
+          "evidence": "ARO Office, a completed interior project.",
+          "projectName": "ARO Office",
+          "projectUrl": "https://www.aro.net/aro-office/"
+        }
+      ]
+    },
+    {
+      "id": "healthcare",
+      "crumb": "Healthcare",
+      "title": "Best healthcare architects in Brooklyn, New York",
+      "card": "Clinics, hospitals, and healthcare buildings.",
+      "summary": "No firm in this guide currently has a named completed project in this category.",
+      "firms": []
+    },
+    {
+      "id": "education-civic",
+      "crumb": "Education and civic",
+      "title": "Best education and civic architects in Brooklyn, New York",
+      "card": "Schools, universities, libraries, and public buildings.",
+      "summary": "Recorded work includes NYPD 40th Precinct, Far Rockaway Library, Orchard Beach Maintenance & Operations Headquarters, Mi Casita Preschool and Cultural Center. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "bjarke-ingels-group-brooklyn",
+          "evidence": "NYPD 40th Precinct, a completed education or civic project.",
+          "projectName": "NYPD 40th Precinct",
+          "projectUrl": "https://big.dk/projects/nypd-40th-precinct-3162"
+        },
+        {
+          "slug": "snohetta-brooklyn",
+          "evidence": "Far Rockaway Library, a completed education or civic project.",
+          "projectName": "Far Rockaway Library",
+          "projectUrl": "https://www.snohetta.com/projects/far-rockaway-writers-library"
+        },
+        {
+          "slug": "narchitects",
+          "evidence": "Orchard Beach Maintenance & Operations Headquarters, a completed education or civic project.",
+          "projectName": "Orchard Beach Maintenance & Operations Headquarters",
+          "projectUrl": "https://narchitects.com/work/orchard-beach-maintenance-operations-building/"
+        },
+        {
+          "slug": "barker-associates-architecture-office",
+          "evidence": "Mi Casita Preschool and Cultural Center, a completed education or civic project.",
+          "projectName": "Mi Casita Preschool and Cultural Center",
+          "projectUrl": "https://www.baaostudio.com/architecture-interiors/mi-casita-preschool-and-cultural-center"
+        },
+        {
+          "slug": "garrison-architects",
+          "evidence": "NYC Parks Beach Restoration Modules, a completed education or civic project.",
+          "projectName": "NYC Parks Beach Restoration Modules",
+          "projectUrl": "https://www.garrisonarchitects.com/nycparksbeachrestorationmodules"
+        },
+        {
+          "slug": "situ-brooklyn",
+          "evidence": "Brooklyn STEAM Center, a completed education or civic project.",
+          "projectName": "Brooklyn STEAM Center",
+          "projectUrl": "https://situ.nyc/news/steam-center-summer-program"
+        },
+        {
+          "slug": "fxcollaborative-brooklyn",
+          "evidence": "Pace University Sands College of Performing Arts, a completed education or civic project.",
+          "projectName": "Pace University Sands College of Performing Arts",
+          "projectUrl": "https://www.fxcollaborative.com/projects/272/pace-university-performing-arts-center"
+        }
+      ]
+    }
+  ]
+}

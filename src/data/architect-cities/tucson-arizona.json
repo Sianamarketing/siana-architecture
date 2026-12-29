@@ -1,0 +1,521 @@
+{
+  "slug": "tucson-arizona",
+  "city": "Tucson",
+  "region": "Arizona",
+  "regionCode": "AZ",
+  "edition": "2026",
+  "checked": "29 December 2026",
+  "title": "Best architects in Tucson, Arizona",
+  "summary": "16 practices with a recorded office for Tucson, Arizona are on this guide. Category pages list firms with a named completed project in that kind of work.",
+  "placeLine": "Tucson, Arizona, with houses, workplaces, clinics, schools, and interiors among the recorded work.",
+  "sourcesNote": "Firms were checked on 29 December 2026. A practice is listed only with a street or office address, a named principal or practice lead, and a named completed project on a project page. Registration is marked not verified unless a license record was checked. A category is listed only with a named completed project. License records can be searched at the Arizona Board of Technical Registration search. Project photographs are not shown.",
+  "licenseSearchUrl": "https://btr.az.gov/public/registered-professional-search",
+  "licenseSearchLabel": "Arizona Board of Technical Registration search",
+  "listed": true,
+  "shortlist": [
+    "line-and-space",
+    "swaim-associates",
+    "rob-paulus-architects",
+    "soloway-designs",
+    "dust",
+    "eglin-bresler-architects",
+    "fors-architecture-interiors",
+    "studio-rick-joy",
+    "robinette-architects"
+  ],
+  "hashRedirects": {
+    "residential": "residential",
+    "commercial": "commercial",
+    "healthcare": "healthcare",
+    "interiors": "interior-design"
+  },
+  "firms": [
+    {
+      "slug": "line-and-space",
+      "name": "Line and Space, LLC",
+      "website": "https://www.lineandspace.com/",
+      "summary": "Henry Tom, FAIA (Principal); Les Wallach, FAIA (Principal Emeritus) is named on the practice pages. Office recorded at 627 East Speedway, Tucson, Arizona 85705.",
+      "office": "627 East Speedway, Tucson, Arizona 85705",
+      "officeSourceUrl": "https://www.lineandspace.com/contact",
+      "locality": "Tucson",
+      "postalCode": "85705",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "swaim-associates",
+      "name": "Swaim Associates Architects",
+      "website": "https://www.swaimaia.com/",
+      "summary": "Phil Swaim, AIA (Principal) is named on the practice pages. Office recorded at 7350 E. Speedway Blvd, Suite 210, Tucson, Arizona 85710.",
+      "office": "7350 E. Speedway Blvd, Suite 210, Tucson, Arizona 85710",
+      "officeSourceUrl": "https://swaimaia.com/contact/",
+      "locality": "Tucson",
+      "postalCode": "85710",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "rob-paulus-architects",
+      "name": "Rob Paulus Architects",
+      "website": "https://robpaulus.com/",
+      "summary": "Rob Paulus, AIA, LEED AP is named on the practice pages. Office recorded at 4134 E Linden Street, Tucson, AZ 85712.",
+      "office": "4134 E Linden Street, Tucson, AZ 85712",
+      "officeSourceUrl": "https://robpaulus.com/",
+      "locality": "Tucson",
+      "postalCode": "85712",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "soloway-designs",
+      "name": "Soloway Designs Architecture + Interiors",
+      "website": "https://www.solowaydesigns.com/",
+      "summary": "Marc A. Soloway, AIA (Architect and Firm Principal) are named on the practice pages. Office recorded at 7230 N La Canada Dr, Tucson, AZ 85704.",
+      "office": "7230 N La Canada Dr, Tucson, AZ 85704",
+      "officeSourceUrl": "https://soloway-designs.com/contact-soloway-designs-architecture-interiors/",
+      "locality": "Tucson",
+      "postalCode": "85704",
+      "registration": "Interior design credentials: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "dust",
+      "name": "D U S T",
+      "website": "https://dustarchitects.com/",
+      "summary": "Cade Hayes and Jesus Robles (founding principals) are named on the practice pages. Office recorded at 212 E Broadway Blvd, Tucson, AZ 85701.",
+      "office": "212 E Broadway Blvd, Tucson, AZ 85701",
+      "officeSourceUrl": "https://dustarchitects.com/",
+      "locality": "Tucson",
+      "postalCode": "85701",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "eglin-bresler-architects",
+      "name": "Eglin + Bresler Architects, P.C.",
+      "website": "https://eglinbresler.com/",
+      "summary": "Tatyana S. Bresler, AIA (Principal Architect) is named on the practice pages. Office recorded at 6303 East Tanque Verde Road #315, Tucson, Arizona 85715.",
+      "office": "6303 East Tanque Verde Road #315, Tucson, Arizona 85715",
+      "officeSourceUrl": "https://eglinbresler.com/contact-2/",
+      "locality": "Tucson",
+      "postalCode": "85715",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "fors-architecture-interiors",
+      "name": "FORS architecture + interiors",
+      "website": "https://www.forsarchitecture.com/",
+      "summary": "Richard Wiehe (Principal); Miguel Fuentevilla (Partner) is named on the practice pages. Office recorded at 2020 E Broadway Blvd, Tucson, AZ 85719.",
+      "office": "2020 E Broadway Blvd, Tucson, AZ 85719",
+      "officeSourceUrl": "https://www.forsarchitecture.com/",
+      "locality": "Tucson",
+      "postalCode": "85719",
+      "registration": "Interior design credentials: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "studio-rick-joy",
+      "name": "Studio Rick Joy",
+      "website": "https://studiorickjoy.com/",
+      "summary": "Rick Joy, FAIA (Principal); Sofia Soto, AIA (Principal) is named on the practice pages. Office recorded at Tucson, AZ (firm says it is based in Tucson; street address 400 S Rubio Ave per MapQuest listing).",
+      "office": "Tucson, AZ (firm says it is based in Tucson; street address 400 S Rubio Ave per MapQuest listing)",
+      "officeSourceUrl": "https://studiorickjoy.com/about/",
+      "locality": "Tucson",
+      "postalCode": "",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "robinette-architects",
+      "name": "Robinette Architects, Inc.",
+      "website": "https://robinettearchitect.com/",
+      "summary": "Ron Robinette (founder) is named on the practice pages. Office recorded at 1670 E River Road, Suite 112, Tucson, Arizona 85718.",
+      "office": "1670 E River Road, Suite 112, Tucson, Arizona 85718",
+      "officeSourceUrl": "https://robinettearchitect.com/our-firm/",
+      "locality": "Tucson",
+      "postalCode": "85718",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "lanning-architecture",
+      "name": "Lanning Architecture",
+      "website": "https://www.lanningarchitecture.com/",
+      "summary": "Bob Lanning (founder) is named on the practice pages. Office recorded at 1202 E. Broadway Blvd. Suite #104, Tucson, AZ 85719.",
+      "office": "1202 E. Broadway Blvd. Suite #104, Tucson, AZ 85719",
+      "officeSourceUrl": "https://www.lanningarchitecture.com/contact-1",
+      "locality": "Tucson",
+      "postalCode": "85719",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "david-e-shambach-architects",
+      "name": "David E. Shambach Architects",
+      "website": "https://shambach.com/",
+      "summary": "David E. Shambach, AIA, LEED AP (Principal Architect) is named on the practice pages. Office recorded at 1202 E. Broadway Blvd., Studio 112, Tucson, AZ 85719.",
+      "office": "1202 E. Broadway Blvd., Studio 112, Tucson, AZ 85719",
+      "officeSourceUrl": "https://shambach.com/contact",
+      "locality": "Tucson",
+      "postalCode": "85719",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "poster-mirto-mcdonald",
+      "name": "Poster Mirto McDonald",
+      "website": "https://www.pmm.design/",
+      "summary": "Corky Poster (founder, architect and principal planner); Jon Mirto (architect and principal); Savannah McDonald (partner) are named on the practice pages. Office recorded at 317 North Court Avenue, Tucson, AZ 85701.",
+      "office": "317 North Court Avenue, Tucson, AZ 85701",
+      "officeSourceUrl": "https://www.pmm.design/",
+      "locality": "Tucson",
+      "postalCode": "85701",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "sears-gerbo-architecture",
+      "name": "Sears Gerbo Architecture",
+      "website": "https://searsgerboarch.com/",
+      "summary": "Matt Sears and Tom Gerbo are named on the practice pages. Office recorded at 4547 E. Fort Lowell Road, Suite 421, Tucson, Arizona 85712.",
+      "office": "4547 E. Fort Lowell Road, Suite 421, Tucson, Arizona 85712",
+      "officeSourceUrl": "https://searsgerboarch.com/",
+      "locality": "Tucson",
+      "postalCode": "85712",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "interiors-in-design",
+      "name": "Interiors In Design LLC",
+      "website": "https://indesignaz.com/",
+      "summary": "Eva Murzaite (Founder, Principal Designer) is named on the practice pages. Office recorded at 1525 S 4th Ave, Tucson, AZ 85713.",
+      "office": "1525 S 4th Ave, Tucson, AZ 85713",
+      "officeSourceUrl": "https://indesignaz.com/contact/",
+      "locality": "Tucson",
+      "postalCode": "85713",
+      "registration": "Interior design credentials: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "lidda-design",
+      "name": "Lidda Design",
+      "website": "https://liddadesign.com/",
+      "summary": "Lidda Durazo (Director of Interior Design) is named on the practice pages. Office recorded at 803 E. Helen St., Tucson, AZ 85719.",
+      "office": "803 E. Helen St., Tucson, AZ 85719",
+      "officeSourceUrl": "https://liddadesign.com/contact/",
+      "locality": "Tucson",
+      "postalCode": "85719",
+      "registration": "Interior design credentials: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "within-studio",
+      "name": "Within Studio",
+      "website": "https://www.withinstudio.com/",
+      "summary": "Florencia DeRoussel (Principal, CEO) is named on the practice pages. Office recorded at 1820 East River Road, Suite 110, Tucson, AZ 85718 (Arizona studio; also New Orleans).",
+      "office": "1820 East River Road, Suite 110, Tucson, AZ 85718 (Arizona studio; also New Orleans)",
+      "officeSourceUrl": "https://www.withinstudio.com/",
+      "locality": "Tucson",
+      "postalCode": "85718",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    }
+  ],
+  "categories": [
+    {
+      "id": "residential",
+      "crumb": "Residential",
+      "title": "Best residential architects in Tucson, Arizona",
+      "card": "Houses, apartments, and residential buildings.",
+      "summary": "Recorded work includes Hansen Residence, DWC House, Cliff View, Tucson Mountain Retreat. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "line-and-space",
+          "evidence": "Hansen Residence, a completed residential project.",
+          "projectName": "Hansen Residence",
+          "projectUrl": "https://www.lineandspace.com/work/hansen-residence"
+        },
+        {
+          "slug": "rob-paulus-architects",
+          "evidence": "DWC House, a completed residential project.",
+          "projectName": "DWC House",
+          "projectUrl": "https://robpaulus.com/projects/dwc-house/"
+        },
+        {
+          "slug": "soloway-designs",
+          "evidence": "Cliff View, a completed residential project.",
+          "projectName": "Cliff View",
+          "projectUrl": "https://soloway-designs.com/project/cliff-view-desert-modern/"
+        },
+        {
+          "slug": "dust",
+          "evidence": "Tucson Mountain Retreat, a completed residential project.",
+          "projectName": "Tucson Mountain Retreat",
+          "projectUrl": "https://dustarchitects.com/endeavors/tucson-mountain-retreat/"
+        },
+        {
+          "slug": "eglin-bresler-architects",
+          "evidence": "Tucson Mountain Residence, a completed residential project.",
+          "projectName": "Tucson Mountain Residence",
+          "projectUrl": "https://eglinbresler.com/residential_project/tucson-mountain-residence/"
+        },
+        {
+          "slug": "fors-architecture-interiors",
+          "evidence": "Barrio Home (Patterson Residence), a completed residential project.",
+          "projectName": "Barrio Home (Patterson Residence)",
+          "projectUrl": "https://www.forsarchitecture.com/patterson-residence"
+        },
+        {
+          "slug": "studio-rick-joy",
+          "evidence": "Tucson Mountain House, a completed residential project.",
+          "projectName": "Tucson Mountain House",
+          "projectUrl": "https://studiorickjoy.com/work/tucson-mountain-house/"
+        },
+        {
+          "slug": "robinette-architects",
+          "evidence": "Tucson Hacienda, a completed residential project.",
+          "projectName": "Tucson Hacienda",
+          "projectUrl": "https://robinettearchitect.com/project/0525-tucson-hacienda/"
+        },
+        {
+          "slug": "lanning-architecture",
+          "evidence": "Armory Park Residence, a completed residential project.",
+          "projectName": "Armory Park Residence",
+          "projectUrl": "https://www.lanningarchitecture.com/single-family-residences"
+        },
+        {
+          "slug": "david-e-shambach-architects",
+          "evidence": "Jewel Box House, a completed residential project.",
+          "projectName": "Jewel Box House",
+          "projectUrl": "https://shambach.com/jewel-box-gallery"
+        }
+      ]
+    },
+    {
+      "id": "commercial",
+      "crumb": "Commercial",
+      "title": "Best commercial architects in Tucson, Arizona",
+      "card": "Offices, hotels, shops, and workplace buildings.",
+      "summary": "Recorded work includes AC Hotel Tucson, 990 Office, Office (Oechsner Correa), Alliance Bank, Williams Centre. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "swaim-associates",
+          "evidence": "AC Hotel Tucson, a completed commercial project.",
+          "projectName": "AC Hotel Tucson",
+          "projectUrl": "https://swaimaia.com/portfolio/ac-hotel-tucson/"
+        },
+        {
+          "slug": "rob-paulus-architects",
+          "evidence": "990 Office, a completed commercial project.",
+          "projectName": "990 Office",
+          "projectUrl": "https://robpaulus.com/projects/990-office/"
+        },
+        {
+          "slug": "soloway-designs",
+          "evidence": "Office (Oechsner Correa), a completed commercial project.",
+          "projectName": "Office (Oechsner Correa)",
+          "projectUrl": "https://soloway-designs.com/project/office/"
+        },
+        {
+          "slug": "eglin-bresler-architects",
+          "evidence": "Alliance Bank, Williams Centre, a completed commercial project.",
+          "projectName": "Alliance Bank, Williams Centre",
+          "projectUrl": "https://eglinbresler.com/commerical_project/alliance-bank-williams-center/"
+        },
+        {
+          "slug": "fors-architecture-interiors",
+          "evidence": "Connect Coworking, a completed commercial project.",
+          "projectName": "Connect Coworking",
+          "projectUrl": "https://www.forsarchitecture.com/connect-coworking"
+        },
+        {
+          "slug": "david-e-shambach-architects",
+          "evidence": "1202 Studios, a completed commercial project.",
+          "projectName": "1202 Studios",
+          "projectUrl": "https://shambach.com/1202-gallery"
+        },
+        {
+          "slug": "sears-gerbo-architecture",
+          "evidence": "AAA Arizona Regional Call Center, a completed commercial project.",
+          "projectName": "AAA Arizona Regional Call Center",
+          "projectUrl": "https://searsgerboarch.com/project/aaa-arizona-regional-call-center/"
+        },
+        {
+          "slug": "within-studio",
+          "evidence": "AAA Call Center, University of Arizona Tech Park, a completed commercial project.",
+          "projectName": "AAA Call Center, University of Arizona Tech Park",
+          "projectUrl": "https://www.withinstudio.com/corporate"
+        }
+      ]
+    },
+    {
+      "id": "interior-design",
+      "crumb": "Interior design",
+      "title": "Best interior designers in Tucson, Arizona",
+      "card": "Practices with a named completed interior project.",
+      "summary": "Recorded work includes Great Rooms (interior design), Connect Coworking, Ronald McDonald House Sibling Center, Historic Bungalow. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "soloway-designs",
+          "evidence": "Great Rooms (interior design), a completed interior project.",
+          "projectName": "Great Rooms (interior design)",
+          "projectUrl": "https://soloway-designs.com/project/great-rooms/"
+        },
+        {
+          "slug": "fors-architecture-interiors",
+          "evidence": "Connect Coworking, a completed interior project.",
+          "projectName": "Connect Coworking",
+          "projectUrl": "https://www.forsarchitecture.com/connect-coworking"
+        },
+        {
+          "slug": "interiors-in-design",
+          "evidence": "Ronald McDonald House Sibling Center, a completed interior project.",
+          "projectName": "Ronald McDonald House Sibling Center",
+          "projectUrl": "https://indesignaz.com/commercial-cat/medical/"
+        },
+        {
+          "slug": "lidda-design",
+          "evidence": "Historic Bungalow, a completed interior project.",
+          "projectName": "Historic Bungalow",
+          "projectUrl": "https://liddadesign.com/gallery/residential-gallery/"
+        },
+        {
+          "slug": "within-studio",
+          "evidence": "Sunquest Information Systems, a completed interior project.",
+          "projectName": "Sunquest Information Systems",
+          "projectUrl": "https://www.withinstudio.com/corporate"
+        }
+      ]
+    },
+    {
+      "id": "healthcare",
+      "crumb": "Healthcare",
+      "title": "Best healthcare architects in Tucson, Arizona",
+      "card": "Clinics, hospitals, and healthcare buildings.",
+      "summary": "Recorded work includes Andrew Weil Center for Integrative Medicine, University of Arizona Campus Health Center Addition, Skyline Dental, Camp Lowell Medical Center. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "line-and-space",
+          "evidence": "Andrew Weil Center for Integrative Medicine, a completed healthcare project.",
+          "projectName": "Andrew Weil Center for Integrative Medicine",
+          "projectUrl": "https://www.lineandspace.com/work/andrew-weil-center-for-integrative-medicine"
+        },
+        {
+          "slug": "swaim-associates",
+          "evidence": "University of Arizona Campus Health Center Addition, a completed healthcare project.",
+          "projectName": "University of Arizona Campus Health Center Addition",
+          "projectUrl": "https://swaimaia.com/portfolio/university-of-arizona-campus-health-center-addition/"
+        },
+        {
+          "slug": "rob-paulus-architects",
+          "evidence": "Skyline Dental, a completed healthcare project.",
+          "projectName": "Skyline Dental",
+          "projectUrl": "https://robpaulus.com/projects/skyline-dental/"
+        },
+        {
+          "slug": "eglin-bresler-architects",
+          "evidence": "Camp Lowell Medical Center, a completed healthcare project.",
+          "projectName": "Camp Lowell Medical Center",
+          "projectUrl": "https://eglinbresler.com/commerical_project/camp-lowell-medical-center/"
+        },
+        {
+          "slug": "poster-mirto-mcdonald",
+          "evidence": "Pima County Office of the Medical Examiner, a completed healthcare project.",
+          "projectName": "Pima County Office of the Medical Examiner",
+          "projectUrl": "https://www.pmm.design/pima-county-office-of-the-medical-examiner"
+        },
+        {
+          "slug": "interiors-in-design",
+          "evidence": "Ronald McDonald Family Room, Tucson Medical Center, a completed healthcare project.",
+          "projectName": "Ronald McDonald Family Room, Tucson Medical Center",
+          "projectUrl": "https://indesignaz.com/commercial-cat/medical/"
+        }
+      ]
+    },
+    {
+      "id": "education-civic",
+      "crumb": "Education and civic",
+      "title": "Best education and civic architects in Tucson, Arizona",
+      "card": "Schools, universities, libraries, and public buildings.",
+      "summary": "Recorded work includes The Gregory School Science and Technology Complex, Reid Park Zoo Conservation Learning Center, Eller Expansion, University of Arizona, Academy of Tucson Junior High. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "line-and-space",
+          "evidence": "The Gregory School Science and Technology Complex, a completed education or civic project.",
+          "projectName": "The Gregory School Science and Technology Complex",
+          "projectUrl": "https://www.lineandspace.com/work/the-gregory-school-science-and-technology-complex"
+        },
+        {
+          "slug": "swaim-associates",
+          "evidence": "Reid Park Zoo Conservation Learning Center, a completed education or civic project.",
+          "projectName": "Reid Park Zoo Conservation Learning Center",
+          "projectUrl": "https://swaimaia.com/portfolio/reid-park-zoo-conservation-learning-center/"
+        },
+        {
+          "slug": "rob-paulus-architects",
+          "evidence": "Eller Expansion, University of Arizona, a completed education or civic project.",
+          "projectName": "Eller Expansion, University of Arizona",
+          "projectUrl": "https://robpaulus.com/projects/eller-expansion/"
+        },
+        {
+          "slug": "eglin-bresler-architects",
+          "evidence": "Academy of Tucson Junior High, a completed education or civic project.",
+          "projectName": "Academy of Tucson Junior High",
+          "projectUrl": "https://eglinbresler.com/commerical_project/academy-of-tucson-junior-high/"
+        },
+        {
+          "slug": "david-e-shambach-architects",
+          "evidence": "Corona Fire Station, a completed education or civic project.",
+          "projectName": "Corona Fire Station",
+          "projectUrl": "https://shambach.com/corona-fire-station-gallery"
+        },
+        {
+          "slug": "poster-mirto-mcdonald",
+          "evidence": "UA Student Success District, a completed education or civic project.",
+          "projectName": "UA Student Success District",
+          "projectUrl": "https://www.pmm.design/ua-student-success-district"
+        },
+        {
+          "slug": "within-studio",
+          "evidence": "Salpointe Catholic High School Center for the Arts, a completed education or civic project.",
+          "projectName": "Salpointe Catholic High School Center for the Arts",
+          "projectUrl": "https://www.withinstudio.com/private"
+        }
+      ]
+    }
+  ]
+}

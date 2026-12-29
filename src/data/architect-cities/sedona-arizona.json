@@ -1,0 +1,183 @@
+{
+  "slug": "sedona-arizona",
+  "city": "Sedona",
+  "region": "Arizona",
+  "regionCode": "AZ",
+  "edition": "2026",
+  "checked": "29 December 2026",
+  "title": "Best architects in Sedona, Arizona",
+  "summary": "5 practices with a recorded office for Sedona, Arizona are on this guide. Category pages list firms with a named completed project in that kind of work.",
+  "placeLine": "Sedona, Arizona, with houses, workplaces, clinics, schools, and interiors among the recorded work.",
+  "sourcesNote": "Firms were checked on 29 December 2026. A practice is listed only with a street or office address, a named principal or practice lead, and a named completed project on a project page. Registration is marked not verified unless a license record was checked. A category is listed only with a named completed project. License records can be searched at the Arizona Board of Technical Registration search. Project photographs are not shown.",
+  "licenseSearchUrl": "https://btr.az.gov/public/registered-professional-search",
+  "licenseSearchLabel": "Arizona Board of Technical Registration search",
+  "listed": true,
+  "shortlist": [
+    "design-group-studio",
+    "valdez-architects-interiors",
+    "cate-design",
+    "sen-homa",
+    "moreau-design-studio"
+  ],
+  "hashRedirects": {
+    "residential": "residential",
+    "commercial": "commercial",
+    "healthcare": "healthcare",
+    "interiors": "interior-design"
+  },
+  "firms": [
+    {
+      "slug": "design-group-studio",
+      "name": "Design Group Studio (formerly Design Group Architects)",
+      "website": "https://www.designgroupstudio.com/",
+      "summary": "Max Licher (architect); Simone Mussa (Mussa + Associates) is named on the practice pages. Office recorded at 376 Jordan Rd, Sedona, AZ 86336.",
+      "office": "376 Jordan Rd, Sedona, AZ 86336",
+      "officeSourceUrl": "https://www.designgroupstudio.com/contact",
+      "locality": "Sedona",
+      "postalCode": "86336",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "valdez-architects-interiors",
+      "name": "Valdez Architects + Interiors",
+      "website": "https://www.valdezarchitects.com/",
+      "summary": "Sedona studio with Cathedral House, a completed house under Cathedral Rock.",
+      "office": "180 Manzanita Drive, Sedona, AZ 86336",
+      "officeSourceUrl": "https://www.valdezarchitects.com/",
+      "locality": "Sedona",
+      "postalCode": "86336",
+      "registration": "Interior design credentials: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "cate-design",
+      "name": "Cate Design",
+      "website": "https://catedesign.net/",
+      "summary": "Verde Valley practice with the Baker Residence, a completed house in Sedona.",
+      "office": "1015 N Cactus St, Cottonwood, AZ 86326",
+      "officeSourceUrl": "https://catedesign.net/",
+      "locality": "Cottonwood",
+      "postalCode": "86326",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "sen-homa",
+      "name": "Sen Homa",
+      "website": "https://senhoma.com/",
+      "summary": "Sedona interior studio with The Wing Retreat, a completed furnishing of a six-bedroom rental house.",
+      "office": "Sedona Hillside Plaza, 671 AZ-179, A-CT-5, Sedona, AZ 86336",
+      "officeSourceUrl": "https://senhoma.com/",
+      "locality": "Sedona",
+      "postalCode": "86336",
+      "registration": "Interior design credentials: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "credentialsNote": "None found"
+    },
+    {
+      "slug": "moreau-design-studio",
+      "name": "Moreau Design Studio",
+      "website": "https://www.moreaudesign.com/",
+      "summary": "Sedona interior studio with Bear Mountain Retreat, a completed gut renovation.",
+      "office": "1120 W SR 89A, Suite A-1, Office #4, Sedona, AZ 86336",
+      "officeSourceUrl": "https://www.moreaudesign.com/",
+      "locality": "Sedona",
+      "postalCode": "86336",
+      "registration": "Interior design credentials: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "credentialsNote": "None found"
+    }
+  ],
+  "categories": [
+    {
+      "id": "residential",
+      "crumb": "Residential",
+      "title": "Best residential architects in Sedona, Arizona",
+      "card": "Houses, apartments, and residential buildings.",
+      "summary": "Recorded work includes Wege Residence, Cathedral House, Baker Residence. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "design-group-studio",
+          "evidence": "Wege Residence, a completed residential project.",
+          "projectName": "Wege Residence",
+          "projectUrl": "https://www.designgrouparchitects.net/sedona-arizona-residential-architecture/sedona-architecture-residential-organic-nature/"
+        },
+        {
+          "slug": "valdez-architects-interiors",
+          "evidence": "Cathedral House, a completed residential project.",
+          "projectName": "Cathedral House",
+          "projectUrl": "https://www.valdezarchitects.com/cathedralhouse"
+        },
+        {
+          "slug": "cate-design",
+          "evidence": "Baker Residence, a completed residential project.",
+          "projectName": "Baker Residence",
+          "projectUrl": "https://catedesign.net/residential-architecture/baker-residence/"
+        }
+      ]
+    },
+    {
+      "id": "commercial",
+      "crumb": "Commercial",
+      "title": "Best commercial architects in Sedona, Arizona",
+      "card": "Offices, hotels, shops, and workplace buildings.",
+      "summary": "No firm in this guide currently has a named completed project in this category.",
+      "firms": []
+    },
+    {
+      "id": "interior-design",
+      "crumb": "Interior design",
+      "title": "Best interior designers in Sedona, Arizona",
+      "card": "Practices with a named completed interior project.",
+      "summary": "Recorded work includes The Wing Retreat, Bear Mountain Retreat. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "sen-homa",
+          "evidence": "The Wing Retreat, a completed interior project.",
+          "projectName": "The Wing Retreat",
+          "projectUrl": "https://senhoma.com/blogs/portfolio/the-wing-retreat"
+        },
+        {
+          "slug": "moreau-design-studio",
+          "evidence": "Bear Mountain Retreat, a completed interior project.",
+          "projectName": "Bear Mountain Retreat",
+          "projectUrl": "https://www.moreaudesign.com/work-1/bear-mountain-retreat"
+        }
+      ]
+    },
+    {
+      "id": "healthcare",
+      "crumb": "Healthcare",
+      "title": "Best healthcare architects in Sedona, Arizona",
+      "card": "Clinics, hospitals, and healthcare buildings.",
+      "summary": "No firm in this guide currently has a named completed project in this category.",
+      "firms": []
+    },
+    {
+      "id": "education-civic",
+      "crumb": "Education and civic",
+      "title": "Best education and civic architects in Sedona, Arizona",
+      "card": "Schools, universities, libraries, and public buildings.",
+      "summary": "Recorded work includes Sedona Public Library. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "design-group-studio",
+          "evidence": "Sedona Public Library, a completed education or civic project.",
+          "projectName": "Sedona Public Library",
+          "projectUrl": "https://communitylibrarysedona.org/library-history-and-development/"
+        }
+      ]
+    }
+  ]
+}

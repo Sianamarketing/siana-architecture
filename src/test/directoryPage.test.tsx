@@ -291,6 +291,16 @@ describe("directory page", () => {
     expect(screen.queryByText("How this list was checked")).not.toBeInTheDocument();
   });
 
+  it("opens New York healthcare as editorial cards", async () => {
+    renderAt("/d/architects/new-york-new-york/healthcare");
+    expect(await screen.findByRole("heading", { name: "Best healthcare architects in New York, New York" })).toBeInTheDocument();
+    expect(screen.getByText("How this list was checked")).toBeInTheDocument();
+    expect(screen.getAllByRole("link", { name: "View profile" }).length).toBeGreaterThanOrEqual(10);
+    expect(screen.queryByRole("table")).not.toBeInTheDocument();
+    expect(document.body.textContent).not.toMatch(/\u2014/);
+    expect(document.body.textContent).not.toMatch(/\b(the practice|the firm|the studio)\b/i);
+  });
+
   it("treats an unknown category as not found", async () => {
     renderAt("/d/not-a-category");
     expect(await screen.findByRole("heading", { name: "404" })).toBeInTheDocument();

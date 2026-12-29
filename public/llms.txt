@@ -470,7 +470,6 @@ Siana documents notable architecture across global cities and writes about it wi
 - [Stantec (Miami)](https://sianaarchitecture.com/d/architects/stantec-miami): Miami, Florida profile.
 - [HKS (Miami)](https://sianaarchitecture.com/d/architects/hks-miami): Miami, Florida profile.
 - [Gresham Smith (Miami)](https://sianaarchitecture.com/d/architects/gresham-smith-miami): Miami, Florida profile.
-- [LEO A DALY (Miami)](https://sianaarchitecture.com/d/architects/leo-a-daly-miami): Miami, Florida profile.
 - [Bermello Ajamil, a Woolpert Company](https://sianaarchitecture.com/d/architects/bermello-ajamil-woolpert): Miami, Florida profile.
 - [Wolfberg Alvarez](https://sianaarchitecture.com/d/architects/wolfberg-alvarez): Miami, Florida profile.
 - [R.E. Chisholm Architects](https://sianaarchitecture.com/d/architects/re-chisholm-architects): Miami, Florida profile.
@@ -919,6 +918,20 @@ Siana documents notable architecture across global cities and writes about it wi
 - [Shinberg.Levinas Architects](https://sianaarchitecture.com/d/architects/shinberg-levinas-architects): Washington, District of Columbia profile.
 - [BarnesVanze Architects](https://sianaarchitecture.com/d/architects/barnesvanze-architects): Washington, District of Columbia profile.
 - [Square 134 Architects](https://sianaarchitecture.com/d/architects/square-134-architects): Washington, District of Columbia profile.
+
+- [RBB Architects](https://sianaarchitecture.com/d/architects/rbb-architects): Los Angeles, California profile.
+- [Tagliaferri Architects](https://sianaarchitecture.com/d/architects/tagliaferri-architects): Los Angeles, California profile.
+- [Zakian Woo Architects](https://sianaarchitecture.com/d/architects/zakian-woo-architects): Los Angeles, California profile.
+- [MYNG architects](https://sianaarchitecture.com/d/architects/myng-architects): Los Angeles, California profile.
+- [Ramer Architecture](https://sianaarchitecture.com/d/architects/ramer-architecture): Los Angeles, California profile.
+- [Edward Lewis Architects](https://sianaarchitecture.com/d/architects/edward-lewis-architects): Miami, Florida profile.
+- [Ferguson Glasgow Schuster Soto](https://sianaarchitecture.com/d/architects/ferguson-glasgow-schuster-soto): Miami, Florida profile.
+- [Gurrimatute](https://sianaarchitecture.com/d/architects/gurrimatute): Miami, Florida profile.
+- [Architecture Research Office](https://sianaarchitecture.com/d/architects/architecture-research-office): New York, New York profile.
+- [COOKFOX Architects](https://sianaarchitecture.com/d/architects/cookfox): New York, New York profile.
+- [FXCollaborative](https://sianaarchitecture.com/d/architects/fxcollaborative): New York, New York profile.
+- [Handel Architects](https://sianaarchitecture.com/d/architects/handel-architects): New York, New York profile.
+- [Morris Adjmi Architects](https://sianaarchitecture.com/d/architects/morris-adjmi-architects): New York, New York profile.
 
 ## Optional
 - [XML sitemap](https://sianaarchitecture.com/sitemap.xml): Full list of indexable URLs.

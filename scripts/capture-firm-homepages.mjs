@@ -112,6 +112,8 @@ function looksBlocked(title, text) {
     "just a moment",
     "verify you are human",
     "checking your browser",
+    "checking the site connection security",
+    "this site can't be reached",
     "enable javascript and cookies",
     "request blocked",
     "403 forbidden",

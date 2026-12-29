@@ -6,9 +6,9 @@
   "edition": "2026",
   "checked": "29 December 2026",
   "title": "Best architects in Houston, Texas",
-  "summary": "28 practices with a recorded office for Houston, Texas are on this guide. Category pages list firms with a named completed project in that kind of work.",
+  "summary": "36 firms with a recorded office for Houston, Texas are on this guide. Category pages list firms with named completed projects in that kind of work.",
   "placeLine": "Houston, Texas, with houses, workplaces, clinics, schools, and interiors among the recorded work.",
-  "sourcesNote": "Firms were checked on 29 December 2026. A practice is listed only with a street or office address, a named principal or practice lead, and a named completed project on a project page. Registration is marked not verified unless a license record was checked. A category is listed only with a named completed project. License records can be searched at the Texas Board of Architectural Examiners. Project photographs are not shown.",
+  "sourcesNote": "Firms were checked on 29 December 2026. A firm is listed only with a street or office address and named completed projects on project pages. Registration is marked not verified unless a license record was checked. License records can be searched at the Texas Board of Architectural Examiners. Project photographs are not shown.",
   "licenseSearchUrl": "https://www.tbae.texas.gov/",
   "licenseSearchLabel": "Texas Board of Architectural Examiners",
   "listed": true,
@@ -19,7 +19,7 @@
     "mirador-group",
     "kirksey-architecture",
     "jackson-ryan-architects",
-    "heitkamp-swift-architects",
+    "bbw-architects",
     "shepley-bulfinch-houston",
     "perkins-will-houston"
   ],
@@ -34,189 +34,1641 @@
       "slug": "dillon-kyle-architects",
       "name": "Dillon Kyle Architects",
       "website": "https://www.dkarc.com/",
-      "summary": "Dillon Kyle, FAIA (Founder & Principal) is named on the practice pages. Office recorded at 1500 West Alabama Street, Houston, TX 77006.",
-      "office": "1500 West Alabama Street, Houston, TX 77006",
-      "officeSourceUrl": "https://www.buildzoom.com/contractor/dillon-kyle-architecture-inc",
+      "summary": "Dillon Kyle Architects completed Inverness and Del Monte.",
+      "office": "1500 W Alabama Street, Houston, Texas 77006",
+      "officeSourceUrl": "https://www.dkarc.com/",
       "locality": "Houston",
       "postalCode": "77006",
       "registration": "Architect registration: Not verified.",
       "registrationStatus": "unverified",
       "licenseNumber": null,
-      "checked": "29 December 2026"
-    },
-    {
-      "slug": "schaum-architects",
-      "name": "SCHAUM Architects",
-      "website": "https://www.schaumarchitects.com/",
-      "summary": "Troy Schaum (Founder & Principal) is named on the practice pages. Office recorded at 4916 Kelvin Drive, Suite 12, Houston, TX 77005.",
-      "office": "4916 Kelvin Drive, Suite 12, Houston, TX 77005",
-      "officeSourceUrl": "https://www.mapquest.com/us/texas/schaum-shieh-422879999",
-      "locality": "Houston",
-      "postalCode": "77005",
-      "registration": "Architect registration: Not verified.",
-      "registrationStatus": "unverified",
-      "licenseNumber": null,
-      "checked": "29 December 2026"
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "Dillon Kyle Architects completed Inverness and Del Monte.",
+        "about": "Dillon Kyle Architects keeps an office at 1500 W Alabama Street, Houston, Texas 77006.",
+        "style": "Dillon Kyle Architects completed Inverness in 2023. The Houston house is recorded with photography by Chris Luker.",
+        "services": [
+          "Architecture",
+          "Residential",
+          "Commercial"
+        ],
+        "sourceUrl": "https://www.dkarc.com/",
+        "homepageScreenshot": {
+          "src": "/directory/houston-texas-dillon-kyle-architects.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Inverness",
+            "location": "Houston, TX",
+            "year": "2023",
+            "summary": "Dillon Kyle Architects completed Inverness. The Houston house is recorded as completed in 2023.",
+            "sourceUrl": "https://dkarc.com/project/inverness/",
+            "image": null
+          },
+          {
+            "name": "River Oaks",
+            "location": "Houston, TX",
+            "year": "2022",
+            "summary": "Dillon Kyle Architects completed River Oaks. The Houston house is recorded as completed in 2022.",
+            "sourceUrl": "https://dkarc.com/project/briarwood/",
+            "image": null
+          },
+          {
+            "name": "Del Monte",
+            "location": "Houston, TX",
+            "year": "2020",
+            "summary": "Dillon Kyle Architects completed Del Monte. The Houston house is recorded as completed in 2020.",
+            "sourceUrl": "https://dkarc.com/project/del-monte/",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "residential": [
+            {
+              "name": "Inverness",
+              "location": "Houston, TX",
+              "year": "2023",
+              "summary": "Dillon Kyle Architects completed Inverness. The Houston house is recorded as completed in 2023.",
+              "sourceUrl": "https://dkarc.com/project/inverness/",
+              "image": null
+            },
+            {
+              "name": "River Oaks",
+              "location": "Houston, TX",
+              "year": "2022",
+              "summary": "Dillon Kyle Architects completed River Oaks. The Houston house is recorded as completed in 2022.",
+              "sourceUrl": "https://dkarc.com/project/briarwood/",
+              "image": null
+            },
+            {
+              "name": "Del Monte",
+              "location": "Houston, TX",
+              "year": "2020",
+              "summary": "Dillon Kyle Architects completed Del Monte. The Houston house is recorded as completed in 2020.",
+              "sourceUrl": "https://dkarc.com/project/del-monte/",
+              "image": null
+            }
+          ],
+          "commercial": [
+            {
+              "name": "Legacy Trust II",
+              "location": "Houston, TX",
+              "year": "2022",
+              "summary": "Dillon Kyle Architects completed Legacy Trust II. The Houston office remodel is recorded as completed in 2022.",
+              "sourceUrl": "https://dkarc.com/project/legacy-trust-office-remodel/",
+              "image": null
+            },
+            {
+              "name": "Richards/Carlberg",
+              "location": "Houston, TX",
+              "year": "2019",
+              "summary": "Dillon Kyle Architects completed Richards/Carlberg. The Houston office remodel is recorded as completed in 2019.",
+              "sourceUrl": "https://dkarc.com/project/richards-carlberg-office-remodel/",
+              "image": null
+            },
+            {
+              "name": "Meredith Long Gallery",
+              "location": "Houston, TX",
+              "year": "2007",
+              "summary": "Dillon Kyle Architects completed Meredith Long Gallery. The Houston gallery is recorded as completed in 2007.",
+              "sourceUrl": "https://dkarc.com/project/meredith-long-gallery/",
+              "image": null
+            }
+          ]
+        }
+      }
     },
     {
       "slug": "carlos-jimenez-studio",
       "name": "Carlos Jiménez Studio",
       "website": "https://carlosjimenezstudio.com/",
-      "summary": "Carlos Jiménez (Founder & Rice University Professor) is named on the practice pages. Office recorded at Montrose Studio, Houston, TX 77006.",
-      "office": "Montrose Studio, Houston, TX 77006",
-      "officeSourceUrl": "https://engineerwarehouse.com/pages/best-architecture-firms-houston",
+      "summary": "Carlos Jiménez Studio completed Crowley House and De Santos House.",
+      "office": "1116 Willard St., Houston, Texas 77006",
+      "officeSourceUrl": "https://carlosjimenezstudio.com/contact",
       "locality": "Houston",
       "postalCode": "77006",
       "registration": "Architect registration: Not verified.",
       "registrationStatus": "unverified",
       "licenseNumber": null,
-      "checked": "29 December 2026"
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "Carlos Jiménez Studio completed Crowley House and De Santos House.",
+        "about": "Carlos Jiménez Studio keeps an office at 1116 Willard St., Houston, Texas 77006.",
+        "style": "Carlos Jiménez Studio completed Crowley House. The 3,000-square-foot house on Willard Street is dated 2012 to 2015.",
+        "services": [
+          "Architecture",
+          "Residential"
+        ],
+        "sourceUrl": "https://carlosjimenezstudio.com/contact",
+        "homepageScreenshot": {
+          "src": "/directory/houston-texas-carlos-jimenez-studio.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Crowley House",
+            "location": "Houston, TX",
+            "year": "2015",
+            "summary": "Carlos Jiménez Studio completed Crowley House. The 3,000-square-foot house on Willard Street is dated 2012 to 2015.",
+            "sourceUrl": "https://carlosjimenezstudio.com/crowley-house",
+            "image": null
+          },
+          {
+            "name": "De Santos House",
+            "location": "Houston, TX",
+            "year": "2016",
+            "summary": "Carlos Jiménez Studio completed De Santos House. The 5,500-square-foot courtyard house is dated 2014 to 2016.",
+            "sourceUrl": "https://carlosjimenezstudio.com/de-santos-house",
+            "image": null
+          },
+          {
+            "name": "Neuhaus House",
+            "location": "Houston, TX",
+            "year": "1994",
+            "summary": "Carlos Jiménez Studio completed Neuhaus House. The 5,500-square-foot walled house is dated 1991 to 1994.",
+            "sourceUrl": "https://carlosjimenezstudio.com/neuhaus-house",
+            "image": null
+          }
+        ]
+      }
+    },
+    {
+      "slug": "murphy-mears-architects",
+      "name": "Murphy Mears Architects",
+      "website": "https://murphymears.com/",
+      "summary": "Murphy Mears Architects completed Zaguán House and University House.",
+      "office": "1973 West Gray St Ste 13, Houston, TX 77019",
+      "officeSourceUrl": "https://murphymears.com/",
+      "locality": "Houston",
+      "postalCode": "77019",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "Murphy Mears Architects completed Zaguán House and University House.",
+        "about": "Murphy Mears Architects keeps an office at 1973 West Gray St Ste 13, Houston, TX 77019.",
+        "style": "Murphy Mears Architects completed University House in 2017. The Houston house uses mortar-washed brick, plaster, and a slate roof.",
+        "services": [
+          "Architecture",
+          "Residential"
+        ],
+        "sourceUrl": "https://murphymears.com/",
+        "homepageScreenshot": {
+          "src": "/directory/houston-texas-murphy-mears-architects.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "University House",
+            "location": "Houston, TX",
+            "year": "2017",
+            "summary": "Murphy Mears Architects completed University House. The Houston house is a single-family residence dated 2017.",
+            "sourceUrl": "https://murphymears.com/university-house/",
+            "image": null
+          },
+          {
+            "name": "Longwoods Residence",
+            "location": "Houston, TX",
+            "year": "2014",
+            "summary": "Murphy Mears Architects completed Longwoods Residence. The 6,600-square-foot Houston house is dated 2014.",
+            "sourceUrl": "https://murphymears.com/longwoods-residence/",
+            "image": null
+          },
+          {
+            "name": "Zaguán House",
+            "location": "Houston, TX",
+            "year": "2012",
+            "summary": "Murphy Mears Architects completed Zaguán House. The 3,000-square-foot Houston house is dated 2012.",
+            "sourceUrl": "https://murphymears.com/zaguan-house/",
+            "image": null
+          }
+        ]
+      }
+    },
+    {
+      "slug": "brett-zamore-design",
+      "name": "Brett Zamore Design",
+      "website": "https://www.zamorearchitects.com/",
+      "summary": "Brett Zamore Design completed Gibbs House and Lexington House.",
+      "office": "1501 Laird Street, Houston, TX 77008",
+      "officeSourceUrl": "https://www.zamorearchitects.com/",
+      "locality": "Houston",
+      "postalCode": "77008",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "Brett Zamore Design completed Gibbs House and Lexington House.",
+        "about": "Brett Zamore Design keeps an office at 1501 Laird Street, Houston, TX 77008. The website uses the name Zamore Architects.",
+        "style": "Brett Zamore Design completed Gibbs House in 2024. The 4,500-square-foot Woodland Heights house uses gabled forms and cementitious siding.",
+        "services": [
+          "Architecture",
+          "Residential"
+        ],
+        "sourceUrl": "https://www.zamorearchitects.com/",
+        "homepageScreenshot": {
+          "src": "/directory/houston-texas-brett-zamore-design.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Gibbs House",
+            "location": "Houston, TX",
+            "year": "2024",
+            "summary": "Brett Zamore Design completed Gibbs House. The 4,500-square-foot Woodland Heights house is recorded as completed in 2024.",
+            "sourceUrl": "https://www.zamorearchitects.com/projects/gibbs-house",
+            "image": null
+          },
+          {
+            "name": "Lexington House",
+            "location": "Houston, TX",
+            "year": "2018",
+            "summary": "Brett Zamore Design completed Lexington House. The 4,140-square-foot Upper Kirby house is recorded as completed in 2018.",
+            "sourceUrl": "https://www.zamorearchitects.com/projects/lexington-house",
+            "image": null
+          },
+          {
+            "name": "Gite House",
+            "location": "Houston, TX",
+            "year": "2014",
+            "summary": "Brett Zamore Design completed Gite House. The 2,850-square-foot Third Ward house is recorded as completed in 2014.",
+            "sourceUrl": "https://www.zamorearchitects.com/projects/gite-house",
+            "image": null
+          }
+        ]
+      }
+    },
+    {
+      "slug": "content-architecture",
+      "name": "CONTENT Architecture",
+      "website": "https://contentarchitecture.com/",
+      "summary": "CONTENT Architecture completed Puzzle House and Allston Residence.",
+      "office": "2110 Alabama Street, Houston, Texas 77004",
+      "officeSourceUrl": "https://contentarchitecture.com/about",
+      "locality": "Houston",
+      "postalCode": "77004",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "CONTENT Architecture completed Puzzle House and Allston Residence.",
+        "about": "CONTENT Architecture keeps an office at 2110 Alabama Street, Houston, Texas 77004.",
+        "style": "CONTENT Architecture completed Puzzle House. The Houston Heights house uses oversized clapboard siding and a gable roof.",
+        "services": [
+          "Architecture",
+          "Residential"
+        ],
+        "sourceUrl": "https://contentarchitecture.com/about",
+        "homepageScreenshot": {
+          "src": "/directory/houston-texas-content-architecture.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Puzzle House",
+            "location": "Houston, TX",
+            "year": "Year not stated",
+            "summary": "CONTENT Architecture completed Puzzle House. The Houston Heights house uses oversized clapboard siding and recessed bedroom patios.",
+            "sourceUrl": "https://www.contentarchitecture.com/puzzle-house/",
+            "image": null
+          },
+          {
+            "name": "Allston Residence",
+            "location": "Houston, TX",
+            "year": "Year not stated",
+            "summary": "CONTENT Architecture completed Allston Residence. The Houston Heights house uses a pitched roof, horizontal siding, and a covered porch.",
+            "sourceUrl": "https://www.contentarchitecture.com/allston-residence/",
+            "image": null
+          },
+          {
+            "name": "Tulane Residence",
+            "location": "Houston, TX",
+            "year": "Year not stated",
+            "summary": "CONTENT Architecture completed Tulane Residence. The Houston Heights house wraps a courtyard pool on three sides.",
+            "sourceUrl": "https://contentarchitecture.com/tulane",
+            "image": null
+          }
+        ]
+      }
+    },
+    {
+      "slug": "mc2-architects",
+      "name": "MC2 Architects",
+      "website": "https://www.mc2architects.com/",
+      "summary": "MC2 Architects completed Parkview House and McRight Residence.",
+      "office": "1001 W 7 1/2 Street, Houston, TX 77007",
+      "officeSourceUrl": "https://www.mc2architects.com/",
+      "locality": "Houston",
+      "postalCode": "77007",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "MC2 Architects completed Parkview House and McRight Residence.",
+        "about": "MC2 Architects keeps an office at 1001 W 7 1/2 Street, Houston, TX 77007.",
+        "style": "MC2 Architects completed Parkview House in 2024. The Heights house overlooks Lawrence Park.",
+        "services": [
+          "Architecture",
+          "Residential"
+        ],
+        "sourceUrl": "https://www.mc2architects.com/",
+        "homepageScreenshot": {
+          "src": "/directory/houston-texas-mc2-architects.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Parkview House",
+            "location": "Houston, TX",
+            "year": "2024",
+            "summary": "MC2 Architects completed Parkview House. The 4,537-square-foot Heights house is recorded as completed in 2024.",
+            "sourceUrl": "https://www.mc2architects.com/projects/parkview-house",
+            "image": null
+          },
+          {
+            "name": "McRight Residence",
+            "location": "Houston, TX",
+            "year": "2018",
+            "summary": "MC2 Architects completed McRight Residence. The 3,000-square-foot Houston house is recorded as completed in 2018.",
+            "sourceUrl": "https://www.mc2architects.com/projects/mcright-residence",
+            "image": null
+          },
+          {
+            "name": "Tangley Residence",
+            "location": "Houston, TX",
+            "year": "2017",
+            "summary": "MC2 Architects completed Tangley Residence. The 3,500-square-foot Houston house is recorded as completed in 2017.",
+            "sourceUrl": "https://www.mc2architects.com/projects/tangley-residence",
+            "image": null
+          }
+        ]
+      }
+    },
+    {
+      "slug": "stern-and-bucek-architects",
+      "name": "Stern and Bucek Architects",
+      "website": "http://sternbucek.com/",
+      "summary": "Stern and Bucek Architects completed Lesem House and Bleyzer House.",
+      "office": "1610 Commerce Street, Houston, Texas 77002",
+      "officeSourceUrl": "http://sternbucek.com/contact-us/",
+      "locality": "Houston",
+      "postalCode": "77002",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "Stern and Bucek Architects completed Lesem House and Bleyzer House.",
+        "about": "Stern and Bucek Architects keeps an office at 1610 Commerce Street, Houston, Texas 77002. David Bucek and Daniel Hall are named on the contact page.",
+        "style": "Stern and Bucek Architects completed Lesem House. The Southampton house opens first-floor rooms onto three courtyards.",
+        "services": [
+          "Architecture",
+          "Residential"
+        ],
+        "sourceUrl": "http://sternbucek.com/contact-us/",
+        "projects": [
+          {
+            "name": "Lesem House",
+            "location": "Houston, TX",
+            "year": "Year not stated",
+            "summary": "Stern and Bucek Architects completed Lesem House. The Southampton house uses brick, cypress, and zinc panels.",
+            "sourceUrl": "http://sternbucek.com/residential/lesem-house/",
+            "image": null
+          },
+          {
+            "name": "Bleyzer House",
+            "location": "Houston, TX",
+            "year": "Year not stated",
+            "summary": "Stern and Bucek Architects completed Bleyzer House. The Buffalo Bayou house uses concrete, zinc, and glass.",
+            "sourceUrl": "http://sternbucek.com/residential/on-the-boards/",
+            "image": null
+          },
+          {
+            "name": "William Stern House",
+            "location": "Houston, TX",
+            "year": "Year not stated",
+            "summary": "Stern and Bucek Architects completed William Stern House. The Houston house uses cypress cladding and south-facing sunscreens.",
+            "sourceUrl": "http://sternbucek.com/residential/william-stern-house/",
+            "image": null
+          }
+        ]
+      }
+    },
+    {
+      "slug": "natalye-appel-associates",
+      "name": "Natalye Appel + Associates Architects",
+      "website": "https://www.appelarchitects.com/",
+      "summary": "Natalye Appel + Associates Architects completed Vassar Street Garden House and Cohen Residence.",
+      "office": "2523 Bartlett Street, Houston, Texas 77098",
+      "officeSourceUrl": "https://www.appelarchitects.com/contact-us",
+      "locality": "Houston",
+      "postalCode": "77098",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "Natalye Appel + Associates Architects completed Vassar Street Garden House and Cohen Residence.",
+        "about": "Natalye Appel + Associates Architects keeps an office at 2523 Bartlett Street, Houston, Texas 77098.",
+        "style": "Natalye Appel + Associates Architects completed Vassar Street Garden House in 2020. The Houston house uses Texas limestone and Galvalume roofing.",
+        "services": [
+          "Architecture",
+          "Residential"
+        ],
+        "sourceUrl": "https://www.appelarchitects.com/contact-us",
+        "homepageScreenshot": {
+          "src": "/directory/houston-texas-natalye-appel-associates.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Vassar Street Garden House",
+            "location": "Houston, TX",
+            "year": "2020",
+            "summary": "Natalye Appel + Associates Architects completed Vassar Street Garden House. The Houston house is dated 2020.",
+            "sourceUrl": "https://www.appelarchitects.com/vassar-street",
+            "image": null
+          },
+          {
+            "name": "Kirby Drive Residence",
+            "location": "Houston, TX",
+            "year": "2010",
+            "summary": "Natalye Appel + Associates Architects completed Kirby Drive Residence. The River Oaks renovation is dated 2010.",
+            "sourceUrl": "https://www.appelarchitects.com/kirby-drive-residence",
+            "image": null
+          },
+          {
+            "name": "Cohen Residence",
+            "location": "Houston, TX",
+            "year": "2009",
+            "summary": "Natalye Appel + Associates Architects completed Cohen Residence. The 2,850-square-foot Houston Heights house is dated 2009.",
+            "sourceUrl": "https://www.appelarchitects.com/cohen-house",
+            "image": null
+          }
+        ]
+      }
+    },
+    {
+      "slug": "studiomet",
+      "name": "studioMET",
+      "website": "https://www.studiomet.com/",
+      "summary": "studioMET completed Wink and BCN Residence.",
+      "office": "2500 Summer St Suite 3112, Houston, TX 77007",
+      "officeSourceUrl": "https://www.studiomet.com/",
+      "locality": "Houston",
+      "postalCode": "77007",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "studioMET completed Wink and BCN Residence.",
+        "about": "studioMET keeps an office at 2500 Summer St Suite 3112, Houston, TX 77007.",
+        "style": "studioMET completed Wink. The Houston house uses low horizontal roofs, wide overhangs, and floor-to-ceiling glazing.",
+        "services": [
+          "Architecture",
+          "Residential",
+          "Construction"
+        ],
+        "sourceUrl": "https://www.studiomet.com/",
+        "homepageScreenshot": {
+          "src": "/directory/houston-texas-studiomet.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Wink",
+            "location": "Houston, TX",
+            "year": "Year not stated",
+            "summary": "studioMET completed Wink. The Houston house uses low horizontal rooflines and a courtyard.",
+            "sourceUrl": "https://www.studiomet.com/wink/",
+            "image": null
+          },
+          {
+            "name": "BCN Residence",
+            "location": "Houston, TX",
+            "year": "Year not stated",
+            "summary": "studioMET completed BCN Residence. The 4,100-square-foot Houston house sits on an elevated foundation.",
+            "sourceUrl": "https://www.studiomet.com/bcn-residence/",
+            "image": null
+          },
+          {
+            "name": "Drexel",
+            "location": "Houston, TX",
+            "year": "Year not stated",
+            "summary": "studioMET completed Drexel. The Highland Village house uses concrete, steel, stucco, and ipe.",
+            "sourceUrl": "https://www.studiomet.com/drexel/",
+            "image": null
+          }
+        ]
+      }
     },
     {
       "slug": "mirador-group",
       "name": "Mirador Group",
       "website": "https://miradorgroup.com/",
-      "summary": "Mirador Group Principals (Houston Architecture & Interiors) is named on the practice pages. Office recorded at 5100 Westheimer Road / Bellaire Studio, Houston, TX.",
-      "office": "5100 Westheimer Road / Bellaire Studio, Houston, TX",
-      "officeSourceUrl": "https://www.linkedin.com/company/mirador-group-inc-",
+      "summary": "Mirador Group completed Giorgetti Houston and 6 Courtlandt Place.",
+      "office": "3334 Richmond Avenue, Suite 120, Houston, Texas 77098",
+      "officeSourceUrl": "https://miradorgroup.com/contact",
       "locality": "Houston",
-      "postalCode": "",
+      "postalCode": "77098",
       "registration": "Architect registration: Not verified.",
       "registrationStatus": "unverified",
       "licenseNumber": null,
-      "checked": "29 December 2026"
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "Mirador Group completed Giorgetti Houston and 6 Courtlandt Place.",
+        "about": "Mirador Group keeps an office at 3334 Richmond Avenue, Suite 120, Houston, Texas 77098.",
+        "style": "Mirador Group completed Giorgetti Houston in 2020. The 155,700-square-foot condominium includes architecture and interior design.",
+        "services": [
+          "Architecture",
+          "Interior design",
+          "Residential",
+          "Commercial"
+        ],
+        "sourceUrl": "https://miradorgroup.com/contact",
+        "homepageScreenshot": {
+          "src": "/directory/houston-texas-mirador-group.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Hawthorne Residence",
+            "location": "Houston, TX",
+            "year": "2023",
+            "summary": "Mirador Group completed Hawthorne Residence. The 1,968-square-foot Westmoreland house is recorded as completed in 2023.",
+            "sourceUrl": "https://miradorgroup.com/projects/hawthorne-residence",
+            "image": null
+          },
+          {
+            "name": "Giorgetti Houston",
+            "location": "Houston, TX",
+            "year": "2020",
+            "summary": "Mirador Group completed Giorgetti Houston. The 32-unit condominium is recorded as completed in 2020.",
+            "sourceUrl": "https://miradorgroup.com/projects/giorgetti-houston",
+            "image": null
+          },
+          {
+            "name": "6 Courtlandt Place",
+            "location": "Houston, TX",
+            "year": "2019",
+            "summary": "Mirador Group completed 6 Courtlandt Place. The 9,950-square-foot historic house is recorded as completed in 2019.",
+            "sourceUrl": "https://miradorgroup.com/projects/6-courtlandt-place",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "residential": [
+            {
+              "name": "Hawthorne Residence",
+              "location": "Houston, TX",
+              "year": "2023",
+              "summary": "Mirador Group completed Hawthorne Residence. The 1,968-square-foot Westmoreland house is recorded as completed in 2023.",
+              "sourceUrl": "https://miradorgroup.com/projects/hawthorne-residence",
+              "image": null
+            },
+            {
+              "name": "Giorgetti Houston",
+              "location": "Houston, TX",
+              "year": "2020",
+              "summary": "Mirador Group completed Giorgetti Houston. The 32-unit condominium is recorded as completed in 2020.",
+              "sourceUrl": "https://miradorgroup.com/projects/giorgetti-houston",
+              "image": null
+            },
+            {
+              "name": "6 Courtlandt Place",
+              "location": "Houston, TX",
+              "year": "2019",
+              "summary": "Mirador Group completed 6 Courtlandt Place. The 9,950-square-foot historic house is recorded as completed in 2019.",
+              "sourceUrl": "https://miradorgroup.com/projects/6-courtlandt-place",
+              "image": null
+            }
+          ],
+          "commercial": [
+            {
+              "name": "Escalante's Clear Lake",
+              "location": "Clear Lake, TX",
+              "year": "Year not stated",
+              "summary": "Mirador Group completed Escalante's Clear Lake. The restaurant includes architecture and interior design.",
+              "sourceUrl": "https://miradorgroup.com/projects/escalantes-clear-lake",
+              "image": null
+            },
+            {
+              "name": "Douglas Elliman Texas",
+              "location": "Houston, TX",
+              "year": "Year not stated",
+              "summary": "Mirador Group completed Douglas Elliman Texas. The 8,000-square-foot lease space serves as a regional headquarters.",
+              "sourceUrl": "https://miradorgroup.com/projects/douglas-elliman-texas",
+              "image": null
+            }
+          ],
+          "interior-design": [
+            {
+              "name": "Crestron Houston",
+              "location": "Houston, TX",
+              "year": "2018",
+              "summary": "Mirador Group completed Crestron Houston. The Decorative Center showroom is recorded as completed in 2018.",
+              "sourceUrl": "https://miradorgroup.com/projects/crestron-houston",
+              "image": null
+            },
+            {
+              "name": "Giorgetti Houston",
+              "location": "Houston, TX",
+              "year": "2020",
+              "summary": "Mirador Group completed Giorgetti Houston. The condominium interiors are recorded as completed in 2020.",
+              "sourceUrl": "https://miradorgroup.com/projects/giorgetti-houston",
+              "image": null
+            },
+            {
+              "name": "6 Courtlandt Place",
+              "location": "Houston, TX",
+              "year": "2019",
+              "summary": "Mirador Group completed 6 Courtlandt Place. The historic house interiors are recorded as completed in 2019.",
+              "sourceUrl": "https://miradorgroup.com/projects/6-courtlandt-place",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "ziegler-cooper-architects",
+      "name": "Ziegler Cooper Architects",
+      "website": "https://www.zieglercooper.com/",
+      "summary": "Ziegler Cooper Architects completed The Driscoll and Westchase Park II.",
+      "office": "700 Louisiana St, Houston, TX 77002",
+      "officeSourceUrl": "https://www.zieglercooper.com/",
+      "locality": "Houston",
+      "postalCode": "77002",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "Ziegler Cooper Architects completed The Driscoll and Westchase Park II.",
+        "about": "Ziegler Cooper Architects keeps an office at 700 Louisiana St, Houston, TX 77002.",
+        "style": "Ziegler Cooper Architects completed The Driscoll. The 32-story River Oaks tower combines housing and street-level retail.",
+        "services": [
+          "Architecture",
+          "Residential",
+          "Commercial",
+          "Healthcare"
+        ],
+        "sourceUrl": "https://www.zieglercooper.com/",
+        "homepageScreenshot": {
+          "src": "/directory/houston-texas-ziegler-cooper-architects.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "The Driscoll",
+            "location": "Houston, TX",
+            "year": "Year not stated",
+            "summary": "Ziegler Cooper Architects completed The Driscoll. The 32-story River Oaks tower includes 12,000 square feet of street-level retail.",
+            "sourceUrl": "https://www.zieglercooper.com/highrise-residential/the-driscoll",
+            "image": null
+          },
+          {
+            "name": "Aris Market Square",
+            "location": "Houston, TX",
+            "year": "Year not stated",
+            "summary": "Ziegler Cooper Architects completed Aris Market Square. The 32-floor Theater District tower holds 274 apartments.",
+            "sourceUrl": "https://www.zieglercooper.com/highrise-residential/aris-market-square",
+            "image": null
+          },
+          {
+            "name": "Parkside Residences",
+            "location": "Houston, TX",
+            "year": "Year not stated",
+            "summary": "Ziegler Cooper Architects completed Parkside Residences. The 42-story tower overlooks Discovery Green.",
+            "sourceUrl": "https://www.zieglercooper.com/highrise-residential/parkside-residences",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "residential": [
+            {
+              "name": "The Driscoll",
+              "location": "Houston, TX",
+              "year": "Year not stated",
+              "summary": "Ziegler Cooper Architects completed The Driscoll. The 32-story River Oaks tower includes 12,000 square feet of street-level retail.",
+              "sourceUrl": "https://www.zieglercooper.com/highrise-residential/the-driscoll",
+              "image": null
+            },
+            {
+              "name": "Aris Market Square",
+              "location": "Houston, TX",
+              "year": "Year not stated",
+              "summary": "Ziegler Cooper Architects completed Aris Market Square. The 32-floor Theater District tower holds 274 apartments.",
+              "sourceUrl": "https://www.zieglercooper.com/highrise-residential/aris-market-square",
+              "image": null
+            },
+            {
+              "name": "Parkside Residences",
+              "location": "Houston, TX",
+              "year": "Year not stated",
+              "summary": "Ziegler Cooper Architects completed Parkside Residences. The 42-story tower overlooks Discovery Green.",
+              "sourceUrl": "https://www.zieglercooper.com/highrise-residential/parkside-residences",
+              "image": null
+            }
+          ],
+          "commercial": [
+            {
+              "name": "Westchase Park II",
+              "location": "Houston, TX",
+              "year": "Year not stated",
+              "summary": "Ziegler Cooper Architects completed Westchase Park II. The 300,000-square-foot office building is the second phase of a Westchase campus.",
+              "sourceUrl": "https://www.zieglercooper.com/corporate-and-commercial-architecture/westchase-park-ii",
+              "image": null
+            },
+            {
+              "name": "Chicago Bridge & Iron Company",
+              "location": "The Woodlands, TX",
+              "year": "Year not stated",
+              "summary": "Ziegler Cooper Architects completed Chicago Bridge & Iron Company. The Woodlands campus adds a headquarters building on Lake Woodlands.",
+              "sourceUrl": "https://www.zieglercooper.com/corporate-and-commercial-architecture/chicago-bridge-amp-iron-company",
+              "image": null
+            },
+            {
+              "name": "Research Forest Lakeside 2",
+              "location": "The Woodlands, TX",
+              "year": "Year not stated",
+              "summary": "Ziegler Cooper Architects completed Research Forest Lakeside 2. The 67,896-square-foot office building is recorded as completed.",
+              "sourceUrl": "https://www.zieglercooper.com/corporate-and-commercial-architecture/research-forest-lakeside-2",
+              "image": null
+            }
+          ],
+          "healthcare": [
+            {
+              "name": "Houston Plastic Surgery Center & Clinic",
+              "location": "Houston, TX",
+              "year": "Year not stated",
+              "summary": "Ziegler Cooper Architects completed Houston Plastic Surgery Center & Clinic. The 9,700-square-foot clinic includes an outpatient surgery center.",
+              "sourceUrl": "https://www.zieglercooper.com/healthcare/houston-plastic-surgery-center",
+              "image": null
+            },
+            {
+              "name": "Retina Consultants of Texas",
+              "location": "Bellaire, TX",
+              "year": "Year not stated",
+              "summary": "Ziegler Cooper Architects completed Retina Consultants of Texas. The 17,500-square-foot Bellaire clinic includes a research department.",
+              "sourceUrl": "https://www.zieglercooper.com/healthcare/retina-consultants-bellaire",
+              "image": null
+            },
+            {
+              "name": "Whitsett Vision Group",
+              "location": "Sugar Land, TX",
+              "year": "Year not stated",
+              "summary": "Ziegler Cooper Architects completed Whitsett Vision Group. The 10,000-square-foot Sugar Land clinic includes exam rooms and a procedure room.",
+              "sourceUrl": "https://www.zieglercooper.com/healthcare/whitsett-vision",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "schaum-architects",
+      "name": "SCHAUM Architects",
+      "website": "https://www.schaumarchitects.com/",
+      "summary": "SCHAUM Architects completed Electrolit U.S. Headquarters and White Oak Music Hall.",
+      "office": "4916 Kelvin Dr #12, Houston, TX 77005",
+      "officeSourceUrl": "https://www.schaumarchitects.com/",
+      "locality": "Houston",
+      "postalCode": "77005",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "SCHAUM Architects completed Electrolit U.S. Headquarters and White Oak Music Hall.",
+        "about": "SCHAUM Architects keeps an office at 4916 Kelvin Dr #12, Houston, TX 77005.",
+        "style": "SCHAUM Architects completed Electrolit U.S. Headquarters. The Houston workplace occupies a former industrial building on Buffalo Bayou.",
+        "services": [
+          "Architecture",
+          "Commercial"
+        ],
+        "sourceUrl": "https://www.schaumarchitects.com/",
+        "homepageScreenshot": {
+          "src": "/directory/houston-texas-schaum-architects.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Electrolit U.S. Headquarters",
+            "location": "Houston, TX",
+            "year": "2025",
+            "summary": "SCHAUM Architects completed Electrolit U.S. Headquarters. The Houston workplace is recorded with the year 2025.",
+            "sourceUrl": "https://www.schaumarchitects.com/electrolit-office",
+            "image": null
+          },
+          {
+            "name": "Circle and Square",
+            "location": "Houston, TX",
+            "year": "2020",
+            "summary": "SCHAUM Architects completed Circle and Square. The northwest Houston retail building is recorded with the year 2020.",
+            "sourceUrl": "https://www.schaumarchitects.com/circle-and-square",
+            "image": null
+          },
+          {
+            "name": "White Oak Music Hall",
+            "location": "Houston, TX",
+            "year": "2017",
+            "summary": "SCHAUM Architects completed White Oak Music Hall. The Near Northside venue complex is recorded with the year 2017.",
+            "sourceUrl": "https://www.schaumarchitects.com/white-oak-music-hall",
+            "image": null
+          }
+        ]
+      }
     },
     {
       "slug": "kirksey-architecture",
       "name": "Kirksey Architecture",
       "website": "https://www.kirksey.com/",
-      "summary": "Kirksey Executive Leadership (Houston HQ) is named on the practice pages. Office recorded at 6909 Portwest Drive, Houston, TX 77024.",
-      "office": "6909 Portwest Drive, Houston, TX 77024",
+      "summary": "Kirksey Architecture completed 3009 Post Oak Tower and The Menninger Clinic.",
+      "office": "6909 Portwest Drive, Houston, Texas 77024",
       "officeSourceUrl": "https://www.kirksey.com/contact",
       "locality": "Houston",
       "postalCode": "77024",
       "registration": "Architect registration: Not verified.",
       "registrationStatus": "unverified",
       "licenseNumber": null,
-      "checked": "29 December 2026"
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "Kirksey Architecture completed 3009 Post Oak Tower and The Menninger Clinic.",
+        "about": "Kirksey Architecture keeps a Houston office at 6909 Portwest Drive, Houston, Texas 77024.",
+        "style": "Kirksey Architecture completed 3009 Post Oak Tower and Garage. The 20-story Galleria office building is certified LEED Platinum.",
+        "services": [
+          "Architecture",
+          "Commercial",
+          "Healthcare",
+          "Education"
+        ],
+        "sourceUrl": "https://www.kirksey.com/contact",
+        "homepageScreenshot": {
+          "src": "/directory/houston-texas-kirksey-architecture.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "3009 Post Oak Tower & Garage",
+            "location": "Houston, TX",
+            "year": "Year not stated",
+            "summary": "Kirksey Architecture completed 3009 Post Oak Tower and Garage. The 305,000-square-foot Galleria office building is certified LEED Platinum.",
+            "sourceUrl": "https://www.kirksey.com/projects/3009-post-oak-tower-garage",
+            "image": null
+          },
+          {
+            "name": "Energy Center 3, 4, 5",
+            "location": "Houston, TX",
+            "year": "2016",
+            "summary": "Kirksey Architecture completed Energy Center 3, 4, and 5. Energy Center Five was completed in early 2016.",
+            "sourceUrl": "https://www.kirksey.com/projects/energy-center-3-4-5",
+            "image": null
+          },
+          {
+            "name": "CityCentre Six",
+            "location": "Houston, TX",
+            "year": "Year not stated",
+            "summary": "Kirksey Architecture completed CityCentre Six. The 19-story office tower sits in the CityCentre district.",
+            "sourceUrl": "https://www.kirksey.com/projects/citycentre-six",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "commercial": [
+            {
+              "name": "3009 Post Oak Tower & Garage",
+              "location": "Houston, TX",
+              "year": "Year not stated",
+              "summary": "Kirksey Architecture completed 3009 Post Oak Tower and Garage. The 305,000-square-foot Galleria office building is certified LEED Platinum.",
+              "sourceUrl": "https://www.kirksey.com/projects/3009-post-oak-tower-garage",
+              "image": null
+            },
+            {
+              "name": "Energy Center 3, 4, 5",
+              "location": "Houston, TX",
+              "year": "2016",
+              "summary": "Kirksey Architecture completed Energy Center 3, 4, and 5. Energy Center Five was completed in early 2016.",
+              "sourceUrl": "https://www.kirksey.com/projects/energy-center-3-4-5",
+              "image": null
+            },
+            {
+              "name": "CityCentre Six",
+              "location": "Houston, TX",
+              "year": "Year not stated",
+              "summary": "Kirksey Architecture completed CityCentre Six. The 19-story office tower sits in the CityCentre district.",
+              "sourceUrl": "https://www.kirksey.com/projects/citycentre-six",
+              "image": null
+            }
+          ],
+          "healthcare": [
+            {
+              "name": "The Menninger Clinic",
+              "location": "Houston, TX",
+              "year": "Year not stated",
+              "summary": "Kirksey Architecture completed The Menninger Clinic. The campus includes a psychiatric hospital southwest of the Texas Medical Center.",
+              "sourceUrl": "https://www.kirksey.com/projects/the-menninger-clinic",
+              "image": null
+            },
+            {
+              "name": "Harris County Riverside Hospital Restoration",
+              "location": "Houston, TX",
+              "year": "Year not stated",
+              "summary": "Kirksey Architecture completed Harris County Riverside Hospital Restoration. The Third Ward building again serves as a community health hub.",
+              "sourceUrl": "https://www.kirksey.com/projects/harris-county-riverside-hospital-restoration",
+              "image": null
+            },
+            {
+              "name": "Baylor College of Medicine, Jamail Specialty Care Center",
+              "location": "Houston, TX",
+              "year": "Year not stated",
+              "summary": "Kirksey Architecture completed Jamail Specialty Care Center. The 158,000-square-foot building holds outpatient clinics and surgery.",
+              "sourceUrl": "https://www.kirksey.com/projects/baylor-college-of-medicine-jamail-specialty-center",
+              "image": null
+            }
+          ],
+          "education-civic": [
+            {
+              "name": "UTHealth Houston School of Public Health",
+              "location": "Houston, TX",
+              "year": "Year not stated",
+              "summary": "Kirksey Architecture completed UTHealth Houston School of Public Health with SmithGroup. The 10-story building serves the School of Public Health.",
+              "sourceUrl": "https://www.kirksey.com/portfolio/projects/uthealth-houston-school-of-public-health",
+              "image": null
+            },
+            {
+              "name": "Houston Independent School District, Milby High School",
+              "location": "Houston, TX",
+              "year": "Year not stated",
+              "summary": "Kirksey Architecture completed Milby High School. The project renovates the 1926 building and adds 240,000 square feet.",
+              "sourceUrl": "https://www.kirksey.com/projects/houston-independent-school-district-milby-high-school",
+              "image": null
+            },
+            {
+              "name": "Yellowstone Schools Expansion",
+              "location": "Houston, TX",
+              "year": "Year not stated",
+              "summary": "Kirksey Architecture completed Yellowstone Schools Expansion. The Third Ward upper school includes classrooms, labs, and a library.",
+              "sourceUrl": "https://www.kirksey.com/projects/yellowstone-schools-expansion",
+              "image": null
+            }
+          ]
+        }
+      }
     },
     {
-      "slug": "jackson-ryan-architects",
-      "name": "Jackson & Ryan Architects",
-      "website": "https://www.jacksonryan.com/",
-      "summary": "Jackson & Ryan Principals (Rice Village Studio) is named on the practice pages. Office recorded at 2370 Rice Boulevard, Suite 210, Houston, TX 77005.",
-      "office": "2370 Rice Boulevard, Suite 210, Houston, TX 77005",
-      "officeSourceUrl": "https://engineerwarehouse.com/pages/best-architecture-firms-houston",
+      "slug": "kendall-heaton-associates",
+      "name": "Kendall/Heaton Associates",
+      "website": "https://www.kendall-heaton.com/",
+      "summary": "Kendall/Heaton Associates completed 1550 on the Green and 609 Main.",
+      "office": "3050 Post Oak Blvd Suite 1000, Houston, TX 77056",
+      "officeSourceUrl": "https://www.kendall-heaton.com/contact/",
       "locality": "Houston",
-      "postalCode": "77005",
+      "postalCode": "77056",
       "registration": "Architect registration: Not verified.",
       "registrationStatus": "unverified",
       "licenseNumber": null,
-      "checked": "29 December 2026"
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "Kendall/Heaton Associates completed 1550 on the Green and 609 Main.",
+        "about": "Kendall/Heaton Associates keeps an office at 3050 Post Oak Blvd Suite 1000, Houston, TX 77056.",
+        "style": "Kendall/Heaton Associates completed 1550 on the Green in 2024. The 28-story office tower faces Discovery Green.",
+        "services": [
+          "Architecture",
+          "Commercial"
+        ],
+        "sourceUrl": "https://www.kendall-heaton.com/contact/",
+        "projects": [
+          {
+            "name": "1550 on the Green",
+            "location": "Houston, TX",
+            "year": "2024",
+            "summary": "Kendall/Heaton Associates completed 1550 on the Green. The 677,000-square-foot office tower is recorded with the year 2024.",
+            "sourceUrl": "https://www.kendall-heaton.com/projects/1550-on-the-green-block-250/",
+            "image": null
+          },
+          {
+            "name": "Texas Tower",
+            "location": "Houston, TX",
+            "year": "2021",
+            "summary": "Kendall/Heaton Associates completed Texas Tower. The 47-story downtown office tower is recorded with the year 2021.",
+            "sourceUrl": "https://www.kendall-heaton.com/projects/texas-tower/",
+            "image": null
+          },
+          {
+            "name": "609 Main",
+            "location": "Houston, TX",
+            "year": "2017",
+            "summary": "Kendall/Heaton Associates completed 609 Main. The 48-story downtown office tower is recorded with the year 2017.",
+            "sourceUrl": "https://www.kendall-heaton.com/projects/609-main/",
+            "image": null
+          }
+        ],
+        "homepageScreenshot": {
+          "src": "/directory/houston-texas-kendall-heaton-associates.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        }
+      }
     },
     {
-      "slug": "heitkamp-swift-architects",
-      "name": "Heitkamp Swift Architects",
-      "website": "https://www.heitkampswift.com/",
-      "summary": "Mark Heitkamp, AIA and Allen Swift, RA (Principals) are named on the practice pages. Office recorded at 1165 Brittmoore Road, Houston, TX 77043.",
-      "office": "1165 Brittmoore Road, Houston, TX 77043",
-      "officeSourceUrl": "https://www.zoominfo.com/c/heitkamp-swift-architects/348725238",
+      "slug": "pgal",
+      "name": "PGAL",
+      "website": "https://www.pgal.com/",
+      "summary": "PGAL completed Galaxy Aviation and Granite Briarpark Office Building.",
+      "office": "3131 Briarpark Drive Suite 200, Houston, Texas 77042",
+      "officeSourceUrl": "https://www.pgal.com/locations/",
       "locality": "Houston",
-      "postalCode": "77043",
+      "postalCode": "77042",
       "registration": "Architect registration: Not verified.",
       "registrationStatus": "unverified",
       "licenseNumber": null,
-      "checked": "29 December 2026"
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "PGAL completed Galaxy Aviation and Granite Briarpark Office Building.",
+        "about": "PGAL keeps its headquarters at 3131 Briarpark Drive Suite 200, Houston, Texas 77042.",
+        "style": "PGAL completed Granite Briarpark Office Building in 2014. The 12-story Westchase office building is certified LEED Gold.",
+        "services": [
+          "Architecture",
+          "Interior design",
+          "Commercial",
+          "Education"
+        ],
+        "sourceUrl": "https://www.pgal.com/locations/",
+        "homepageScreenshot": {
+          "src": "/directory/houston-texas-pgal.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Granite Briarpark Office Building",
+            "location": "Houston, TX",
+            "year": "2014",
+            "summary": "PGAL completed Granite Briarpark Office Building. The 12-story Westchase office building is recorded as completed in 2014.",
+            "sourceUrl": "https://www.pgal.com/portfolio/granite-briarpark-office-building/",
+            "image": null
+          },
+          {
+            "name": "Briarpark Green Office Complex",
+            "location": "Houston, TX",
+            "year": "2009",
+            "summary": "PGAL completed Briarpark Green Office Complex. The 70,000-square-foot office complex is recorded as completed in 2009.",
+            "sourceUrl": "https://www.pgal.com/portfolio/briarpark-green-office-complex/",
+            "image": null
+          },
+          {
+            "name": "Galaxy Aviation Fixed Base Operator and Hangar Facility",
+            "location": "Houston, TX",
+            "year": "2019",
+            "summary": "PGAL completed Galaxy Aviation Fixed Base Operator and Hangar Facility. The Hobby Airport terminal is recorded as completed in 2019.",
+            "sourceUrl": "https://www.pgal.com/portfolio/galaxy-aviation-fixed-base-operator-hangar-facility-at-william-p-hobby-airport-hou/",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "commercial": [
+            {
+              "name": "Granite Briarpark Office Building",
+              "location": "Houston, TX",
+              "year": "2014",
+              "summary": "PGAL completed Granite Briarpark Office Building. The 12-story Westchase office building is recorded as completed in 2014.",
+              "sourceUrl": "https://www.pgal.com/portfolio/granite-briarpark-office-building/",
+              "image": null
+            },
+            {
+              "name": "Briarpark Green Office Complex",
+              "location": "Houston, TX",
+              "year": "2009",
+              "summary": "PGAL completed Briarpark Green Office Complex. The 70,000-square-foot office complex is recorded as completed in 2009.",
+              "sourceUrl": "https://www.pgal.com/portfolio/briarpark-green-office-complex/",
+              "image": null
+            },
+            {
+              "name": "Galaxy Aviation Fixed Base Operator and Hangar Facility",
+              "location": "Houston, TX",
+              "year": "2019",
+              "summary": "PGAL completed Galaxy Aviation Fixed Base Operator and Hangar Facility. The Hobby Airport terminal is recorded as completed in 2019.",
+              "sourceUrl": "https://www.pgal.com/portfolio/galaxy-aviation-fixed-base-operator-hangar-facility-at-william-p-hobby-airport-hou/",
+              "image": null
+            }
+          ],
+          "interior-design": [
+            {
+              "name": "Manhattan Construction Office Build-Out",
+              "location": "Houston, TX",
+              "year": "2024",
+              "summary": "PGAL completed Manhattan Construction Office Build-Out. The 13,600-square-foot Houston office is recorded as completed in 2024.",
+              "sourceUrl": "https://www.pgal.com/portfolio/manhattan-construction-office-build-out/",
+              "image": null
+            },
+            {
+              "name": "WeWork 2700 Post Oak Boulevard",
+              "location": "Houston, TX",
+              "year": "2017",
+              "summary": "PGAL completed WeWork 2700 Post Oak Boulevard. The 54,760-square-foot Uptown office is recorded as completed in 2017.",
+              "sourceUrl": "https://www.pgal.com/portfolio/wework-2700-post-oak-boulevard/",
+              "image": null
+            },
+            {
+              "name": "Galaxy Aviation Fixed Base Operator and Hangar Facility",
+              "location": "Houston, TX",
+              "year": "2019",
+              "summary": "PGAL completed Galaxy Aviation Fixed Base Operator and Hangar Facility. The terminal interiors are recorded as completed in 2019.",
+              "sourceUrl": "https://www.pgal.com/portfolio/galaxy-aviation-fixed-base-operator-hangar-facility-at-william-p-hobby-airport-hou/",
+              "image": null
+            }
+          ],
+          "education-civic": [
+            {
+              "name": "Harris County Civil Courthouse",
+              "location": "Houston, TX",
+              "year": "2008",
+              "summary": "PGAL completed Harris County Civil Courthouse. The 17-story downtown courthouse is recorded as completed in 2008.",
+              "sourceUrl": "https://www.pgal.com/portfolio/harris-county-civil-courthouse/",
+              "image": null
+            },
+            {
+              "name": "Harris County 1910 Courthouse",
+              "location": "Houston, TX",
+              "year": "2012",
+              "summary": "PGAL completed Harris County 1910 Courthouse. The restored courthouse is recorded as completed in 2012.",
+              "sourceUrl": "https://www.pgal.com/portfolio/harris-county-1910-courthouse/",
+              "image": null
+            },
+            {
+              "name": "Rice University Martel, Jones, and Brown Colleges",
+              "location": "Houston, TX",
+              "year": "2005",
+              "summary": "PGAL completed Rice University Martel, Jones, and Brown Colleges. The residential college complex is recorded as completed in 2005.",
+              "sourceUrl": "https://www.pgal.com/portfolio/rice-university-martel-jones-brown-colleges/",
+              "image": null
+            }
+          ]
+        }
+      }
     },
     {
-      "slug": "shepley-bulfinch-houston",
-      "name": "Shepley Bulfinch (Houston)",
-      "website": "https://shepleybulfinch.com/location/houston/",
-      "summary": "Shepley Bulfinch Houston Studio Leadership is named on the practice pages. Office recorded at Houston Studio (Texas Medical Center / Downtown), Houston, TX.",
-      "office": "Houston Studio (Texas Medical Center / Downtown), Houston, TX",
-      "officeSourceUrl": "https://shepleybulfinch.com/location/houston/",
+      "slug": "powers-brown-architecture",
+      "name": "Powers Brown Architecture",
+      "website": "https://www.powersbrown.com/",
+      "summary": "Powers Brown Architecture completed Westgate and Bayou Place II.",
+      "office": "600 N. Shepherd Dr, Suite 350, Houston, TX 77007",
+      "officeSourceUrl": "https://www.powersbrown.com/locations",
       "locality": "Houston",
-      "postalCode": "",
+      "postalCode": "77007",
       "registration": "Architect registration: Not verified.",
       "registrationStatus": "unverified",
       "licenseNumber": null,
-      "checked": "29 December 2026"
-    },
-    {
-      "slug": "perkins-will-houston",
-      "name": "Perkins&Will (Houston)",
-      "website": "https://perkinswill.com/studio/houston/",
-      "summary": "Perkins&Will Houston Studio Leadership is named on the practice pages. Office recorded at 1001 McKinney Street, 19th Floor, Houston, TX 77002.",
-      "office": "1001 McKinney Street, 19th Floor, Houston, TX 77002",
-      "officeSourceUrl": "https://perkinswill.com/studio/houston/",
-      "locality": "Houston",
-      "postalCode": "77002",
-      "registration": "Architect registration: Not verified.",
-      "registrationStatus": "unverified",
-      "licenseNumber": null,
-      "checked": "29 December 2026"
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "Powers Brown Architecture completed Westgate and Bayou Place II.",
+        "about": "Powers Brown Architecture keeps a Houston office at 600 N. Shepherd Dr, Suite 350, Houston, TX 77007.",
+        "style": "Powers Brown Architecture completed Westgate. The three office buildings total about 700,000 square feet.",
+        "services": [
+          "Architecture",
+          "Commercial"
+        ],
+        "sourceUrl": "https://www.powersbrown.com/locations",
+        "homepageScreenshot": {
+          "src": "/directory/houston-texas-powers-brown-architecture.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Westgate",
+            "location": "Houston, TX",
+            "year": "Year not stated",
+            "summary": "Powers Brown Architecture completed Westgate. The three office buildings were completed in 14 months.",
+            "sourceUrl": "https://www.powersbrown.com/projects/commercial-3/value-office-2/westgate",
+            "image": null
+          },
+          {
+            "name": "Bayou Place II",
+            "location": "Houston, TX",
+            "year": "Year not stated",
+            "summary": "Powers Brown Architecture completed Bayou Place II. The downtown renovation provides about 135,000 square feet of loft office space.",
+            "sourceUrl": "https://www.powersbrown.com/projects/commercial-3/adaptive-reuse/bayou-place-ii",
+            "image": null
+          },
+          {
+            "name": "Greenhouse Phase I",
+            "location": "Houston, TX",
+            "year": "Year not stated",
+            "summary": "Powers Brown Architecture completed Greenhouse Phase I. The 203,221-square-foot Energy Corridor office building is certified LEED Silver.",
+            "sourceUrl": "https://powersbrown.com/projects/commercial-3/value-office-2/greenhouse-phase-i",
+            "image": null
+          }
+        ]
+      }
     },
     {
       "slug": "hok-houston",
       "name": "HOK (Houston)",
       "website": "https://www.hok.com/studios/houston/",
-      "summary": "HOK Houston Studio Leadership is named on the practice pages. Office recorded at 3200 Southwest Freeway, Suite 900, Houston, TX 77027.",
-      "office": "3200 Southwest Freeway, Suite 900, Houston, TX 77027",
+      "summary": "HOK completed Phillips 66 Headquarters and JLL Houston Headquarters.",
+      "office": "3200 Southwest Freeway Suite 900, Houston, Texas 77027",
       "officeSourceUrl": "https://www.hok.com/studios/houston/",
       "locality": "Houston",
       "postalCode": "77027",
       "registration": "Architect registration: Not verified.",
       "registrationStatus": "unverified",
       "licenseNumber": null,
-      "checked": "29 December 2026"
-    },
-    {
-      "slug": "hdr-houston",
-      "name": "HDR (Houston)",
-      "website": "https://www.hdrinc.com/ca/locations/US/Texas/Houston",
-      "summary": "HDR Houston Architecture Leadership is named on the practice pages. Office recorded at 4828 Loop Central Drive, Suite 700, Houston, TX 77081.",
-      "office": "4828 Loop Central Drive, Suite 700, Houston, TX 77081",
-      "officeSourceUrl": "https://www.hdrinc.com/ca/locations/US/Texas/Houston",
-      "locality": "Houston",
-      "postalCode": "77081",
-      "registration": "Architect registration: Not verified.",
-      "registrationStatus": "unverified",
-      "licenseNumber": null,
-      "checked": "29 December 2026"
-    },
-    {
-      "slug": "bsa-lifestructures-houston",
-      "name": "BSA LifeStructures (Houston)",
-      "website": "https://www.bsadesign.com/healthcare-architecture-firm-in-houston/",
-      "summary": "BSA LifeStructures Houston Studio Leadership is named on the practice pages. Office recorded at Houston Studio, Houston, TX.",
-      "office": "Houston Studio, Houston, TX",
-      "officeSourceUrl": "https://www.bsadesign.com/article/bsa-expands-its-presence-with-new-houston-studio/",
-      "locality": "Houston",
-      "postalCode": "",
-      "registration": "Architect registration: Not verified.",
-      "registrationStatus": "unverified",
-      "licenseNumber": null,
-      "checked": "29 December 2026"
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "National",
+        "hook": "HOK completed Phillips 66 Headquarters and JLL Houston Headquarters.",
+        "about": "HOK keeps a Houston office at 3200 Southwest Freeway Suite 900, Houston, Texas 77027.",
+        "style": "HOK completed Phillips 66 Headquarters. The Houston campus opened in 2016.",
+        "services": [
+          "Architecture",
+          "Interior design",
+          "Commercial"
+        ],
+        "sourceUrl": "https://www.hok.com/studios/houston/",
+        "homepageScreenshot": {
+          "src": "/directory/houston-texas-hok-houston.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Phillips 66 Headquarters",
+            "location": "Houston, TX",
+            "year": "2016",
+            "summary": "HOK completed Phillips 66 Headquarters. The Houston campus opened in 2016.",
+            "sourceUrl": "https://www.hok.com/projects/view/phillips-66-headquarters/",
+            "image": null
+          },
+          {
+            "name": "Shell Woodcreek Campus",
+            "location": "Houston, TX",
+            "year": "Year not stated",
+            "summary": "HOK completed Shell Woodcreek Campus. The Energy Corridor campus includes five office buildings.",
+            "sourceUrl": "https://www.hok.com/projects/view/shell-woodcreek-campus/",
+            "image": null
+          },
+          {
+            "name": "BP Center for High-Performance Computing",
+            "location": "Houston, TX",
+            "year": "Year not stated",
+            "summary": "HOK completed BP Center for High-Performance Computing. The 110,000-square-foot Energy Corridor building houses a commercial supercomputer.",
+            "sourceUrl": "https://www.hok.com/projects/view/bp-center-for-high-performance-computing/",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "commercial": [
+            {
+              "name": "Phillips 66 Headquarters",
+              "location": "Houston, TX",
+              "year": "2016",
+              "summary": "HOK completed Phillips 66 Headquarters. The Houston campus opened in 2016.",
+              "sourceUrl": "https://www.hok.com/projects/view/phillips-66-headquarters/",
+              "image": null
+            },
+            {
+              "name": "Shell Woodcreek Campus",
+              "location": "Houston, TX",
+              "year": "Year not stated",
+              "summary": "HOK completed Shell Woodcreek Campus. The Energy Corridor campus includes five office buildings.",
+              "sourceUrl": "https://www.hok.com/projects/view/shell-woodcreek-campus/",
+              "image": null
+            },
+            {
+              "name": "BP Center for High-Performance Computing",
+              "location": "Houston, TX",
+              "year": "Year not stated",
+              "summary": "HOK completed BP Center for High-Performance Computing. The 110,000-square-foot Energy Corridor building houses a commercial supercomputer.",
+              "sourceUrl": "https://www.hok.com/projects/view/bp-center-for-high-performance-computing/",
+              "image": null
+            }
+          ],
+          "interior-design": [
+            {
+              "name": "JLL Houston Headquarters",
+              "location": "Houston, TX",
+              "year": "Year not stated",
+              "summary": "HOK completed JLL Houston Headquarters. The 82,000-square-foot Galleria workplace occupies three floors.",
+              "sourceUrl": "https://www.hok.com/projects/view/jll-houston-headquarters/",
+              "image": null
+            },
+            {
+              "name": "Confidential Corporate Office",
+              "location": "Houston, TX",
+              "year": "Year not stated",
+              "summary": "HOK completed Confidential Corporate Office. The 53,000-square-foot downtown workplace occupies three floors.",
+              "sourceUrl": "https://www.hok.com/projects/view/confidential-corporate-office/",
+              "image": null
+            }
+          ]
+        }
+      }
     },
     {
       "slug": "gensler-houston",
       "name": "Gensler (Houston)",
       "website": "https://www.gensler.com/offices/houston",
-      "summary": "Gensler Houston Office Leadership is named on the practice pages. Office recorded at 909 Fannin Street, 2 Houston Center, Houston, TX 77010.",
-      "office": "909 Fannin Street, 2 Houston Center, Houston, TX 77010",
+      "summary": "Gensler completed Apache Headquarters and Gensler Houston.",
+      "office": "2 Houston Center, 909 Fannin Street, Suite 200, Houston, TX 77010",
       "officeSourceUrl": "https://www.gensler.com/offices/houston",
       "locality": "Houston",
       "postalCode": "77010",
       "registration": "Architect registration: Not verified.",
       "registrationStatus": "unverified",
       "licenseNumber": null,
-      "checked": "29 December 2026"
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "National",
+        "hook": "Gensler completed Apache Headquarters and Gensler Houston.",
+        "about": "Gensler keeps a Houston office at 2 Houston Center, 909 Fannin Street, Suite 200, Houston, TX 77010.",
+        "style": "Gensler completed Apache Headquarters. The 350,000-square-foot Houston headquarters occupies 14 floors.",
+        "services": [
+          "Architecture",
+          "Interior design",
+          "Commercial",
+          "Education"
+        ],
+        "sourceUrl": "https://www.gensler.com/offices/houston",
+        "homepageScreenshot": {
+          "src": "/directory/houston-texas-gensler-houston.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Apache Headquarters",
+            "location": "Houston, TX",
+            "year": "Year not stated",
+            "summary": "Gensler completed Apache Headquarters. The 350,000-square-foot Houston headquarters occupies 14 floors.",
+            "sourceUrl": "https://www.gensler.com/projects/apache-headquarters",
+            "image": null
+          },
+          {
+            "name": "Paul Hastings Houston",
+            "location": "Houston, TX",
+            "year": "Year not stated",
+            "summary": "Gensler completed Paul Hastings Houston. The 38,000-square-foot law office is an activity-based workplace.",
+            "sourceUrl": "https://www.gensler.com/projects/paul-hastings-houston",
+            "image": null
+          },
+          {
+            "name": "Gensler Houston",
+            "location": "Houston, TX",
+            "year": "Year not stated",
+            "summary": "Gensler completed Gensler Houston. The 46,000-square-foot office occupies two floors of 2 Houston Center.",
+            "sourceUrl": "https://www.gensler.com/projects/gensler-houston",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "commercial": [
+            {
+              "name": "Apache Headquarters",
+              "location": "Houston, TX",
+              "year": "Year not stated",
+              "summary": "Gensler completed Apache Headquarters. The 350,000-square-foot Houston headquarters occupies 14 floors.",
+              "sourceUrl": "https://www.gensler.com/projects/apache-headquarters",
+              "image": null
+            },
+            {
+              "name": "Paul Hastings Houston",
+              "location": "Houston, TX",
+              "year": "Year not stated",
+              "summary": "Gensler completed Paul Hastings Houston. The 38,000-square-foot law office is an activity-based workplace.",
+              "sourceUrl": "https://www.gensler.com/projects/paul-hastings-houston",
+              "image": null
+            },
+            {
+              "name": "Gensler Houston",
+              "location": "Houston, TX",
+              "year": "Year not stated",
+              "summary": "Gensler completed Gensler Houston. The 46,000-square-foot office occupies two floors of 2 Houston Center.",
+              "sourceUrl": "https://www.gensler.com/projects/gensler-houston",
+              "image": null
+            }
+          ],
+          "interior-design": [
+            {
+              "name": "Gensler Houston",
+              "location": "Houston, TX",
+              "year": "Year not stated",
+              "summary": "Gensler completed Gensler Houston. The 46,000-square-foot office occupies two floors of 2 Houston Center.",
+              "sourceUrl": "https://www.gensler.com/projects/gensler-houston",
+              "image": null
+            },
+            {
+              "name": "Paul Hastings Houston",
+              "location": "Houston, TX",
+              "year": "Year not stated",
+              "summary": "Gensler completed Paul Hastings Houston. The 38,000-square-foot law office is an activity-based workplace.",
+              "sourceUrl": "https://www.gensler.com/projects/paul-hastings-houston",
+              "image": null
+            },
+            {
+              "name": "Apache Headquarters",
+              "location": "Houston, TX",
+              "year": "Year not stated",
+              "summary": "Gensler completed Apache Headquarters. The 350,000-square-foot Houston headquarters occupies 14 floors.",
+              "sourceUrl": "https://www.gensler.com/projects/apache-headquarters",
+              "image": null
+            }
+          ],
+          "education-civic": [
+            {
+              "name": "San Jacinto College, Lee Davis Library",
+              "location": "Pasadena, TX",
+              "year": "Year not stated",
+              "summary": "Gensler completed San Jacinto College, Lee Davis Library. The Pasadena library renovation adds classrooms and a tutoring center.",
+              "sourceUrl": "https://www.gensler.com/projects/san-jacinto-college-lee-davis-library",
+              "image": null
+            },
+            {
+              "name": "Lone Star College Cy-Fair Health Science Center",
+              "location": "Cypress, TX",
+              "year": "Year not stated",
+              "summary": "Gensler completed Lone Star College Cy-Fair Health Science Center. The 98,000-square-foot Cypress building holds classrooms and teaching labs.",
+              "sourceUrl": "https://www.gensler.com/projects/lone-star-college-cy-fair-health-science-center",
+              "image": null
+            },
+            {
+              "name": "The Post Oak School",
+              "location": "Houston, TX",
+              "year": "Year not stated",
+              "summary": "Gensler completed The Post Oak School. The Houston Montessori school remodel followed a master plan for two campuses.",
+              "sourceUrl": "https://www.gensler.com/projects/the-post-oak-school",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "perkins-will-houston",
+      "name": "Perkins&Will (Houston)",
+      "website": "https://perkinswill.com/studio/houston/",
+      "summary": "Perkins&Will completed Winstead and John S. Dunn Behavioral Sciences Center.",
+      "office": "1001 McKinney Street, 19th Floor, Houston, Texas 77002",
+      "officeSourceUrl": "https://perkinswill.com/studio/houston/",
+      "locality": "Houston",
+      "postalCode": "77002",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "National",
+        "hook": "Perkins&Will completed Winstead and John S. Dunn Behavioral Sciences Center.",
+        "about": "Perkins&Will keeps a Houston office at 1001 McKinney Street, 19th Floor, Houston, Texas 77002.",
+        "style": "Perkins&Will completed Winstead in 2017. The downtown Houston law office consolidates four floors into 2.5 floors.",
+        "services": [
+          "Architecture",
+          "Interior design",
+          "Healthcare",
+          "Education"
+        ],
+        "sourceUrl": "https://perkinswill.com/studio/houston/",
+        "projects": [
+          {
+            "name": "Confidential Law Firm",
+            "location": "Houston, TX",
+            "year": "2024",
+            "summary": "Perkins&Will completed Confidential Law Firm. The 11,025-square-foot Houston office renovation is recorded as completed in 2024.",
+            "sourceUrl": "https://perkinswill.com/project/confidential-law-firm/",
+            "image": null
+          },
+          {
+            "name": "Winstead",
+            "location": "Houston, TX",
+            "year": "2017",
+            "summary": "Perkins&Will completed Winstead. The 54,710-square-foot downtown Houston office is recorded as completed in 2017.",
+            "sourceUrl": "https://perkinswill.com/project/winstead/",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "interior-design": [
+            {
+              "name": "Confidential Law Firm",
+              "location": "Houston, TX",
+              "year": "2024",
+              "summary": "Perkins&Will completed Confidential Law Firm. The 11,025-square-foot Houston office renovation is recorded as completed in 2024.",
+              "sourceUrl": "https://perkinswill.com/project/confidential-law-firm/",
+              "image": null
+            },
+            {
+              "name": "Winstead",
+              "location": "Houston, TX",
+              "year": "2017",
+              "summary": "Perkins&Will completed Winstead. The 54,710-square-foot downtown Houston office is recorded as completed in 2017.",
+              "sourceUrl": "https://perkinswill.com/project/winstead/",
+              "image": null
+            }
+          ],
+          "healthcare": [
+            {
+              "name": "John S. Dunn Behavioral Sciences Center",
+              "location": "Houston, TX",
+              "year": "2021",
+              "summary": "Perkins&Will completed John S. Dunn Behavioral Sciences Center. The 220,000-square-foot UTHealth facility is recorded as completed in 2021.",
+              "sourceUrl": "https://perkinswill.com/project/john-s-dunn-behavioral-sciences-center/",
+              "image": null
+            },
+            {
+              "name": "Jan and Dan Duncan Neurological Research Institute",
+              "location": "Houston, TX",
+              "year": "2010",
+              "summary": "Perkins&Will completed Jan and Dan Duncan Neurological Research Institute. The 400,000-square-foot Texas Children's facility is recorded as completed in 2010.",
+              "sourceUrl": "https://perkinswill.com/project/jan-and-dan-duncan-neurological-research-institute/",
+              "image": null
+            },
+            {
+              "name": "Hope Lodge Houston",
+              "location": "Houston, TX",
+              "year": "2019",
+              "summary": "Perkins&Will completed Hope Lodge Houston. The 64,000-square-foot lodging for cancer patients is recorded as completed in 2019.",
+              "sourceUrl": "https://perkinswill.com/project/hope-lodge-houston/",
+              "image": null
+            }
+          ],
+          "education-civic": [
+            {
+              "name": "University of Houston RAD Center",
+              "location": "Houston, TX",
+              "year": "2024",
+              "summary": "Perkins&Will completed University of Houston RAD Center. The 56,000-square-foot mass timber dining center is recorded as completed in 2024.",
+              "sourceUrl": "https://perkinswill.com/project/the-rad-center/",
+              "image": null
+            },
+            {
+              "name": "Alice McKean Young Neighborhood Library",
+              "location": "Houston, TX",
+              "year": "2016",
+              "summary": "Perkins&Will completed Alice McKean Young Neighborhood Library. The 16,000-square-foot Houston library is recorded as completed in 2016.",
+              "sourceUrl": "https://perkinswill.com/project/alice-mckean-young-neighborhood-library/",
+              "image": null
+            }
+          ]
+        }
+      }
     },
     {
       "slug": "rottet-studio",
       "name": "Rottet Studio",
       "website": "https://www.rottetstudio.com/",
-      "summary": "Lauren Rottet, FAIA (Founding Principal) is named on the practice pages. Office recorded at 65 Briar Hollow Lane, Houston, TX 77027.",
+      "summary": "Rottet Studio completed Hotel Alessandra and Kirkland and Ellis Houston.",
       "office": "65 Briar Hollow Lane, Houston, TX 77027",
       "officeSourceUrl": "https://www.rottetstudio.com/locations",
       "locality": "Houston",
@@ -224,203 +1676,1011 @@
       "registration": "Architect registration: Not verified.",
       "registrationStatus": "unverified",
       "licenseNumber": null,
-      "checked": "29 December 2026"
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "Rottet Studio completed Hotel Alessandra and Kirkland and Ellis Houston.",
+        "about": "Rottet Studio keeps a Houston office at 65 Briar Hollow Lane, Houston, TX 77027.",
+        "style": "Rottet Studio completed Hotel Alessandra. The Houston hotel interior is recorded on a dedicated project page.",
+        "services": [
+          "Architecture",
+          "Interior design"
+        ],
+        "sourceUrl": "https://www.rottetstudio.com/locations",
+        "homepageScreenshot": {
+          "src": "/directory/houston-texas-rottet-studio.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Hotel Alessandra",
+            "location": "Houston, TX",
+            "year": "Year not stated",
+            "summary": "Rottet Studio completed Hotel Alessandra. The Houston hotel interior is recorded on a dedicated project page.",
+            "sourceUrl": "https://www.rottetstudio.com/interiors-hotelalessandra",
+            "image": null
+          },
+          {
+            "name": "Kirkland & Ellis Houston",
+            "location": "Houston, TX",
+            "year": "Year not stated",
+            "summary": "Rottet Studio completed Kirkland and Ellis Houston. The Houston office interior is recorded on a dedicated project page.",
+            "sourceUrl": "https://www.rottetstudio.com/interiors-kirklandellis-houston",
+            "image": null
+          },
+          {
+            "name": "Toyota Center",
+            "location": "Houston, TX",
+            "year": "Year not stated",
+            "summary": "Rottet Studio completed Toyota Center. The Houston arena interior is recorded on a dedicated project page.",
+            "sourceUrl": "https://www.rottetstudio.com/interiors-toyotacenter",
+            "image": null
+          }
+        ]
+      }
     },
     {
       "slug": "nina-magon-studio",
       "name": "Nina Magon Studio",
       "website": "https://ninamagon.com/",
-      "summary": "Nina Magon (Founder & Principal) is named on the practice pages. Office recorded at Houston Headquarters, Houston, TX.",
-      "office": "Houston Headquarters, Houston, TX",
-      "officeSourceUrl": "https://ninamagon.com/about/",
+      "summary": "Nina Magon Studio completed Marlowe and Stablewood.",
+      "office": "1240 Blalock Suite 105, Houston, TX 77055",
+      "officeSourceUrl": "https://ninamagon.com/contact",
       "locality": "Houston",
-      "postalCode": "",
+      "postalCode": "77055",
       "registration": "Architect registration: Not verified.",
       "registrationStatus": "unverified",
       "licenseNumber": null,
-      "checked": "29 December 2026"
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "Nina Magon Studio completed Marlowe and Stablewood.",
+        "about": "Nina Magon Studio keeps an office at 1240 Blalock Suite 105, Houston, TX 77055. Nina Magon is named as founder and principal.",
+        "style": "Nina Magon Studio completed Marlowe in 2018. The downtown Houston interiors include the lobby, lounge, and wellness areas.",
+        "services": [
+          "Interior design",
+          "Hospitality",
+          "Residential"
+        ],
+        "sourceUrl": "https://ninamagon.com/contact",
+        "homepageScreenshot": {
+          "src": "/directory/houston-texas-nina-magon-studio.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "1111 Cocktail Lounge",
+            "location": "Houston, TX",
+            "year": "2026",
+            "summary": "Nina Magon Studio completed 1111 Cocktail Lounge. The 4,500-square-foot Houston lounge is recorded as completed in 2026.",
+            "sourceUrl": "https://ninamagon.com/hospitality/1111-cocktail-lounge/",
+            "image": null
+          },
+          {
+            "name": "Stablewood",
+            "location": "Houston, TX",
+            "year": "2024",
+            "summary": "Nina Magon Studio completed Stablewood. The 8,600-square-foot Houston residence is recorded as completed in 2024.",
+            "sourceUrl": "https://ninamagon.com/residential/stablewood/",
+            "image": null
+          },
+          {
+            "name": "Marlowe",
+            "location": "Houston, TX",
+            "year": "2018",
+            "summary": "Nina Magon Studio completed Marlowe. The 120,000-square-foot Houston interiors are recorded as completed in 2018.",
+            "sourceUrl": "https://ninamagon.com/hospitality/marlowe/",
+            "image": null
+          }
+        ]
+      }
     },
     {
       "slug": "marie-flanigan-interiors",
       "name": "Marie Flanigan Interiors",
       "website": "https://www.marieflanigan.com/",
-      "summary": "Marie Flanigan (Founder & Principal) is named on the practice pages. Office recorded at 3201 Allen Parkway, Suite 200, Houston, TX 77019.",
-      "office": "3201 Allen Parkway, Suite 200, Houston, TX 77019",
-      "officeSourceUrl": "https://www.allbiz.com/business/marie-flanigan-interiors-832-388-5330",
-      "locality": "Houston",
-      "postalCode": "77019",
-      "registration": "Interior design credentials: Not verified.",
-      "registrationStatus": "unverified",
-      "licenseNumber": null,
-      "checked": "29 December 2026"
-    },
-    {
-      "slug": "hks-houston",
-      "name": "HKS (Houston)",
-      "website": "https://www.hksinc.com/our-offices/houston/",
-      "summary": "Houston studio with the Alkek Tower expansion at MD Anderson Cancer Center.",
-      "office": "600 Travis Street, Downtown Houston, TX 77002",
-      "officeSourceUrl": "https://www.hksinc.com/our-offices/houston/",
-      "locality": "Houston",
-      "postalCode": "77002",
-      "registration": "Architect registration: Not verified.",
-      "registrationStatus": "unverified",
-      "licenseNumber": null,
-      "checked": "29 December 2026"
-    },
-    {
-      "slug": "ziegler-cooper-architects",
-      "name": "Ziegler Cooper Architects",
-      "website": "https://www.zieglercooper.com/",
-      "summary": "Scott Ziegler, Senior Principal is named on the practice pages. Office recorded at 700 Louisiana Street, Suite 350, Houston, TX 77002.",
-      "office": "700 Louisiana Street, Suite 350, Houston, TX 77002",
-      "officeSourceUrl": "https://www.zieglercooper.com/highrise-residential/the-driscoll",
-      "locality": "Houston",
-      "postalCode": "77002",
-      "registration": "Architect registration: Not verified.",
-      "registrationStatus": "unverified",
-      "licenseNumber": null,
-      "checked": "29 December 2026"
-    },
-    {
-      "slug": "pgal",
-      "name": "PGAL",
-      "website": "https://www.pgal.com/",
-      "summary": "PGAL principals is named on the practice pages. Office recorded at 3131 Briarpark Drive, Suite 200, Houston, TX 77042.",
-      "office": "3131 Briarpark Drive, Suite 200, Houston, TX 77042",
-      "officeSourceUrl": "https://www.pgal.com/",
-      "locality": "Houston",
-      "postalCode": "77042",
-      "registration": "Architect registration: Not verified.",
-      "registrationStatus": "unverified",
-      "licenseNumber": null,
-      "checked": "29 December 2026"
-    },
-    {
-      "slug": "pbk",
-      "name": "PBK",
-      "website": "https://pbk.com/",
-      "summary": "PBK executive leadership is named on the practice pages. Office recorded at 11 Greenway Plaza, Suite 2210, Houston, TX 77046.",
-      "office": "11 Greenway Plaza, Suite 2210, Houston, TX 77046",
-      "officeSourceUrl": "https://pbk.com/",
-      "locality": "Houston",
-      "postalCode": "77046",
-      "registration": "Architect registration: Not verified.",
-      "registrationStatus": "unverified",
-      "licenseNumber": null,
-      "checked": "29 December 2026"
-    },
-    {
-      "slug": "murphy-mears-architects",
-      "name": "Murphy Mears Architects",
-      "website": "https://murphymears.com/",
-      "summary": "Kirby C. Mears is named on the practice pages. Office recorded at 1973 West Gray Street, Suite 13, Houston, TX 77019.",
-      "office": "1973 West Gray Street, Suite 13, Houston, TX 77019",
-      "officeSourceUrl": "https://murphymears.com/zaguan-house/",
+      "summary": "Marie Flanigan Interiors completed Tanglewood and Hunters Creek.",
+      "office": "3201 Allen Pkwy Suite 200, Houston, Texas 77019",
+      "officeSourceUrl": "https://www.marieflanigan.com/inquire",
       "locality": "Houston",
       "postalCode": "77019",
       "registration": "Architect registration: Not verified.",
       "registrationStatus": "unverified",
       "licenseNumber": null,
-      "checked": "29 December 2026"
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "Marie Flanigan Interiors completed Tanglewood and Hunters Creek.",
+        "about": "Marie Flanigan Interiors keeps an office at 3201 Allen Pkwy Suite 200, Houston, Texas 77019.",
+        "style": "Marie Flanigan Interiors completed Tanglewood. The Houston residence interior is recorded on a dedicated project page.",
+        "services": [
+          "Interior design",
+          "Residential"
+        ],
+        "sourceUrl": "https://www.marieflanigan.com/inquire",
+        "homepageScreenshot": {
+          "src": "/directory/houston-texas-marie-flanigan-interiors.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Tanglewood",
+            "location": "Houston, TX",
+            "year": "Year not stated",
+            "summary": "Marie Flanigan Interiors completed Tanglewood. The Houston residence interior is recorded on a dedicated project page.",
+            "sourceUrl": "https://www.marieflanigan.com/portfolio/tanglewood",
+            "image": null
+          },
+          {
+            "name": "Hunters Creek",
+            "location": "Houston, TX",
+            "year": "Year not stated",
+            "summary": "Marie Flanigan Interiors completed Hunters Creek. The Houston residence interior is recorded on a dedicated project page.",
+            "sourceUrl": "https://www.marieflanigan.com/portfolio/hunters-creek",
+            "image": null
+          },
+          {
+            "name": "River Hideaway",
+            "location": "Houston, TX",
+            "year": "Year not stated",
+            "summary": "Marie Flanigan Interiors completed River Hideaway. The Houston residence interior is recorded on a dedicated project page.",
+            "sourceUrl": "https://www.marieflanigan.com/portfolio/river-hideaway",
+            "image": null
+          }
+        ]
+      }
     },
     {
-      "slug": "brett-zamore-design",
-      "name": "Brett Zamore Design",
-      "website": "https://www.zamorearchitects.com/",
-      "summary": "Brett Zamore is named on the practice pages. Office recorded at 1501 Laird Street, Houston, TX 77008.",
-      "office": "1501 Laird Street, Houston, TX 77008",
-      "officeSourceUrl": "https://www.zamorearchitects.com/projects/gibbs-house",
+      "slug": "lucinda-loya-interiors",
+      "name": "Lucinda Loya Interiors",
+      "website": "https://www.lucindaloyainteriors.com/",
+      "summary": "Lucinda Loya Interiors completed Bluebonnet Residence and Bunker Hill.",
+      "office": "1020 W Loop N Fwy STE 150, Houston, TX 77055",
+      "officeSourceUrl": "https://www.lucindaloyainteriors.com/",
       "locality": "Houston",
-      "postalCode": "77008",
+      "postalCode": "77055",
       "registration": "Architect registration: Not verified.",
       "registrationStatus": "unverified",
       "licenseNumber": null,
-      "checked": "29 December 2026"
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "Lucinda Loya Interiors completed Bluebonnet Residence and Bunker Hill.",
+        "about": "Lucinda Loya Interiors keeps a Houston office at 1020 W Loop N Fwy STE 150, Houston, TX 77055.",
+        "style": "Lucinda Loya Interiors completed Bluebonnet Residence. The 8,580-square-foot Braeswood house uses a French blue palette.",
+        "services": [
+          "Interior design",
+          "Residential"
+        ],
+        "sourceUrl": "https://www.lucindaloyainteriors.com/",
+        "homepageScreenshot": {
+          "src": "/directory/houston-texas-lucinda-loya-interiors.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Bluebonnet Residence",
+            "location": "Houston, TX",
+            "year": "Year not stated",
+            "summary": "Lucinda Loya Interiors completed Bluebonnet Residence. The 8,580-square-foot Braeswood house is a private family residence.",
+            "sourceUrl": "https://www.lucindaloyainteriors.com/interior-design-project/bluebonnet-residence-houston",
+            "image": null
+          },
+          {
+            "name": "Bunker Hill",
+            "location": "Houston, TX",
+            "year": "Year not stated",
+            "summary": "Lucinda Loya Interiors completed Bunker Hill. The 7,461-square-foot Houston house has 30-foot living room ceilings.",
+            "sourceUrl": "https://www.lucindaloyainteriors.com/interior-design-project/bunker-hill-eclectic-home-houston",
+            "image": null
+          },
+          {
+            "name": "Greenway",
+            "location": "Houston, TX",
+            "year": "Year not stated",
+            "summary": "Lucinda Loya Interiors completed Greenway. The Houston residence uses custom furnishings and collected art.",
+            "sourceUrl": "https://www.lucindaloyainteriors.com/interior-design-project/greenway-contemporary-residence-houston",
+            "image": null
+          }
+        ]
+      }
     },
     {
-      "slug": "content-architecture",
-      "name": "CONTENT Architecture",
-      "website": "https://contentarchitecture.com/",
-      "summary": "CONTENT Architecture principals is named on the practice pages. Office recorded at 2110 Alabama Street, Houston, TX 77004.",
-      "office": "2110 Alabama Street, Houston, TX 77004",
-      "officeSourceUrl": "https://contentarchitecture.com/",
+      "slug": "nicole-zarr-associates",
+      "name": "Nicole Zarr and Associates",
+      "website": "https://nicolezarr.com/",
+      "summary": "Nicole Zarr and Associates completed West University and Carsey Lane.",
+      "office": "1020 W Loop North Suite 170, Houston, Texas 77055",
+      "officeSourceUrl": "https://nicolezarr.com/",
       "locality": "Houston",
-      "postalCode": "77004",
+      "postalCode": "77055",
       "registration": "Architect registration: Not verified.",
       "registrationStatus": "unverified",
       "licenseNumber": null,
-      "checked": "29 December 2026"
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "Nicole Zarr and Associates completed West University and Carsey Lane.",
+        "about": "Nicole Zarr and Associates keeps an office at 1020 W Loop North Suite 170, Houston, Texas 77055.",
+        "style": "Nicole Zarr and Associates completed West University. The Houston house uses performance fabrics and layered color.",
+        "services": [
+          "Interior design",
+          "Residential"
+        ],
+        "sourceUrl": "https://nicolezarr.com/",
+        "homepageScreenshot": {
+          "src": "/directory/houston-texas-nicole-zarr-associates.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "West University",
+            "location": "Houston, TX",
+            "year": "Year not stated",
+            "summary": "Nicole Zarr and Associates completed West University. The Houston house interior is recorded on a dedicated project page.",
+            "sourceUrl": "https://nicolezarr.com/project/west-u/",
+            "image": null
+          },
+          {
+            "name": "Carsey Lane",
+            "location": "Houston, TX",
+            "year": "Year not stated",
+            "summary": "Nicole Zarr and Associates completed Carsey Lane. The Houston house refresh uses Gracie panels and French green trim.",
+            "sourceUrl": "https://nicolezarr.com/project/carsey-lane/",
+            "image": null
+          },
+          {
+            "name": "Kirby",
+            "location": "Houston, TX",
+            "year": "Year not stated",
+            "summary": "Nicole Zarr and Associates completed Kirby. The River Oaks high-rise interior uses lacquered cabinetry and layered wallpapers.",
+            "sourceUrl": "https://nicolezarr.com/project/kirby/",
+            "image": null
+          }
+        ]
+      }
     },
     {
-      "slug": "kendall-heaton-associates",
-      "name": "Kendall/Heaton Associates",
-      "website": "https://www.kendall-heaton.com/",
-      "summary": "Kendall/Heaton Associates is named on the practice pages. Office recorded at 3050 Post Oak Boulevard, Suite 1000, Houston, TX 77056.",
-      "office": "3050 Post Oak Boulevard, Suite 1000, Houston, TX 77056",
-      "officeSourceUrl": "https://www.kendall-heaton.com/contact/",
+      "slug": "bbw-architects",
+      "name": "BB&W Architects",
+      "website": "https://bbwarchitects.com/",
+      "summary": "BB&W Architects completed Creekside Clinic and Creekside MOB I.",
+      "office": "363 N. Sam Houston Pkwy E., Suite 380, Houston, TX 77060",
+      "officeSourceUrl": "https://bbwarchitects.com/contact/",
       "locality": "Houston",
-      "postalCode": "77056",
+      "postalCode": "77060",
       "registration": "Architect registration: Not verified.",
       "registrationStatus": "unverified",
       "licenseNumber": null,
-      "checked": "29 December 2026"
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "BB&W Architects completed Creekside Clinic and Creekside MOB I.",
+        "about": "BB&W Architects keeps a Houston office at 363 N. Sam Houston Pkwy E., Suite 380, Houston, TX 77060.",
+        "style": "BB&W Architects completed Creekside Clinic in 2025. The 16,000-square-foot clinic occupies the second floor of Creekside MOB I in The Woodlands and includes exam rooms, a lab, a pharmacy, and an oncology infusion suite.",
+        "services": [
+          "Architecture",
+          "Healthcare",
+          "Interior design"
+        ],
+        "sourceUrl": "https://bbwarchitects.com/contact/",
+        "homepageScreenshot": {
+          "src": "/directory/houston-texas-bbw-architects.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Creekside Clinic",
+            "location": "The Woodlands, TX",
+            "year": "2025",
+            "summary": "BB&W Architects completed Creekside Clinic in 2025. The 16,000-square-foot tenant build-out for Genesis Medical Group includes 21 exam rooms, a lab, a pharmacy, and a 10-chair oncology infusion suite.",
+            "sourceUrl": "https://bbwarchitects.com/portfolio/creekside-clinic/",
+            "image": null
+          },
+          {
+            "name": "Creekside MOB I",
+            "location": "The Woodlands, TX",
+            "year": "2025",
+            "summary": "BB&W Architects completed Creekside MOB I in spring 2025. The three-story medical office building is 48,000 square feet on a 4.7-acre site in Creekside Park.",
+            "sourceUrl": "https://bbwarchitects.com/portfolio/creekside-mob-i/",
+            "image": null
+          }
+        ]
+      }
     },
     {
       "slug": "philowilke-partnership",
       "name": "PhiloWilke Partnership",
       "website": "https://philowilke.com/",
-      "summary": "Kenneth Olson, Partner is named on the practice pages. Office recorded at 10350 Richmond Avenue, Suite 400, Houston, TX 77042.",
-      "office": "10350 Richmond Avenue, Suite 400, Houston, TX 77042",
+      "summary": "PhiloWilke Partnership completed HOPE Clinic and Memorial Hermann Pearland Hospital.",
+      "office": "10350 Richmond Ave, Suite 400, Houston, TX 77042",
       "officeSourceUrl": "https://philowilke.com/contact/",
       "locality": "Houston",
       "postalCode": "77042",
       "registration": "Architect registration: Not verified.",
       "registrationStatus": "unverified",
       "licenseNumber": null,
-      "checked": "29 December 2026"
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "PhiloWilke Partnership completed HOPE Clinic and Memorial Hermann Pearland Hospital.",
+        "about": "PhiloWilke Partnership keeps an office at 10350 Richmond Ave, Suite 400, Houston, TX 77042.",
+        "style": "PhiloWilke Partnership completed HOPE Clinic in 2023. The 70,000-square-foot Houston clinic serves outpatient care.",
+        "services": [
+          "Architecture",
+          "Healthcare"
+        ],
+        "sourceUrl": "https://philowilke.com/contact/",
+        "homepageScreenshot": {
+          "src": "/directory/houston-texas-philowilke-partnership.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Asian American Health Coalition HOPE Clinic",
+            "location": "Houston, TX",
+            "year": "2023",
+            "summary": "PhiloWilke Partnership completed HOPE Clinic. The 70,000-square-foot Houston clinic is recorded as completed in 2023.",
+            "sourceUrl": "https://philowilke.com/portfolio/asian-american-health-coalition-hope-clinic/",
+            "image": null
+          },
+          {
+            "name": "Memorial Hermann Pearland Hospital",
+            "location": "Pearland, TX",
+            "year": "2016",
+            "summary": "PhiloWilke Partnership completed Memorial Hermann Pearland Hospital. The 64-bed hospital opened in 2016.",
+            "sourceUrl": "https://philowilke.com/portfolio/memorial-hermann-pearland-hospital/",
+            "image": null
+          }
+        ]
+      }
+    },
+    {
+      "slug": "shepley-bulfinch-houston",
+      "name": "Shepley Bulfinch (Houston)",
+      "website": "https://shepleybulfinch.com/location/houston/",
+      "summary": "Shepley Bulfinch completed University of Houston Health and Biomedical Sciences Buildings 1 and 2 and Bellaire Health Hub.",
+      "office": "401 Franklin Street, Suite 2500, Houston, TX 77201",
+      "officeSourceUrl": "https://shepleybulfinch.com/location/houston/",
+      "locality": "Houston",
+      "postalCode": "77201",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "National",
+        "hook": "Shepley Bulfinch completed University of Houston Health and Biomedical Sciences Buildings 1 and 2 and Bellaire Health Hub.",
+        "about": "Shepley Bulfinch keeps a Houston office at 401 Franklin Street, Suite 2500, Houston, TX 77201. Natalie Thurman and Trent Williams are named as principals.",
+        "style": "Shepley Bulfinch completed University of Houston Health and Biomedical Sciences Buildings 1 and 2. The two buildings combine clinical, educational, and research programs.",
+        "services": [
+          "Architecture",
+          "Healthcare",
+          "Education"
+        ],
+        "sourceUrl": "https://shepleybulfinch.com/location/houston/",
+        "homepageScreenshot": {
+          "src": "/directory/houston-texas-shepley-bulfinch-houston.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "University of Houston Health and Biomedical Sciences Buildings 1 and 2",
+            "location": "Houston, TX",
+            "year": "Year not stated",
+            "summary": "Shepley Bulfinch completed University of Houston Health and Biomedical Sciences Buildings 1 and 2. The buildings include community clinics.",
+            "sourceUrl": "https://shepleybulfinch.com/projects/university-of-houston-health-and-biomedical-sciences-buildings-1-2/",
+            "image": null
+          },
+          {
+            "name": "Memorial Hermann Medical Group Bellaire Health Hub",
+            "location": "Houston, TX",
+            "year": "Year not stated",
+            "summary": "Shepley Bulfinch completed Memorial Hermann Medical Group Bellaire Health Hub. The 30,000-square-foot Houston clinic consolidates six adult and pediatric clinics.",
+            "sourceUrl": "https://shepleybulfinch.com/projects/memorial-hermann-medical-group-bellaire-health-hub/",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "healthcare": [
+            {
+              "name": "University of Houston Health and Biomedical Sciences Buildings 1 and 2",
+              "location": "Houston, TX",
+              "year": "Year not stated",
+              "summary": "Shepley Bulfinch completed University of Houston Health and Biomedical Sciences Buildings 1 and 2. The buildings include community clinics.",
+              "sourceUrl": "https://shepleybulfinch.com/projects/university-of-houston-health-and-biomedical-sciences-buildings-1-2/",
+              "image": null
+            },
+            {
+              "name": "Memorial Hermann Medical Group Bellaire Health Hub",
+              "location": "Houston, TX",
+              "year": "Year not stated",
+              "summary": "Shepley Bulfinch completed Memorial Hermann Medical Group Bellaire Health Hub. The 30,000-square-foot Houston clinic consolidates six adult and pediatric clinics.",
+              "sourceUrl": "https://shepleybulfinch.com/projects/memorial-hermann-medical-group-bellaire-health-hub/",
+              "image": null
+            }
+          ],
+          "education-civic": [
+            {
+              "name": "John M. O'Quinn Law Building",
+              "location": "Houston, TX",
+              "year": "Year not stated",
+              "summary": "Shepley Bulfinch completed John M. O'Quinn Law Building. The University of Houston law building includes classrooms, a courtroom, and a law library.",
+              "sourceUrl": "https://shepleybulfinch.com/projects/university-houston-john-m-oquinn-law-building/",
+              "image": null
+            },
+            {
+              "name": "Houston Freed-Montrose Public Library",
+              "location": "Houston, TX",
+              "year": "Year not stated",
+              "summary": "Shepley Bulfinch completed Houston Freed-Montrose Public Library. The library occupies two floors of Montrose Collective.",
+              "sourceUrl": "https://shepleybulfinch.com/projects/houston-freed-montrose-public-library/",
+              "image": null
+            },
+            {
+              "name": "University of Houston Health and Biomedical Sciences Buildings 1 and 2",
+              "location": "Houston, TX",
+              "year": "Year not stated",
+              "summary": "Shepley Bulfinch completed University of Houston Health and Biomedical Sciences Buildings 1 and 2. Building 2 houses the College of Pharmacy.",
+              "sourceUrl": "https://shepleybulfinch.com/projects/university-of-houston-health-and-biomedical-sciences-buildings-1-2/",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hdr-houston",
+      "name": "HDR (Houston)",
+      "website": "https://www.hdrinc.com/ca/locations/US/Texas/Houston",
+      "summary": "HDR completed MD Anderson Zayed Building and Jennie Sealy Replacement Hospital.",
+      "office": "4828 Loop Central Drive, Suite 700, Houston, TX 77081",
+      "officeSourceUrl": "https://www.hdrinc.com/ca/locations/US/Texas/Houston",
+      "locality": "Houston",
+      "postalCode": "77081",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "National",
+        "hook": "HDR completed MD Anderson Zayed Building and Jennie Sealy Replacement Hospital.",
+        "about": "HDR keeps a Houston office at 4828 Loop Central Drive, Suite 700, Houston, TX 77081.",
+        "style": "HDR completed MD Anderson Zayed Building for Personalized Cancer Care. The 626,000-square-foot Houston building houses research and cancer programs.",
+        "services": [
+          "Architecture",
+          "Healthcare",
+          "Education"
+        ],
+        "sourceUrl": "https://www.hdrinc.com/ca/locations/US/Texas/Houston",
+        "homepageScreenshot": {
+          "src": "/directory/houston-texas-hdr-houston.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "MD Anderson Zayed Building for Personalized Cancer Care",
+            "location": "Houston, TX",
+            "year": "Year not stated",
+            "summary": "HDR completed MD Anderson Zayed Building for Personalized Cancer Care. The 626,000-square-foot Houston building houses the Institute for Personalized Medicine.",
+            "sourceUrl": "https://www.hdrinc.com/portfolio/sheikh-zayed-bin-sultan-al-nahyan-building-personalized-cancer-care",
+            "image": null
+          },
+          {
+            "name": "Jennie Sealy Replacement Hospital",
+            "location": "Galveston, TX",
+            "year": "Year not stated",
+            "summary": "HDR completed Jennie Sealy Replacement Hospital. The Galveston hospital replaces acute care services for UTMB.",
+            "sourceUrl": "https://www.hdrinc.com/portfolio/jennie-sealy-replacement-hospital",
+            "image": null
+          }
+        ]
+      }
+    },
+    {
+      "slug": "hks-houston",
+      "name": "HKS (Houston)",
+      "website": "https://www.hksinc.com/our-offices/houston/",
+      "summary": "HKS completed MD Anderson Alkek Tower Expansion and O'Quinn Medical Tower.",
+      "office": "600 Travis Street, #6300, Houston, TX 77002",
+      "officeSourceUrl": "https://www.hksinc.com/our-offices/houston/",
+      "locality": "Houston",
+      "postalCode": "77002",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "National",
+        "hook": "HKS completed MD Anderson Alkek Tower Expansion and O'Quinn Medical Tower.",
+        "about": "HKS keeps a Houston office at 600 Travis Street, #6300, Houston, TX 77002.",
+        "style": "HKS completed MD Anderson Alkek Tower Expansion. The Houston expansion adds 12 stories and 192 beds.",
+        "services": [
+          "Architecture",
+          "Healthcare"
+        ],
+        "sourceUrl": "https://www.hksinc.com/our-offices/houston/",
+        "homepageScreenshot": {
+          "src": "/directory/houston-texas-hks-houston.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "MD Anderson Cancer Center Alkek Tower Expansion",
+            "location": "Houston, TX",
+            "year": "Year not stated",
+            "summary": "HKS completed MD Anderson Cancer Center Alkek Tower Expansion. The Houston expansion adds 500,000 square feet and 192 beds.",
+            "sourceUrl": "https://www.hksinc.com/what-we-do/projects/university-of-texas-md-anderson-cancer-center-alkek-tower-expansion/",
+            "image": null
+          },
+          {
+            "name": "Baylor St. Luke's Medical Center O'Quinn Medical Tower at McNair",
+            "location": "Houston, TX",
+            "year": "Year not stated",
+            "summary": "HKS completed O'Quinn Medical Tower at McNair. The Houston tower houses outpatient clinics, infusion, and ambulatory surgery.",
+            "sourceUrl": "https://www.hksinc.com/what-we-do/projects/baylor-st-lukes-medical-center-oquinn-medical-tower-at-mcnair/",
+            "image": null
+          }
+        ]
+      }
+    },
+    {
+      "slug": "cannondesign-houston",
+      "name": "CannonDesign (Houston)",
+      "website": "https://www.cannondesign.com/contact/houston",
+      "summary": "CannonDesign completed Texas Children's Hospital Legacy Tower and The Woodlands Campus.",
+      "office": "20 E Greenway Plaza, Suite 525, Houston, TX 77046",
+      "officeSourceUrl": "https://www.cannondesign.com/contact/houston",
+      "locality": "Houston",
+      "postalCode": "77046",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "National",
+        "hook": "CannonDesign completed Texas Children's Hospital Legacy Tower and The Woodlands Campus.",
+        "about": "CannonDesign keeps a Houston office at 20 E Greenway Plaza, Suite 525, Houston, TX 77046.",
+        "style": "CannonDesign completed Texas Children's Hospital Legacy Tower. The 25-story tower houses critical care, surgery, and heart units.",
+        "services": [
+          "Architecture",
+          "Healthcare"
+        ],
+        "sourceUrl": "https://www.cannondesign.com/contact/houston",
+        "homepageScreenshot": {
+          "src": "/directory/houston-texas-cannondesign-houston.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Texas Children's Hospital Legacy Tower",
+            "location": "Houston, TX",
+            "year": "Year not stated",
+            "summary": "CannonDesign completed Texas Children's Hospital Legacy Tower. The 640,000-square-foot tower is recorded as completed.",
+            "sourceUrl": "https://www.cannondesign.com/work/texas-childrens-hospital-legacy-tower",
+            "image": null
+          },
+          {
+            "name": "Texas Children's Hospital The Woodlands Campus",
+            "location": "The Woodlands, TX",
+            "year": "2017",
+            "summary": "CannonDesign completed Texas Children's Hospital The Woodlands Campus. The pediatric campus fully opened in April 2017.",
+            "sourceUrl": "https://www.cannondesign.com/work/texas-childrens-hospital-the-woodlands-campus",
+            "image": null
+          }
+        ]
+      }
+    },
+    {
+      "slug": "stantec-houston",
+      "name": "Stantec (Houston)",
+      "website": "https://www.stantec.com/en/offices/united-states-locations/texas-offices/houston-1100-louisiana-street-tx",
+      "summary": "Stantec completed Texas Children's Hospital West Campus and Memorial Hermann Sarofim Pavilion.",
+      "office": "1100 Louisiana Street, Suite One, Houston, Texas 77002",
+      "officeSourceUrl": "https://www.stantec.com/en/offices/united-states-locations/texas-offices/houston-1100-louisiana-street-tx",
+      "locality": "Houston",
+      "postalCode": "77002",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "National",
+        "hook": "Stantec completed Texas Children's Hospital West Campus and Memorial Hermann Sarofim Pavilion.",
+        "about": "Stantec keeps a Houston office at 1100 Louisiana Street, Suite One, Houston, Texas 77002.",
+        "style": "Stantec completed Texas Children's Hospital West Campus. The Houston hospital has 92 inpatient beds and an outpatient clinic wing.",
+        "services": [
+          "Architecture",
+          "Healthcare",
+          "Education"
+        ],
+        "sourceUrl": "https://www.stantec.com/en/offices/united-states-locations/texas-offices/houston-1100-louisiana-street-tx",
+        "homepageScreenshot": {
+          "src": "/directory/houston-texas-stantec-houston.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Texas Children's Hospital West Campus",
+            "location": "Houston, TX",
+            "year": "Year not stated",
+            "summary": "Stantec completed Texas Children's Hospital West Campus. The Houston hospital has 92 inpatient beds and a pediatric emergency center.",
+            "sourceUrl": "https://www.stantec.com/en/projects/united-states-projects/t/texas-childrens-hospital-west-campus",
+            "image": null
+          },
+          {
+            "name": "Memorial Hermann Sarofim Pavilion",
+            "location": "Houston, TX",
+            "year": "Year not stated",
+            "summary": "Stantec completed Memorial Hermann Sarofim Pavilion. The 17-story Houston pavilion adds beds, operating rooms, and emergency bays.",
+            "sourceUrl": "https://www.stantec.com/en/projects/united-states-projects/m/memorial-hermann-health-system-susan-fayez-sarofim-pavilion",
+            "image": null
+          },
+          {
+            "name": "The Woodlands Cancer Center",
+            "location": "The Woodlands, TX",
+            "year": "Year not stated",
+            "summary": "Stantec completed The Woodlands Cancer Center. The three-story center delivers MD Anderson oncology services.",
+            "sourceUrl": "https://www.stantec.com/en/projects/united-states-projects/t/the-woodlands-cancer-center-planning-design-branding-services",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "healthcare": [
+            {
+              "name": "Texas Children's Hospital West Campus",
+              "location": "Houston, TX",
+              "year": "Year not stated",
+              "summary": "Stantec completed Texas Children's Hospital West Campus. The Houston hospital has 92 inpatient beds and a pediatric emergency center.",
+              "sourceUrl": "https://www.stantec.com/en/projects/united-states-projects/t/texas-childrens-hospital-west-campus",
+              "image": null
+            },
+            {
+              "name": "Memorial Hermann Sarofim Pavilion",
+              "location": "Houston, TX",
+              "year": "Year not stated",
+              "summary": "Stantec completed Memorial Hermann Sarofim Pavilion. The 17-story Houston pavilion adds beds, operating rooms, and emergency bays.",
+              "sourceUrl": "https://www.stantec.com/en/projects/united-states-projects/m/memorial-hermann-health-system-susan-fayez-sarofim-pavilion",
+              "image": null
+            },
+            {
+              "name": "The Woodlands Cancer Center",
+              "location": "The Woodlands, TX",
+              "year": "Year not stated",
+              "summary": "Stantec completed The Woodlands Cancer Center. The three-story center delivers MD Anderson oncology services.",
+              "sourceUrl": "https://www.stantec.com/en/projects/united-states-projects/t/the-woodlands-cancer-center-planning-design-branding-services",
+              "image": null
+            }
+          ],
+          "education-civic": [
+            {
+              "name": "Bunker Hill Elementary School",
+              "location": "Houston, TX",
+              "year": "Year not stated",
+              "summary": "Stantec completed Bunker Hill Elementary School. The Spring Branch ISD campus is organized around the library.",
+              "sourceUrl": "https://www.stantec.com/en/projects/united-states-projects/b/bunker-hill-elementary-school-new-school-design",
+              "image": null
+            },
+            {
+              "name": "Rummel Creek Elementary School",
+              "location": "Houston, TX",
+              "year": "Year not stated",
+              "summary": "Stantec completed Rummel Creek Elementary School. The two-story Houston school uses a courtyard tied to the adjacent creek.",
+              "sourceUrl": "https://www.stantec.com/en/projects/united-states-projects/r/rummel-creek-elementary-school",
+              "image": null
+            },
+            {
+              "name": "Woodview Elementary School",
+              "location": "Houston, TX",
+              "year": "Year not stated",
+              "summary": "Stantec completed Woodview Elementary School. The Spring Branch ISD replacement keeps the gymnasium and library building.",
+              "sourceUrl": "https://www.stantec.com/en/projects/united-states-projects/w/woodview-elementary-school-replacement-renovations",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "jackson-ryan-architects",
+      "name": "Jackson & Ryan Architects",
+      "website": "https://www.jacksonryan.com/",
+      "summary": "Jackson & Ryan Architects completed River Oaks Baptist Church School and Children's Museum of Houston.",
+      "office": "2370 Rice Boulevard, Suite 210, Houston, Texas 77005",
+      "officeSourceUrl": "https://www.jacksonryan.com/",
+      "locality": "Houston",
+      "postalCode": "77005",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "Jackson & Ryan Architects completed River Oaks Baptist Church School and Children's Museum of Houston.",
+        "about": "Jackson & Ryan Architects keeps an office at 2370 Rice Boulevard, Suite 210, Houston, Texas 77005.",
+        "style": "Jackson & Ryan Architects completed Children's Museum of Houston. The Phase II expansion was completed in March 2009.",
+        "services": [
+          "Architecture",
+          "Education"
+        ],
+        "sourceUrl": "https://www.jacksonryan.com/",
+        "projects": [
+          {
+            "name": "Children's Museum of Houston",
+            "location": "Houston, TX",
+            "year": "2009",
+            "summary": "Jackson & Ryan Architects completed Children's Museum of Houston. The Phase II expansion was completed in March 2009.",
+            "sourceUrl": "https://jacksonryan.com/our-work/museums/childrens-museum-of-houston",
+            "image": null
+          },
+          {
+            "name": "Houston SPCA Campus for All Animals",
+            "location": "Houston, TX",
+            "year": "Year not stated",
+            "summary": "Jackson & Ryan Architects completed Houston SPCA Campus for All Animals. The 12-acre campus includes an adoption center and education center.",
+            "sourceUrl": "https://www.jacksonryan.com/our-work/animal-welfare/houston-spca",
+            "image": null
+          },
+          {
+            "name": "River Oaks Baptist Church School",
+            "location": "Houston, TX",
+            "year": "Year not stated",
+            "summary": "Jackson & Ryan Architects completed River Oaks Baptist Church School. The phased Houston campus totals 125,547 square feet.",
+            "sourceUrl": "https://www.jacksonryan.com/our-work/religious/river-oaks-baptist-church-school",
+            "image": null
+          }
+        ],
+        "homepageScreenshot": {
+          "src": "/directory/houston-texas-jackson-ryan-architects.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        }
+      }
+    },
+    {
+      "slug": "pbk",
+      "name": "PBK",
+      "website": "https://pbk.com/",
+      "summary": "PBK completed Bellaire High School and Jordan High School.",
+      "office": "11 Greenway Plaza, 22nd Floor, Houston, TX 77046",
+      "officeSourceUrl": "https://pbk.com/contact/",
+      "locality": "Houston",
+      "postalCode": "77046",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "PBK completed Bellaire High School and Jordan High School.",
+        "about": "PBK keeps its headquarters at 11 Greenway Plaza, 22nd Floor, Houston, TX 77046.",
+        "style": "PBK completed Bellaire High School. The Houston ISD campus serves more than 3,000 students.",
+        "services": [
+          "Architecture",
+          "Education"
+        ],
+        "sourceUrl": "https://pbk.com/contact/",
+        "homepageScreenshot": {
+          "src": "/directory/houston-texas-pbk.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Bellaire High School",
+            "location": "Houston, TX",
+            "year": "Year not stated",
+            "summary": "PBK completed Bellaire High School. The Houston ISD campus is a 396,378-square-foot replacement.",
+            "sourceUrl": "https://pbk.com/project/bellaire-high-school/",
+            "image": null
+          },
+          {
+            "name": "Jordan High School",
+            "location": "Katy, TX",
+            "year": "Year not stated",
+            "summary": "PBK completed Jordan High School. The Katy ISD high school is part of an Education Village.",
+            "sourceUrl": "https://pbk.com/project/jordan-high-school/",
+            "image": null
+          }
+        ]
+      }
     },
     {
       "slug": "pfluger-architects-houston",
       "name": "Pfluger Architects (Houston)",
       "website": "https://pflugerarchitects.com/",
-      "summary": "Pfluger Architects Houston office is named on the practice pages. Office recorded at 2 Greenway Plaza, Suite 460, Houston, TX 77046.",
-      "office": "2 Greenway Plaza, Suite 460, Houston, TX 77046",
+      "summary": "Pfluger Architects completed The Harvey Schools and Hunters Creek Elementary.",
+      "office": "2 Greenway Plaza Ste 460, Houston, TX 77046",
       "officeSourceUrl": "https://pflugerarchitects.com/contact/houston/",
       "locality": "Houston",
       "postalCode": "77046",
       "registration": "Architect registration: Not verified.",
       "registrationStatus": "unverified",
       "licenseNumber": null,
-      "checked": "29 December 2026"
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "National",
+        "hook": "Pfluger Architects completed The Harvey Schools and Hunters Creek Elementary.",
+        "about": "Pfluger Architects keeps a Houston office at 2 Greenway Plaza Ste 460, Houston, TX 77046.",
+        "style": "Pfluger Architects completed The Harvey Schools. Houston ISD rebuilt four neighborhood elementary schools after Hurricane Harvey.",
+        "services": [
+          "Architecture",
+          "Education"
+        ],
+        "sourceUrl": "https://pflugerarchitects.com/contact/houston/",
+        "homepageScreenshot": {
+          "src": "/directory/houston-texas-pfluger-architects-houston.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "The Harvey Schools",
+            "location": "Houston, TX",
+            "year": "Year not stated",
+            "summary": "Pfluger Architects completed The Harvey Schools. Houston ISD rebuilt four neighborhood elementary schools after Hurricane Harvey.",
+            "sourceUrl": "https://pflugerarchitects.com/portfolio/the-harvey-schools/",
+            "image": null
+          },
+          {
+            "name": "Hunters Creek Elementary",
+            "location": "Houston, TX",
+            "year": "Year not stated",
+            "summary": "Pfluger Architects completed Hunters Creek Elementary. The Spring Branch ISD replacement campus is organized around a courtyard.",
+            "sourceUrl": "https://pflugerarchitects.com/portfolio/hunters-creek-elementary/",
+            "image": null
+          },
+          {
+            "name": "Westfield Ninth Grade Center",
+            "location": "Houston, TX",
+            "year": "Year not stated",
+            "summary": "Pfluger Architects completed Westfield Ninth Grade Center. Spring ISD converted Roberson Middle School into a ninth grade center.",
+            "sourceUrl": "https://pflugerarchitects.com/portfolio/westfield-9th-grade-center/",
+            "image": null
+          }
+        ]
+      }
     },
     {
-      "slug": "lucinda-loya-interiors",
-      "name": "Lucinda Loya Interiors",
-      "website": "https://www.lucindaloyainteriors.com/",
-      "summary": "Lucinda Loya, Founder and Principal Designer is named on the practice pages. Office recorded at 1020 West Loop North Freeway, Suite 150, Houston, TX 77055.",
-      "office": "1020 West Loop North Freeway, Suite 150, Houston, TX 77055",
-      "officeSourceUrl": "https://www.lucindaloyainteriors.com/interior-design-project/bluebonnet-residence-houston",
+      "slug": "english-associates-architects",
+      "name": "English + Associates Architects",
+      "website": "https://www.english-architects.com/",
+      "summary": "English + Associates Architects completed Sneed Elementary School and Kennedy Elementary School.",
+      "office": "1919 Decatur St., Houston, TX 77007",
+      "officeSourceUrl": "https://www.english-architects.com/",
       "locality": "Houston",
-      "postalCode": "77055",
+      "postalCode": "77007",
       "registration": "Architect registration: Not verified.",
       "registrationStatus": "unverified",
       "licenseNumber": null,
-      "checked": "29 December 2026"
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "English + Associates Architects completed Sneed Elementary School and Kennedy Elementary School.",
+        "about": "English + Associates Architects keeps an office at 1919 Decatur St., Houston, TX 77007.",
+        "style": "English + Associates Architects completed Sneed Elementary School. The dedicated project page shows the Houston school.",
+        "services": [
+          "Architecture",
+          "Education"
+        ],
+        "sourceUrl": "https://www.english-architects.com/",
+        "homepageScreenshot": {
+          "src": "/directory/houston-texas-english-associates-architects.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Sneed Elementary School",
+            "location": "Houston, TX",
+            "year": "Year not stated",
+            "summary": "English + Associates Architects completed Sneed Elementary School. The dedicated project page shows the Houston school.",
+            "sourceUrl": "https://www.english-architects.com/project/sneed-elementary-school",
+            "image": null
+          },
+          {
+            "name": "Kennedy Elementary School",
+            "location": "Houston, TX",
+            "year": "Year not stated",
+            "summary": "English + Associates Architects completed Kennedy Elementary School. The dedicated project page shows the Houston school.",
+            "sourceUrl": "https://www.english-architects.com/project/kennedy-elementary-school",
+            "image": null
+          },
+          {
+            "name": "HCDE Coolwood Academy",
+            "location": "Houston, TX",
+            "year": "Year not stated",
+            "summary": "English + Associates Architects completed HCDE Coolwood Academy. The dedicated project page shows the Houston school.",
+            "sourceUrl": "https://www.english-architects.com/project/hcde-coolwood-academy",
+            "image": null
+          }
+        ]
+      }
     },
     {
-      "slug": "nicole-zarr-associates",
-      "name": "Nicole Zarr and Associates",
-      "website": "https://nicolezarr.com/",
-      "summary": "Nicole Zarr is named on the practice pages. Office recorded at 1020 West Loop North, Suite 170, Houston, TX 77055.",
-      "office": "1020 West Loop North, Suite 170, Houston, TX 77055",
-      "officeSourceUrl": "https://nicolezarr.com/project/west-u/",
+      "slug": "smithgroup-houston",
+      "name": "SmithGroup (Houston)",
+      "website": "https://smithgroup.com/our-firm/locations/houston",
+      "summary": "SmithGroup completed University of Houston-Clear Lake Recreation and Wellness Center and UH at Katy Academic Building.",
+      "office": "1801 Main Street, Suite 920, Houston, TX 77002",
+      "officeSourceUrl": "https://smithgroup.com/our-firm/locations/houston",
       "locality": "Houston",
-      "postalCode": "77055",
+      "postalCode": "77002",
       "registration": "Architect registration: Not verified.",
       "registrationStatus": "unverified",
       "licenseNumber": null,
-      "checked": "29 December 2026"
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "National",
+        "hook": "SmithGroup completed University of Houston-Clear Lake Recreation and Wellness Center and UH at Katy Academic Building.",
+        "about": "SmithGroup keeps a Houston office at 1801 Main Street, Suite 920, Houston, TX 77002.",
+        "style": "SmithGroup completed University of Houston-Clear Lake Recreation and Wellness Center. The 81,000-square-foot Clear Lake building serves student recreation and health science.",
+        "services": [
+          "Architecture",
+          "Education"
+        ],
+        "sourceUrl": "https://smithgroup.com/our-firm/locations/houston",
+        "homepageScreenshot": {
+          "src": "/directory/houston-texas-smithgroup-houston.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "University of Houston-Clear Lake Recreation and Wellness Center",
+            "location": "Clear Lake, TX",
+            "year": "Year not stated",
+            "summary": "SmithGroup completed University of Houston-Clear Lake Recreation and Wellness Center. The 81,000-square-foot building serves recreation and health science.",
+            "sourceUrl": "https://smithgroup.com/projects/university-of-houston-clear-lake-recreation-and-wellness-center",
+            "image": null
+          },
+          {
+            "name": "University of Houston at Katy Academic Building",
+            "location": "Katy, TX",
+            "year": "Year not stated",
+            "summary": "SmithGroup completed University of Houston at Katy Academic Building. The 83,000-square-foot building is the first building on the Katy campus.",
+            "sourceUrl": "https://www.smithgroup.com/projects/university-of-houston-at-katy-academic-building",
+            "image": null
+          },
+          {
+            "name": "University of Houston-Downtown Wellness and Success Center",
+            "location": "Houston, TX",
+            "year": "Year not stated",
+            "summary": "SmithGroup completed University of Houston-Downtown Wellness and Success Center. The 74,000-square-foot Houston building serves recreation and student support.",
+            "sourceUrl": "https://smithgroup.com/projects/the-university-of-houston-downtown-student-wellness-and-success-center",
+            "image": null
+          }
+        ]
+      }
     }
   ],
   "categories": [
@@ -429,43 +2689,75 @@
       "crumb": "Residential",
       "title": "Best residential architects in Houston, Texas",
       "card": "Houses, apartments, and residential buildings.",
-      "summary": "Recorded work includes The Birdsall Residences, Crowley House, The Driscoll, Zaguan House. A firm is listed only with a named completed project in this category.",
+      "summary": "Recorded work includes Inverness, Crowley House, University House, Gibbs House. A firm is listed only with a named completed project in this category.",
+      "intro": "This page lists firms with a recorded office and a named completed residential project. Local and boutique firms are listed first, then national firms with a Houston office.",
+      "methodology": "A firm is listed only with a street address on that homepage or another checked office record, and with two or three named completed projects on project pages. National firms stay on the list only when they publish a Houston metro office. Boutique means a small Houston metro office. Local means headquarters in the Houston metro. The order is editorial, not a score. Registration is marked not verified. Project photographs are not shown.",
       "firms": [
         {
           "slug": "dillon-kyle-architects",
-          "evidence": "The Birdsall Residences, a completed residential project.",
-          "projectName": "The Birdsall Residences",
-          "projectUrl": "https://www.papercitymag.com/home-design/birdsall-residences-houston-high-rise-the-ro-architect-dillon-kyle/"
+          "evidence": "Inverness, a completed project by Dillon Kyle Architects.",
+          "projectName": "Inverness",
+          "projectUrl": "https://dkarc.com/project/inverness/"
         },
         {
           "slug": "carlos-jimenez-studio",
-          "evidence": "Crowley House, a completed house on Willard Street in Houston.",
+          "evidence": "Crowley House, a completed project by Carlos Jiménez Studio.",
           "projectName": "Crowley House",
           "projectUrl": "https://carlosjimenezstudio.com/crowley-house"
         },
         {
-          "slug": "ziegler-cooper-architects",
-          "evidence": "The Driscoll, a completed residential tower in Houston.",
-          "projectName": "The Driscoll",
-          "projectUrl": "https://www.zieglercooper.com/highrise-residential/the-driscoll"
-        },
-        {
           "slug": "murphy-mears-architects",
-          "evidence": "Zaguan House, a completed house in Houston.",
-          "projectName": "Zaguan House",
-          "projectUrl": "https://murphymears.com/zaguan-house/"
+          "evidence": "University House, a completed project by Murphy Mears Architects.",
+          "projectName": "University House",
+          "projectUrl": "https://murphymears.com/university-house/"
         },
         {
           "slug": "brett-zamore-design",
-          "evidence": "Gibbs House, a completed house in Houston.",
+          "evidence": "Gibbs House, a completed project by Brett Zamore Design.",
           "projectName": "Gibbs House",
           "projectUrl": "https://www.zamorearchitects.com/projects/gibbs-house"
         },
         {
           "slug": "content-architecture",
-          "evidence": "Puzzle House, a completed house in Houston.",
+          "evidence": "Puzzle House, a completed project by CONTENT Architecture.",
           "projectName": "Puzzle House",
           "projectUrl": "https://www.contentarchitecture.com/puzzle-house/"
+        },
+        {
+          "slug": "mc2-architects",
+          "evidence": "Parkview House, a completed project by MC2 Architects.",
+          "projectName": "Parkview House",
+          "projectUrl": "https://www.mc2architects.com/projects/parkview-house"
+        },
+        {
+          "slug": "stern-and-bucek-architects",
+          "evidence": "Lesem House, a completed project by Stern and Bucek Architects.",
+          "projectName": "Lesem House",
+          "projectUrl": "http://sternbucek.com/residential/lesem-house/"
+        },
+        {
+          "slug": "natalye-appel-associates",
+          "evidence": "Vassar Street Garden House, a completed project by Natalye Appel + Associates Architects.",
+          "projectName": "Vassar Street Garden House",
+          "projectUrl": "https://www.appelarchitects.com/vassar-street"
+        },
+        {
+          "slug": "studiomet",
+          "evidence": "Wink, a completed project by studioMET.",
+          "projectName": "Wink",
+          "projectUrl": "https://www.studiomet.com/wink/"
+        },
+        {
+          "slug": "mirador-group",
+          "evidence": "Hawthorne Residence, a completed project by Mirador Group.",
+          "projectName": "Hawthorne Residence",
+          "projectUrl": "https://miradorgroup.com/projects/hawthorne-residence"
+        },
+        {
+          "slug": "ziegler-cooper-architects",
+          "evidence": "The Driscoll, a completed project by Ziegler Cooper Architects.",
+          "projectName": "The Driscoll",
+          "projectUrl": "https://www.zieglercooper.com/highrise-residential/the-driscoll"
         }
       ]
     },
@@ -474,43 +2766,69 @@
       "crumb": "Commercial",
       "title": "Best commercial architects in Houston, Texas",
       "card": "Offices, hotels, shops, and workplace buildings.",
-      "summary": "Recorded work includes Electrolit Houston Headquarters, JLL Houston Headquarters, 2 Houston Center Repositioning, Westchase Park II. A firm is listed only with a named completed project in this category.",
+      "summary": "Recorded work includes Electrolit U.S. Headquarters, Legacy Trust II, Escalante's Clear Lake, Westchase Park II. A firm is listed only with a named completed project in this category.",
+      "intro": "This page lists firms with a recorded office and a named completed commercial project. Local and boutique firms are listed first, then national firms with a Houston office.",
+      "methodology": "A firm is listed only with a street address on that homepage or another checked office record, and with two or three named completed projects on project pages. National firms stay on the list only when they publish a Houston metro office. Boutique means a small Houston metro office. Local means headquarters in the Houston metro. The order is editorial, not a score. Registration is marked not verified. Project photographs are not shown.",
       "firms": [
         {
           "slug": "schaum-architects",
-          "evidence": "Electrolit Houston Headquarters, a completed commercial project.",
-          "projectName": "Electrolit Houston Headquarters",
-          "projectUrl": "https://www.azuremagazine.com/article/schaum-architects-electrolit-houston/"
+          "evidence": "Electrolit U.S. Headquarters, a completed project by SCHAUM Architects.",
+          "projectName": "Electrolit U.S. Headquarters",
+          "projectUrl": "https://www.schaumarchitects.com/electrolit-office"
         },
         {
-          "slug": "hok-houston",
-          "evidence": "JLL Houston Headquarters, a completed commercial project.",
-          "projectName": "JLL Houston Headquarters",
-          "projectUrl": "https://www.hok.com/projects/view/jll-houston-headquarters/"
+          "slug": "dillon-kyle-architects",
+          "evidence": "Legacy Trust II, a completed project by Dillon Kyle Architects.",
+          "projectName": "Legacy Trust II",
+          "projectUrl": "https://dkarc.com/project/legacy-trust-office-remodel/"
         },
         {
-          "slug": "gensler-houston",
-          "evidence": "2 Houston Center Repositioning, a completed commercial project.",
-          "projectName": "2 Houston Center Repositioning",
-          "projectUrl": "https://www.gensler.com/projects/houston-center-repositioning"
+          "slug": "mirador-group",
+          "evidence": "Escalante's Clear Lake, a completed project by Mirador Group.",
+          "projectName": "Escalante's Clear Lake",
+          "projectUrl": "https://miradorgroup.com/projects/escalantes-clear-lake"
         },
         {
           "slug": "ziegler-cooper-architects",
-          "evidence": "Westchase Park II, a completed office building in Houston.",
+          "evidence": "Westchase Park II, a completed project by Ziegler Cooper Architects.",
           "projectName": "Westchase Park II",
           "projectUrl": "https://www.zieglercooper.com/corporate-and-commercial-architecture/westchase-park-ii"
         },
         {
-          "slug": "pgal",
-          "evidence": "Galaxy Aviation Fixed Base Operator and Hangar Facility, a completed aviation terminal in Houston.",
-          "projectName": "Galaxy Aviation Fixed Base Operator and Hangar Facility",
-          "projectUrl": "https://www.pgal.com/portfolio/galaxy-aviation-fixed-base-operator-hangar-facility-at-william-p-hobby-airport-hou/"
+          "slug": "kirksey-architecture",
+          "evidence": "3009 Post Oak Tower & Garage, a completed project by Kirksey Architecture.",
+          "projectName": "3009 Post Oak Tower & Garage",
+          "projectUrl": "https://www.kirksey.com/projects/3009-post-oak-tower-garage"
         },
         {
           "slug": "kendall-heaton-associates",
-          "evidence": "Texas Tower, a completed office tower in Houston.",
-          "projectName": "Texas Tower",
-          "projectUrl": "https://www.kendall-heaton.com/projects/texas-tower/"
+          "evidence": "1550 on the Green, a completed project by Kendall/Heaton Associates.",
+          "projectName": "1550 on the Green",
+          "projectUrl": "https://www.kendall-heaton.com/projects/1550-on-the-green-block-250/"
+        },
+        {
+          "slug": "pgal",
+          "evidence": "Granite Briarpark Office Building, a completed project by PGAL.",
+          "projectName": "Granite Briarpark Office Building",
+          "projectUrl": "https://www.pgal.com/portfolio/granite-briarpark-office-building/"
+        },
+        {
+          "slug": "powers-brown-architecture",
+          "evidence": "Westgate, a completed project by Powers Brown Architecture.",
+          "projectName": "Westgate",
+          "projectUrl": "https://www.powersbrown.com/projects/commercial-3/value-office-2/westgate"
+        },
+        {
+          "slug": "hok-houston",
+          "evidence": "Phillips 66 Headquarters, a completed project by HOK (Houston).",
+          "projectName": "Phillips 66 Headquarters",
+          "projectUrl": "https://www.hok.com/projects/view/phillips-66-headquarters/"
+        },
+        {
+          "slug": "gensler-houston",
+          "evidence": "Apache Headquarters, a completed project by Gensler (Houston).",
+          "projectName": "Apache Headquarters",
+          "projectUrl": "https://www.gensler.com/projects/apache-headquarters"
         }
       ]
     },
@@ -519,55 +2837,69 @@
       "crumb": "Interior design",
       "title": "Best interior designers in Houston, Texas",
       "card": "Practices with a named completed interior project.",
-      "summary": "Recorded work includes MV Lease Space Houston, 1001 McKinney Street Houston Studio Interiors, Gensler Houston Office, Rottet Studio Houston Headquarters. A firm is listed only with a named completed project in this category.",
+      "summary": "Recorded work includes Crestron Houston, Hotel Alessandra, 1111 Cocktail Lounge, Tanglewood. A firm is listed only with a named completed project in this category.",
+      "intro": "This page lists firms with a recorded office and a named completed interior design project. Local and boutique firms are listed first, then national firms with a Houston office.",
+      "methodology": "A firm is listed only with a street address on that homepage or another checked office record, and with two or three named completed projects on project pages. National firms stay on the list only when they publish a Houston metro office. Boutique means a small Houston metro office. Local means headquarters in the Houston metro. The order is editorial, not a score. Registration is marked not verified. Project photographs are not shown.",
       "firms": [
         {
           "slug": "mirador-group",
-          "evidence": "MV Lease Space Houston, a completed interior project.",
-          "projectName": "MV Lease Space Houston",
-          "projectUrl": "https://www.zabalist.com/projects/TABS2025013165"
-        },
-        {
-          "slug": "perkins-will-houston",
-          "evidence": "1001 McKinney Street Houston Studio Interiors, a completed interior project.",
-          "projectName": "1001 McKinney Street Houston Studio Interiors",
-          "projectUrl": "https://perkinswill.com/news/perkinswill-houston-evolves-with-new-studio-space-blending-historic-downtown-location-with-forward-thinking-design/"
-        },
-        {
-          "slug": "gensler-houston",
-          "evidence": "Gensler Houston Office, a completed interior project.",
-          "projectName": "Gensler Houston Office",
-          "projectUrl": "https://www.gensler.com/projects/gensler-houston"
+          "evidence": "Crestron Houston, a completed project by Mirador Group.",
+          "projectName": "Crestron Houston",
+          "projectUrl": "https://miradorgroup.com/projects/crestron-houston"
         },
         {
           "slug": "rottet-studio",
-          "evidence": "Rottet Studio Houston Headquarters, a completed interior project.",
-          "projectName": "Rottet Studio Houston Headquarters",
-          "projectUrl": "https://www.archpaper.com/2024/01/rottet-studio-midcentury-home-new-office-houston/"
+          "evidence": "Hotel Alessandra, a completed project by Rottet Studio.",
+          "projectName": "Hotel Alessandra",
+          "projectUrl": "https://www.rottetstudio.com/interiors-hotelalessandra"
         },
         {
           "slug": "nina-magon-studio",
-          "evidence": "Marlowe Houston, a completed interior project.",
-          "projectName": "Marlowe Houston",
-          "projectUrl": "https://ninamagon.com/hospitality/marlowe/"
+          "evidence": "1111 Cocktail Lounge, a completed project by Nina Magon Studio.",
+          "projectName": "1111 Cocktail Lounge",
+          "projectUrl": "https://ninamagon.com/hospitality/1111-cocktail-lounge/"
         },
         {
           "slug": "marie-flanigan-interiors",
-          "evidence": "Marie Flanigan Interiors Allen Parkway Headquarters, a completed interior project.",
-          "projectName": "Marie Flanigan Interiors Allen Parkway Headquarters",
-          "projectUrl": "https://www.marieflanigan.com/post/marie-flanigan-interiors-headquarters-reveal"
+          "evidence": "Tanglewood, a completed project by Marie Flanigan Interiors.",
+          "projectName": "Tanglewood",
+          "projectUrl": "https://www.marieflanigan.com/portfolio/tanglewood"
         },
         {
           "slug": "lucinda-loya-interiors",
-          "evidence": "Bluebonnet Residence, a completed residence interior in Houston.",
+          "evidence": "Bluebonnet Residence, a completed project by Lucinda Loya Interiors.",
           "projectName": "Bluebonnet Residence",
           "projectUrl": "https://www.lucindaloyainteriors.com/interior-design-project/bluebonnet-residence-houston"
         },
         {
           "slug": "nicole-zarr-associates",
-          "evidence": "West University, a completed residence interior in Houston.",
+          "evidence": "West University, a completed project by Nicole Zarr and Associates.",
           "projectName": "West University",
           "projectUrl": "https://nicolezarr.com/project/west-u/"
+        },
+        {
+          "slug": "pgal",
+          "evidence": "Manhattan Construction Office Build-Out, a completed project by PGAL.",
+          "projectName": "Manhattan Construction Office Build-Out",
+          "projectUrl": "https://www.pgal.com/portfolio/manhattan-construction-office-build-out/"
+        },
+        {
+          "slug": "perkins-will-houston",
+          "evidence": "Confidential Law Firm, a completed project by Perkins&Will (Houston).",
+          "projectName": "Confidential Law Firm",
+          "projectUrl": "https://perkinswill.com/project/confidential-law-firm/"
+        },
+        {
+          "slug": "gensler-houston",
+          "evidence": "Gensler Houston, a completed project by Gensler (Houston).",
+          "projectName": "Gensler Houston",
+          "projectUrl": "https://www.gensler.com/projects/gensler-houston"
+        },
+        {
+          "slug": "hok-houston",
+          "evidence": "JLL Houston Headquarters, a completed project by HOK (Houston).",
+          "projectName": "JLL Houston Headquarters",
+          "projectUrl": "https://www.hok.com/projects/view/jll-houston-headquarters/"
         }
       ]
     },
@@ -576,55 +2908,69 @@
       "crumb": "Healthcare",
       "title": "Best healthcare architects in Houston, Texas",
       "card": "Clinics, hospitals, and healthcare buildings.",
-      "summary": "Recorded work includes The Menninger Clinic, UTMB, MD Anderson & Houston Physicians' Hospital Projects, University of Houston Health and Biomedical Sciences Buildings 1 & 2, Healgen Scientific Headquarters. A firm is listed only with a named completed project in this category.",
+      "summary": "Recorded work includes The Menninger Clinic, Creekside Clinic, Asian American Health Coalition HOPE Clinic, Houston Plastic Surgery Center & Clinic. A firm is listed only with a named completed project in this category.",
+      "intro": "This page lists firms with a recorded office and a named completed healthcare project. Local and boutique firms are listed first, then national firms with a Houston office.",
+      "methodology": "A firm is listed only with a street address on that homepage or another checked office record, and with two or three named completed projects on project pages. National firms stay on the list only when they publish a Houston metro office. Boutique means a small Houston metro office. Local means headquarters in the Houston metro. The order is editorial, not a score. Registration is marked not verified. Project photographs are not shown.",
       "firms": [
         {
           "slug": "kirksey-architecture",
-          "evidence": "The Menninger Clinic, a completed healthcare project.",
+          "evidence": "The Menninger Clinic, a completed project by Kirksey Architecture.",
           "projectName": "The Menninger Clinic",
           "projectUrl": "https://www.kirksey.com/projects/the-menninger-clinic"
         },
         {
-          "slug": "heitkamp-swift-architects",
-          "evidence": "UTMB, MD Anderson & Houston Physicians' Hospital Projects, a completed healthcare project.",
-          "projectName": "UTMB, MD Anderson & Houston Physicians' Hospital Projects",
-          "projectUrl": "https://www.bsadesign.com/article/the-top-healthcare-architecture-firms-in-houston-of-2026/"
-        },
-        {
-          "slug": "shepley-bulfinch-houston",
-          "evidence": "University of Houston Health and Biomedical Sciences Buildings 1 & 2, a completed healthcare project.",
-          "projectName": "University of Houston Health and Biomedical Sciences Buildings 1 & 2",
-          "projectUrl": "https://shepleybulfinch.com/projects/university-of-houston-health-and-biomedical-sciences-buildings-1-2/"
-        },
-        {
-          "slug": "hdr-houston",
-          "evidence": "Healgen Scientific Headquarters, a completed healthcare project.",
-          "projectName": "Healgen Scientific Headquarters",
-          "projectUrl": "https://www.hdrinc.com/portfolio/healgen-scientific-headquarters"
-        },
-        {
-          "slug": "bsa-lifestructures-houston",
-          "evidence": "Houston Methodist Cinco Ranch Comprehensive Care Center, a completed healthcare project.",
-          "projectName": "Houston Methodist Cinco Ranch Comprehensive Care Center",
-          "projectUrl": "https://www.ashe.org/ahs-2025-bsa"
-        },
-        {
-          "slug": "hks-houston",
-          "evidence": "Alkek Tower expansion at MD Anderson Cancer Center in Houston.",
-          "projectName": "MD Anderson Cancer Center Alkek Tower Expansion",
-          "projectUrl": "https://www.hksinc.com/what-we-do/projects/university-of-texas-md-anderson-cancer-center-alkek-tower-expansion/"
+          "slug": "bbw-architects",
+          "evidence": "Creekside Clinic, a completed project by BB&W Architects.",
+          "projectName": "Creekside Clinic",
+          "projectUrl": "https://bbwarchitects.com/portfolio/creekside-clinic/"
         },
         {
           "slug": "philowilke-partnership",
-          "evidence": "Asian American Health Coalition HOPE Clinic, a completed clinic in Houston.",
+          "evidence": "Asian American Health Coalition HOPE Clinic, a completed project by PhiloWilke Partnership.",
           "projectName": "Asian American Health Coalition HOPE Clinic",
           "projectUrl": "https://philowilke.com/portfolio/asian-american-health-coalition-hope-clinic/"
         },
         {
           "slug": "ziegler-cooper-architects",
-          "evidence": "Houston Plastic Surgery Center and Clinic, a completed clinic in Houston.",
-          "projectName": "Houston Plastic Surgery Center and Clinic",
+          "evidence": "Houston Plastic Surgery Center & Clinic, a completed project by Ziegler Cooper Architects.",
+          "projectName": "Houston Plastic Surgery Center & Clinic",
           "projectUrl": "https://www.zieglercooper.com/healthcare/houston-plastic-surgery-center"
+        },
+        {
+          "slug": "perkins-will-houston",
+          "evidence": "John S. Dunn Behavioral Sciences Center, a completed project by Perkins&Will (Houston).",
+          "projectName": "John S. Dunn Behavioral Sciences Center",
+          "projectUrl": "https://perkinswill.com/project/john-s-dunn-behavioral-sciences-center/"
+        },
+        {
+          "slug": "shepley-bulfinch-houston",
+          "evidence": "University of Houston Health and Biomedical Sciences Buildings 1 and 2, a completed project by Shepley Bulfinch (Houston).",
+          "projectName": "University of Houston Health and Biomedical Sciences Buildings 1 and 2",
+          "projectUrl": "https://shepleybulfinch.com/projects/university-of-houston-health-and-biomedical-sciences-buildings-1-2/"
+        },
+        {
+          "slug": "hdr-houston",
+          "evidence": "MD Anderson Zayed Building for Personalized Cancer Care, a completed project by HDR (Houston).",
+          "projectName": "MD Anderson Zayed Building for Personalized Cancer Care",
+          "projectUrl": "https://www.hdrinc.com/portfolio/sheikh-zayed-bin-sultan-al-nahyan-building-personalized-cancer-care"
+        },
+        {
+          "slug": "hks-houston",
+          "evidence": "MD Anderson Cancer Center Alkek Tower Expansion, a completed project by HKS (Houston).",
+          "projectName": "MD Anderson Cancer Center Alkek Tower Expansion",
+          "projectUrl": "https://www.hksinc.com/what-we-do/projects/university-of-texas-md-anderson-cancer-center-alkek-tower-expansion/"
+        },
+        {
+          "slug": "cannondesign-houston",
+          "evidence": "Texas Children's Hospital Legacy Tower, a completed project by CannonDesign (Houston).",
+          "projectName": "Texas Children's Hospital Legacy Tower",
+          "projectUrl": "https://www.cannondesign.com/work/texas-childrens-hospital-legacy-tower"
+        },
+        {
+          "slug": "stantec-houston",
+          "evidence": "Texas Children's Hospital West Campus, a completed project by Stantec (Houston).",
+          "projectName": "Texas Children's Hospital West Campus",
+          "projectUrl": "https://www.stantec.com/en/projects/united-states-projects/t/texas-childrens-hospital-west-campus"
         }
       ]
     },
@@ -633,37 +2979,75 @@
       "crumb": "Education and civic",
       "title": "Best education and civic architects in Houston, Texas",
       "card": "Schools, universities, libraries, and public buildings.",
-      "summary": "Recorded work includes UTHealth Houston School of Public Health, River Oaks Baptist Church School, UH Health and Biomedical Sciences Buildings 1 & 2, Bellaire High School. A firm is listed only with a named completed project in this category.",
+      "summary": "Recorded work includes UTHealth Houston School of Public Health, Children's Museum of Houston, Bellaire High School, Sneed Elementary School. A firm is listed only with a named completed project in this category.",
+      "intro": "This page lists firms with a recorded office and a named completed education and civic project. Local and boutique firms are listed first, then national firms with a Houston office.",
+      "methodology": "A firm is listed only with a street address on that homepage or another checked office record, and with two or three named completed projects on project pages. National firms stay on the list only when they publish a Houston metro office. Boutique means a small Houston metro office. Local means headquarters in the Houston metro. The order is editorial, not a score. Registration is marked not verified. Project photographs are not shown.",
       "firms": [
         {
           "slug": "kirksey-architecture",
-          "evidence": "UTHealth Houston School of Public Health, a completed education or civic project.",
+          "evidence": "UTHealth Houston School of Public Health, a completed project by Kirksey Architecture.",
           "projectName": "UTHealth Houston School of Public Health",
           "projectUrl": "https://www.kirksey.com/portfolio/projects/uthealth-houston-school-of-public-health"
         },
         {
           "slug": "jackson-ryan-architects",
-          "evidence": "River Oaks Baptist Church School, a completed education or civic project.",
-          "projectName": "River Oaks Baptist Church School",
-          "projectUrl": "https://www.jacksonryan.com/our-work/religious/river-oaks-baptist-church-school"
-        },
-        {
-          "slug": "shepley-bulfinch-houston",
-          "evidence": "UH Health and Biomedical Sciences Buildings 1 & 2, a completed education or civic project.",
-          "projectName": "UH Health and Biomedical Sciences Buildings 1 & 2",
-          "projectUrl": "https://shepleybulfinch.com/projects/university-of-houston-health-and-biomedical-sciences-buildings-1-2/"
+          "evidence": "Children's Museum of Houston, a completed project by Jackson & Ryan Architects.",
+          "projectName": "Children's Museum of Houston",
+          "projectUrl": "https://jacksonryan.com/our-work/museums/childrens-museum-of-houston"
         },
         {
           "slug": "pbk",
-          "evidence": "Bellaire High School, a completed high school in Houston.",
+          "evidence": "Bellaire High School, a completed project by PBK.",
           "projectName": "Bellaire High School",
           "projectUrl": "https://pbk.com/project/bellaire-high-school/"
         },
         {
+          "slug": "english-associates-architects",
+          "evidence": "Sneed Elementary School, a completed project by English + Associates Architects.",
+          "projectName": "Sneed Elementary School",
+          "projectUrl": "https://www.english-architects.com/project/sneed-elementary-school"
+        },
+        {
           "slug": "pfluger-architects-houston",
-          "evidence": "The Harvey Schools, a completed elementary schools in Houston.",
+          "evidence": "The Harvey Schools, a completed project by Pfluger Architects (Houston).",
           "projectName": "The Harvey Schools",
           "projectUrl": "https://pflugerarchitects.com/portfolio/the-harvey-schools/"
+        },
+        {
+          "slug": "pgal",
+          "evidence": "Harris County Civil Courthouse, a completed project by PGAL.",
+          "projectName": "Harris County Civil Courthouse",
+          "projectUrl": "https://www.pgal.com/portfolio/harris-county-civil-courthouse/"
+        },
+        {
+          "slug": "perkins-will-houston",
+          "evidence": "University of Houston RAD Center, a completed project by Perkins&Will (Houston).",
+          "projectName": "University of Houston RAD Center",
+          "projectUrl": "https://perkinswill.com/project/the-rad-center/"
+        },
+        {
+          "slug": "shepley-bulfinch-houston",
+          "evidence": "John M. O'Quinn Law Building, a completed project by Shepley Bulfinch (Houston).",
+          "projectName": "John M. O'Quinn Law Building",
+          "projectUrl": "https://shepleybulfinch.com/projects/university-houston-john-m-oquinn-law-building/"
+        },
+        {
+          "slug": "gensler-houston",
+          "evidence": "San Jacinto College, Lee Davis Library, a completed project by Gensler (Houston).",
+          "projectName": "San Jacinto College, Lee Davis Library",
+          "projectUrl": "https://www.gensler.com/projects/san-jacinto-college-lee-davis-library"
+        },
+        {
+          "slug": "smithgroup-houston",
+          "evidence": "University of Houston-Clear Lake Recreation and Wellness Center, a completed project by SmithGroup (Houston).",
+          "projectName": "University of Houston-Clear Lake Recreation and Wellness Center",
+          "projectUrl": "https://smithgroup.com/projects/university-of-houston-clear-lake-recreation-and-wellness-center"
+        },
+        {
+          "slug": "stantec-houston",
+          "evidence": "Bunker Hill Elementary School, a completed project by Stantec (Houston).",
+          "projectName": "Bunker Hill Elementary School",
+          "projectUrl": "https://www.stantec.com/en/projects/united-states-projects/b/bunker-hill-elementary-school-new-school-design"
         }
       ]
     }

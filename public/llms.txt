@@ -204,28 +204,32 @@ Siana documents notable architecture across global cities and writes about it wi
 - [Best interior designers in Austin, Texas](https://sianaarchitecture.com/d/architects/austin-texas/interior-design): Practices with a named completed interior project.
 - [Best healthcare architects in Austin, Texas](https://sianaarchitecture.com/d/architects/austin-texas/healthcare): Clinics, hospitals, and healthcare buildings.
 - [Best education and civic architects in Austin, Texas](https://sianaarchitecture.com/d/architects/austin-texas/education-civic): Schools, universities, libraries, and public buildings.
-- [Perkins&Will](https://sianaarchitecture.com/d/architects/perkins-and-will-austin): Austin, Texas profile.
-- [Gensler](https://sianaarchitecture.com/d/architects/gensler-austin): Austin, Texas profile.
-- [HKS](https://sianaarchitecture.com/d/architects/hks-austin): Austin, Texas profile.
-- [Stantec](https://sianaarchitecture.com/d/architects/stantec-austin): Austin, Texas profile.
-- [Kirksey Architecture](https://sianaarchitecture.com/d/architects/kirksey-architecture-austin): Austin, Texas profile.
-- [The Beck Group](https://sianaarchitecture.com/d/architects/the-beck-group-austin): Austin, Texas profile.
-- [BSA](https://sianaarchitecture.com/d/architects/bsa-austin): Austin, Texas profile.
-- [BGK Architects](https://sianaarchitecture.com/d/architects/bgk-architects): Austin, Texas profile.
-- [O'Connell Robertson](https://sianaarchitecture.com/d/architects/oconnell-robertson): Austin, Texas profile.
-- [Lake|Flato Architects](https://sianaarchitecture.com/d/architects/lake-flato-austin): Austin, Texas profile.
+- [Alterstudio Architecture](https://sianaarchitecture.com/d/architects/alterstudio-architecture): Austin, Texas profile.
+- [A Parallel Architecture](https://sianaarchitecture.com/d/architects/a-parallel-architecture): Austin, Texas profile.
+- [Matt Fajkus Architecture](https://sianaarchitecture.com/d/architects/matt-fajkus-architecture): Austin, Texas profile.
+- [Webber + Studio](https://sianaarchitecture.com/d/architects/webber-studio): Austin, Texas profile.
+- [Chioco Design](https://sianaarchitecture.com/d/architects/chioco-design): Austin, Texas profile.
+- [Haddon+Cowan Architects](https://sianaarchitecture.com/d/architects/haddon-cowan-architects): Austin, Texas profile.
+- [Polkinghorn Group Architects](https://sianaarchitecture.com/d/architects/polkinghorn-group-architects): Austin, Texas profile.
 - [Miró Rivera Architects](https://sianaarchitecture.com/d/architects/miro-rivera-architects): Austin, Texas profile.
-- [Pfluger Architects](https://sianaarchitecture.com/d/architects/pfluger-architects): Austin, Texas profile.
 - [McKinney York Architects](https://sianaarchitecture.com/d/architects/mckinney-york-architects): Austin, Texas profile.
 - [Clayton Korte](https://sianaarchitecture.com/d/architects/clayton-korte): Austin, Texas profile.
 - [Studio8 Architects](https://sianaarchitecture.com/d/architects/studio8-architects): Austin, Texas profile.
 - [Michael Hsu Office of Architecture](https://sianaarchitecture.com/d/architects/michael-hsu-office-of-architecture): Austin, Texas profile.
 - [Rhode Partners](https://sianaarchitecture.com/d/architects/rhode-partners): Austin, Texas profile.
 - [Dick Clark + Associates](https://sianaarchitecture.com/d/architects/dick-clark-associates): Austin, Texas profile.
-- [Alterstudio Architecture](https://sianaarchitecture.com/d/architects/alterstudio-architecture): Austin, Texas profile.
-- [Matt Fajkus Architecture](https://sianaarchitecture.com/d/architects/matt-fajkus-architecture): Austin, Texas profile.
-- [Webber + Studio](https://sianaarchitecture.com/d/architects/webber-studio): Austin, Texas profile.
-- [A Parallel Architecture](https://sianaarchitecture.com/d/architects/a-parallel-architecture): Austin, Texas profile.
+- [O'Connell Robertson](https://sianaarchitecture.com/d/architects/oconnell-robertson): Austin, Texas profile.
+- [BGK Architects](https://sianaarchitecture.com/d/architects/bgk-architects): Austin, Texas profile.
+- [Pfluger Architects](https://sianaarchitecture.com/d/architects/pfluger-architects): Austin, Texas profile.
+- [Lake|Flato Architects](https://sianaarchitecture.com/d/architects/lake-flato-austin): Austin, Texas profile.
+- [Perkins&Will](https://sianaarchitecture.com/d/architects/perkins-and-will-austin): Austin, Texas profile.
+- [Gensler](https://sianaarchitecture.com/d/architects/gensler-austin): Austin, Texas profile.
+- [Stantec](https://sianaarchitecture.com/d/architects/stantec-austin): Austin, Texas profile.
+- [HKS](https://sianaarchitecture.com/d/architects/hks-austin): Austin, Texas profile.
+- [Kirksey Architecture](https://sianaarchitecture.com/d/architects/kirksey-architecture-austin): Austin, Texas profile.
+- [The Beck Group](https://sianaarchitecture.com/d/architects/the-beck-group-austin): Austin, Texas profile.
+- [BSA](https://sianaarchitecture.com/d/architects/bsa-austin): Austin, Texas profile.
+- [Marmon Mok Architecture](https://sianaarchitecture.com/d/architects/marmon-mok-austin): Austin, Texas profile.
 - [Boston, Massachusetts](https://sianaarchitecture.com/d/architects/boston-massachusetts): Best architects in Boston, Massachusetts, with a shortlist and category guides.
 - [Best residential architects in Boston, Massachusetts](https://sianaarchitecture.com/d/architects/boston-massachusetts/residential): Houses, apartments, and residential buildings.
 - [Best commercial architects in Boston, Massachusetts](https://sianaarchitecture.com/d/architects/boston-massachusetts/commercial): Offices, hotels, shops, and workplace buildings.
@@ -372,34 +376,39 @@ Siana documents notable architecture across global cities and writes about it wi
 - [Best healthcare architects in Dallas, Texas](https://sianaarchitecture.com/d/architects/dallas-texas/healthcare): Clinics, hospitals, and healthcare buildings.
 - [Best education and civic architects in Dallas, Texas](https://sianaarchitecture.com/d/architects/dallas-texas/education-civic): Schools, universities, libraries, and public buildings.
 - [Maestri Studio](https://sianaarchitecture.com/d/architects/maestri-studio): Dallas, Texas profile.
-- [Buchanan Architecture](https://sianaarchitecture.com/d/architects/buchanan-architecture): Dallas, Texas profile.
 - [NIMMO Architecture](https://sianaarchitecture.com/d/architects/nimmo-architecture): Dallas, Texas profile.
 - [Bernbaum/Magadini Architects](https://sianaarchitecture.com/d/architects/bernbaum-magadini-architects): Dallas, Texas profile.
 - [Cunningham Architects](https://sianaarchitecture.com/d/architects/cunningham-architects): Dallas, Texas profile.
-- [HKS](https://sianaarchitecture.com/d/architects/hks): Dallas, Texas profile.
-- [Corgan](https://sianaarchitecture.com/d/architects/corgan): Dallas, Texas profile.
-- [Perkins&Will (Dallas)](https://sianaarchitecture.com/d/architects/perkins-will-dallas): Dallas, Texas profile.
-- [GFF](https://sianaarchitecture.com/d/architects/gff): Dallas, Texas profile.
-- [OMNIPLAN Architects](https://sianaarchitecture.com/d/architects/omniplan-architects): Dallas, Texas profile.
-- [BOKA Powell](https://sianaarchitecture.com/d/architects/boka-powell): Dallas, Texas profile.
 - [Merriman Anderson Architects](https://sianaarchitecture.com/d/architects/merriman-anderson-architects): Dallas, Texas profile.
-- [Gensler (Dallas)](https://sianaarchitecture.com/d/architects/gensler-dallas): Dallas, Texas profile.
-- [The Beck Group](https://sianaarchitecture.com/d/architects/the-beck-group): Dallas, Texas profile.
-- [HOK (Dallas)](https://sianaarchitecture.com/d/architects/hok-dallas): Dallas, Texas profile.
-- [Stantec (Dallas, incorporating Page)](https://sianaarchitecture.com/d/architects/stantec-dallas): Dallas, Texas profile.
-- [Entos Design](https://sianaarchitecture.com/d/architects/entos-design): Dallas, Texas profile.
-- [Chad Dorsey Design](https://sianaarchitecture.com/d/architects/chad-dorsey-design): Dallas, Texas profile.
-- [Jan Showers & Associates](https://sianaarchitecture.com/d/architects/jan-showers-associates): Dallas, Texas profile.
-- [Max Levy Architect](https://sianaarchitecture.com/d/architects/max-levy-architect): Dallas, Texas profile.
 - [Shipley Architects](https://sianaarchitecture.com/d/architects/shipley-architects): Dallas, Texas profile.
-- [HDR (Dallas)](https://sianaarchitecture.com/d/architects/hdr-dallas): Dallas, Texas profile.
-- [VLK Architects](https://sianaarchitecture.com/d/architects/vlk-architects): Dallas, Texas profile.
-- [Huckabee](https://sianaarchitecture.com/d/architects/huckabee): Dallas, Texas profile.
 - [A.GRUPPO Architects](https://sianaarchitecture.com/d/architects/a-gruppo-architects): Dallas, Texas profile.
 - [Ghost Architects](https://sianaarchitecture.com/d/architects/ghost-architects): Dallas, Texas profile.
-- [Hoefer Welker (Dallas)](https://sianaarchitecture.com/d/architects/hoefer-welker-dallas): Dallas, Texas profile.
-- [Guide Architecture](https://sianaarchitecture.com/d/architects/guide-architecture): Dallas, Texas profile.
+- [Object & Architecture](https://sianaarchitecture.com/d/architects/object-architecture): Dallas, Texas profile.
+- [Mitchell Garman Architects](https://sianaarchitecture.com/d/architects/mitchell-garman-architects): Dallas, Texas profile.
+- [HKS](https://sianaarchitecture.com/d/architects/hks): Dallas, Texas profile.
+- [Corgan](https://sianaarchitecture.com/d/architects/corgan): Dallas, Texas profile.
+- [BOKA Powell](https://sianaarchitecture.com/d/architects/boka-powell): Dallas, Texas profile.
+- [The Beck Group](https://sianaarchitecture.com/d/architects/the-beck-group): Dallas, Texas profile.
 - [O'Brien Architects](https://sianaarchitecture.com/d/architects/obrien-architects-dallas): Dallas, Texas profile.
+- [GFF](https://sianaarchitecture.com/d/architects/gff): Dallas, Texas profile.
+- [5G Studio Collaborative](https://sianaarchitecture.com/d/architects/5g-studio-collaborative): Dallas, Texas profile.
+- [OMNIPLAN Architects](https://sianaarchitecture.com/d/architects/omniplan-architects): Dallas, Texas profile.
+- [Guide Architecture](https://sianaarchitecture.com/d/architects/guide-architecture): Dallas, Texas profile.
+- [BRW Architects](https://sianaarchitecture.com/d/architects/brw-architects): Dallas, Texas profile.
+- [Chad Dorsey Design](https://sianaarchitecture.com/d/architects/chad-dorsey-design): Dallas, Texas profile.
+- [Jan Showers & Associates](https://sianaarchitecture.com/d/architects/jan-showers-associates): Dallas, Texas profile.
+- [Perkins&Will (Dallas)](https://sianaarchitecture.com/d/architects/perkins-will-dallas): Dallas, Texas profile.
+- [Gensler (Dallas)](https://sianaarchitecture.com/d/architects/gensler-dallas): Dallas, Texas profile.
+- [HOK (Dallas)](https://sianaarchitecture.com/d/architects/hok-dallas): Dallas, Texas profile.
+- [Perkins Eastman (Dallas)](https://sianaarchitecture.com/d/architects/perkins-eastman-dallas): Dallas, Texas profile.
+- [HDR (Dallas)](https://sianaarchitecture.com/d/architects/hdr-dallas): Dallas, Texas profile.
+- [Hoefer Welker (Dallas)](https://sianaarchitecture.com/d/architects/hoefer-welker-dallas): Dallas, Texas profile.
+- [Stantec (Dallas)](https://sianaarchitecture.com/d/architects/stantec-dallas): Dallas, Texas profile.
+- [SmithGroup (Dallas)](https://sianaarchitecture.com/d/architects/smithgroup-dallas): Dallas, Texas profile.
+- [REES](https://sianaarchitecture.com/d/architects/rees-dallas): Dallas, Texas profile.
+- [VLK Architects](https://sianaarchitecture.com/d/architects/vlk-architects): Dallas, Texas profile.
+- [Huckabee](https://sianaarchitecture.com/d/architects/huckabee): Dallas, Texas profile.
+- [PBK Architects (Dallas)](https://sianaarchitecture.com/d/architects/pbk-architects-dallas): Dallas, Texas profile.
 - [Houston, Texas](https://sianaarchitecture.com/d/architects/houston-texas): Best architects in Houston, Texas, with a shortlist and category guides.
 - [Best residential architects in Houston, Texas](https://sianaarchitecture.com/d/architects/houston-texas/residential): Houses, apartments, and residential buildings.
 - [Best commercial architects in Houston, Texas](https://sianaarchitecture.com/d/architects/houston-texas/commercial): Offices, hotels, shops, and workplace buildings.
@@ -407,33 +416,41 @@ Siana documents notable architecture across global cities and writes about it wi
 - [Best healthcare architects in Houston, Texas](https://sianaarchitecture.com/d/architects/houston-texas/healthcare): Clinics, hospitals, and healthcare buildings.
 - [Best education and civic architects in Houston, Texas](https://sianaarchitecture.com/d/architects/houston-texas/education-civic): Schools, universities, libraries, and public buildings.
 - [Dillon Kyle Architects](https://sianaarchitecture.com/d/architects/dillon-kyle-architects): Houston, Texas profile.
-- [SCHAUM Architects](https://sianaarchitecture.com/d/architects/schaum-architects): Houston, Texas profile.
 - [Carlos Jiménez Studio](https://sianaarchitecture.com/d/architects/carlos-jimenez-studio): Houston, Texas profile.
-- [Mirador Group](https://sianaarchitecture.com/d/architects/mirador-group): Houston, Texas profile.
-- [Kirksey Architecture](https://sianaarchitecture.com/d/architects/kirksey-architecture): Houston, Texas profile.
-- [Jackson & Ryan Architects](https://sianaarchitecture.com/d/architects/jackson-ryan-architects): Houston, Texas profile.
-- [Heitkamp Swift Architects](https://sianaarchitecture.com/d/architects/heitkamp-swift-architects): Houston, Texas profile.
-- [Shepley Bulfinch (Houston)](https://sianaarchitecture.com/d/architects/shepley-bulfinch-houston): Houston, Texas profile.
-- [Perkins&Will (Houston)](https://sianaarchitecture.com/d/architects/perkins-will-houston): Houston, Texas profile.
-- [HOK (Houston)](https://sianaarchitecture.com/d/architects/hok-houston): Houston, Texas profile.
-- [HDR (Houston)](https://sianaarchitecture.com/d/architects/hdr-houston): Houston, Texas profile.
-- [BSA LifeStructures (Houston)](https://sianaarchitecture.com/d/architects/bsa-lifestructures-houston): Houston, Texas profile.
-- [Gensler (Houston)](https://sianaarchitecture.com/d/architects/gensler-houston): Houston, Texas profile.
-- [Rottet Studio](https://sianaarchitecture.com/d/architects/rottet-studio): Houston, Texas profile.
-- [Nina Magon Studio](https://sianaarchitecture.com/d/architects/nina-magon-studio): Houston, Texas profile.
-- [Marie Flanigan Interiors](https://sianaarchitecture.com/d/architects/marie-flanigan-interiors): Houston, Texas profile.
-- [HKS (Houston)](https://sianaarchitecture.com/d/architects/hks-houston): Houston, Texas profile.
-- [Ziegler Cooper Architects](https://sianaarchitecture.com/d/architects/ziegler-cooper-architects): Houston, Texas profile.
-- [PGAL](https://sianaarchitecture.com/d/architects/pgal): Houston, Texas profile.
-- [PBK](https://sianaarchitecture.com/d/architects/pbk): Houston, Texas profile.
 - [Murphy Mears Architects](https://sianaarchitecture.com/d/architects/murphy-mears-architects): Houston, Texas profile.
 - [Brett Zamore Design](https://sianaarchitecture.com/d/architects/brett-zamore-design): Houston, Texas profile.
 - [CONTENT Architecture](https://sianaarchitecture.com/d/architects/content-architecture): Houston, Texas profile.
+- [MC2 Architects](https://sianaarchitecture.com/d/architects/mc2-architects): Houston, Texas profile.
+- [Stern and Bucek Architects](https://sianaarchitecture.com/d/architects/stern-and-bucek-architects): Houston, Texas profile.
+- [Natalye Appel + Associates Architects](https://sianaarchitecture.com/d/architects/natalye-appel-associates): Houston, Texas profile.
+- [studioMET](https://sianaarchitecture.com/d/architects/studiomet): Houston, Texas profile.
+- [Mirador Group](https://sianaarchitecture.com/d/architects/mirador-group): Houston, Texas profile.
+- [Ziegler Cooper Architects](https://sianaarchitecture.com/d/architects/ziegler-cooper-architects): Houston, Texas profile.
+- [SCHAUM Architects](https://sianaarchitecture.com/d/architects/schaum-architects): Houston, Texas profile.
+- [Kirksey Architecture](https://sianaarchitecture.com/d/architects/kirksey-architecture): Houston, Texas profile.
 - [Kendall/Heaton Associates](https://sianaarchitecture.com/d/architects/kendall-heaton-associates): Houston, Texas profile.
-- [PhiloWilke Partnership](https://sianaarchitecture.com/d/architects/philowilke-partnership): Houston, Texas profile.
-- [Pfluger Architects (Houston)](https://sianaarchitecture.com/d/architects/pfluger-architects-houston): Houston, Texas profile.
+- [PGAL](https://sianaarchitecture.com/d/architects/pgal): Houston, Texas profile.
+- [Powers Brown Architecture](https://sianaarchitecture.com/d/architects/powers-brown-architecture): Houston, Texas profile.
+- [HOK (Houston)](https://sianaarchitecture.com/d/architects/hok-houston): Houston, Texas profile.
+- [Gensler (Houston)](https://sianaarchitecture.com/d/architects/gensler-houston): Houston, Texas profile.
+- [Perkins&Will (Houston)](https://sianaarchitecture.com/d/architects/perkins-will-houston): Houston, Texas profile.
+- [Rottet Studio](https://sianaarchitecture.com/d/architects/rottet-studio): Houston, Texas profile.
+- [Nina Magon Studio](https://sianaarchitecture.com/d/architects/nina-magon-studio): Houston, Texas profile.
+- [Marie Flanigan Interiors](https://sianaarchitecture.com/d/architects/marie-flanigan-interiors): Houston, Texas profile.
 - [Lucinda Loya Interiors](https://sianaarchitecture.com/d/architects/lucinda-loya-interiors): Houston, Texas profile.
 - [Nicole Zarr and Associates](https://sianaarchitecture.com/d/architects/nicole-zarr-associates): Houston, Texas profile.
+- [BB&W Architects](https://sianaarchitecture.com/d/architects/bbw-architects): Houston, Texas profile.
+- [PhiloWilke Partnership](https://sianaarchitecture.com/d/architects/philowilke-partnership): Houston, Texas profile.
+- [Shepley Bulfinch (Houston)](https://sianaarchitecture.com/d/architects/shepley-bulfinch-houston): Houston, Texas profile.
+- [HDR (Houston)](https://sianaarchitecture.com/d/architects/hdr-houston): Houston, Texas profile.
+- [HKS (Houston)](https://sianaarchitecture.com/d/architects/hks-houston): Houston, Texas profile.
+- [CannonDesign (Houston)](https://sianaarchitecture.com/d/architects/cannondesign-houston): Houston, Texas profile.
+- [Stantec (Houston)](https://sianaarchitecture.com/d/architects/stantec-houston): Houston, Texas profile.
+- [Jackson & Ryan Architects](https://sianaarchitecture.com/d/architects/jackson-ryan-architects): Houston, Texas profile.
+- [PBK](https://sianaarchitecture.com/d/architects/pbk): Houston, Texas profile.
+- [Pfluger Architects (Houston)](https://sianaarchitecture.com/d/architects/pfluger-architects-houston): Houston, Texas profile.
+- [English + Associates Architects](https://sianaarchitecture.com/d/architects/english-associates-architects): Houston, Texas profile.
+- [SmithGroup (Houston)](https://sianaarchitecture.com/d/architects/smithgroup-houston): Houston, Texas profile.
 - [Los Angeles, California](https://sianaarchitecture.com/d/architects/los-angeles-california): Best architects in Los Angeles, California, with a shortlist and category guides.
 - [Best residential architects in Los Angeles, California](https://sianaarchitecture.com/d/architects/los-angeles-california/residential): Houses, apartments, and residential buildings.
 - [Best commercial architects in Los Angeles, California](https://sianaarchitecture.com/d/architects/los-angeles-california/commercial): Offices, hotels, shops, and workplace buildings.
@@ -760,26 +777,32 @@ Siana documents notable architecture across global cities and writes about it wi
 - [Best education and civic architects in San Diego, California](https://sianaarchitecture.com/d/architects/san-diego-california/education-civic): Schools, universities, libraries, and public buildings.
 - [Safdie Rabines Architects](https://sianaarchitecture.com/d/architects/safdie-rabines-architects): San Diego, California profile.
 - [Carrier Johnson + CULTURE](https://sianaarchitecture.com/d/architects/carrier-johnson-culture): San Diego, California profile.
-- [Platt/Whitelaw Architects](https://sianaarchitecture.com/d/architects/platt-whitelaw-architects): San Diego, California profile.
 - [Studio E Architects](https://sianaarchitecture.com/d/architects/studio-e-architects): San Diego, California profile.
-- [Delawie](https://sianaarchitecture.com/d/architects/delawie): San Diego, California profile.
-- [LPA Design Studios (San Diego)](https://sianaarchitecture.com/d/architects/lpa-design-studios-san-diego): San Diego, California profile.
 - [IS Architecture](https://sianaarchitecture.com/d/architects/is-architecture): San Diego, California profile.
 - [Jonathan Segal FAIA](https://sianaarchitecture.com/d/architects/jonathan-segal-faia): San Diego, California profile.
-- [BASILE Studio](https://sianaarchitecture.com/d/architects/basile-studio): San Diego, California profile.
-- [M.W. Steele Group](https://sianaarchitecture.com/d/architects/mw-steele-group): San Diego, California profile.
-- [Tucker Sadler Architects](https://sianaarchitecture.com/d/architects/tucker-sadler-architects): San Diego, California profile.
 - [Domusstudio Architecture](https://sianaarchitecture.com/d/architects/domusstudio-architecture): San Diego, California profile.
-- [CO Architects (San Diego)](https://sianaarchitecture.com/d/architects/co-architects-san-diego): San Diego, California profile.
+- [Keoni Rosa, Inc.](https://sianaarchitecture.com/d/architects/keoni-rosa): San Diego, California profile.
+- [Ten Seventy Architecture](https://sianaarchitecture.com/d/architects/ten-seventy-architecture): San Diego, California profile.
+- [M.W. Steele Group](https://sianaarchitecture.com/d/architects/mw-steele-group): San Diego, California profile.
+- [Delawie](https://sianaarchitecture.com/d/architects/delawie): San Diego, California profile.
+- [BASILE Studio](https://sianaarchitecture.com/d/architects/basile-studio): San Diego, California profile.
+- [Esteban Interiors](https://sianaarchitecture.com/d/architects/esteban-interiors): San Diego, California profile.
+- [Platt/Whitelaw Architects](https://sianaarchitecture.com/d/architects/platt-whitelaw-architects): San Diego, California profile.
+- [AVRP Studios](https://sianaarchitecture.com/d/architects/avrp-studios): San Diego, California profile.
+- [Mascari Dinh Architects](https://sianaarchitecture.com/d/architects/mascari-dinh-architects): San Diego, California profile.
+- [Sfeir Architects](https://sianaarchitecture.com/d/architects/sfeir-architects): San Diego, California profile.
+- [Tucker Sadler Architects](https://sianaarchitecture.com/d/architects/tucker-sadler-architects): San Diego, California profile.
+- [Rob Wellington Quigley, FAIA](https://sianaarchitecture.com/d/architects/rob-wellington-quigley): San Diego, California profile.
+- [LPA Design Studios (San Diego)](https://sianaarchitecture.com/d/architects/lpa-design-studios-san-diego): San Diego, California profile.
 - [Gensler (San Diego)](https://sianaarchitecture.com/d/architects/gensler-san-diego): San Diego, California profile.
 - [Perkins&Will (San Diego)](https://sianaarchitecture.com/d/architects/perkins-will-san-diego): San Diego, California profile.
-- [CannonDesign (San Diego)](https://sianaarchitecture.com/d/architects/cannondesign-san-diego): San Diego, California profile.
-- [HDR (San Diego)](https://sianaarchitecture.com/d/architects/hdr-san-diego): San Diego, California profile.
-- [HMC Architects (San Diego)](https://sianaarchitecture.com/d/architects/hmc-architects-san-diego): San Diego, California profile.
 - [The Miller Hull Partnership (San Diego)](https://sianaarchitecture.com/d/architects/miller-hull-partnership-san-diego): San Diego, California profile.
 - [Ware Malcomb (San Diego)](https://sianaarchitecture.com/d/architects/ware-malcomb-san-diego): San Diego, California profile.
-- [Rob Wellington Quigley, FAIA](https://sianaarchitecture.com/d/architects/rob-wellington-quigley): San Diego, California profile.
 - [BNIM (San Diego)](https://sianaarchitecture.com/d/architects/bnim-san-diego): San Diego, California profile.
+- [CO Architects (San Diego)](https://sianaarchitecture.com/d/architects/co-architects-san-diego): San Diego, California profile.
+- [CannonDesign (San Diego)](https://sianaarchitecture.com/d/architects/cannondesign-san-diego): San Diego, California profile.
+- [HMC Architects (San Diego)](https://sianaarchitecture.com/d/architects/hmc-architects-san-diego): San Diego, California profile.
+- [HDR (San Diego)](https://sianaarchitecture.com/d/architects/hdr-san-diego): San Diego, California profile.
 - [San Francisco, California](https://sianaarchitecture.com/d/architects/san-francisco-california): Best architects in San Francisco, California, with a shortlist and category guides.
 - [Best residential architects in San Francisco, California](https://sianaarchitecture.com/d/architects/san-francisco-california/residential): Houses, apartments, and residential buildings.
 - [Best commercial architects in San Francisco, California](https://sianaarchitecture.com/d/architects/san-francisco-california/commercial): Offices, hotels, shops, and workplace buildings.

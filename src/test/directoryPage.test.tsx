@@ -327,6 +327,24 @@ describe("directory page", () => {
     }
   });
 
+  it("opens Austin, Dallas, Houston, and San Diego category pages as editorial cards", async () => {
+    for (const [path, heading, minProfiles] of [
+      ["/d/architects/austin-texas/healthcare", "Best healthcare architects in Austin, Texas", 10],
+      ["/d/architects/dallas-texas/residential", "Best residential architects in Dallas, Texas", 10],
+      ["/d/architects/houston-texas/commercial", "Best commercial architects in Houston, Texas", 10],
+      ["/d/architects/san-diego-california/education-civic", "Best education and civic architects in San Diego, California", 10],
+    ] as const) {
+      const view = renderAt(path);
+      expect(await screen.findByRole("heading", { name: heading })).toBeInTheDocument();
+      expect(screen.getByText("How this list was checked")).toBeInTheDocument();
+      expect(screen.getAllByRole("link", { name: "View profile" }).length).toBeGreaterThanOrEqual(minProfiles);
+      expect(screen.queryByRole("table")).not.toBeInTheDocument();
+      expect(document.body.textContent).not.toMatch(/\u2014/);
+      expect(document.body.textContent).not.toMatch(/\b(the practice|the firm|the studio)\b/i);
+      view.unmount();
+    }
+  });
+
   it("opens New York healthcare as editorial cards", async () => {
     renderAt("/d/architects/new-york-new-york/healthcare");
     expect(await screen.findByRole("heading", { name: "Best healthcare architects in New York, New York" })).toBeInTheDocument();

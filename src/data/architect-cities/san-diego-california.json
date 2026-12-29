@@ -6,9 +6,9 @@
   "edition": "2026",
   "checked": "29 December 2026",
   "title": "Best architects in San Diego, California",
-  "summary": "22 practices with a recorded office for San Diego, California are on this guide. Category pages list firms with a named completed project in that kind of work.",
+  "summary": "28 firms with a recorded office for San Diego, California are on this guide. Category pages list firms with named completed projects in that kind of work.",
   "placeLine": "San Diego, California, with houses, workplaces, clinics, schools, and interiors among the recorded work.",
-  "sourcesNote": "Firms were checked on 29 December 2026. A practice is listed only with a street or office address, a named principal or practice lead, and a named completed project on a project page. Registration is marked not verified unless a license record was checked. A category is listed only with a named completed project. License records can be searched at the California Architects Board license lookup. Project photographs are not shown.",
+  "sourcesNote": "Firms were checked on 29 December 2026. A firm is listed only with a street or office address and named completed projects on project pages. Registration is marked not verified unless a license record was checked. Project photographs are not shown.",
   "licenseSearchUrl": "https://www.cab.ca.gov/consumers/license_lookup.shtml",
   "licenseSearchLabel": "California Architects Board license lookup",
   "listed": true,
@@ -34,7 +34,7 @@
       "slug": "safdie-rabines-architects",
       "name": "Safdie Rabines Architects",
       "website": "https://www.safdierabines.com/",
-      "summary": "Taal Safdie, FAIA and Ricardo Rabines, FAIA (Founding Principals) is named on the practice pages. Office recorded at 925 Fort Stockton Drive, San Diego, CA 92103.",
+      "summary": "Safdie Rabines Architects completed Observatory House and Miramar Avenue House.",
       "office": "925 Fort Stockton Drive, San Diego, CA 92103",
       "officeSourceUrl": "https://www.safdierabines.com/contact/",
       "locality": "San Diego",
@@ -42,13 +42,104 @@
       "registration": "Architect registration: Not verified.",
       "registrationStatus": "unverified",
       "licenseNumber": null,
-      "checked": "29 December 2026"
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "Safdie Rabines Architects completed Observatory House and Miramar Avenue House.",
+        "about": "Safdie Rabines Architects keeps an office at 925 Fort Stockton Drive, San Diego, CA 92103. Safdie Rabines Architects offers architecture and interior design.",
+        "style": "Safdie Rabines Architects completed Observatory House. The residence uses a terraced plan on a sloped coastal site and a private courtyard.",
+        "services": [
+          "Architecture",
+          "Interior design",
+          "Residential",
+          "Commercial"
+        ],
+        "sourceUrl": "https://www.safdierabines.com/about/",
+        "homepageScreenshot": {
+          "src": "/directory/san-diego-california-safdie-rabines-architects.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Observatory House",
+            "location": "Southern California",
+            "year": "2016",
+            "summary": "Safdie Rabines Architects completed Observatory House. The 10,500-square-foot residence uses a terraced plan on a sloped coastal site and a private courtyard oriented west.",
+            "sourceUrl": "https://www.safdierabines.com/portfolio/observatory-house/",
+            "image": null
+          },
+          {
+            "name": "Miramar Avenue House",
+            "location": "La Jolla, CA",
+            "year": "2008",
+            "summary": "Safdie Rabines Architects completed Miramar Avenue House. The 3,600-square-foot La Jolla house steps back up a steep site, with terraces on each level and pocketing glass doors.",
+            "sourceUrl": "https://www.safdierabines.com/portfolio/miramar-avenue-house/",
+            "image": null
+          },
+          {
+            "name": "Round House",
+            "location": "La Jolla, CA",
+            "year": "2004",
+            "summary": "Safdie Rabines Architects completed Round House. The 4,300-square-foot La Jolla house wraps a southern courtyard and projects toward a canyon rim above the ocean.",
+            "sourceUrl": "https://www.safdierabines.com/portfolio/round-house/",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "residential": [
+            {
+              "name": "Observatory House",
+              "location": "Southern California",
+              "year": "2016",
+              "summary": "Safdie Rabines Architects completed Observatory House. The 10,500-square-foot residence uses a terraced plan on a sloped coastal site and a private courtyard oriented west.",
+              "sourceUrl": "https://www.safdierabines.com/portfolio/observatory-house/",
+              "image": null
+            },
+            {
+              "name": "Miramar Avenue House",
+              "location": "La Jolla, CA",
+              "year": "2008",
+              "summary": "Safdie Rabines Architects completed Miramar Avenue House. The 3,600-square-foot La Jolla house steps back up a steep site, with terraces on each level and pocketing glass doors.",
+              "sourceUrl": "https://www.safdierabines.com/portfolio/miramar-avenue-house/",
+              "image": null
+            },
+            {
+              "name": "Round House",
+              "location": "La Jolla, CA",
+              "year": "2004",
+              "summary": "Safdie Rabines Architects completed Round House. The 4,300-square-foot La Jolla house wraps a southern courtyard and projects toward a canyon rim above the ocean.",
+              "sourceUrl": "https://www.safdierabines.com/portfolio/round-house/",
+              "image": null
+            }
+          ],
+          "commercial": [
+            {
+              "name": "Merge Carmel Valley",
+              "location": "Carmel Valley, CA",
+              "year": "2017",
+              "summary": "Safdie Rabines Architects completed Merge Carmel Valley. The 32,500-square-foot neighborhood center holds retail, restaurant, and office space around patios and breezeways.",
+              "sourceUrl": "https://www.safdierabines.com/portfolio/merge-cv/",
+              "image": null
+            },
+            {
+              "name": "Casa Madrona Hotel Renovation and Addition",
+              "location": "Sausalito, CA",
+              "year": "2014",
+              "summary": "Safdie Rabines Architects completed Casa Madrona Hotel Renovation and Addition. The historic mansion renovation adds 11 guest rooms and an event suite overlooking Richardson Bay.",
+              "sourceUrl": "https://www.safdierabines.com/portfolio/casa-madrona-hotel/",
+              "image": null
+            }
+          ]
+        }
+      }
     },
     {
       "slug": "carrier-johnson-culture",
       "name": "Carrier Johnson + CULTURE",
       "website": "https://carrierjohnson.com/",
-      "summary": "The San Diego office is named on the practice pages. Office recorded at 185 F Street, Suite 500, San Diego, CA 92101.",
+      "summary": "Carrier Johnson + CULTURE completed West and The Helm.",
       "office": "185 F Street, Suite 500, San Diego, CA 92101",
       "officeSourceUrl": "https://carrierjohnson.com/contact/",
       "locality": "San Diego",
@@ -56,27 +147,156 @@
       "registration": "Architect registration: Not verified.",
       "registrationStatus": "unverified",
       "licenseNumber": null,
-      "checked": "29 December 2026"
-    },
-    {
-      "slug": "platt-whitelaw-architects",
-      "name": "Platt/Whitelaw Architects",
-      "website": "https://plattwhitelaw.com/",
-      "summary": "Alison Whitelaw, FAIA and Naveen Waney, AIA (Principals) is named on the practice pages. Office recorded at 2251 San Diego Avenue, Suite B-250, San Diego, CA 92110.",
-      "office": "2251 San Diego Avenue, Suite B-250, San Diego, CA 92110",
-      "officeSourceUrl": "https://plattwhitelaw.com/contact/",
-      "locality": "San Diego",
-      "postalCode": "92110",
-      "registration": "Architect registration: Not verified.",
-      "registrationStatus": "unverified",
-      "licenseNumber": null,
-      "checked": "29 December 2026"
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "Carrier Johnson + CULTURE completed West and The Helm.",
+        "about": "Carrier Johnson + CULTURE keeps an office at 185 F Street, Suite 500, San Diego, CA 92101, with additional offices in Los Angeles and Seattle.",
+        "style": "Carrier Johnson + CULTURE completed West. The mixed-use project combines residences, office space, and street-level retail on Union Street.",
+        "services": [
+          "Architecture",
+          "Interior design",
+          "Housing",
+          "Workplace"
+        ],
+        "sourceUrl": "https://carrierjohnson.com/contact/",
+        "homepageScreenshot": {
+          "src": "/directory/san-diego-california-carrier-johnson-culture.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "West",
+            "location": "San Diego, CA",
+            "year": "2024",
+            "summary": "Carrier Johnson + CULTURE completed West. The 790,000-square-foot mixed-use project includes 432 residences, 300,000 square feet of office space, and street-level retail.",
+            "sourceUrl": "https://carrierjohnson.com/work/west/",
+            "image": null
+          },
+          {
+            "name": "The Helm",
+            "location": "San Diego, CA",
+            "year": "2023",
+            "summary": "Carrier Johnson + CULTURE completed The Helm. The seven-story Cortez Hill building houses 77 studio units with a community room, resident lounge, and rooftop terrace.",
+            "sourceUrl": "https://carrierjohnson.com/work/the-helm/",
+            "image": null
+          },
+          {
+            "name": "Hanover Little Italy",
+            "location": "San Diego, CA",
+            "year": "2021",
+            "summary": "Carrier Johnson + CULTURE completed Hanover Little Italy. The 21-story, 274,000-square-foot residential tower uses stepped eco-terraces and ground-floor retail.",
+            "sourceUrl": "https://carrierjohnson.com/work/hanover-little-italy/",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "residential": [
+            {
+              "name": "West",
+              "location": "San Diego, CA",
+              "year": "2024",
+              "summary": "Carrier Johnson + CULTURE completed West. The 790,000-square-foot mixed-use project includes 432 residences, 300,000 square feet of office space, and street-level retail.",
+              "sourceUrl": "https://carrierjohnson.com/work/west/",
+              "image": null
+            },
+            {
+              "name": "The Helm",
+              "location": "San Diego, CA",
+              "year": "2023",
+              "summary": "Carrier Johnson + CULTURE completed The Helm. The seven-story Cortez Hill building houses 77 studio units with a community room, resident lounge, and rooftop terrace.",
+              "sourceUrl": "https://carrierjohnson.com/work/the-helm/",
+              "image": null
+            },
+            {
+              "name": "Hanover Little Italy",
+              "location": "San Diego, CA",
+              "year": "2021",
+              "summary": "Carrier Johnson + CULTURE completed Hanover Little Italy. The 21-story, 274,000-square-foot residential tower uses stepped eco-terraces and ground-floor retail.",
+              "sourceUrl": "https://carrierjohnson.com/work/hanover-little-italy/",
+              "image": null
+            }
+          ],
+          "commercial": [
+            {
+              "name": "Tower 180",
+              "location": "San Diego, CA",
+              "year": "2020",
+              "summary": "Carrier Johnson + CULTURE completed Tower 180. The 360,000-square-foot downtown office repositioning reclad the 1963 tower and rebuilt the common interiors.",
+              "sourceUrl": "https://carrierjohnson.com/work/tower-180/",
+              "image": null
+            },
+            {
+              "name": "Hilton Bridgeworks",
+              "location": "San Diego, CA",
+              "year": "2000",
+              "summary": "Carrier Johnson + CULTURE completed Hilton Bridgeworks. The Gaslamp project combines a 160,000-square-foot hotel with 53,400 square feet of office and retail space.",
+              "sourceUrl": "https://carrierjohnson.com/work/hilton-bridgeworks/",
+              "image": null
+            },
+            {
+              "name": "West",
+              "location": "San Diego, CA",
+              "year": "2024",
+              "summary": "Carrier Johnson + CULTURE completed West. The 790,000-square-foot mixed-use project includes 432 residences, 300,000 square feet of office space, and street-level retail.",
+              "sourceUrl": "https://carrierjohnson.com/work/west/",
+              "image": null
+            }
+          ],
+          "interior-design": [
+            {
+              "name": "Blue Shield Home Plate Club",
+              "location": "San Diego, CA",
+              "year": "2023",
+              "summary": "Carrier Johnson + CULTURE completed Blue Shield Home Plate Club. The 10,000-square-foot Petco Park club has two levels, a moss wall, and a lower whiskey bar.",
+              "sourceUrl": "https://carrierjohnson.com/work/blue-shield-home-plate-club/",
+              "image": null
+            },
+            {
+              "name": "San Diego Padres Coronado Club",
+              "location": "San Diego, CA",
+              "year": "2020",
+              "summary": "Carrier Johnson + CULTURE completed San Diego Padres Coronado Club. The 12,000-square-foot open-air lounge sits on the Terrace Level of Petco Park.",
+              "sourceUrl": "https://carrierjohnson.com/work/padres-coronado-club/",
+              "image": null
+            },
+            {
+              "name": "Procopio Law Offices",
+              "location": "San Diego, CA",
+              "year": "2010",
+              "summary": "Carrier Johnson + CULTURE completed Procopio Law Offices. The 36,000-square-foot 22nd-floor workplace includes an indoor patio and a four-story glass wall around a juniper tree.",
+              "sourceUrl": "https://carrierjohnson.com/work/procopio-law-offices/",
+              "image": null
+            }
+          ],
+          "education-civic": [
+            {
+              "name": "Tidewater Library",
+              "location": "Virginia Beach, VA",
+              "year": "2013",
+              "summary": "Carrier Johnson + CULTURE completed Tidewater Library. The 125,000-square-foot joint-use library serves Tidewater Community College and the City of Virginia Beach.",
+              "sourceUrl": "https://carrierjohnson.com/work/tidewater-library/",
+              "image": null
+            },
+            {
+              "name": "Robert Redford Conservancy",
+              "location": "Claremont, CA",
+              "year": "2018",
+              "summary": "Carrier Johnson + CULTURE completed Robert Redford Conservancy. The project reused a vacant 1931 infirmary at Pitzer College and restored habitat on the 12-acre site.",
+              "sourceUrl": "https://carrierjohnson.com/work/robert-redford-conservancy/",
+              "image": null
+            }
+          ]
+        }
+      }
     },
     {
       "slug": "studio-e-architects",
       "name": "Studio E Architects",
       "website": "https://www.studioearchitects.com/",
-      "summary": "Eric Naslund, FAIA and John Sheehan, AIA (Principals) is named on the practice pages. Office recorded at 450 B Street, Suite 325, San Diego, CA 92101.",
+      "summary": "Studio E Architects completed Celadon at 9th & Broadway and Sol.",
       "office": "450 B Street, Suite 325, San Diego, CA 92101",
       "officeSourceUrl": "https://www.studioearchitects.com/contact/",
       "locality": "San Diego",
@@ -84,41 +304,57 @@
       "registration": "Architect registration: Not verified.",
       "registrationStatus": "unverified",
       "licenseNumber": null,
-      "checked": "29 December 2026"
-    },
-    {
-      "slug": "delawie",
-      "name": "Delawie",
-      "website": "https://www.delawie.com/",
-      "summary": "The San Diego office is named on the practice pages. Office recorded at 1515 Morena Blvd, San Diego, CA 92110.",
-      "office": "1515 Morena Blvd, San Diego, CA 92110",
-      "officeSourceUrl": "https://www.delawie.com/contact/",
-      "locality": "San Diego",
-      "postalCode": "92110",
-      "registration": "Architect registration: Not verified.",
-      "registrationStatus": "unverified",
-      "licenseNumber": null,
-      "checked": "29 December 2026"
-    },
-    {
-      "slug": "lpa-design-studios-san-diego",
-      "name": "LPA Design Studios (San Diego)",
-      "website": "https://lpadesignstudios.com/locations/san-diego",
-      "summary": "The San Diego office is named on the practice pages. Office recorded at 2765 Truxtun Road, San Diego, CA 92106.",
-      "office": "2765 Truxtun Road, San Diego, CA 92106",
-      "officeSourceUrl": "https://lpadesignstudios.com/locations/san-diego",
-      "locality": "San Diego",
-      "postalCode": "92106",
-      "registration": "Architect registration: Not verified.",
-      "registrationStatus": "unverified",
-      "licenseNumber": null,
-      "checked": "29 December 2026"
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "Studio E Architects completed Celadon at 9th & Broadway and Sol.",
+        "about": "Studio E Architects keeps an office at 450 B Street, Suite 325, San Diego, CA 92101.",
+        "style": "Studio E Architects completed Celadon at 9th & Broadway. The downtown building provides affordable housing above ground-level retail.",
+        "services": [
+          "Architecture",
+          "Housing",
+          "Education"
+        ],
+        "sourceUrl": "https://www.studioearchitects.com/contact/",
+        "homepageScreenshot": {
+          "src": "/directory/san-diego-california-studio-e-architects.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Celadon at 9th & Broadway",
+            "location": "San Diego, CA",
+            "year": "Year not stated",
+            "summary": "Studio E Architects completed Celadon at 9th & Broadway. The 17-story downtown building provides 250 affordable housing units, ground-level retail, and below-grade parking.",
+            "sourceUrl": "https://www.studioearchitects.com/work/celadon-at-9th-broadway/",
+            "image": null
+          },
+          {
+            "name": "Sol",
+            "location": "San Diego, CA",
+            "year": "2025",
+            "summary": "Studio E Architects completed Sol. The Logan Avenue project provides 147 market-rate and affordable rentals around courtyards, paseos, and a recreation building with a pool.",
+            "sourceUrl": "https://www.studioearchitects.com/work/sol/",
+            "image": null
+          },
+          {
+            "name": "Amanecer Apartments",
+            "location": "San Diego, CA",
+            "year": "Year not stated",
+            "summary": "Studio E Architects completed Amanecer Apartments. The four-story Linda Vista building provides 96 affordable units around a courtyard facing the adjacent community park.",
+            "sourceUrl": "https://www.studioearchitects.com/work/ulric-street/",
+            "image": null
+          }
+        ]
+      }
     },
     {
       "slug": "is-architecture",
       "name": "IS Architecture",
       "website": "https://isarchitecture.com/",
-      "summary": "Ione R. Stiegler, FAIA (Founder and Principal) is named on the practice pages. Office recorded at 5645 La Jolla Blvd., La Jolla, CA 92037.",
+      "summary": "IS Architecture completed Loch Crane Residence and Custom French Country Estate.",
       "office": "5645 La Jolla Blvd., La Jolla, CA 92037",
       "officeSourceUrl": "https://isarchitecture.com/contact/",
       "locality": "San Diego",
@@ -126,13 +362,57 @@
       "registration": "Architect registration: Not verified.",
       "registrationStatus": "unverified",
       "licenseNumber": null,
-      "checked": "29 December 2026"
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "IS Architecture completed Loch Crane Residence and Custom French Country Estate.",
+        "about": "IS Architecture keeps an office at 5645 La Jolla Blvd., La Jolla, CA 92037. Ione R. Stiegler, FAIA, is named as principal architect.",
+        "style": "IS Architecture completed Loch Crane Residence. The La Jolla renovation restored a 1964 house and added a primary bedroom.",
+        "services": [
+          "Architecture",
+          "Residential",
+          "Historic preservation"
+        ],
+        "sourceUrl": "https://isarchitecture.com/studio/",
+        "homepageScreenshot": {
+          "src": "/directory/san-diego-california-is-architecture.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Loch Crane Residence",
+            "location": "La Jolla, CA",
+            "year": "Year not stated",
+            "summary": "IS Architecture completed Loch Crane Residence. The renovation restored the 1964 La Jolla house, added a primary bedroom, and expanded the plan from two bedrooms to four.",
+            "sourceUrl": "https://isarchitecture.com/loch-crane-residence/",
+            "image": null
+          },
+          {
+            "name": "Custom French Country Estate",
+            "location": "Point Loma, CA",
+            "year": "Year not stated",
+            "summary": "IS Architecture completed Custom French Country Estate. The 6,284-square-foot Point Loma house uses Santa Barbara stucco, stone, and a clay-tile roof, with ocean and bay views.",
+            "sourceUrl": "https://isarchitecture.com/french-country-estate/",
+            "image": null
+          },
+          {
+            "name": "Hamptons Style Estate",
+            "location": "Point Loma, CA",
+            "year": "Year not stated",
+            "summary": "IS Architecture completed Hamptons Style Estate. The Point Loma house replaced a damaged existing house with a new shingle-style residence, subterranean parking, and a pool house.",
+            "sourceUrl": "https://isarchitecture.com/hamptons-style-estate/",
+            "image": null
+          }
+        ]
+      }
     },
     {
       "slug": "jonathan-segal-faia",
       "name": "Jonathan Segal FAIA",
       "website": "https://www.jonathansegalarchitect.com/",
-      "summary": "Jonathan Segal, FAIA (Founder and Principal) is named on the practice pages. Office recorded at 6110 Camino De La Costa, La Jolla, CA 92037.",
+      "summary": "Jonathan Segal FAIA completed Park & Polk and Mr. Robinson.",
       "office": "6110 Camino De La Costa, La Jolla, CA 92037",
       "officeSourceUrl": "https://www.jonathansegalarchitect.com/contact",
       "locality": "San Diego",
@@ -140,55 +420,57 @@
       "registration": "Architect registration: Not verified.",
       "registrationStatus": "unverified",
       "licenseNumber": null,
-      "checked": "29 December 2026"
-    },
-    {
-      "slug": "basile-studio",
-      "name": "BASILE Studio",
-      "website": "https://www.basilestudio.com/",
-      "summary": "Paul Basile (Founder and Principal) is named on the practice pages. Office recorded at 840 11th Ave, San Diego, CA 92101.",
-      "office": "840 11th Ave, San Diego, CA 92101",
-      "officeSourceUrl": "https://www.basilestudio.com/contact",
-      "locality": "San Diego",
-      "postalCode": "92101",
-      "registration": "Architect registration: Not verified.",
-      "registrationStatus": "unverified",
-      "licenseNumber": null,
-      "checked": "29 December 2026"
-    },
-    {
-      "slug": "mw-steele-group",
-      "name": "M.W. Steele Group",
-      "website": "https://www.mwsteele.com/",
-      "summary": "Mark Steele, FAIA (Founder and Principal) is named on the practice pages. Office recorded at 448 W Market Street, Suite 202, San Diego, CA 92101.",
-      "office": "448 W Market Street, Suite 202, San Diego, CA 92101",
-      "officeSourceUrl": "https://www.mwsteele.com/contact",
-      "locality": "San Diego",
-      "postalCode": "92101",
-      "registration": "Architect registration: Not verified.",
-      "registrationStatus": "unverified",
-      "licenseNumber": null,
-      "checked": "29 December 2026"
-    },
-    {
-      "slug": "tucker-sadler-architects",
-      "name": "Tucker Sadler Architects",
-      "website": "https://www.tuckersadler.com/",
-      "summary": "Greg Mueller, AIA (CEO and Principal) is named on the practice pages. Office recorded at 1747 Hancock Street, Suite A, San Diego, CA 92101.",
-      "office": "1747 Hancock Street, Suite A, San Diego, CA 92101",
-      "officeSourceUrl": "https://www.tuckersadler.com/contact",
-      "locality": "San Diego",
-      "postalCode": "92101",
-      "registration": "Architect registration: Not verified.",
-      "registrationStatus": "unverified",
-      "licenseNumber": null,
-      "checked": "29 December 2026"
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "Jonathan Segal FAIA completed Park & Polk and Mr. Robinson.",
+        "about": "Jonathan Segal FAIA keeps an office at 6110 Camino De La Costa, La Jolla, CA 92037.",
+        "style": "Jonathan Segal FAIA completed Park & Polk. The mixed-use building holds residential lofts, office studios, and ground-floor retail.",
+        "services": [
+          "Architecture",
+          "Housing",
+          "Mixed-use"
+        ],
+        "sourceUrl": "https://www.jonathansegalarchitect.com/contact",
+        "homepageScreenshot": {
+          "src": "/directory/san-diego-california-jonathan-segal-faia.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Park & Polk",
+            "location": "San Diego, CA",
+            "year": "Year not stated",
+            "summary": "Jonathan Segal FAIA completed Park & Polk. The mixed-use building holds 43 residential lofts, four affordable units, seven office studios, and ground-floor retail.",
+            "sourceUrl": "https://www.jonathansegalarchitect.com/park-and-polk",
+            "image": null
+          },
+          {
+            "name": "Mr. Robinson",
+            "location": "San Diego, CA",
+            "year": "Year not stated",
+            "summary": "Jonathan Segal FAIA completed Mr. Robinson. The Hillcrest mixed-use building holds 36 apartments and two street-level restaurants.",
+            "sourceUrl": "https://www.jonathansegalarchitect.com/mr-robinson",
+            "image": null
+          },
+          {
+            "name": "The Union",
+            "location": "San Diego, CA",
+            "year": "Year not stated",
+            "summary": "Jonathan Segal FAIA completed The Union. The project converts an old textile warehouse into solar-powered lofts on a 20,000-square-foot block.",
+            "sourceUrl": "https://www.jonathansegalarchitect.com/the-union",
+            "image": null
+          }
+        ]
+      }
     },
     {
       "slug": "domusstudio-architecture",
       "name": "Domusstudio Architecture",
       "website": "https://domusstudio.com/",
-      "summary": "David Pfeifer, AIA and Wayne Holtan, AIA (Principals) is named on the practice pages. Office recorded at 2800 Third Avenue, San Diego, CA 92103.",
+      "summary": "Domusstudio Architecture completed La Jolla Shores House and Chen Residence.",
       "office": "2800 Third Avenue, San Diego, CA 92103",
       "officeSourceUrl": "https://domusstudio.com/contact/",
       "locality": "San Diego",
@@ -196,125 +478,1064 @@
       "registration": "Architect registration: Not verified.",
       "registrationStatus": "unverified",
       "licenseNumber": null,
-      "checked": "29 December 2026"
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "Domusstudio Architecture completed La Jolla Shores House and Chen Residence.",
+        "about": "Domusstudio Architecture keeps an office at 2800 Third Avenue, San Diego, CA 92103.",
+        "style": "Domusstudio Architecture completed La Jolla Shores House. The beach-corner house opens to two sides and uses a solar trellis on the south and west.",
+        "services": [
+          "Architecture",
+          "Residential",
+          "Education",
+          "Civic"
+        ],
+        "sourceUrl": "https://domusstudio.com/contact/",
+        "homepageScreenshot": {
+          "src": "/directory/san-diego-california-domusstudio-architecture.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "La Jolla Shores House",
+            "location": "La Jolla, CA",
+            "year": "Year not stated",
+            "summary": "Domusstudio Architecture completed La Jolla Shores House. The beach-corner house opens to two sides, uses recycled bridge planks, and pairs solar collectors with a south and west trellis.",
+            "sourceUrl": "https://domusstudio.com/portfolio/residential-architecture-la-jolla-shores-house/",
+            "image": null
+          },
+          {
+            "name": "Chen Residence",
+            "location": "Del Mar, CA",
+            "year": "Year not stated",
+            "summary": "Domusstudio Architecture completed Chen Residence. The 4,650-square-foot Del Mar house steps down a hillside with a guest house, photovoltaic roof, and gray-water irrigation.",
+            "sourceUrl": "https://domusstudio.com/portfolio/residential-architecture-chen-residence/",
+            "image": null
+          },
+          {
+            "name": "Scripps Canyon Residence",
+            "location": "La Jolla, CA",
+            "year": "Year not stated",
+            "summary": "Domusstudio Architecture completed Scripps Canyon Residence. The La Jolla house sits between two Torrey pines, with a glass east-west axis aimed at the canyon view.",
+            "sourceUrl": "https://domusstudio.com/portfolio/residential-architecture-canyon-house/",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "residential": [
+            {
+              "name": "La Jolla Shores House",
+              "location": "La Jolla, CA",
+              "year": "Year not stated",
+              "summary": "Domusstudio Architecture completed La Jolla Shores House. The beach-corner house opens to two sides, uses recycled bridge planks, and pairs solar collectors with a south and west trellis.",
+              "sourceUrl": "https://domusstudio.com/portfolio/residential-architecture-la-jolla-shores-house/",
+              "image": null
+            },
+            {
+              "name": "Chen Residence",
+              "location": "Del Mar, CA",
+              "year": "Year not stated",
+              "summary": "Domusstudio Architecture completed Chen Residence. The 4,650-square-foot Del Mar house steps down a hillside with a guest house, photovoltaic roof, and gray-water irrigation.",
+              "sourceUrl": "https://domusstudio.com/portfolio/residential-architecture-chen-residence/",
+              "image": null
+            },
+            {
+              "name": "Scripps Canyon Residence",
+              "location": "La Jolla, CA",
+              "year": "Year not stated",
+              "summary": "Domusstudio Architecture completed Scripps Canyon Residence. The La Jolla house sits between two Torrey pines, with a glass east-west axis aimed at the canyon view.",
+              "sourceUrl": "https://domusstudio.com/portfolio/residential-architecture-canyon-house/",
+              "image": null
+            }
+          ],
+          "education-civic": [
+            {
+              "name": "St. Augustine High School",
+              "location": "San Diego, CA",
+              "year": "Year not stated",
+              "summary": "Domusstudio Architecture completed St. Augustine High School. The North Park project adds a 52,000-square-foot, 1,500-seat sports facility, with most of the bulk set below grade.",
+              "sourceUrl": "https://domusstudio.com/portfolio/educational-architecture-st-augustine-high-school/",
+              "image": null
+            },
+            {
+              "name": "Bonita Library",
+              "location": "Bonita, CA",
+              "year": "Year not stated",
+              "summary": "Domusstudio Architecture completed Bonita Library. The 10,000-square-foot county branch library faces a golf course with a 28-foot glass wall and a zinc-clad tower.",
+              "sourceUrl": "https://domusstudio.com/portfolio/public-architecture-bonita-library-civic-architecture/",
+              "image": null
+            },
+            {
+              "name": "Camp Pendleton Child Development Center",
+              "location": "Camp Pendleton, CA",
+              "year": "Year not stated",
+              "summary": "Domusstudio Architecture completed Camp Pendleton Child Development Center. The 25,000-square-foot building breaks into residential-scale masses with covered walkways and daylit rooms.",
+              "sourceUrl": "https://domusstudio.com/portfolio/educational-architecture-camp-pendleton-child-development-center-educational-architecture/",
+              "image": null
+            }
+          ]
+        }
+      }
     },
     {
-      "slug": "co-architects-san-diego",
-      "name": "CO Architects (San Diego)",
-      "website": "https://coarchitects.com/",
-      "summary": "The San Diego office is named on the practice pages. Office recorded at 101 West Broadway, Suite 1130, San Diego, CA 92101.",
-      "office": "101 West Broadway, Suite 1130, San Diego, CA 92101",
-      "officeSourceUrl": "https://coarchitects.com/practice/contact",
+      "slug": "keoni-rosa",
+      "name": "Keoni Rosa, Inc.",
+      "website": "https://www.keonirosa.com/",
+      "summary": "Keoni Rosa, Inc. completed Mellby Residence 1 and Rosa-Clark House.",
+      "office": "2266 Westland Avenue, San Diego, CA 92104",
+      "officeSourceUrl": "https://www.keonirosa.com/",
+      "locality": "San Diego",
+      "postalCode": "92104",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "Keoni Rosa, Inc. completed Mellby Residence 1 and Rosa-Clark House.",
+        "about": "Keoni Rosa, Inc. keeps an office at 2266 Westland Avenue, San Diego, CA 92104.",
+        "style": "Keoni Rosa, Inc. completed Rosa-Clark House. The South Park remodel opens the main living space to Juniper Canyon.",
+        "services": [
+          "Architecture",
+          "Residential",
+          "Interior design"
+        ],
+        "sourceUrl": "https://www.keonirosa.com/",
+        "homepageScreenshot": {
+          "src": "/directory/san-diego-california-keoni-rosa.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Mellby Residence 1",
+            "location": "La Jolla, CA",
+            "year": "Year not stated",
+            "summary": "Keoni Rosa, Inc. completed Mellby Residence 1. The Bird Rock remodel expanded a 996-square-foot house to 2,727 square feet in a Craftsman plan with ocean-facing decks.",
+            "sourceUrl": "https://www.keonirosa.com/portfolio-item/mellby-residence-1-la-jolla-ca/",
+            "image": null
+          },
+          {
+            "name": "Mellby Residence 2",
+            "location": "San Diego, CA",
+            "year": "Year not stated",
+            "summary": "Keoni Rosa, Inc. completed Mellby Residence 2. The remodel of a 1962 mid-century house added 900 square feet for a primary suite and family room, with glass doors to covered patios.",
+            "sourceUrl": "https://www.keonirosa.com/portfolio-item/mellby-residence-2-la-jolla-ca/",
+            "image": null
+          },
+          {
+            "name": "Rosa-Clark House",
+            "location": "San Diego, CA",
+            "year": "Year not stated",
+            "summary": "Keoni Rosa, Inc. completed Rosa-Clark House. The South Park remodel and addition created a three-bedroom house that opens to Juniper Canyon through 48 feet of glass doors.",
+            "sourceUrl": "https://www.keonirosa.com/portfolio-item/rosa-clark-house/",
+            "image": null
+          }
+        ]
+      }
+    },
+    {
+      "slug": "ten-seventy-architecture",
+      "name": "Ten Seventy Architecture",
+      "website": "https://www.tenseventyarchitecture.com/",
+      "summary": "Ten Seventy Architecture completed Edinberg Residence and Crest Residence.",
+      "office": "4411 30th St, Suite 202, San Diego, CA 92116",
+      "officeSourceUrl": "https://www.tenseventyarchitecture.com/edinberg-residence",
+      "locality": "San Diego",
+      "postalCode": "92116",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "Ten Seventy Architecture completed Edinberg Residence and Crest Residence.",
+        "about": "Ten Seventy Architecture keeps an office at 4411 30th St, Suite 202, San Diego, CA 92116. Sean Canning is named as founder and principal architect.",
+        "style": "Ten Seventy Architecture completed Crest Residence. The remodel arranges the house around three walls that look west over Mission Bay.",
+        "services": [
+          "Architecture",
+          "Residential"
+        ],
+        "sourceUrl": "https://www.tenseventyarchitecture.com/",
+        "homepageScreenshot": {
+          "src": "/directory/san-diego-california-ten-seventy-architecture.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Edinberg Residence",
+            "location": "Cardiff, CA",
+            "year": "Year not stated",
+            "summary": "Ten Seventy Architecture completed Edinberg Residence. The Cardiff remodel opened the kitchen to a courtyard pool and added a roof deck under an angled trellis.",
+            "sourceUrl": "https://www.tenseventyarchitecture.com/edinberg-residence",
+            "image": null
+          },
+          {
+            "name": "Crest Residence",
+            "location": "San Diego, CA",
+            "year": "Year not stated",
+            "summary": "Ten Seventy Architecture completed Crest Residence. The remodel and addition arranged the house around three staggered walls that look west over Mission Bay.",
+            "sourceUrl": "https://www.tenseventyarchitecture.com/crest-residence",
+            "image": null
+          },
+          {
+            "name": "Kenosha Residence",
+            "location": "San Diego, CA",
+            "year": "Year not stated",
+            "summary": "Ten Seventy Architecture completed Kenosha Residence. The mid-century remodel reversed the rear trellis so it rises toward the bay and added three folding door systems.",
+            "sourceUrl": "https://www.tenseventyarchitecture.com/kenosha-residence",
+            "image": null
+          }
+        ]
+      }
+    },
+    {
+      "slug": "mw-steele-group",
+      "name": "M.W. Steele Group",
+      "website": "https://www.mwsteele.com/",
+      "summary": "M.W. Steele Group completed Wesley Palms and Residences at East Hills.",
+      "office": "448 W Market Street, Suite 202, San Diego, CA 92101",
+      "officeSourceUrl": "https://www.mwsteele.com/contact",
       "locality": "San Diego",
       "postalCode": "92101",
       "registration": "Architect registration: Not verified.",
       "registrationStatus": "unverified",
       "licenseNumber": null,
-      "checked": "29 December 2026"
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "M.W. Steele Group completed Wesley Palms and Residences at East Hills.",
+        "about": "M.W. Steele Group keeps an office at 448 W Market Street, Suite 202, San Diego, CA 92101.",
+        "style": "M.W. Steele Group completed Wesley Palms. The senior campus redevelopment includes patio homes and tower residences.",
+        "services": [
+          "Architecture",
+          "Housing",
+          "Civic",
+          "Education"
+        ],
+        "sourceUrl": "https://www.mwsteele.com/contact",
+        "homepageScreenshot": {
+          "src": "/directory/san-diego-california-mw-steele-group.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Wesley Palms",
+            "location": "San Diego, CA",
+            "year": "2020",
+            "summary": "M.W. Steele Group completed Wesley Palms. The phased redevelopment of the 35-acre senior campus includes 162 patio homes and 122 tower residences.",
+            "sourceUrl": "https://www.mwsteele.com/housing/wesley-palms-",
+            "image": null
+          },
+          {
+            "name": "Residences at East Hills",
+            "location": "Bakersfield, CA",
+            "year": "2021",
+            "summary": "M.W. Steele Group completed Residences at East Hills. The 81-unit affordable community for veterans and families includes two-story buildings and a 1,750-square-foot community building.",
+            "sourceUrl": "https://www.mwsteele.com/housing/residences-at-east-hills-",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "residential": [
+            {
+              "name": "Wesley Palms",
+              "location": "San Diego, CA",
+              "year": "2020",
+              "summary": "M.W. Steele Group completed Wesley Palms. The phased redevelopment of the 35-acre senior campus includes 162 patio homes and 122 tower residences.",
+              "sourceUrl": "https://www.mwsteele.com/housing/wesley-palms-",
+              "image": null
+            },
+            {
+              "name": "Residences at East Hills",
+              "location": "Bakersfield, CA",
+              "year": "2021",
+              "summary": "M.W. Steele Group completed Residences at East Hills. The 81-unit affordable community for veterans and families includes two-story buildings and a 1,750-square-foot community building.",
+              "sourceUrl": "https://www.mwsteele.com/housing/residences-at-east-hills-",
+              "image": null
+            }
+          ],
+          "education-civic": [
+            {
+              "name": "Mesa College LRC",
+              "location": "San Diego, CA",
+              "year": "1998",
+              "summary": "M.W. Steele Group completed Mesa College LRC. The Learning Resource Center added more than 100,000 square feet for the Mesa College library and independent learning center.",
+              "sourceUrl": "https://www.mwsteele.com/community/mesa-college-lrc",
+              "image": null
+            },
+            {
+              "name": "Coronado Library",
+              "location": "Coronado, CA",
+              "year": "2005",
+              "summary": "M.W. Steele Group completed Coronado Library. The project added a 15,500-square-foot expansion and reorganized the historic 1909 library and its 1974 addition.",
+              "sourceUrl": "https://www.mwsteele.com/community/coronado-library",
+              "image": null
+            },
+            {
+              "name": "Oceanside Library Courtyard",
+              "location": "Oceanside, CA",
+              "year": "2024",
+              "summary": "M.W. Steele Group completed Oceanside Library Courtyard. The renovation added a sunshade canopy, built-in seating, a stage, and new planting and lighting.",
+              "sourceUrl": "https://www.mwsteele.com/community/oceanside-library-courtyard",
+              "image": null
+            }
+          ]
+        }
+      }
     },
     {
-      "slug": "gensler-san-diego",
-      "name": "Gensler (San Diego)",
-      "website": "https://www.gensler.com/offices/san-diego",
-      "summary": "The San Diego office is named on the practice pages. Office recorded at 225 Broadway, Suite 100, San Diego, CA 92101.",
-      "office": "225 Broadway, Suite 100, San Diego, CA 92101",
-      "officeSourceUrl": "https://www.gensler.com/offices/san-diego",
+      "slug": "delawie",
+      "name": "Delawie",
+      "website": "https://www.delawie.com/",
+      "summary": "Delawie completed Coast Air Center Hangar & Flight School and Directors Science Park.",
+      "office": "1515 Morena Blvd, San Diego, CA 92110",
+      "officeSourceUrl": "https://www.delawie.com/contact/",
+      "locality": "San Diego",
+      "postalCode": "92110",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "Delawie completed Coast Air Center Hangar & Flight School and Directors Science Park.",
+        "about": "Delawie keeps an office at 1515 Morena Blvd, San Diego, CA 92110.",
+        "style": "Delawie completed Directors Science Park. The Sorrento Valley building combines life-science labs and offices with terraces on every floor.",
+        "services": [
+          "Architecture",
+          "Interior design",
+          "Education",
+          "Workplace"
+        ],
+        "sourceUrl": "https://www.delawie.com/contact/",
+        "homepageScreenshot": {
+          "src": "/directory/san-diego-california-delawie.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Coast Air Center Hangar & Flight School",
+            "location": "San Diego, CA",
+            "year": "2021",
+            "summary": "Delawie completed Coast Air Center Hangar & Flight School. The 49,600-square-foot Montgomery Field project includes a fixed-base operator, hangar, and 24-hour pilot lounge.",
+            "sourceUrl": "https://www.delawie.com/portfolio/coast-air-center-hangar-flight-school/",
+            "image": null
+          },
+          {
+            "name": "Maguire Tech Center",
+            "location": "San Diego, CA",
+            "year": "2014",
+            "summary": "Delawie completed Maguire Tech Center. Delawie served as executive architect for the 12-story, 342,000-square-foot office tower and a 1,600-car parking structure.",
+            "sourceUrl": "https://www.delawie.com/portfolio/maguire-tech-center/",
+            "image": null
+          },
+          {
+            "name": "Directors Science Park",
+            "location": "San Diego, CA",
+            "year": "2023",
+            "summary": "Delawie completed Directors Science Park. The five-story, 153,000-square-foot life-science lab and office building has terraces on every floor and a two-story lobby stair.",
+            "sourceUrl": "https://www.delawie.com/portfolio/directors-science-park/",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "commercial": [
+            {
+              "name": "Coast Air Center Hangar & Flight School",
+              "location": "San Diego, CA",
+              "year": "2021",
+              "summary": "Delawie completed Coast Air Center Hangar & Flight School. The 49,600-square-foot Montgomery Field project includes a fixed-base operator, hangar, and 24-hour pilot lounge.",
+              "sourceUrl": "https://www.delawie.com/portfolio/coast-air-center-hangar-flight-school/",
+              "image": null
+            },
+            {
+              "name": "Maguire Tech Center",
+              "location": "San Diego, CA",
+              "year": "2014",
+              "summary": "Delawie completed Maguire Tech Center. Delawie served as executive architect for the 12-story, 342,000-square-foot office tower and a 1,600-car parking structure.",
+              "sourceUrl": "https://www.delawie.com/portfolio/maguire-tech-center/",
+              "image": null
+            },
+            {
+              "name": "Directors Science Park",
+              "location": "San Diego, CA",
+              "year": "2023",
+              "summary": "Delawie completed Directors Science Park. The five-story, 153,000-square-foot life-science lab and office building has terraces on every floor and a two-story lobby stair.",
+              "sourceUrl": "https://www.delawie.com/portfolio/directors-science-park/",
+              "image": null
+            }
+          ],
+          "interior-design": [
+            {
+              "name": "Knauss Center for Business Education",
+              "location": "San Diego, CA",
+              "year": "2022",
+              "summary": "Delawie completed Knauss Center for Business Education. Delawie was architect of record for the 89,000-square-foot University of San Diego building and the Olin Hall renovation.",
+              "sourceUrl": "https://www.delawie.com/portfolio/knauss-center-for-business-education/",
+              "image": null
+            },
+            {
+              "name": "J Street Hospitality Office",
+              "location": "San Diego, CA",
+              "year": "2017",
+              "summary": "Delawie completed J Street Hospitality Office. The 7,689-square-foot East Village office includes a mezzanine, 30-foot ceilings, and a ground-level commercial space.",
+              "sourceUrl": "https://www.delawie.com/portfolio/j-street-hospitality-office/",
+              "image": null
+            },
+            {
+              "name": "Swift Real Estate Suite 200",
+              "location": "San Diego, CA",
+              "year": "2022",
+              "summary": "Delawie completed Swift Real Estate Suite 200. The 17,000-square-foot suite has an open office, private offices, wood-accented conference rooms, and a break room opening outdoors.",
+              "sourceUrl": "https://www.delawie.com/portfolio/swift-real-estate-suite-200/",
+              "image": null
+            }
+          ],
+          "education-civic": [
+            {
+              "name": "Knauss Center for Business Education",
+              "location": "San Diego, CA",
+              "year": "2022",
+              "summary": "Delawie completed Knauss Center for Business Education. Delawie was architect of record for the 89,000-square-foot University of San Diego building and the Olin Hall renovation.",
+              "sourceUrl": "https://www.delawie.com/portfolio/knauss-center-for-business-education/",
+              "image": null
+            },
+            {
+              "name": "School of Leadership and Education Sciences",
+              "location": "San Diego, CA",
+              "year": "2007",
+              "summary": "Delawie completed School of Leadership and Education Sciences. The 83,000-square-foot University of San Diego building holds classrooms, a 190-seat auditorium, and a cafe.",
+              "sourceUrl": "https://www.delawie.com/portfolio/school-of-leadership-and-education-sciences/",
+              "image": null
+            },
+            {
+              "name": "San Diego Mesa College Mathematics and Natural Sciences Building",
+              "location": "San Diego, CA",
+              "year": "2013",
+              "summary": "Delawie completed San Diego Mesa College Mathematics and Natural Sciences Building. The four-story, 200,000-square-foot complex holds teaching labs, classrooms, a greenhouse, and an astronomy deck.",
+              "sourceUrl": "https://www.delawie.com/portfolio/san-diego-mesa-college-mathematics-and-natural-sciences-building/",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "basile-studio",
+      "name": "BASILE Studio",
+      "website": "https://www.basilestudio.com/",
+      "summary": "BASILE Studio completed The Nolen and Born & Raised.",
+      "office": "840 11th Ave, San Diego, CA 92101",
+      "officeSourceUrl": "https://www.basilestudio.com/contact",
       "locality": "San Diego",
       "postalCode": "92101",
       "registration": "Architect registration: Not verified.",
       "registrationStatus": "unverified",
       "licenseNumber": null,
-      "checked": "29 December 2026"
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "BASILE Studio completed The Nolen and Born & Raised.",
+        "about": "BASILE Studio keeps an office at 840 11th Ave, San Diego, CA 92101.",
+        "style": "BASILE Studio completed Born & Raised. The Little Italy steakhouse occupies a 1930s building with custom booths and a walnut ceiling.",
+        "services": [
+          "Interior design",
+          "Hospitality",
+          "Workplace"
+        ],
+        "sourceUrl": "https://www.basilestudio.com/contact",
+        "homepageScreenshot": {
+          "src": "/directory/san-diego-california-basile-studio.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "The Nolen",
+            "location": "San Diego, CA",
+            "year": "2020",
+            "summary": "BASILE Studio completed The Nolen. The downtown rooftop bar remodel turns seating inward, with a quartzite bar, steel booths, and a rebuilt fire pit.",
+            "sourceUrl": "https://www.basilestudio.com/nolen",
+            "image": null
+          },
+          {
+            "name": "Consortium Headquarters",
+            "location": "San Diego, CA",
+            "year": "2015",
+            "summary": "BASILE Studio completed Consortium Headquarters. The East Village office includes a loft conference room, custom furniture, and an adjoining cafe.",
+            "sourceUrl": "https://www.basilestudio.com/consortium-headquarters",
+            "image": null
+          },
+          {
+            "name": "Born & Raised",
+            "location": "San Diego, CA",
+            "year": "2017",
+            "summary": "BASILE Studio completed Born & Raised. The 10,000-square-foot Little Italy steakhouse occupies a 1930s building with leather booths, terrazzo, and a walnut ceiling.",
+            "sourceUrl": "https://www.basilestudio.com/born-raised",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "commercial": [
+            {
+              "name": "The Nolen",
+              "location": "San Diego, CA",
+              "year": "2020",
+              "summary": "BASILE Studio completed The Nolen. The downtown rooftop bar remodel turns seating inward, with a quartzite bar, steel booths, and a rebuilt fire pit.",
+              "sourceUrl": "https://www.basilestudio.com/nolen",
+              "image": null
+            },
+            {
+              "name": "Consortium Headquarters",
+              "location": "San Diego, CA",
+              "year": "2015",
+              "summary": "BASILE Studio completed Consortium Headquarters. The East Village office includes a loft conference room, custom furniture, and an adjoining cafe.",
+              "sourceUrl": "https://www.basilestudio.com/consortium-headquarters",
+              "image": null
+            },
+            {
+              "name": "Born & Raised",
+              "location": "San Diego, CA",
+              "year": "2017",
+              "summary": "BASILE Studio completed Born & Raised. The 10,000-square-foot Little Italy steakhouse occupies a 1930s building with leather booths, terrazzo, and a walnut ceiling.",
+              "sourceUrl": "https://www.basilestudio.com/born-raised",
+              "image": null
+            }
+          ],
+          "interior-design": [
+            {
+              "name": "The Nolen",
+              "location": "San Diego, CA",
+              "year": "2020",
+              "summary": "BASILE Studio completed The Nolen. The downtown rooftop bar remodel turns seating inward, with a quartzite bar, steel booths, and a rebuilt fire pit.",
+              "sourceUrl": "https://www.basilestudio.com/nolen",
+              "image": null
+            },
+            {
+              "name": "Born & Raised",
+              "location": "San Diego, CA",
+              "year": "2017",
+              "summary": "BASILE Studio completed Born & Raised. The 10,000-square-foot Little Italy steakhouse occupies a 1930s building with leather booths, terrazzo, and a walnut ceiling.",
+              "sourceUrl": "https://www.basilestudio.com/born-raised",
+              "image": null
+            },
+            {
+              "name": "Morning Glory",
+              "location": "San Diego, CA",
+              "year": "2019",
+              "summary": "BASILE Studio completed Morning Glory. The 4,000-square-foot Little Italy restaurant uses walnut, muted green, and a large pink lighting installation.",
+              "sourceUrl": "https://www.basilestudio.com/morning-glory",
+              "image": null
+            }
+          ]
+        }
+      }
     },
     {
-      "slug": "perkins-will-san-diego",
-      "name": "Perkins&Will (San Diego)",
-      "website": "https://perkinswill.com/studio/san-diego/",
-      "summary": "The San Diego office is named on the practice pages. Office recorded at 1420 Kettner Blvd, Suite 510, San Diego, CA 92101.",
-      "office": "1420 Kettner Blvd, Suite 510, San Diego, CA 92101",
-      "officeSourceUrl": "https://perkinswill.com/studio/san-diego/",
+      "slug": "esteban-interiors",
+      "name": "Esteban Interiors",
+      "website": "https://estebaninteriors.com/",
+      "summary": "Esteban Interiors completed La Jolla Farms and US Grant Hotel.",
+      "office": "3903 Alameda Place, San Diego, CA 92103",
+      "officeSourceUrl": "https://estebaninteriors.com/",
+      "locality": "San Diego",
+      "postalCode": "92103",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "Esteban Interiors completed La Jolla Farms and US Grant Hotel.",
+        "about": "Esteban Interiors keeps an office at 3903 Alameda Place, San Diego, CA 92103.",
+        "style": "Esteban Interiors completed La Jolla Farms. The cliff-side interior uses a floating walnut wall and a coastal color range.",
+        "services": [
+          "Interior design",
+          "Residential",
+          "Hospitality",
+          "Workplace"
+        ],
+        "sourceUrl": "https://estebaninteriors.com/",
+        "projects": [
+          {
+            "name": "La Jolla Farms",
+            "location": "La Jolla, CA",
+            "year": "2021",
+            "summary": "Esteban Interiors completed La Jolla Farms. The cliff-side interior uses a floating lacquered walnut wall, backlighting, and a coastal color range.",
+            "sourceUrl": "https://estebaninteriors.com/portfolio-item/la-jolla-farms/",
+            "image": null
+          },
+          {
+            "name": "US Grant Hotel",
+            "location": "San Diego, CA",
+            "year": "2021",
+            "summary": "Esteban Interiors completed US Grant Hotel. The Grant Grill Lounge remodel mixes traditional hotel details with custom bar tables, walnut dining tables, and banquettes.",
+            "sourceUrl": "https://estebaninteriors.com/portfolio-item/us-grant-hotel/",
+            "image": null
+          },
+          {
+            "name": "Harris Personal Injury Lawyers",
+            "location": "San Diego, CA",
+            "year": "2021",
+            "summary": "Esteban Interiors completed Harris Personal Injury Lawyers. The Cortez Hill office occupies a twenty-foot-ceiling suite in El Cortez, with wool-felt light fixtures for sound and light.",
+            "sourceUrl": "https://estebaninteriors.com/portfolio-item/harris-personal-injury-lawyers/",
+            "image": null
+          }
+        ]
+      }
+    },
+    {
+      "slug": "platt-whitelaw-architects",
+      "name": "Platt/Whitelaw Architects",
+      "website": "https://plattwhitelaw.com/",
+      "summary": "Platt/Whitelaw Architects completed Oceanside Crisis Stabilization Unit and Fire Station #50.",
+      "office": "2251 San Diego Avenue, Suite B-250, San Diego, CA 92110",
+      "officeSourceUrl": "https://plattwhitelaw.com/contact/",
+      "locality": "San Diego",
+      "postalCode": "92110",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "Platt/Whitelaw Architects completed Oceanside Crisis Stabilization Unit and Fire Station #50.",
+        "about": "Platt/Whitelaw Architects keeps an office at 2251 San Diego Avenue, Suite B-250, San Diego, CA 92110.",
+        "style": "Platt/Whitelaw Architects completed Oceanside Crisis Stabilization Unit. The walk-in behavioral health facility opened in April 2022.",
+        "services": [
+          "Architecture",
+          "Healthcare",
+          "Civic",
+          "Education"
+        ],
+        "sourceUrl": "https://plattwhitelaw.com/contact/",
+        "homepageScreenshot": {
+          "src": "/directory/san-diego-california-platt-whitelaw-architects.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Oceanside Crisis Stabilization Unit",
+            "location": "Oceanside, CA",
+            "year": "2022",
+            "summary": "Platt/Whitelaw Architects completed Oceanside Crisis Stabilization Unit. The 8,300-square-foot walk-in facility opened in April 2022 and is rated LEED Gold.",
+            "sourceUrl": "https://plattwhitelaw.com/portfolio-item/oceanside-crisis-stabilization-unit/",
+            "image": null
+          },
+          {
+            "name": "Mid-City Juvenile Crisis Assessment Center",
+            "location": "San Diego, CA",
+            "year": "2017",
+            "summary": "Platt/Whitelaw Architects completed Mid-City Juvenile Crisis Assessment Center. Construction finished in September 2017, and the juvenile crisis facility was operating by December 2017.",
+            "sourceUrl": "https://plattwhitelaw.com/portfolio-item/mid-city-juvenile/",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "healthcare": [
+            {
+              "name": "Oceanside Crisis Stabilization Unit",
+              "location": "Oceanside, CA",
+              "year": "2022",
+              "summary": "Platt/Whitelaw Architects completed Oceanside Crisis Stabilization Unit. The 8,300-square-foot walk-in facility opened in April 2022 and is rated LEED Gold.",
+              "sourceUrl": "https://plattwhitelaw.com/portfolio-item/oceanside-crisis-stabilization-unit/",
+              "image": null
+            },
+            {
+              "name": "Mid-City Juvenile Crisis Assessment Center",
+              "location": "San Diego, CA",
+              "year": "2017",
+              "summary": "Platt/Whitelaw Architects completed Mid-City Juvenile Crisis Assessment Center. Construction finished in September 2017, and the juvenile crisis facility was operating by December 2017.",
+              "sourceUrl": "https://plattwhitelaw.com/portfolio-item/mid-city-juvenile/",
+              "image": null
+            }
+          ],
+          "education-civic": [
+            {
+              "name": "Fire Station #50, North University City",
+              "location": "San Diego, CA",
+              "year": "2020",
+              "summary": "Platt/Whitelaw Architects completed Fire Station #50, North University City. The three-story, 16,077-square-foot station was completed in December 2020 with three apparatus bays.",
+              "sourceUrl": "https://plattwhitelaw.com/portfolio-item/fire-station-50/",
+              "image": null
+            },
+            {
+              "name": "North University City Branch Library",
+              "location": "San Diego, CA",
+              "year": "Year not stated",
+              "summary": "Platt/Whitelaw Architects completed North University City Branch Library. The 15,000-square-foot library sits in a community park and was built from Platt/Whitelaw bridging documents.",
+              "sourceUrl": "https://plattwhitelaw.com/portfolio-item/north-university-city-branch-library/",
+              "image": null
+            },
+            {
+              "name": "Laura Rodriguez Elementary School",
+              "location": "San Diego, CA",
+              "year": "Year not stated",
+              "summary": "Platt/Whitelaw Architects completed Laura Rodriguez Elementary School. The 55,000-square-foot Logan Heights campus holds 32 classrooms, a library, and a multi-purpose building.",
+              "sourceUrl": "https://plattwhitelaw.com/portfolio-item/laura-rodriguez-elementary-school/",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "avrp-studios",
+      "name": "AVRP Studios",
+      "website": "https://www.avrpstudios.com/",
+      "summary": "AVRP Studios completed Sharp Downtown Wellness Center and Sharp Sorrento Mesa Medical Office.",
+      "office": "703 16th St., Ste. 200, San Diego, CA 92101",
+      "officeSourceUrl": "https://www.avrpstudios.com/connect",
       "locality": "San Diego",
       "postalCode": "92101",
       "registration": "Architect registration: Not verified.",
       "registrationStatus": "unverified",
       "licenseNumber": null,
-      "checked": "29 December 2026"
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "AVRP Studios completed Sharp Downtown Wellness Center and Sharp Sorrento Mesa Medical Office.",
+        "about": "AVRP Studios keeps an office at 703 16th St., Ste. 200, San Diego, CA 92101, with additional offices in Los Angeles and Vancouver.",
+        "style": "AVRP Studios completed Sharp Downtown Wellness Center. The Bankers Hill medical office building replaced an older Sharp clinic.",
+        "services": [
+          "Architecture",
+          "Interior design",
+          "Healthcare"
+        ],
+        "sourceUrl": "https://www.avrpstudios.com/connect",
+        "homepageScreenshot": {
+          "src": "/directory/san-diego-california-avrp-studios.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Restore Plastic Surgery",
+            "location": "San Diego, CA",
+            "year": "Year not stated",
+            "summary": "AVRP Studios completed Restore Plastic Surgery. The 3,600-square-foot University City suite uses curved circulation, daylight, and a restrained coastal palette.",
+            "sourceUrl": "https://www.avrpstudios.com/work/restore-plastic-surgery",
+            "image": null
+          },
+          {
+            "name": "Sharp Downtown Wellness Center",
+            "location": "San Diego, CA",
+            "year": "Year not stated",
+            "summary": "AVRP Studios completed Sharp Downtown Wellness Center. The 66,365-square-foot medical office building replaced an older Sharp Rees-Stealy building and includes clinic floors and a parking structure.",
+            "sourceUrl": "https://www.avrpstudios.com/work/sharp-downtown-wellness-center",
+            "image": null
+          },
+          {
+            "name": "Sharp Scripps Ranch GI Suite",
+            "location": "San Diego, CA",
+            "year": "Year not stated",
+            "summary": "AVRP Studios completed Sharp Scripps Ranch GI Suite. The 9,000-square-foot suite holds four procedure rooms, four prep bays, and nine recovery bays.",
+            "sourceUrl": "https://www.avrpstudios.com/work/sharp-scripps-ranch-gi-suite",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "healthcare": [
+            {
+              "name": "Sharp Downtown Wellness Center",
+              "location": "San Diego, CA",
+              "year": "Year not stated",
+              "summary": "AVRP Studios completed Sharp Downtown Wellness Center. The 66,365-square-foot medical office building replaced an older Sharp Rees-Stealy building and includes clinic floors and a parking structure.",
+              "sourceUrl": "https://www.avrpstudios.com/work/sharp-downtown-wellness-center",
+              "image": null
+            },
+            {
+              "name": "Sharp Sorrento Mesa Medical Office",
+              "location": "San Diego, CA",
+              "year": "Year not stated",
+              "summary": "AVRP Studios completed Sharp Sorrento Mesa Medical Office. The 100,000-square-foot tenant improvement holds urgent care, radiology, primary care, and specialty clinics.",
+              "sourceUrl": "https://www.avrpstudios.com/work/sharp-sorrento-mesa-medical-office",
+              "image": null
+            },
+            {
+              "name": "Sharp Scripps Ranch GI Suite",
+              "location": "San Diego, CA",
+              "year": "Year not stated",
+              "summary": "AVRP Studios completed Sharp Scripps Ranch GI Suite. The 9,000-square-foot suite holds four procedure rooms, four prep bays, and nine recovery bays.",
+              "sourceUrl": "https://www.avrpstudios.com/work/sharp-scripps-ranch-gi-suite",
+              "image": null
+            }
+          ],
+          "interior-design": [
+            {
+              "name": "Restore Plastic Surgery",
+              "location": "San Diego, CA",
+              "year": "Year not stated",
+              "summary": "AVRP Studios completed Restore Plastic Surgery. The 3,600-square-foot University City suite uses curved circulation, daylight, and a restrained coastal palette.",
+              "sourceUrl": "https://www.avrpstudios.com/work/restore-plastic-surgery",
+              "image": null
+            },
+            {
+              "name": "Sharp Downtown Wellness Center",
+              "location": "San Diego, CA",
+              "year": "Year not stated",
+              "summary": "AVRP Studios completed Sharp Downtown Wellness Center. The 66,365-square-foot medical office building replaced an older Sharp Rees-Stealy building and includes clinic floors and a parking structure.",
+              "sourceUrl": "https://www.avrpstudios.com/work/sharp-downtown-wellness-center",
+              "image": null
+            },
+            {
+              "name": "Sharp Scripps Ranch GI Suite",
+              "location": "San Diego, CA",
+              "year": "Year not stated",
+              "summary": "AVRP Studios completed Sharp Scripps Ranch GI Suite. The 9,000-square-foot suite holds four procedure rooms, four prep bays, and nine recovery bays.",
+              "sourceUrl": "https://www.avrpstudios.com/work/sharp-scripps-ranch-gi-suite",
+              "image": null
+            }
+          ]
+        }
+      }
     },
     {
-      "slug": "cannondesign-san-diego",
-      "name": "CannonDesign (San Diego)",
-      "website": "https://www.cannondesign.com/contact/san-diego",
-      "summary": "The San Diego office is named on the practice pages. Office recorded at 797 J. St., San Diego, CA 92101.",
-      "office": "797 J. St., San Diego, CA 92101",
-      "officeSourceUrl": "https://www.cannondesign.com/contact/san-diego",
+      "slug": "mascari-dinh-architects",
+      "name": "Mascari Dinh Architects",
+      "website": "https://www.mascaridinh.com/",
+      "summary": "Mascari Dinh Architects completed Sharp Grossmont Hospital for Neuroscience and Palomar Health Medical Office Building.",
+      "office": "1350 Columbia Street, Suite 900, San Diego, CA 92101",
+      "officeSourceUrl": "https://www.mascaridinh.com/contact/",
       "locality": "San Diego",
       "postalCode": "92101",
       "registration": "Architect registration: Not verified.",
       "registrationStatus": "unverified",
       "licenseNumber": null,
-      "checked": "29 December 2026"
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "Mascari Dinh Architects completed Sharp Grossmont Hospital for Neuroscience and Palomar Health Medical Office Building.",
+        "about": "Mascari Dinh Architects keeps an office at 1350 Columbia Street, Suite 900, San Diego, CA 92101.",
+        "style": "Mascari Dinh Architects completed Palomar Health Medical Office Building. The two-story Ramona building holds 38,000 square feet of clinical space.",
+        "services": [
+          "Architecture",
+          "Healthcare"
+        ],
+        "sourceUrl": "https://www.mascaridinh.com/contact/",
+        "homepageScreenshot": {
+          "src": "/directory/san-diego-california-mascari-dinh-architects.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Sharp Grossmont Hospital for Neuroscience",
+            "location": "San Diego, CA",
+            "year": "Year not stated",
+            "summary": "Mascari Dinh Architects completed Sharp Grossmont Hospital for Neuroscience. The 57,000-square-foot project renovates and expands the campus with 50 beds, an ICU, and an outpatient neurology clinic.",
+            "sourceUrl": "https://www.mascaridinh.com/portfolio-item/sharp-grossmont-hospital-for-neuroscience/",
+            "image": null
+          },
+          {
+            "name": "Palomar Health Medical Office Building",
+            "location": "Ramona, CA",
+            "year": "Year not stated",
+            "summary": "Mascari Dinh Architects completed Palomar Health Medical Office Building. The two-story, 38,000-square-foot Ramona building includes parking for about 170 cars.",
+            "sourceUrl": "https://www.mascaridinh.com/portfolio-item/palomar-health-medical-office-building/",
+            "image": null
+          },
+          {
+            "name": "Palomar Health Crisis Stabilization Unit",
+            "location": "Escondido, CA",
+            "year": "Year not stated",
+            "summary": "Mascari Dinh Architects completed Palomar Health Crisis Stabilization Unit. The two-story, 6,000-square-foot Escondido facility holds 16 treatment areas for short-term crisis care.",
+            "sourceUrl": "https://www.mascaridinh.com/portfolio-item/palomar-health-crisis-stabilization-unit/",
+            "image": null
+          }
+        ]
+      }
     },
     {
-      "slug": "hdr-san-diego",
-      "name": "HDR (San Diego)",
-      "website": "https://www.hdrinc.com/locations/US/California/San%20Diego",
-      "summary": "The San Diego office is named on the practice pages. Office recorded at 591 Camino de la Reina, Suite 300, San Diego, CA 92108.",
-      "office": "591 Camino de la Reina, Suite 300, San Diego, CA 92108",
-      "officeSourceUrl": "https://www.hdrinc.com/locations/US/California/San%20Diego",
+      "slug": "sfeir-architects",
+      "name": "Sfeir Architects",
+      "website": "https://www.sfeirarch.com/",
+      "summary": "Sfeir Architects completed Scripps Green Hospital and SHARP Tri-City Emergency Department.",
+      "office": "6165 Greenwich Drive, Suite 150, San Diego, CA 92122",
+      "officeSourceUrl": "https://www.sfeirarch.com/contact",
       "locality": "San Diego",
-      "postalCode": "92108",
+      "postalCode": "92122",
       "registration": "Architect registration: Not verified.",
       "registrationStatus": "unverified",
       "licenseNumber": null,
-      "checked": "29 December 2026"
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "Sfeir Architects completed Scripps Green Hospital and SHARP Tri-City Emergency Department.",
+        "about": "Sfeir Architects keeps an office at 6165 Greenwich Drive, Suite 150, San Diego, CA 92122. Joseph M. Sfeir, AIA, is named as managing principal.",
+        "style": "Sfeir Architects completed SHARP Tri-City Emergency Department. The 6,000-square-foot Oceanside renovation reworked waiting, triage, and exam rooms.",
+        "services": [
+          "Architecture",
+          "Healthcare"
+        ],
+        "sourceUrl": "https://www.sfeirarch.com/about",
+        "homepageScreenshot": {
+          "src": "/directory/san-diego-california-sfeir-architects.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Scripps Green Hospital",
+            "location": "San Diego, CA",
+            "year": "Year not stated",
+            "summary": "Sfeir Architects completed Scripps Green Hospital. The project consolidated pre-operative and post-operative areas, updated the radiology lobby, and renovated a rapid response laboratory.",
+            "sourceUrl": "https://www.sfeirarch.com/copy-of-scripps-green-bi-plane-suite",
+            "image": null
+          },
+          {
+            "name": "Scripps OR 1",
+            "location": "La Jolla, CA",
+            "year": "Year not stated",
+            "summary": "Sfeir Architects completed Scripps OR 1. The operating-room upgrade added Siemens vascular imaging equipment and kept the room sterile during phased construction.",
+            "sourceUrl": "https://www.sfeirarch.com/scripps-or-1",
+            "image": null
+          },
+          {
+            "name": "SHARP Tri-City Emergency Department",
+            "location": "Oceanside, CA",
+            "year": "Year not stated",
+            "summary": "Sfeir Architects completed SHARP Tri-City Emergency Department. The 6,000-square-foot Oceanside renovation reconfigured waiting, check-in, triage, and exam rooms.",
+            "sourceUrl": "https://www.sfeirarch.com/copy-of-scripps-green-hospital",
+            "image": null
+          }
+        ]
+      }
     },
     {
-      "slug": "hmc-architects-san-diego",
-      "name": "HMC Architects (San Diego)",
-      "website": "https://hmcarchitects.com/contact/",
-      "summary": "Brian Staton, AIA (President and CEO) is named on the practice pages. Office recorded at 201 Lomas Santa Fe Drive, Suite 200, Solana Beach, CA 92075.",
-      "office": "201 Lomas Santa Fe Drive, Suite 200, Solana Beach, CA 92075",
-      "officeSourceUrl": "https://hmcarchitects.com/contact/",
+      "slug": "tucker-sadler-architects",
+      "name": "Tucker Sadler Architects",
+      "website": "https://www.tuckersadler.com/",
+      "summary": "Tucker Sadler Architects completed The Lafayette Hotel Renovation and The Rady Shell at Jacobs Park.",
+      "office": "1747 Hancock Street, Suite A, San Diego, CA 92101",
+      "officeSourceUrl": "https://www.tuckersadler.com/contact",
       "locality": "San Diego",
-      "postalCode": "92075",
+      "postalCode": "92101",
       "registration": "Architect registration: Not verified.",
       "registrationStatus": "unverified",
       "licenseNumber": null,
-      "checked": "29 December 2026"
-    },
-    {
-      "slug": "miller-hull-partnership-san-diego",
-      "name": "The Miller Hull Partnership (San Diego)",
-      "website": "https://millerhull.com/connect/studios/",
-      "summary": "The San Diego office is named on the practice pages. Office recorded at 4980 North Harbor Drive, Suite 100, San Diego, CA 92106.",
-      "office": "4980 North Harbor Drive, Suite 100, San Diego, CA 92106",
-      "officeSourceUrl": "https://millerhull.com/connect/studios/",
-      "locality": "San Diego",
-      "postalCode": "92106",
-      "registration": "Architect registration: Not verified.",
-      "registrationStatus": "unverified",
-      "licenseNumber": null,
-      "checked": "29 December 2026"
-    },
-    {
-      "slug": "ware-malcomb-san-diego",
-      "name": "Ware Malcomb (San Diego)",
-      "website": "https://waremalcomb.com/locations/san-diego/",
-      "summary": "The San Diego office is named on the practice pages. Office recorded at 3911 Sorrento Valley Blvd., Suite 120, San Diego, CA 92121.",
-      "office": "3911 Sorrento Valley Blvd., Suite 120, San Diego, CA 92121",
-      "officeSourceUrl": "https://waremalcomb.com/locations/san-diego/",
-      "locality": "San Diego",
-      "postalCode": "92121",
-      "registration": "Architect registration: Not verified.",
-      "registrationStatus": "unverified",
-      "licenseNumber": null,
-      "checked": "29 December 2026"
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "Tucker Sadler Architects completed The Lafayette Hotel Renovation and The Rady Shell at Jacobs Park.",
+        "about": "Tucker Sadler Architects keeps an office at 1747 Hancock Street, Suite A, San Diego, CA 92101.",
+        "style": "Tucker Sadler Architects completed The Lafayette Hotel Renovation. The historic hotel rehabilitation was completed in 2023.",
+        "services": [
+          "Architecture",
+          "Hospitality",
+          "Civic",
+          "Education"
+        ],
+        "sourceUrl": "https://www.tuckersadler.com/contact",
+        "homepageScreenshot": {
+          "src": "/directory/san-diego-california-tucker-sadler-architects.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "The Lafayette Hotel Renovation",
+            "location": "San Diego, CA",
+            "year": "2023",
+            "summary": "Tucker Sadler Architects completed The Lafayette Hotel Renovation. Tucker Sadler Architects was architect of record for the historic hotel rehabilitation, completed in 2023.",
+            "sourceUrl": "https://www.tuckersadler.com/projects/lafayette-hotel",
+            "image": null
+          },
+          {
+            "name": "AC Hotel Gaslamp",
+            "location": "San Diego, CA",
+            "year": "2023",
+            "summary": "Tucker Sadler Architects completed AC Hotel Gaslamp. The Gaslamp hotel was completed in 2023 for The Briad Group.",
+            "sourceUrl": "https://www.tuckersadler.com/projects/ac-hotel-gaslamp",
+            "image": null
+          },
+          {
+            "name": "Carte Hotel",
+            "location": "San Diego, CA",
+            "year": "2019",
+            "summary": "Tucker Sadler Architects completed Carte Hotel. Tucker Sadler Architects worked with HNTB on the downtown hotel, completed in 2019 and rated LEED Silver.",
+            "sourceUrl": "https://www.tuckersadler.com/projects/carte-hotel",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "commercial": [
+            {
+              "name": "The Lafayette Hotel Renovation",
+              "location": "San Diego, CA",
+              "year": "2023",
+              "summary": "Tucker Sadler Architects completed The Lafayette Hotel Renovation. Tucker Sadler Architects was architect of record for the historic hotel rehabilitation, completed in 2023.",
+              "sourceUrl": "https://www.tuckersadler.com/projects/lafayette-hotel",
+              "image": null
+            },
+            {
+              "name": "AC Hotel Gaslamp",
+              "location": "San Diego, CA",
+              "year": "2023",
+              "summary": "Tucker Sadler Architects completed AC Hotel Gaslamp. The Gaslamp hotel was completed in 2023 for The Briad Group.",
+              "sourceUrl": "https://www.tuckersadler.com/projects/ac-hotel-gaslamp",
+              "image": null
+            },
+            {
+              "name": "Carte Hotel",
+              "location": "San Diego, CA",
+              "year": "2019",
+              "summary": "Tucker Sadler Architects completed Carte Hotel. Tucker Sadler Architects worked with HNTB on the downtown hotel, completed in 2019 and rated LEED Silver.",
+              "sourceUrl": "https://www.tuckersadler.com/projects/carte-hotel",
+              "image": null
+            }
+          ],
+          "education-civic": [
+            {
+              "name": "The Rady Shell at Jacobs Park",
+              "location": "San Diego, CA",
+              "year": "2021",
+              "summary": "Tucker Sadler Architects completed The Rady Shell at Jacobs Park. The 10.2-acre waterfront venue for the San Diego Symphony was completed in 2021.",
+              "sourceUrl": "https://www.tuckersadler.com/projects/rady-shell",
+              "image": null
+            },
+            {
+              "name": "San Diego Central Library",
+              "location": "San Diego, CA",
+              "year": "2013",
+              "summary": "Tucker Sadler Architects completed San Diego Central Library. Tucker Sadler Architects worked with Rob Wellington Quigley Architects on the downtown library, completed in 2013.",
+              "sourceUrl": "https://www.tuckersadler.com/projects/sd-central-library",
+              "image": null
+            },
+            {
+              "name": "University of San Diego Wellness Center",
+              "location": "San Diego, CA",
+              "year": "2025",
+              "summary": "Tucker Sadler Architects completed University of San Diego Wellness Center. Tucker Sadler Architects was architect of record for the campus wellness building, completed in 2025.",
+              "sourceUrl": "https://www.tuckersadler.com/projects/usd-wellness-center",
+              "image": null
+            }
+          ]
+        }
+      }
     },
     {
       "slug": "rob-wellington-quigley",
       "name": "Rob Wellington Quigley, FAIA",
       "website": "https://site.robquigley.com/",
-      "summary": "Rob Wellington Quigley, FAIA is named on the practice pages. Office recorded at 416 13th Street, San Diego, CA 92101.",
+      "summary": "Rob Wellington Quigley, FAIA completed The New Children's Museum and San Diego Central Library.",
       "office": "416 13th Street, San Diego, CA 92101",
       "officeSourceUrl": "https://site.robquigley.com/",
       "locality": "San Diego",
@@ -322,13 +1543,724 @@
       "registration": "Architect registration: Not verified.",
       "registrationStatus": "unverified",
       "licenseNumber": null,
-      "checked": "29 December 2026"
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "Rob Wellington Quigley, FAIA completed The New Children's Museum and San Diego Central Library.",
+        "about": "Rob Wellington Quigley, FAIA keeps an office at 416 13th Street, San Diego, CA 92101.",
+        "style": "Rob Wellington Quigley, FAIA completed San Diego Central Library. The downtown library opened in 2013 with a dome reading room and a garden courtyard.",
+        "services": [
+          "Architecture",
+          "Civic",
+          "Cultural"
+        ],
+        "sourceUrl": "https://site.robquigley.com/",
+        "homepageScreenshot": {
+          "src": "/directory/san-diego-california-rob-wellington-quigley.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "The New Children's Museum",
+            "location": "San Diego, CA",
+            "year": "Year not stated",
+            "summary": "Rob Wellington Quigley, FAIA completed The New Children's Museum. The three-level, 50,000-square-foot downtown museum uses concrete gallery walls, a glass cooling chimney, and a street balcony.",
+            "sourceUrl": "https://site.robquigley.com/projects/the-new-childrens-museum/",
+            "image": null
+          },
+          {
+            "name": "San Diego Central Library",
+            "location": "San Diego, CA",
+            "year": "2013",
+            "summary": "Rob Wellington Quigley, FAIA completed San Diego Central Library. The nine-story downtown library opened in 2013 with a lattice dome reading room, terraces, and a garden courtyard.",
+            "sourceUrl": "https://site.robquigley.com/projects/san-diego-central-library-2/",
+            "image": null
+          },
+          {
+            "name": "Bayside Fire Station No. 2",
+            "location": "San Diego, CA",
+            "year": "2018",
+            "summary": "Rob Wellington Quigley, FAIA completed Bayside Fire Station No. 2. The 18,000-square-foot Little Italy station sits over underground parking and opened in 2018.",
+            "sourceUrl": "https://site.robquigley.com/projects/bayside-fire-station-no-2/",
+            "image": null
+          }
+        ]
+      }
+    },
+    {
+      "slug": "lpa-design-studios-san-diego",
+      "name": "LPA Design Studios (San Diego)",
+      "website": "https://lpadesignstudios.com/locations/san-diego",
+      "summary": "LPA Design Studios completed One La Jolla Center and 701B.",
+      "office": "2765 Truxtun Road, San Diego, CA 92106",
+      "officeSourceUrl": "https://lpadesignstudios.com/locations/san-diego",
+      "locality": "San Diego",
+      "postalCode": "92106",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "National",
+        "hook": "LPA Design Studios completed One La Jolla Center and 701B.",
+        "about": "LPA Design Studios keeps a San Diego office at 2765 Truxtun Road, San Diego, CA 92106. Eric Jones is named as director of the San Diego office.",
+        "style": "LPA Design Studios completed 701B. The downtown office renovation adds a sculptural shade trellis and a renovated lobby.",
+        "services": [
+          "Architecture",
+          "Interior design",
+          "Education",
+          "Workplace"
+        ],
+        "sourceUrl": "https://lpadesignstudios.com/locations/san-diego",
+        "homepageScreenshot": {
+          "src": "/directory/san-diego-california-lpa-design-studios-san-diego.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "One La Jolla Center",
+            "location": "San Diego, CA",
+            "year": "Year not stated",
+            "summary": "LPA Design Studios completed One La Jolla Center. The 15-story, 395,000-square-foot tower completes a University City superblock and connects to two existing buildings by a promenade.",
+            "sourceUrl": "https://lpadesignstudios.com/projects/one-la-jolla-center",
+            "image": null
+          },
+          {
+            "name": "701B",
+            "location": "San Diego, CA",
+            "year": "Year not stated",
+            "summary": "LPA Design Studios completed 701B. The 24-story, 571,000-square-foot downtown office building includes a sculptural shade trellis, a vertical water feature, and a renovated lobby.",
+            "sourceUrl": "https://lpadesignstudios.com/projects/701b",
+            "image": null
+          },
+          {
+            "name": "1 Columbia Place",
+            "location": "San Diego, CA",
+            "year": "Year not stated",
+            "summary": "LPA Design Studios completed 1 Columbia Place. The 27-story downtown tower received a new entry canopy, lobby reorientation, and common-area updates, and the owner reported higher occupancy after completion.",
+            "sourceUrl": "https://lpadesignstudios.com/projects/1-columbia-place",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "commercial": [
+            {
+              "name": "One La Jolla Center",
+              "location": "San Diego, CA",
+              "year": "Year not stated",
+              "summary": "LPA Design Studios completed One La Jolla Center. The 15-story, 395,000-square-foot tower completes a University City superblock and connects to two existing buildings by a promenade.",
+              "sourceUrl": "https://lpadesignstudios.com/projects/one-la-jolla-center",
+              "image": null
+            },
+            {
+              "name": "701B",
+              "location": "San Diego, CA",
+              "year": "Year not stated",
+              "summary": "LPA Design Studios completed 701B. The 24-story, 571,000-square-foot downtown office building includes a sculptural shade trellis, a vertical water feature, and a renovated lobby.",
+              "sourceUrl": "https://lpadesignstudios.com/projects/701b",
+              "image": null
+            },
+            {
+              "name": "1 Columbia Place",
+              "location": "San Diego, CA",
+              "year": "Year not stated",
+              "summary": "LPA Design Studios completed 1 Columbia Place. The 27-story downtown tower received a new entry canopy, lobby reorientation, and common-area updates, and the owner reported higher occupancy after completion.",
+              "sourceUrl": "https://lpadesignstudios.com/projects/1-columbia-place",
+              "image": null
+            }
+          ],
+          "interior-design": [
+            {
+              "name": "701B",
+              "location": "San Diego, CA",
+              "year": "Year not stated",
+              "summary": "LPA Design Studios completed 701B. The 24-story, 571,000-square-foot downtown office building includes a sculptural shade trellis, a vertical water feature, and a renovated lobby.",
+              "sourceUrl": "https://lpadesignstudios.com/projects/701b",
+              "image": null
+            },
+            {
+              "name": "1 Columbia Place",
+              "location": "San Diego, CA",
+              "year": "Year not stated",
+              "summary": "LPA Design Studios completed 1 Columbia Place. The 27-story downtown tower received a new entry canopy, lobby reorientation, and common-area updates, and the owner reported higher occupancy after completion.",
+              "sourceUrl": "https://lpadesignstudios.com/projects/1-columbia-place",
+              "image": null
+            },
+            {
+              "name": "e3 Civic High",
+              "location": "San Diego, CA",
+              "year": "Year not stated",
+              "summary": "LPA Design Studios completed e3 Civic High. The 70,000-square-foot charter high school occupies the sixth and seventh floors of the San Diego Central Library.",
+              "sourceUrl": "https://lpadesignstudios.com/projects/e3-civic-high",
+              "image": null
+            }
+          ],
+          "education-civic": [
+            {
+              "name": "York Hall, UC San Diego",
+              "location": "San Diego, CA",
+              "year": "Year not stated",
+              "summary": "LPA Design Studios completed York Hall, UC San Diego. The seismic rehabilitation kept the mid-century laboratory complex open and replaced four fan-vaulted columns.",
+              "sourceUrl": "https://lpadesignstudios.com/projects/york-hall-ucsd",
+              "image": null
+            },
+            {
+              "name": "Horace Mann Middle School",
+              "location": "San Diego, CA",
+              "year": "Year not stated",
+              "summary": "LPA Design Studios completed Horace Mann Middle School. The 42,000-square-foot addition adds classrooms, collaborative spaces, and outdoor rooms on a sloping campus.",
+              "sourceUrl": "https://lpadesignstudios.com/projects/horace-mann-middle-school",
+              "image": null
+            },
+            {
+              "name": "e3 Civic High",
+              "location": "San Diego, CA",
+              "year": "Year not stated",
+              "summary": "LPA Design Studios completed e3 Civic High. The 70,000-square-foot charter high school occupies the sixth and seventh floors of the San Diego Central Library.",
+              "sourceUrl": "https://lpadesignstudios.com/projects/e3-civic-high",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "gensler-san-diego",
+      "name": "Gensler (San Diego)",
+      "website": "https://www.gensler.com/offices/san-diego",
+      "summary": "Gensler completed Twenty by Six and 1420 Kettner & Ash.",
+      "office": "225 Broadway, Suite 100, San Diego, CA 92101",
+      "officeSourceUrl": "https://www.gensler.com/offices/san-diego",
+      "locality": "San Diego",
+      "postalCode": "92101",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "National",
+        "hook": "Gensler completed Twenty by Six and 1420 Kettner & Ash.",
+        "about": "Gensler keeps a San Diego office at 225 Broadway, Suite 100, San Diego, CA 92101.",
+        "style": "Gensler completed 1420 Kettner & Ash. The Little Italy office repositioning remodeled the lobby and added outdoor patios.",
+        "services": [
+          "Architecture",
+          "Interior design",
+          "Workplace"
+        ],
+        "sourceUrl": "https://www.gensler.com/offices/san-diego",
+        "homepageScreenshot": {
+          "src": "/directory/san-diego-california-gensler-san-diego.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Twenty by Six",
+            "location": "San Diego, CA",
+            "year": "Year not stated",
+            "summary": "Gensler completed Twenty by Six. The 90,000-square-foot downtown office building includes a fitness center, cafe, courtyard, and balconies.",
+            "sourceUrl": "https://www.gensler.com/projects/twenty-by-six",
+            "image": null
+          },
+          {
+            "name": "1420 Kettner & Ash",
+            "location": "San Diego, CA",
+            "year": "Year not stated",
+            "summary": "Gensler completed 1420 Kettner & Ash. The 123,000-square-foot Little Italy office repositioning remodeled the lobby, activated retail, and added outdoor patios.",
+            "sourceUrl": "https://www.gensler.com/projects/1420-kettner-ash",
+            "image": null
+          },
+          {
+            "name": "Aperture Del Mar",
+            "location": "San Diego, CA",
+            "year": "Year not stated",
+            "summary": "Gensler completed Aperture Del Mar. The life-science campus offers office floors from 100,000 to 630,000 square feet, with balconies, bridges, and an event lawn.",
+            "sourceUrl": "https://www.gensler.com/projects/aperture-del-mar",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "commercial": [
+            {
+              "name": "Twenty by Six",
+              "location": "San Diego, CA",
+              "year": "Year not stated",
+              "summary": "Gensler completed Twenty by Six. The 90,000-square-foot downtown office building includes a fitness center, cafe, courtyard, and balconies.",
+              "sourceUrl": "https://www.gensler.com/projects/twenty-by-six",
+              "image": null
+            },
+            {
+              "name": "1420 Kettner & Ash",
+              "location": "San Diego, CA",
+              "year": "Year not stated",
+              "summary": "Gensler completed 1420 Kettner & Ash. The 123,000-square-foot Little Italy office repositioning remodeled the lobby, activated retail, and added outdoor patios.",
+              "sourceUrl": "https://www.gensler.com/projects/1420-kettner-ash",
+              "image": null
+            },
+            {
+              "name": "Aperture Del Mar",
+              "location": "San Diego, CA",
+              "year": "Year not stated",
+              "summary": "Gensler completed Aperture Del Mar. The life-science campus offers office floors from 100,000 to 630,000 square feet, with balconies, bridges, and an event lawn.",
+              "sourceUrl": "https://www.gensler.com/projects/aperture-del-mar",
+              "image": null
+            }
+          ],
+          "interior-design": [
+            {
+              "name": "1420 Kettner & Ash",
+              "location": "San Diego, CA",
+              "year": "Year not stated",
+              "summary": "Gensler completed 1420 Kettner & Ash. The 123,000-square-foot Little Italy office repositioning remodeled the lobby, activated retail, and added outdoor patios.",
+              "sourceUrl": "https://www.gensler.com/projects/1420-kettner-ash",
+              "image": null
+            },
+            {
+              "name": "Foley & Lardner San Diego",
+              "location": "San Diego, CA",
+              "year": "Year not stated",
+              "summary": "Gensler completed Foley & Lardner San Diego. The law office uses a hospitality-inspired workplace with a uniform spatial strategy and rooms for client meetings.",
+              "sourceUrl": "https://www.gensler.com/projects/foley-lardner-san-diego",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "perkins-will-san-diego",
+      "name": "Perkins&Will (San Diego)",
+      "website": "https://perkinswill.com/studio/san-diego/",
+      "summary": "Perkins&Will completed Pepper Canyon West Living and Learning Neighborhood and Headquarters Point.",
+      "office": "1420 Kettner Blvd, Suite 510, San Diego, CA 92101",
+      "officeSourceUrl": "https://perkinswill.com/studio/san-diego/",
+      "locality": "San Diego",
+      "postalCode": "92101",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "National",
+        "hook": "Perkins&Will completed Pepper Canyon West Living and Learning Neighborhood and Headquarters Point.",
+        "about": "Perkins&Will keeps a San Diego office at 1420 Kettner Blvd, Suite 510, San Diego, CA 92101.",
+        "style": "Perkins&Will completed Headquarters Point. The Sorrento Valley workplace uses two canyon-edge buildings with outdoor terraces.",
+        "services": [
+          "Architecture",
+          "Interior design",
+          "Housing",
+          "Healthcare",
+          "Education"
+        ],
+        "sourceUrl": "https://perkinswill.com/studio/san-diego/",
+        "projects": [
+          {
+            "name": "University of California San Diego, Pepper Canyon West Living and Learning Neighborhood",
+            "location": "La Jolla, CA",
+            "year": "2024",
+            "summary": "Perkins&Will completed University of California San Diego, Pepper Canyon West Living and Learning Neighborhood. The 562,000-square-foot housing project holds more than 1,300 upper-division students in two courtyard buildings.",
+            "sourceUrl": "https://perkinswill.com/project/university-of-california-san-diego-pepper-canyon-west-student-housing/",
+            "image": null
+          },
+          {
+            "name": "Northtown Library and Apartments",
+            "location": "Chicago, IL",
+            "year": "2019",
+            "summary": "Perkins&Will completed Northtown Library and Apartments. The 65,000-square-foot Chicago project combines a neighborhood library with 44 affordable senior apartments.",
+            "sourceUrl": "https://perkinswill.com/project/northtown-library-and-apartments/",
+            "image": null
+          },
+          {
+            "name": "University of Victoria Student Housing and Dining",
+            "location": "Victoria, BC",
+            "year": "2023",
+            "summary": "Perkins&Will completed University of Victoria Student Housing and Dining. The 333,681-square-foot complex holds 782 beds, a 600-seat dining hall, and lecture and conference rooms.",
+            "sourceUrl": "https://perkinswill.com/project/university-of-victoria-student-housing-and-dining/",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "residential": [
+            {
+              "name": "University of California San Diego, Pepper Canyon West Living and Learning Neighborhood",
+              "location": "La Jolla, CA",
+              "year": "2024",
+              "summary": "Perkins&Will completed University of California San Diego, Pepper Canyon West Living and Learning Neighborhood. The 562,000-square-foot housing project holds more than 1,300 upper-division students in two courtyard buildings.",
+              "sourceUrl": "https://perkinswill.com/project/university-of-california-san-diego-pepper-canyon-west-student-housing/",
+              "image": null
+            },
+            {
+              "name": "Northtown Library and Apartments",
+              "location": "Chicago, IL",
+              "year": "2019",
+              "summary": "Perkins&Will completed Northtown Library and Apartments. The 65,000-square-foot Chicago project combines a neighborhood library with 44 affordable senior apartments.",
+              "sourceUrl": "https://perkinswill.com/project/northtown-library-and-apartments/",
+              "image": null
+            },
+            {
+              "name": "University of Victoria Student Housing and Dining",
+              "location": "Victoria, BC",
+              "year": "2023",
+              "summary": "Perkins&Will completed University of Victoria Student Housing and Dining. The 333,681-square-foot complex holds 782 beds, a 600-seat dining hall, and lecture and conference rooms.",
+              "sourceUrl": "https://perkinswill.com/project/university-of-victoria-student-housing-and-dining/",
+              "image": null
+            }
+          ],
+          "commercial": [
+            {
+              "name": "Headquarters Point",
+              "location": "San Diego, CA",
+              "year": "2025",
+              "summary": "Perkins&Will completed Headquarters Point. The 214,000-square-foot Sorrento Valley life-science workplace uses two canyon-edge buildings with terraces on every level.",
+              "sourceUrl": "https://perkinswill.com/project/headquarters-point/",
+              "image": null
+            },
+            {
+              "name": "APEX",
+              "location": "San Diego, CA",
+              "year": "2021",
+              "summary": "Perkins&Will completed APEX. The 328,500-square-foot canyon-edge research building replaces a 1980s structure and extends workspaces onto outdoor terraces.",
+              "sourceUrl": "https://perkinswill.com/project/apex/",
+              "image": null
+            },
+            {
+              "name": "i3 Illumina Campus",
+              "location": "San Diego, CA",
+              "year": "2017",
+              "summary": "Perkins&Will completed i3 Illumina Campus. The 625,000-square-foot University Town Center campus uses three white concrete buildings around a shared courtyard.",
+              "sourceUrl": "https://perkinswill.com/project/i3-illumina-campus/",
+              "image": null
+            }
+          ],
+          "interior-design": [
+            {
+              "name": "i3 Illumina Campus",
+              "location": "San Diego, CA",
+              "year": "2017",
+              "summary": "Perkins&Will completed i3 Illumina Campus. The 625,000-square-foot University Town Center campus uses three white concrete buildings around a shared courtyard.",
+              "sourceUrl": "https://perkinswill.com/project/i3-illumina-campus/",
+              "image": null
+            },
+            {
+              "name": "APEX",
+              "location": "San Diego, CA",
+              "year": "2021",
+              "summary": "Perkins&Will completed APEX. The 328,500-square-foot canyon-edge research building replaces a 1980s structure and extends workspaces onto outdoor terraces.",
+              "sourceUrl": "https://perkinswill.com/project/apex/",
+              "image": null
+            },
+            {
+              "name": "Franklin Antonio Hall, UC San Diego",
+              "location": "San Diego, CA",
+              "year": "2022",
+              "summary": "Perkins&Will completed Franklin Antonio Hall, UC San Diego. The 189,000-square-foot engineering building holds collaboratories, a 275-seat learning studio, and startup space.",
+              "sourceUrl": "https://perkinswill.com/project/franklin-antonio-hall-university-of-california-san-diego/",
+              "image": null
+            }
+          ],
+          "healthcare": [
+            {
+              "name": "SAC Health Brier Campus Adaptive Reuse",
+              "location": "San Bernardino, CA",
+              "year": "2025",
+              "summary": "Perkins&Will completed SAC Health Brier Campus Adaptive Reuse. The 280,000-square-foot former call center now holds primary care, specialty clinics, and a community resource center.",
+              "sourceUrl": "https://perkinswill.com/project/sac-health-brier-campus-adaptive-reuse/",
+              "image": null
+            },
+            {
+              "name": "Methodist Celina Medical Center",
+              "location": "Celina, TX",
+              "year": "2025",
+              "summary": "Perkins&Will completed Methodist Celina Medical Center. The four-story, 50-bed hospital includes primary care, surgery, a chapel, and a community green.",
+              "sourceUrl": "https://perkinswill.com/project/methodist-celina-medical-center/",
+              "image": null
+            }
+          ],
+          "education-civic": [
+            {
+              "name": "Franklin Antonio Hall, UC San Diego",
+              "location": "San Diego, CA",
+              "year": "2022",
+              "summary": "Perkins&Will completed Franklin Antonio Hall, UC San Diego. The 189,000-square-foot engineering building holds collaboratories, a 275-seat learning studio, and startup space.",
+              "sourceUrl": "https://perkinswill.com/project/franklin-antonio-hall-university-of-california-san-diego/",
+              "image": null
+            },
+            {
+              "name": "Western University, Weldon Library Revitalization",
+              "location": "London, ON",
+              "year": "2022",
+              "summary": "Perkins&Will completed Western University, Weldon Library Revitalization. The 90,000-square-foot first phase reopened the Great Hall and added daylit study space.",
+              "sourceUrl": "https://perkinswill.com/project/weldon-library-revitalization-western-university/",
+              "image": null
+            },
+            {
+              "name": "Wentworth Institute of Technology Schumann Library and Learning Commons",
+              "location": "Boston, MA",
+              "year": "2016",
+              "summary": "Perkins&Will completed Wentworth Institute of Technology Schumann Library and Learning Commons. The 27,800-square-foot library sits inside the Student Center with a three-story living room.",
+              "sourceUrl": "https://perkinswill.com/project/schumann-library-and-learning/",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "miller-hull-partnership-san-diego",
+      "name": "The Miller Hull Partnership (San Diego)",
+      "website": "https://millerhull.com/connect/studios/",
+      "summary": "The Miller Hull Partnership completed IDEA1 and Parco.",
+      "office": "4980 North Harbor Drive, Suite 100, San Diego, CA 92106",
+      "officeSourceUrl": "https://millerhull.com/connect/studios/",
+      "locality": "San Diego",
+      "postalCode": "92106",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "National",
+        "hook": "The Miller Hull Partnership completed IDEA1 and Parco.",
+        "about": "The Miller Hull Partnership keeps a San Diego office at 4980 North Harbor Drive, Suite 100, San Diego, CA 92106.",
+        "style": "The Miller Hull Partnership completed IDEA1. The East Village block mixes housing with creative office space and street-level retail.",
+        "services": [
+          "Architecture",
+          "Housing",
+          "Civic",
+          "Commercial"
+        ],
+        "sourceUrl": "https://millerhull.com/connect/studios/",
+        "homepageScreenshot": {
+          "src": "/directory/san-diego-california-miller-hull-partnership-san-diego.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "IDEA1",
+            "location": "San Diego, CA",
+            "year": "2017",
+            "summary": "The Miller Hull Partnership completed IDEA1. The 360,000-square-foot East Village block mixes 295 residences with creative office space, fitness, and street-level retail.",
+            "sourceUrl": "https://millerhull.com/project/idea1",
+            "image": null
+          },
+          {
+            "name": "Parco",
+            "location": "National City, CA",
+            "year": "2021",
+            "summary": "The Miller Hull Partnership completed Parco. The 130,000-square-foot National City building holds 127 residences above ground-floor retail and offices.",
+            "sourceUrl": "https://millerhull.com/project/parco/",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "residential": [
+            {
+              "name": "IDEA1",
+              "location": "San Diego, CA",
+              "year": "2017",
+              "summary": "The Miller Hull Partnership completed IDEA1. The 360,000-square-foot East Village block mixes 295 residences with creative office space, fitness, and street-level retail.",
+              "sourceUrl": "https://millerhull.com/project/idea1",
+              "image": null
+            },
+            {
+              "name": "Parco",
+              "location": "National City, CA",
+              "year": "2021",
+              "summary": "The Miller Hull Partnership completed Parco. The 130,000-square-foot National City building holds 127 residences above ground-floor retail and offices.",
+              "sourceUrl": "https://millerhull.com/project/parco/",
+              "image": null
+            }
+          ],
+          "commercial": [
+            {
+              "name": "The Wharf at Point Loma, America's Cup Harbor",
+              "location": "San Diego, CA",
+              "year": "2009",
+              "summary": "The Miller Hull Partnership completed The Wharf at Point Loma, America's Cup Harbor. The 30,000-square-foot waterfront buildings use glue-laminated timber along a public promenade.",
+              "sourceUrl": "https://millerhull.com/project/wharf/",
+              "image": null
+            },
+            {
+              "name": "Miller Hull San Diego Studio Renovation",
+              "location": "San Diego, CA",
+              "year": "2018",
+              "summary": "The Miller Hull Partnership completed Miller Hull San Diego Studio Renovation. The 4,600-square-foot Point Loma office tenant improvement was completed in 2018.",
+              "sourceUrl": "https://millerhull.com/project/miller-hull-san-diego-studio-renovation/",
+              "image": null
+            }
+          ],
+          "education-civic": [
+            {
+              "name": "Del Mar Civic Center",
+              "location": "Del Mar, CA",
+              "year": "2018",
+              "summary": "The Miller Hull Partnership completed Del Mar Civic Center. The 68,000-square-foot complex includes Town Hall, City Hall, Town Commons, and parking set into the slope.",
+              "sourceUrl": "https://millerhull.com/project/del-mar-civic-center",
+              "image": null
+            },
+            {
+              "name": "San Ysidro Land Port of Entry",
+              "location": "San Diego, CA",
+              "year": "2019",
+              "summary": "The Miller Hull Partnership completed San Ysidro Land Port of Entry. The 52-acre border campus rebuilds vehicle and pedestrian inspection for the busiest land port in the Western Hemisphere.",
+              "sourceUrl": "https://millerhull.com/project/san-ysidro-land-port-of-entry/",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "ware-malcomb-san-diego",
+      "name": "Ware Malcomb (San Diego)",
+      "website": "https://waremalcomb.com/locations/san-diego/",
+      "summary": "Ware Malcomb completed Vista Sorrento Labs and Vuori Headquarters.",
+      "office": "3911 Sorrento Valley Blvd., Suite 120, San Diego, CA 92121",
+      "officeSourceUrl": "https://waremalcomb.com/locations/san-diego/",
+      "locality": "San Diego",
+      "postalCode": "92121",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "National",
+        "hook": "Ware Malcomb completed Vista Sorrento Labs and Vuori Headquarters.",
+        "about": "Ware Malcomb keeps a San Diego office at 3911 Sorrento Valley Blvd., Suite 120, San Diego, CA 92121.",
+        "style": "Ware Malcomb completed Vista Sorrento Labs. The life-science redevelopment includes a hospitality-style lobby and outdoor conference rooms.",
+        "services": [
+          "Architecture",
+          "Interior design",
+          "Healthcare",
+          "Workplace"
+        ],
+        "sourceUrl": "https://waremalcomb.com/locations/san-diego/",
+        "homepageScreenshot": {
+          "src": "/directory/san-diego-california-ware-malcomb-san-diego.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Vista Sorrento Labs",
+            "location": "San Diego, CA",
+            "year": "Year not stated",
+            "summary": "Ware Malcomb completed Vista Sorrento Labs. The 117,000-square-foot life-science redevelopment has a hospitality-style lobby, outdoor conference rooms, and LEED Silver certification.",
+            "sourceUrl": "https://waremalcomb.com/projects/vista-sorrento-labs/",
+            "image": null
+          },
+          {
+            "name": "Vuori Headquarters",
+            "location": "San Diego, CA",
+            "year": "Year not stated",
+            "summary": "Ware Malcomb completed Vuori Headquarters. The 133,000-square-foot two-building campus includes collaboration zones, a double-height lobby, and a central breezeway.",
+            "sourceUrl": "https://waremalcomb.com/projects/vuori-headquarters/",
+            "image": null
+          },
+          {
+            "name": "Airway Industrial",
+            "location": "San Diego, CA",
+            "year": "Year not stated",
+            "summary": "Ware Malcomb completed Airway Industrial. The project is two industrial buildings totaling 200,000 square feet, with office mezzanines and biofiltration basins.",
+            "sourceUrl": "https://waremalcomb.com/projects/airway-industrial/",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "commercial": [
+            {
+              "name": "Vista Sorrento Labs",
+              "location": "San Diego, CA",
+              "year": "Year not stated",
+              "summary": "Ware Malcomb completed Vista Sorrento Labs. The 117,000-square-foot life-science redevelopment has a hospitality-style lobby, outdoor conference rooms, and LEED Silver certification.",
+              "sourceUrl": "https://waremalcomb.com/projects/vista-sorrento-labs/",
+              "image": null
+            },
+            {
+              "name": "Vuori Headquarters",
+              "location": "San Diego, CA",
+              "year": "Year not stated",
+              "summary": "Ware Malcomb completed Vuori Headquarters. The 133,000-square-foot two-building campus includes collaboration zones, a double-height lobby, and a central breezeway.",
+              "sourceUrl": "https://waremalcomb.com/projects/vuori-headquarters/",
+              "image": null
+            },
+            {
+              "name": "Airway Industrial",
+              "location": "San Diego, CA",
+              "year": "Year not stated",
+              "summary": "Ware Malcomb completed Airway Industrial. The project is two industrial buildings totaling 200,000 square feet, with office mezzanines and biofiltration basins.",
+              "sourceUrl": "https://waremalcomb.com/projects/airway-industrial/",
+              "image": null
+            }
+          ],
+          "interior-design": [
+            {
+              "name": "Vista Sorrento Labs",
+              "location": "San Diego, CA",
+              "year": "Year not stated",
+              "summary": "Ware Malcomb completed Vista Sorrento Labs. The 117,000-square-foot life-science redevelopment has a hospitality-style lobby, outdoor conference rooms, and LEED Silver certification.",
+              "sourceUrl": "https://waremalcomb.com/projects/vista-sorrento-labs/",
+              "image": null
+            },
+            {
+              "name": "Vuori Headquarters",
+              "location": "San Diego, CA",
+              "year": "Year not stated",
+              "summary": "Ware Malcomb completed Vuori Headquarters. The 133,000-square-foot two-building campus includes collaboration zones, a double-height lobby, and a central breezeway.",
+              "sourceUrl": "https://waremalcomb.com/projects/vuori-headquarters/",
+              "image": null
+            },
+            {
+              "name": "Rady Children's Cerebral Palsy Center",
+              "location": "San Diego, CA",
+              "year": "Year not stated",
+              "summary": "Ware Malcomb completed Rady Children's Cerebral Palsy Center. The 7,094-square-foot clinic buildout includes exam rooms, an x-ray room, and an 1,800-square-foot motion lab.",
+              "sourceUrl": "https://waremalcomb.com/projects/rady-childrens-cerebral-palsy-center/",
+              "image": null
+            }
+          ],
+          "healthcare": [
+            {
+              "name": "Rady Children's Cerebral Palsy Center",
+              "location": "San Diego, CA",
+              "year": "Year not stated",
+              "summary": "Ware Malcomb completed Rady Children's Cerebral Palsy Center. The 7,094-square-foot clinic buildout includes exam rooms, an x-ray room, and an 1,800-square-foot motion lab.",
+              "sourceUrl": "https://waremalcomb.com/projects/rady-childrens-cerebral-palsy-center/",
+              "image": null
+            },
+            {
+              "name": "Pearl Mini IVF",
+              "location": "San Diego, CA",
+              "year": "Year not stated",
+              "summary": "Ware Malcomb completed Pearl Mini IVF. The 6,000-square-foot fertility clinic includes exam rooms, operating rooms, and embryology, endocrine, and phlebotomy labs.",
+              "sourceUrl": "https://waremalcomb.com/projects/pearl-mini-ivf/",
+              "image": null
+            },
+            {
+              "name": "Family Health Centers",
+              "location": "San Diego, CA",
+              "year": "Year not stated",
+              "summary": "Ware Malcomb completed Family Health Centers. The 35,000-square-foot two-story building holds clinical areas, offices, and training rooms for Family Health Centers of San Diego.",
+              "sourceUrl": "https://waremalcomb.com/projects/family-health-centers/",
+              "image": null
+            }
+          ]
+        }
+      }
     },
     {
       "slug": "bnim-san-diego",
       "name": "BNIM (San Diego)",
       "website": "https://www.bnim.com/locations/san-diego/",
-      "summary": "The San Diego office is named on the practice pages. Office recorded at 845 15th Street, Suite 103, San Diego, CA 92101.",
+      "summary": "BNIM completed Makers Quarter Block D and Pacific Center Campus Development, Research and Development Building.",
       "office": "845 15th Street, Suite 103, San Diego, CA 92101",
       "officeSourceUrl": "https://www.bnim.com/news/bnim-san-diego-moves-to-makers-quarter-block-d/",
       "locality": "San Diego",
@@ -336,7 +2268,398 @@
       "registration": "Architect registration: Not verified.",
       "registrationStatus": "unverified",
       "licenseNumber": null,
-      "checked": "29 December 2026"
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "National",
+        "hook": "BNIM completed Makers Quarter Block D and Pacific Center Campus Development, Research and Development Building.",
+        "about": "BNIM keeps a San Diego office at 845 15th Street, Suite 103, San Diego, CA 92101.",
+        "style": "BNIM completed Makers Quarter Block D. The six-story East Village building holds collaborative offices above ground-floor retail.",
+        "services": [
+          "Architecture",
+          "Interior design",
+          "Workplace"
+        ],
+        "sourceUrl": "https://www.bnim.com/news/bnim-san-diego-moves-to-makers-quarter-block-d/",
+        "homepageScreenshot": {
+          "src": "/directory/san-diego-california-bnim-san-diego.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Makers Quarter Block D",
+            "location": "San Diego, CA",
+            "year": "2018",
+            "summary": "BNIM completed Makers Quarter Block D. The 53,325-square-foot six-story building holds collaborative offices above ground-floor retail and is rated LEED Platinum.",
+            "sourceUrl": "https://www.bnim.com/projects/makers-quarter-block-d/",
+            "image": null
+          },
+          {
+            "name": "Pacific Center Campus Development, Research and Development Building",
+            "location": "San Diego, CA",
+            "year": "2014",
+            "summary": "BNIM completed Pacific Center Campus Development, Research and Development Building. The 357,000-square-foot building holds offices and labs around a central gathering space.",
+            "sourceUrl": "https://www.bnim.com/projects/pacific-center-campus-development-research-and-development-building/",
+            "image": null
+          },
+          {
+            "name": "DPR Construction San Diego Office",
+            "location": "San Diego, CA",
+            "year": "2009",
+            "summary": "BNIM completed DPR Construction San Diego Office. The 34,596-square-foot renovation of a tilt-up building uses solar tubes, clerestories, and a rooftop photovoltaic array.",
+            "sourceUrl": "https://www.bnim.com/projects/dpr-construction-san-diego-office/",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "commercial": [
+            {
+              "name": "Makers Quarter Block D",
+              "location": "San Diego, CA",
+              "year": "2018",
+              "summary": "BNIM completed Makers Quarter Block D. The 53,325-square-foot six-story building holds collaborative offices above ground-floor retail and is rated LEED Platinum.",
+              "sourceUrl": "https://www.bnim.com/projects/makers-quarter-block-d/",
+              "image": null
+            },
+            {
+              "name": "Pacific Center Campus Development, Research and Development Building",
+              "location": "San Diego, CA",
+              "year": "2014",
+              "summary": "BNIM completed Pacific Center Campus Development, Research and Development Building. The 357,000-square-foot building holds offices and labs around a central gathering space.",
+              "sourceUrl": "https://www.bnim.com/projects/pacific-center-campus-development-research-and-development-building/",
+              "image": null
+            },
+            {
+              "name": "DPR Construction San Diego Office",
+              "location": "San Diego, CA",
+              "year": "2009",
+              "summary": "BNIM completed DPR Construction San Diego Office. The 34,596-square-foot renovation of a tilt-up building uses solar tubes, clerestories, and a rooftop photovoltaic array.",
+              "sourceUrl": "https://www.bnim.com/projects/dpr-construction-san-diego-office/",
+              "image": null
+            }
+          ],
+          "interior-design": [
+            {
+              "name": "DPR Construction San Diego Office",
+              "location": "San Diego, CA",
+              "year": "2009",
+              "summary": "BNIM completed DPR Construction San Diego Office. The 34,596-square-foot renovation of a tilt-up building uses solar tubes, clerestories, and a rooftop photovoltaic array.",
+              "sourceUrl": "https://www.bnim.com/projects/dpr-construction-san-diego-office/",
+              "image": null
+            },
+            {
+              "name": "Pacific Center Campus Development, Research and Development Building",
+              "location": "San Diego, CA",
+              "year": "2014",
+              "summary": "BNIM completed Pacific Center Campus Development, Research and Development Building. The 357,000-square-foot building holds offices and labs around a central gathering space.",
+              "sourceUrl": "https://www.bnim.com/projects/pacific-center-campus-development-research-and-development-building/",
+              "image": null
+            },
+            {
+              "name": "Makers Quarter Block D",
+              "location": "San Diego, CA",
+              "year": "2018",
+              "summary": "BNIM completed Makers Quarter Block D. The 53,325-square-foot six-story building holds collaborative offices above ground-floor retail and is rated LEED Platinum.",
+              "sourceUrl": "https://www.bnim.com/projects/makers-quarter-block-d/",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "co-architects-san-diego",
+      "name": "CO Architects (San Diego)",
+      "website": "https://coarchitects.com/",
+      "summary": "CO Architects completed UC San Diego Health Koman Family Outpatient Pavilion and Palomar UC San Diego Medical Center.",
+      "office": "101 West Broadway, Suite 1130, San Diego, CA 92101",
+      "officeSourceUrl": "https://coarchitects.com/practice/contact",
+      "locality": "San Diego",
+      "postalCode": "92101",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "National",
+        "hook": "CO Architects completed UC San Diego Health Koman Family Outpatient Pavilion and Palomar UC San Diego Medical Center.",
+        "about": "CO Architects keeps a San Diego office at 101 West Broadway, Suite 1130, San Diego, CA 92101, with headquarters in Los Angeles.",
+        "style": "CO Architects completed UC San Diego Health Koman Family Outpatient Pavilion. The La Jolla building holds outpatient clinics, imaging, and surgery.",
+        "services": [
+          "Architecture",
+          "Healthcare",
+          "Science",
+          "Education"
+        ],
+        "sourceUrl": "https://coarchitects.com/practice/contact",
+        "projects": [
+          {
+            "name": "UC San Diego Health Koman Family Outpatient Pavilion",
+            "location": "La Jolla, CA",
+            "year": "2018",
+            "summary": "CO Architects completed UC San Diego Health Koman Family Outpatient Pavilion. The 154,000-square-foot La Jolla building holds outpatient clinics, imaging, surgery, and a pharmacy.",
+            "sourceUrl": "https://coarchitects.com/projects/healthcare/uc-san-diego-health-outpatient-pavilion/",
+            "image": null
+          },
+          {
+            "name": "Palomar UC San Diego Medical Center",
+            "location": "Escondido, CA",
+            "year": "2012",
+            "summary": "CO Architects completed Palomar UC San Diego Medical Center. The 740,000-square-foot Escondido campus includes a 360-bed hospital and a central plant.",
+            "sourceUrl": "https://coarchitects.com/projects/healthcare/palomar-medical-center/",
+            "image": null
+          },
+          {
+            "name": "Kaiser Permanente San Diego Medical Center",
+            "location": "San Diego, CA",
+            "year": "2016",
+            "summary": "CO Architects completed Kaiser Permanente San Diego Medical Center. Phase 1 delivered 321 beds in a seven-story hospital, a central plant, and a parking structure.",
+            "sourceUrl": "https://coarchitects.com/projects/healthcare/kaiser-permanente-san-diego-medical-center/",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "healthcare": [
+            {
+              "name": "UC San Diego Health Koman Family Outpatient Pavilion",
+              "location": "La Jolla, CA",
+              "year": "2018",
+              "summary": "CO Architects completed UC San Diego Health Koman Family Outpatient Pavilion. The 154,000-square-foot La Jolla building holds outpatient clinics, imaging, surgery, and a pharmacy.",
+              "sourceUrl": "https://coarchitects.com/projects/healthcare/uc-san-diego-health-outpatient-pavilion/",
+              "image": null
+            },
+            {
+              "name": "Palomar UC San Diego Medical Center",
+              "location": "Escondido, CA",
+              "year": "2012",
+              "summary": "CO Architects completed Palomar UC San Diego Medical Center. The 740,000-square-foot Escondido campus includes a 360-bed hospital and a central plant.",
+              "sourceUrl": "https://coarchitects.com/projects/healthcare/palomar-medical-center/",
+              "image": null
+            },
+            {
+              "name": "Kaiser Permanente San Diego Medical Center",
+              "location": "San Diego, CA",
+              "year": "2016",
+              "summary": "CO Architects completed Kaiser Permanente San Diego Medical Center. Phase 1 delivered 321 beds in a seven-story hospital, a central plant, and a parking structure.",
+              "sourceUrl": "https://coarchitects.com/projects/healthcare/kaiser-permanente-san-diego-medical-center/",
+              "image": null
+            }
+          ],
+          "education-civic": [
+            {
+              "name": "UC San Diego Tata Hall for the Sciences",
+              "location": "La Jolla, CA",
+              "year": "2018",
+              "summary": "CO Architects completed UC San Diego Tata Hall for the Sciences. The seven-story, 130,000-square-foot building holds biology and chemistry labs, classrooms, and a 175-seat auditorium.",
+              "sourceUrl": "https://coarchitects.com/projects/science-technology/uc-san-diego-tata-hall-for-the-sciences",
+              "image": null
+            },
+            {
+              "name": "The Salk Institute East Building",
+              "location": "La Jolla, CA",
+              "year": "1995",
+              "summary": "CO Architects completed The Salk Institute East Building. The 113,000-square-foot La Jolla building adds laboratories, offices, and a conference center to the Kahn campus.",
+              "sourceUrl": "https://coarchitects.com/projects/science-technology/the-salk-institute-east-building/",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "cannondesign-san-diego",
+      "name": "CannonDesign (San Diego)",
+      "website": "https://www.cannondesign.com/contact/san-diego",
+      "summary": "CannonDesign completed UCSD Jacobs Medical Center and Rady Children's Health Southwest Tower.",
+      "office": "797 J. St., San Diego, CA 92101",
+      "officeSourceUrl": "https://www.cannondesign.com/contact/san-diego",
+      "locality": "San Diego",
+      "postalCode": "92101",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "National",
+        "hook": "CannonDesign completed UCSD Jacobs Medical Center and Rady Children's Health Southwest Tower.",
+        "about": "CannonDesign keeps a San Diego office at 797 J. St., San Diego, CA 92101.",
+        "style": "CannonDesign completed UCSD Jacobs Medical Center. The 245-bed hospital connects to Thornton Hospital on the La Jolla campus.",
+        "services": [
+          "Architecture",
+          "Healthcare"
+        ],
+        "sourceUrl": "https://www.cannondesign.com/contact/san-diego",
+        "homepageScreenshot": {
+          "src": "/directory/san-diego-california-cannondesign-san-diego.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "UCSD Jacobs Medical Center",
+            "location": "San Diego, CA",
+            "year": "Year not stated",
+            "summary": "CannonDesign completed UCSD Jacobs Medical Center. The 510,000-square-foot, 245-bed hospital connects to Thornton Hospital and holds obstetrics, cancer care, and surgery.",
+            "sourceUrl": "https://www.cannondesign.com/work/ucsd-jacobs-medical-center",
+            "image": null
+          },
+          {
+            "name": "Rady Children's Health Southwest Tower",
+            "location": "Orange, CA",
+            "year": "Year not stated",
+            "summary": "CannonDesign completed Rady Children's Health Southwest Tower. The nine-story, 300,000-square-foot tower holds outpatient clinics, infusion, imaging, and a research floor.",
+            "sourceUrl": "https://www.cannondesign.com/work/rady-childrens-health-southwest-tower",
+            "image": null
+          },
+          {
+            "name": "Cordilleras Mental Health Campus",
+            "location": "San Mateo County, CA",
+            "year": "Year not stated",
+            "summary": "CannonDesign completed Cordilleras Mental Health Campus. The 77,600-square-foot campus holds rehabilitation cottages and a campus center for mental health care.",
+            "sourceUrl": "https://www.cannondesign.com/work/cordilleras-mental-health-campus",
+            "image": null
+          }
+        ]
+      }
+    },
+    {
+      "slug": "hmc-architects-san-diego",
+      "name": "HMC Architects (San Diego)",
+      "website": "https://hmcarchitects.com/contact/",
+      "summary": "HMC Architects completed County of San Diego North Coastal Live Well Health Center and Kaiser Permanente Downey Medical Center.",
+      "office": "201 Lomas Santa Fe Drive, Suite 200, Solana Beach, CA 92075",
+      "officeSourceUrl": "https://hmcarchitects.com/contact/",
+      "locality": "San Diego",
+      "postalCode": "92075",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "National",
+        "hook": "HMC Architects completed County of San Diego North Coastal Live Well Health Center and Kaiser Permanente Downey Medical Center.",
+        "about": "HMC Architects keeps a San Diego office at 201 Lomas Santa Fe Drive, Suite 200, Solana Beach, CA 92075.",
+        "style": "HMC Architects completed County of San Diego North Coastal Live Well Health Center. The Oceanside building houses public health and behavioral health services.",
+        "services": [
+          "Architecture",
+          "Healthcare"
+        ],
+        "sourceUrl": "https://hmcarchitects.com/contact/",
+        "homepageScreenshot": {
+          "src": "/directory/san-diego-california-hmc-architects-san-diego.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "County of San Diego North Coastal Live Well Health Center",
+            "location": "Oceanside, CA",
+            "year": "Year not stated",
+            "summary": "HMC Architects completed County of San Diego North Coastal Live Well Health Center. The Oceanside building houses public health, behavioral health, and veterans services and produces more energy than it uses.",
+            "sourceUrl": "https://hmcarchitects.com/portfolio/sustainability/the-county-of-san-diego-north-coastal-live-well-health-center/",
+            "image": null
+          },
+          {
+            "name": "Kaiser Permanente Downey Medical Center",
+            "location": "Downey, CA",
+            "year": "Year not stated",
+            "summary": "HMC Architects completed Kaiser Permanente Downey Medical Center. The six-story patient tower adds emergency entry, sky terraces, and a parking structure of more than 1,000 spaces.",
+            "sourceUrl": "https://hmcarchitects.com/portfolio/healthcare/kaiser-permanente-downey-medical-center/",
+            "image": null
+          }
+        ]
+      }
+    },
+    {
+      "slug": "hdr-san-diego",
+      "name": "HDR (San Diego)",
+      "website": "https://www.hdrinc.com/locations/US/California/San%20Diego",
+      "summary": "HDR completed Richard A. Pittman VA Clinic and UCSF Benioff Children's Hospital Oakland Pediatric Outpatient Center.",
+      "office": "591 Camino de la Reina, Suite 300, San Diego, CA 92108",
+      "officeSourceUrl": "https://www.hdrinc.com/locations/US/California/San%20Diego",
+      "locality": "San Diego",
+      "postalCode": "92108",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "National",
+        "hook": "HDR completed Richard A. Pittman VA Clinic and UCSF Benioff Children's Hospital Oakland Pediatric Outpatient Center.",
+        "about": "HDR keeps a San Diego office at 591 Camino de la Reina, Suite 300, San Diego, CA 92108, and a second San Diego office at 1011 Union Street, Suite 220.",
+        "style": "HDR completed Richard A. Pittman VA Clinic. The French Camp outpatient clinic opened to serve veterans after the Livermore campus closed.",
+        "services": [
+          "Architecture",
+          "Healthcare",
+          "Science"
+        ],
+        "sourceUrl": "https://www.hdrinc.com/locations/US/California/San%20Diego",
+        "projects": [
+          {
+            "name": "Richard A. Pittman VA Clinic",
+            "location": "French Camp, CA",
+            "year": "Year not stated",
+            "summary": "HDR completed Richard A. Pittman VA Clinic. The 158,000-square-foot outpatient clinic opened in French Camp and serves veterans who previously used the Livermore campus.",
+            "sourceUrl": "https://www.hdrinc.com/portfolio/richard-pittman-va-clinic",
+            "image": null
+          },
+          {
+            "name": "UCSF Benioff Children's Hospital Oakland Pediatric Outpatient Center",
+            "location": "Oakland, CA",
+            "year": "Year not stated",
+            "summary": "HDR completed UCSF Benioff Children's Hospital Oakland Pediatric Outpatient Center. The 89,000-square-foot, six-story center adds exam rooms, treatment space, and a rehabilitation gym.",
+            "sourceUrl": "https://www.hdrinc.com/portfolio/ucsf-benioff-childrens-hospital-oakland-pediatric-outpatient-center",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "healthcare": [
+            {
+              "name": "Richard A. Pittman VA Clinic",
+              "location": "French Camp, CA",
+              "year": "Year not stated",
+              "summary": "HDR completed Richard A. Pittman VA Clinic. The 158,000-square-foot outpatient clinic opened in French Camp and serves veterans who previously used the Livermore campus.",
+              "sourceUrl": "https://www.hdrinc.com/portfolio/richard-pittman-va-clinic",
+              "image": null
+            },
+            {
+              "name": "UCSF Benioff Children's Hospital Oakland Pediatric Outpatient Center",
+              "location": "Oakland, CA",
+              "year": "Year not stated",
+              "summary": "HDR completed UCSF Benioff Children's Hospital Oakland Pediatric Outpatient Center. The 89,000-square-foot, six-story center adds exam rooms, treatment space, and a rehabilitation gym.",
+              "sourceUrl": "https://www.hdrinc.com/portfolio/ucsf-benioff-childrens-hospital-oakland-pediatric-outpatient-center",
+              "image": null
+            }
+          ],
+          "education-civic": [
+            {
+              "name": "UC San Diego Centralized Research Services Facility",
+              "location": "San Diego, CA",
+              "year": "Year not stated",
+              "summary": "HDR completed UC San Diego Centralized Research Services Facility. The 41,700-square-foot LEED Gold building holds cage-wash operations and School of Medicine offices.",
+              "sourceUrl": "https://www.hdrinc.com/portfolio/uc-san-diego-centralized-research-services-facility",
+              "image": null
+            },
+            {
+              "name": "SLAC Photon Science Laboratory",
+              "location": "Menlo Park, CA",
+              "year": "Year not stated",
+              "summary": "HDR completed SLAC Photon Science Laboratory. The 65,000-square-foot fit-out at the Arrillaga Science Center holds chemistry, biology, laser, and cleanroom labs.",
+              "sourceUrl": "https://www.hdrinc.com/portfolio/slac-photon-science-laboratory",
+              "image": null
+            }
+          ]
+        },
+        "homepageScreenshot": {
+          "src": "/directory/san-diego-california-hdr-san-diego.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        }
+      }
     }
   ],
   "categories": [
@@ -345,55 +2668,75 @@
       "crumb": "Residential",
       "title": "Best residential architects in San Diego, California",
       "card": "Houses, apartments, and residential buildings.",
-      "summary": "Houses, apartments, and residential buildings. A firm is listed only with a named completed project in this category.",
+      "summary": "Recorded work includes Observatory House, West, Celadon at 9th & Broadway, Loch Crane Residence. A firm is listed only with a named completed project in this category.",
+      "intro": "This page lists firms with a recorded office and a named completed residential project. The work includes houses, apartments, and residential buildings. Local and boutique firms are listed first, then national firms with a San Diego office.",
+      "methodology": "A firm is listed only with a street address on that homepage or another checked office record, and with two or three named completed projects on project pages. National firms stay on the list only when they publish a San Diego metro office. Boutique means a small San Diego metro office. Local means headquarters in the San Diego metro. The order is editorial, not a score. Registration is marked not verified. Project photographs are not shown.",
       "firms": [
         {
           "slug": "safdie-rabines-architects",
-          "evidence": "Observatory House, a completed residential project.",
+          "evidence": "Observatory House, a completed project by Safdie Rabines Architects.",
           "projectName": "Observatory House",
-          "projectUrl": "https://www.dwell.com/home/observatory-house-02e01cfc"
+          "projectUrl": "https://www.safdierabines.com/portfolio/observatory-house/"
         },
         {
           "slug": "carrier-johnson-culture",
-          "evidence": "5th Ave Promenade, a completed residential project.",
-          "projectName": "5th Ave Promenade",
-          "projectUrl": "https://carrierjohnson.com/work/5th-ave-promenade/"
+          "evidence": "West, a completed project by Carrier Johnson + CULTURE.",
+          "projectName": "West",
+          "projectUrl": "https://carrierjohnson.com/work/west/"
         },
         {
           "slug": "studio-e-architects",
-          "evidence": "Celadon at 9th & Broadway, a completed residential project.",
+          "evidence": "Celadon at 9th & Broadway, a completed project by Studio E Architects.",
           "projectName": "Celadon at 9th & Broadway",
           "projectUrl": "https://www.studioearchitects.com/work/celadon-at-9th-broadway/"
         },
         {
           "slug": "is-architecture",
-          "evidence": "Loch Crane Residence, a completed residential project.",
+          "evidence": "Loch Crane Residence, a completed project by IS Architecture.",
           "projectName": "Loch Crane Residence",
           "projectUrl": "https://isarchitecture.com/loch-crane-residence/"
         },
         {
           "slug": "jonathan-segal-faia",
-          "evidence": "Park & Polk, a completed residential project.",
+          "evidence": "Park & Polk, a completed project by Jonathan Segal FAIA.",
           "projectName": "Park & Polk",
           "projectUrl": "https://www.jonathansegalarchitect.com/park-and-polk"
         },
         {
-          "slug": "gensler-san-diego",
-          "evidence": "One Paseo, a completed residential project.",
-          "projectName": "One Paseo",
-          "projectUrl": "https://www.gensler.com/projects/one-paseo"
+          "slug": "domusstudio-architecture",
+          "evidence": "La Jolla Shores House, a completed project by Domusstudio Architecture.",
+          "projectName": "La Jolla Shores House",
+          "projectUrl": "https://domusstudio.com/portfolio/residential-architecture-la-jolla-shores-house/"
         },
         {
-          "slug": "perkins-will-san-diego",
-          "evidence": "UC San Diego Pepper Canyon West Student Housing, a completed residential project.",
-          "projectName": "UC San Diego Pepper Canyon West Student Housing",
-          "projectUrl": "https://perkinswill.com/project/university-of-california-san-diego-pepper-canyon-west-student-housing/"
+          "slug": "keoni-rosa",
+          "evidence": "Mellby Residence 1, a completed project by Keoni Rosa, Inc.",
+          "projectName": "Mellby Residence 1",
+          "projectUrl": "https://www.keonirosa.com/portfolio-item/mellby-residence-1-la-jolla-ca/"
+        },
+        {
+          "slug": "ten-seventy-architecture",
+          "evidence": "Edinberg Residence, a completed project by Ten Seventy Architecture.",
+          "projectName": "Edinberg Residence",
+          "projectUrl": "https://www.tenseventyarchitecture.com/edinberg-residence"
+        },
+        {
+          "slug": "mw-steele-group",
+          "evidence": "Wesley Palms, a completed project by M.W. Steele Group.",
+          "projectName": "Wesley Palms",
+          "projectUrl": "https://www.mwsteele.com/housing/wesley-palms-"
         },
         {
           "slug": "miller-hull-partnership-san-diego",
-          "evidence": "IDEA1, a completed residential project.",
+          "evidence": "IDEA1, a completed project by The Miller Hull Partnership (San Diego).",
           "projectName": "IDEA1",
           "projectUrl": "https://millerhull.com/project/idea1"
+        },
+        {
+          "slug": "perkins-will-san-diego",
+          "evidence": "University of California San Diego, Pepper Canyon West Living and Learning Neighborhood, a completed project by Perkins&Will (San Diego).",
+          "projectName": "University of California San Diego, Pepper Canyon West Living and Learning Neighborhood",
+          "projectUrl": "https://perkinswill.com/project/university-of-california-san-diego-pepper-canyon-west-student-housing/"
         }
       ]
     },
@@ -402,65 +2745,73 @@
       "crumb": "Commercial",
       "title": "Best commercial architects in San Diego, California",
       "card": "Offices, hotels, shops, and workplace buildings.",
-      "summary": "Offices, hotels, shops, and workplace buildings. A firm is listed only with a named completed project in this category.",
+      "summary": "Recorded work includes Merge Carmel Valley, The Lafayette Hotel Renovation, Tower 180, Coast Air Center Hangar & Flight School. A firm is listed only with a named completed project in this category.",
+      "intro": "This page lists firms with a recorded office and a named completed commercial project. The work includes offices, hotels, shops, and workplace buildings. Local and boutique firms are listed first, then national firms with a San Diego office.",
+      "methodology": "A firm is listed only with a street address on that homepage or another checked office record, and with two or three named completed projects on project pages. National firms stay on the list only when they publish a San Diego metro office. Boutique means a small San Diego metro office. Local means headquarters in the San Diego metro. The order is editorial, not a score. Registration is marked not verified. Project photographs are not shown.",
       "firms": [
         {
+          "slug": "safdie-rabines-architects",
+          "evidence": "Merge Carmel Valley, a completed project by Safdie Rabines Architects.",
+          "projectName": "Merge Carmel Valley",
+          "projectUrl": "https://www.safdierabines.com/portfolio/merge-cv/"
+        },
+        {
+          "slug": "tucker-sadler-architects",
+          "evidence": "The Lafayette Hotel Renovation, a completed project by Tucker Sadler Architects.",
+          "projectName": "The Lafayette Hotel Renovation",
+          "projectUrl": "https://www.tuckersadler.com/projects/lafayette-hotel"
+        },
+        {
           "slug": "carrier-johnson-culture",
-          "evidence": "Town and Country Resort, a completed commercial project.",
-          "projectName": "Town and Country Resort",
-          "projectUrl": "https://carrierjohnson.com/work/town-and-country/"
+          "evidence": "Tower 180, a completed project by Carrier Johnson + CULTURE.",
+          "projectName": "Tower 180",
+          "projectUrl": "https://carrierjohnson.com/work/tower-180/"
         },
         {
           "slug": "delawie",
-          "evidence": "Coast Air Center Hangar & Flight School, a completed commercial project.",
+          "evidence": "Coast Air Center Hangar & Flight School, a completed project by Delawie.",
           "projectName": "Coast Air Center Hangar & Flight School",
           "projectUrl": "https://www.delawie.com/portfolio/coast-air-center-hangar-flight-school/"
         },
         {
-          "slug": "lpa-design-studios-san-diego",
-          "evidence": "One La Jolla Center, a completed commercial project.",
-          "projectName": "One La Jolla Center",
-          "projectUrl": "https://lpadesignstudios.com/projects/one-la-jolla-center"
-        },
-        {
-          "slug": "jonathan-segal-faia",
-          "evidence": "The Q, a completed commercial project.",
-          "projectName": "The Q",
-          "projectUrl": "https://www.jonathansegalarchitect.com/the-q"
-        },
-        {
           "slug": "basile-studio",
-          "evidence": "The Nolen, a completed commercial project.",
+          "evidence": "The Nolen, a completed project by BASILE Studio.",
           "projectName": "The Nolen",
           "projectUrl": "https://www.basilestudio.com/nolen"
         },
         {
+          "slug": "lpa-design-studios-san-diego",
+          "evidence": "One La Jolla Center, a completed project by LPA Design Studios (San Diego).",
+          "projectName": "One La Jolla Center",
+          "projectUrl": "https://lpadesignstudios.com/projects/one-la-jolla-center"
+        },
+        {
           "slug": "gensler-san-diego",
-          "evidence": "Aperture Del Mar, a completed commercial project.",
-          "projectName": "Aperture Del Mar",
-          "projectUrl": "https://www.gensler.com/projects/aperture-del-mar"
+          "evidence": "Twenty by Six, a completed project by Gensler (San Diego).",
+          "projectName": "Twenty by Six",
+          "projectUrl": "https://www.gensler.com/projects/twenty-by-six"
         },
         {
           "slug": "perkins-will-san-diego",
-          "evidence": "Headquarters Point, a completed commercial project.",
+          "evidence": "Headquarters Point, a completed project by Perkins&Will (San Diego).",
           "projectName": "Headquarters Point",
           "projectUrl": "https://perkinswill.com/project/headquarters-point/"
         },
         {
           "slug": "miller-hull-partnership-san-diego",
-          "evidence": "IDEA1, a completed commercial project.",
-          "projectName": "IDEA1",
-          "projectUrl": "https://millerhull.com/project/idea1"
+          "evidence": "The Wharf at Point Loma, America's Cup Harbor, a completed project by The Miller Hull Partnership (San Diego).",
+          "projectName": "The Wharf at Point Loma, America's Cup Harbor",
+          "projectUrl": "https://millerhull.com/project/wharf/"
         },
         {
           "slug": "ware-malcomb-san-diego",
-          "evidence": "Vista Sorrento Labs, a completed commercial project.",
+          "evidence": "Vista Sorrento Labs, a completed project by Ware Malcomb (San Diego).",
           "projectName": "Vista Sorrento Labs",
           "projectUrl": "https://waremalcomb.com/projects/vista-sorrento-labs/"
         },
         {
           "slug": "bnim-san-diego",
-          "evidence": "Makers Quarter Block D, a completed commercial project.",
+          "evidence": "Makers Quarter Block D, a completed project by BNIM (San Diego).",
           "projectName": "Makers Quarter Block D",
           "projectUrl": "https://www.bnim.com/projects/makers-quarter-block-d/"
         }
@@ -471,55 +2822,69 @@
       "crumb": "Interior design",
       "title": "Best interior designers in San Diego, California",
       "card": "Practices with a named completed interior project.",
-      "summary": "Practices with a named completed interior project. A firm is listed only with a named completed project in this category.",
+      "summary": "Recorded work includes Blue Shield Home Plate Club, Knauss Center for Business Education, The Nolen, La Jolla Farms. A firm is listed only with a named completed project in this category.",
+      "intro": "This page lists firms with a recorded office and a named completed interior design project. The work includes completed interior projects. Local and boutique firms are listed first, then national firms with a San Diego office.",
+      "methodology": "A firm is listed only with a street address on that homepage or another checked office record, and with two or three named completed projects on project pages. National firms stay on the list only when they publish a San Diego metro office. Boutique means a small San Diego metro office. Local means headquarters in the San Diego metro. The order is editorial, not a score. Registration is marked not verified. Project photographs are not shown.",
       "firms": [
         {
           "slug": "carrier-johnson-culture",
-          "evidence": "Town and Country Resort, a completed interior project.",
-          "projectName": "Town and Country Resort",
-          "projectUrl": "https://carrierjohnson.com/work/town-and-country/"
+          "evidence": "Blue Shield Home Plate Club, a completed project by Carrier Johnson + CULTURE.",
+          "projectName": "Blue Shield Home Plate Club",
+          "projectUrl": "https://carrierjohnson.com/work/blue-shield-home-plate-club/"
         },
         {
           "slug": "delawie",
-          "evidence": "Knauss Center for Business Education, a completed interior project.",
+          "evidence": "Knauss Center for Business Education, a completed project by Delawie.",
           "projectName": "Knauss Center for Business Education",
           "projectUrl": "https://www.delawie.com/portfolio/knauss-center-for-business-education/"
         },
         {
-          "slug": "lpa-design-studios-san-diego",
-          "evidence": "One La Jolla Center, a completed interior project.",
-          "projectName": "One La Jolla Center",
-          "projectUrl": "https://lpadesignstudios.com/projects/one-la-jolla-center"
-        },
-        {
           "slug": "basile-studio",
-          "evidence": "The Nolen, a completed interior project.",
+          "evidence": "The Nolen, a completed project by BASILE Studio.",
           "projectName": "The Nolen",
           "projectUrl": "https://www.basilestudio.com/nolen"
         },
         {
+          "slug": "esteban-interiors",
+          "evidence": "La Jolla Farms, a completed project by Esteban Interiors.",
+          "projectName": "La Jolla Farms",
+          "projectUrl": "https://estebaninteriors.com/portfolio-item/la-jolla-farms/"
+        },
+        {
+          "slug": "avrp-studios",
+          "evidence": "Restore Plastic Surgery, a completed project by AVRP Studios.",
+          "projectName": "Restore Plastic Surgery",
+          "projectUrl": "https://www.avrpstudios.com/work/restore-plastic-surgery"
+        },
+        {
+          "slug": "lpa-design-studios-san-diego",
+          "evidence": "701B, a completed project by LPA Design Studios (San Diego).",
+          "projectName": "701B",
+          "projectUrl": "https://lpadesignstudios.com/projects/701b"
+        },
+        {
           "slug": "gensler-san-diego",
-          "evidence": "Aperture Del Mar, a completed interior project.",
-          "projectName": "Aperture Del Mar",
-          "projectUrl": "https://www.gensler.com/projects/aperture-del-mar"
+          "evidence": "1420 Kettner & Ash, a completed project by Gensler (San Diego).",
+          "projectName": "1420 Kettner & Ash",
+          "projectUrl": "https://www.gensler.com/projects/1420-kettner-ash"
         },
         {
           "slug": "perkins-will-san-diego",
-          "evidence": "Franklin Antonio Hall, UC San Diego, a completed interior project.",
-          "projectName": "Franklin Antonio Hall, UC San Diego",
-          "projectUrl": "https://perkinswill.com/project/franklin-antonio-hall-university-of-california-san-diego/"
+          "evidence": "i3 Illumina Campus, a completed project by Perkins&Will (San Diego).",
+          "projectName": "i3 Illumina Campus",
+          "projectUrl": "https://perkinswill.com/project/i3-illumina-campus/"
         },
         {
           "slug": "ware-malcomb-san-diego",
-          "evidence": "Vista Sorrento Labs, a completed interior project.",
+          "evidence": "Vista Sorrento Labs, a completed project by Ware Malcomb (San Diego).",
           "projectName": "Vista Sorrento Labs",
           "projectUrl": "https://waremalcomb.com/projects/vista-sorrento-labs/"
         },
         {
           "slug": "bnim-san-diego",
-          "evidence": "Housing and Community Development Office Renovation, a completed interior project.",
-          "projectName": "Housing and Community Development Office Renovation",
-          "projectUrl": "https://www.bnim.com/projects/housing-and-community-development-office-renovation/"
+          "evidence": "DPR Construction San Diego Office, a completed project by BNIM (San Diego).",
+          "projectName": "DPR Construction San Diego Office",
+          "projectUrl": "https://www.bnim.com/projects/dpr-construction-san-diego-office/"
         }
       ]
     },
@@ -528,49 +2893,69 @@
       "crumb": "Healthcare",
       "title": "Best healthcare architects in San Diego, California",
       "card": "Clinics, hospitals, and healthcare buildings.",
-      "summary": "Clinics, hospitals, and healthcare buildings. A firm is listed only with a named completed project in this category.",
+      "summary": "Recorded work includes Oceanside Crisis Stabilization Unit, Sharp Downtown Wellness Center, Sharp Grossmont Hospital for Neuroscience, Scripps Green Hospital. A firm is listed only with a named completed project in this category.",
+      "intro": "This page lists firms with a recorded office and a named completed healthcare project. The work includes hospitals, clinics, and medical offices. Local and boutique firms are listed first, then national firms with a San Diego office.",
+      "methodology": "A firm is listed only with a street address on that homepage or another checked office record, and with two or three named completed projects on project pages. National firms stay on the list only when they publish a San Diego metro office. Boutique means a small San Diego metro office. Local means headquarters in the San Diego metro. The order is editorial, not a score. Registration is marked not verified. Project photographs are not shown.",
       "firms": [
         {
-          "slug": "delawie",
-          "evidence": "San Diego Mesa College Allied Health Center, a completed healthcare project.",
-          "projectName": "San Diego Mesa College Allied Health Center",
-          "projectUrl": "https://www.delawie.com/portfolio/san-diego-mesa-college-allied-health-center/"
+          "slug": "platt-whitelaw-architects",
+          "evidence": "Oceanside Crisis Stabilization Unit, a completed project by Platt/Whitelaw Architects.",
+          "projectName": "Oceanside Crisis Stabilization Unit",
+          "projectUrl": "https://plattwhitelaw.com/portfolio-item/oceanside-crisis-stabilization-unit/"
+        },
+        {
+          "slug": "avrp-studios",
+          "evidence": "Sharp Downtown Wellness Center, a completed project by AVRP Studios.",
+          "projectName": "Sharp Downtown Wellness Center",
+          "projectUrl": "https://www.avrpstudios.com/work/sharp-downtown-wellness-center"
+        },
+        {
+          "slug": "mascari-dinh-architects",
+          "evidence": "Sharp Grossmont Hospital for Neuroscience, a completed project by Mascari Dinh Architects.",
+          "projectName": "Sharp Grossmont Hospital for Neuroscience",
+          "projectUrl": "https://www.mascaridinh.com/portfolio-item/sharp-grossmont-hospital-for-neuroscience/"
+        },
+        {
+          "slug": "sfeir-architects",
+          "evidence": "Scripps Green Hospital, a completed project by Sfeir Architects.",
+          "projectName": "Scripps Green Hospital",
+          "projectUrl": "https://www.sfeirarch.com/copy-of-scripps-green-bi-plane-suite"
         },
         {
           "slug": "co-architects-san-diego",
-          "evidence": "UC San Diego Health Outpatient Pavilion, a completed healthcare project.",
-          "projectName": "UC San Diego Health Outpatient Pavilion",
+          "evidence": "UC San Diego Health Koman Family Outpatient Pavilion, a completed project by CO Architects (San Diego).",
+          "projectName": "UC San Diego Health Koman Family Outpatient Pavilion",
           "projectUrl": "https://coarchitects.com/projects/healthcare/uc-san-diego-health-outpatient-pavilion/"
         },
         {
           "slug": "perkins-will-san-diego",
-          "evidence": "Center for Novel Therapeutics, a completed healthcare project.",
-          "projectName": "Center for Novel Therapeutics",
-          "projectUrl": "https://perkinswill.com/project/center-for-novel-therapeutics/"
+          "evidence": "SAC Health Brier Campus Adaptive Reuse, a completed project by Perkins&Will (San Diego).",
+          "projectName": "SAC Health Brier Campus Adaptive Reuse",
+          "projectUrl": "https://perkinswill.com/project/sac-health-brier-campus-adaptive-reuse/"
         },
         {
           "slug": "cannondesign-san-diego",
-          "evidence": "UCSD Jacobs Medical Center, a completed healthcare project.",
+          "evidence": "UCSD Jacobs Medical Center, a completed project by CannonDesign (San Diego).",
           "projectName": "UCSD Jacobs Medical Center",
           "projectUrl": "https://www.cannondesign.com/work/ucsd-jacobs-medical-center"
         },
         {
-          "slug": "hdr-san-diego",
-          "evidence": "Sharp Memorial Hospital, a completed healthcare project.",
-          "projectName": "Sharp Memorial Hospital",
-          "projectUrl": "https://www.hdrinc.com/portfolio/sharp-memorial-hospital"
-        },
-        {
           "slug": "hmc-architects-san-diego",
-          "evidence": "County of San Diego North Coastal Live Well Health Center, a completed healthcare project.",
+          "evidence": "County of San Diego North Coastal Live Well Health Center, a completed project by HMC Architects (San Diego).",
           "projectName": "County of San Diego North Coastal Live Well Health Center",
           "projectUrl": "https://hmcarchitects.com/portfolio/sustainability/the-county-of-san-diego-north-coastal-live-well-health-center/"
         },
         {
           "slug": "ware-malcomb-san-diego",
-          "evidence": "Rady Children's Cerebral Palsy Center, a completed healthcare project.",
+          "evidence": "Rady Children's Cerebral Palsy Center, a completed project by Ware Malcomb (San Diego).",
           "projectName": "Rady Children's Cerebral Palsy Center",
           "projectUrl": "https://waremalcomb.com/projects/rady-childrens-cerebral-palsy-center/"
+        },
+        {
+          "slug": "hdr-san-diego",
+          "evidence": "Richard A. Pittman VA Clinic, a completed project by HDR (San Diego).",
+          "projectName": "Richard A. Pittman VA Clinic",
+          "projectUrl": "https://www.hdrinc.com/portfolio/richard-pittman-va-clinic"
         }
       ]
     },
@@ -579,79 +2964,81 @@
       "crumb": "Education and civic",
       "title": "Best education and civic architects in San Diego, California",
       "card": "Schools, universities, libraries, and public buildings.",
-      "summary": "Schools, universities, libraries, and public buildings. A firm is listed only with a named completed project in this category.",
+      "summary": "Recorded work includes Tidewater Library, Fire Station #50, North University City, Knauss Center for Business Education, Mesa College LRC. A firm is listed only with a named completed project in this category.",
+      "intro": "This page lists firms with a recorded office and a named completed education and civic project. The work includes schools, universities, libraries, museums, and civic buildings. Local and boutique firms are listed first, then national firms with a San Diego office.",
+      "methodology": "A firm is listed only with a street address on that homepage or another checked office record, and with two or three named completed projects on project pages. National firms stay on the list only when they publish a San Diego metro office. Boutique means a small San Diego metro office. Local means headquarters in the San Diego metro. The order is editorial, not a score. Registration is marked not verified. Project photographs are not shown.",
       "firms": [
         {
           "slug": "carrier-johnson-culture",
-          "evidence": "San Diego Center for Children, a completed education or civic project.",
-          "projectName": "San Diego Center for Children",
-          "projectUrl": "https://carrierjohnson.com/work/san-diego-center-for-children/"
+          "evidence": "Tidewater Library, a completed project by Carrier Johnson + CULTURE.",
+          "projectName": "Tidewater Library",
+          "projectUrl": "https://carrierjohnson.com/work/tidewater-library/"
         },
         {
           "slug": "platt-whitelaw-architects",
-          "evidence": "North Pacific Beach Lifeguard Station, a completed education or civic project.",
-          "projectName": "North Pacific Beach Lifeguard Station",
-          "projectUrl": "https://plattwhitelaw.com/portfolio-item/north-pacific-beach-lifeguard-station/"
+          "evidence": "Fire Station #50, North University City, a completed project by Platt/Whitelaw Architects.",
+          "projectName": "Fire Station #50, North University City",
+          "projectUrl": "https://plattwhitelaw.com/portfolio-item/fire-station-50/"
         },
         {
           "slug": "delawie",
-          "evidence": "Knauss Center for Business Education, a completed education or civic project.",
+          "evidence": "Knauss Center for Business Education, a completed project by Delawie.",
           "projectName": "Knauss Center for Business Education",
           "projectUrl": "https://www.delawie.com/portfolio/knauss-center-for-business-education/"
         },
         {
-          "slug": "lpa-design-studios-san-diego",
-          "evidence": "York Hall, UC San Diego, a completed education or civic project.",
-          "projectName": "York Hall, UC San Diego",
-          "projectUrl": "https://lpadesignstudios.com/projects/york-hall-ucsd"
-        },
-        {
           "slug": "mw-steele-group",
-          "evidence": "Glickman Hillel Center at UCSD, a completed education or civic project.",
-          "projectName": "Glickman Hillel Center at UCSD",
-          "projectUrl": "https://www.mwsteele.com/community/glickman-hillel-center-ucsd"
+          "evidence": "Mesa College LRC, a completed project by M.W. Steele Group.",
+          "projectName": "Mesa College LRC",
+          "projectUrl": "https://www.mwsteele.com/community/mesa-college-lrc"
         },
         {
           "slug": "tucker-sadler-architects",
-          "evidence": "The Rady Shell at Jacobs Park, a completed education or civic project.",
+          "evidence": "The Rady Shell at Jacobs Park, a completed project by Tucker Sadler Architects.",
           "projectName": "The Rady Shell at Jacobs Park",
           "projectUrl": "https://www.tuckersadler.com/projects/rady-shell"
         },
         {
           "slug": "domusstudio-architecture",
-          "evidence": "St. Augustine High School, a completed education or civic project.",
+          "evidence": "St. Augustine High School, a completed project by Domusstudio Architecture.",
           "projectName": "St. Augustine High School",
           "projectUrl": "https://domusstudio.com/portfolio/educational-architecture-st-augustine-high-school/"
         },
         {
+          "slug": "rob-wellington-quigley",
+          "evidence": "The New Children's Museum, a completed project by Rob Wellington Quigley, FAIA.",
+          "projectName": "The New Children's Museum",
+          "projectUrl": "https://site.robquigley.com/projects/the-new-childrens-museum/"
+        },
+        {
+          "slug": "lpa-design-studios-san-diego",
+          "evidence": "York Hall, UC San Diego, a completed project by LPA Design Studios (San Diego).",
+          "projectName": "York Hall, UC San Diego",
+          "projectUrl": "https://lpadesignstudios.com/projects/york-hall-ucsd"
+        },
+        {
           "slug": "co-architects-san-diego",
-          "evidence": "UC San Diego Tata Hall for the Sciences, a completed education or civic project.",
+          "evidence": "UC San Diego Tata Hall for the Sciences, a completed project by CO Architects (San Diego).",
           "projectName": "UC San Diego Tata Hall for the Sciences",
           "projectUrl": "https://coarchitects.com/projects/science-technology/uc-san-diego-tata-hall-for-the-sciences"
         },
         {
           "slug": "perkins-will-san-diego",
-          "evidence": "Franklin Antonio Hall, UC San Diego, a completed education or civic project.",
+          "evidence": "Franklin Antonio Hall, UC San Diego, a completed project by Perkins&Will (San Diego).",
           "projectName": "Franklin Antonio Hall, UC San Diego",
           "projectUrl": "https://perkinswill.com/project/franklin-antonio-hall-university-of-california-san-diego/"
         },
         {
-          "slug": "hdr-san-diego",
-          "evidence": "UC San Diego Centralized Research Services Facility, a completed education or civic project.",
-          "projectName": "UC San Diego Centralized Research Services Facility",
-          "projectUrl": "https://www.hdrinc.com/portfolio/uc-san-diego-centralized-research-services-facility"
-        },
-        {
           "slug": "miller-hull-partnership-san-diego",
-          "evidence": "Del Mar Civic Center, a completed education or civic project.",
+          "evidence": "Del Mar Civic Center, a completed project by The Miller Hull Partnership (San Diego).",
           "projectName": "Del Mar Civic Center",
           "projectUrl": "https://millerhull.com/project/del-mar-civic-center"
         },
         {
-          "slug": "rob-wellington-quigley",
-          "evidence": "The New Children's Museum, a completed education or civic project.",
-          "projectName": "The New Children's Museum",
-          "projectUrl": "https://site.robquigley.com/project/the-new-childrens-museum/"
+          "slug": "hdr-san-diego",
+          "evidence": "UC San Diego Centralized Research Services Facility, a completed project by HDR (San Diego).",
+          "projectName": "UC San Diego Centralized Research Services Facility",
+          "projectUrl": "https://www.hdrinc.com/portfolio/uc-san-diego-centralized-research-services-facility"
         }
       ]
     }

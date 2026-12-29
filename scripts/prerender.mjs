@@ -401,10 +401,22 @@ async function main() {
           `<h1>${esc(category.title)}</h1>` +
           `<p>${esc(category.summary)}</p>` +
           `<p><a href="${city.path}">Back to ${esc(city.label)}</a></p>` +
+          (category.intro ? `<p>${esc(category.intro)}</p>` : "") +
+          (category.methodology ? `<p>${esc(category.methodology)}</p>` : "") +
           `<ol>` +
           category.firms.map((row) => {
             const firm = cityFirm(city, row.slug);
-            return `<li><a href="/d/architects/${row.slug}">${esc(firm ? firm.name : row.slug)}</a>. ${esc(row.evidence)}</li>`;
+            const editorial = firm?.editorial;
+            if (!editorial) {
+              return `<li><a href="/d/architects/${row.slug}">${esc(firm ? firm.name : row.slug)}</a>. ${esc(row.evidence)}</li>`;
+            }
+            const projects = editorial.projects.map((project) => {
+              const credit = project.image
+                ? ` Photograph: ${esc(project.image.author)}, ${esc(project.image.license)}.`
+                : " Photograph not shown.";
+              return `<li>${esc(project.name)}, ${esc(project.location)}, ${esc(project.year)}. ${esc(project.summary)}${credit}</li>`;
+            }).join("");
+            return `<li><a href="/d/architects/${row.slug}">${esc(firm.name)}</a>. ${esc(editorial.practiceTag)}. ${esc(editorial.hook)}<ul>${projects}</ul></li>`;
           }).join("") +
           `</ol>` +
           `<h2>Other categories</h2><ul>` +
@@ -449,7 +461,14 @@ async function main() {
         },
         content:
           `<nav><a href="/d/">Directory</a> / <a href="/d/architects">Architects</a> / <a href="${city.path}">${esc(city.label)}</a> / ${esc(firm.name)}</nav>` +
-          `<h1>${esc(firm.name)}</h1><p>${esc(firm.summary)}</p>` +
+          `<h1>${esc(firm.name)}</h1>` +
+          (firm.editorial
+            ? `<p>${esc(firm.editorial.practiceTag)}</p><p>${esc(firm.editorial.hook)}</p>` +
+              `<h2>About</h2><p>${esc(firm.editorial.about)}</p>` +
+              `<h2>Style</h2><p>${esc(firm.editorial.style)}</p>` +
+              `<h2>Services</h2><ul>${firm.editorial.services.map((service) => `<li>${esc(service)}</li>`).join("")}</ul>` +
+              `<h2>Projects</h2><ul>${firm.editorial.projects.map((project) => `<li>${esc(project.name)}, ${esc(project.location)}, ${esc(project.year)}. ${esc(project.summary)}</li>`).join("")}</ul>`
+            : `<p>${esc(firm.summary)}</p>`) +
           `<p>${esc(firm.registration)}</p><p>Checked ${esc(firm.checked)}. <a href="${city.licenseSearchUrl}">${esc(city.licenseSearchLabel)}</a>.</p>`,
       }));
       n++;

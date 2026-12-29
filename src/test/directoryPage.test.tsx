@@ -247,6 +247,47 @@ describe("directory page", () => {
     expect(document.body.textContent).toMatch(/An official mark is not shown/);
   });
 
+  it("opens San Francisco healthcare as editorial cards and keeps other categories as a list", async () => {
+    renderAt("/d/architects/san-francisco-california/healthcare");
+    expect(await screen.findByRole("heading", { name: "Best healthcare architects in San Francisco, California" })).toBeInTheDocument();
+    expect(screen.getByText("How this list was checked")).toBeInTheDocument();
+    expect(screen.getAllByText("Boutique").length).toBeGreaterThan(0);
+    expect(screen.getAllByText("Local").length).toBeGreaterThan(0);
+    expect(screen.getAllByText("National").length).toBeGreaterThan(0);
+    expect(screen.getAllByRole("link", { name: "Fong & Chan Architects" })[0]).toHaveAttribute("href", "/d/architects/fong-chan-architects");
+    expect(screen.getAllByRole("link", { name: "Studio BANAA" })[0]).toHaveAttribute("href", "/d/architects/studio-banaa");
+    expect(screen.getAllByRole("link", { name: "View profile" }).length).toBeGreaterThanOrEqual(10);
+    expect(screen.getByRole("img", { name: /Zuckerberg San Francisco General Hospital/ })).toBeInTheDocument();
+    expect(screen.getAllByText("Photograph not shown").length).toBeGreaterThan(0);
+    expect(screen.queryByRole("table")).not.toBeInTheDocument();
+    expect(document.body.textContent).not.toMatch(/\u2014/);
+    await waitFor(() => {
+      expect(document.title).toContain("Best healthcare architects in San Francisco, California");
+    });
+    expect(document.querySelector('meta[name="robots"][content="noindex, follow"]')).toBeNull();
+  });
+
+  it("opens a San Francisco healthcare profile with about, style, services, and projects", async () => {
+    renderAt("/d/architects/stantec");
+    expect(await screen.findByRole("heading", { name: "Stantec" })).toBeInTheDocument();
+    const headings = screen.getAllByRole("heading").map((heading) => heading.textContent);
+    expect(headings.indexOf("About")).toBeGreaterThan(headings.indexOf("Stantec"));
+    expect(headings.indexOf("Style")).toBeGreaterThan(headings.indexOf("About"));
+    expect(headings.indexOf("Services")).toBeGreaterThan(headings.indexOf("Style"));
+    expect(headings.indexOf("Projects")).toBeGreaterThan(headings.indexOf("Services"));
+    expect(screen.getByRole("img", { name: /UCSF Bayfront Medical Building/ })).toBeInTheDocument();
+    expect(screen.getAllByText(/CC BY 4.0/).length).toBeGreaterThan(0);
+    expect(screen.getByText("Architect registration: Not verified.")).toBeInTheDocument();
+    expect(document.body.textContent).not.toMatch(/\u2014/);
+  });
+
+  it("keeps the San Francisco residential category on the existing list", async () => {
+    renderAt("/d/architects/san-francisco-california/residential");
+    expect(await screen.findByRole("heading", { name: "Best residential architects in San Francisco, California" })).toBeInTheDocument();
+    expect(screen.getByRole("table")).toBeInTheDocument();
+    expect(screen.queryByText("How this list was checked")).not.toBeInTheDocument();
+  });
+
   it("treats an unknown category as not found", async () => {
     renderAt("/d/not-a-category");
     expect(await screen.findByRole("heading", { name: "404" })).toBeInTheDocument();

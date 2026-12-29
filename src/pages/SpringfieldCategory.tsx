@@ -1,7 +1,9 @@
 import { Link, useParams } from "react-router-dom";
 import NotFound from "@/pages/NotFound";
+import { EditorialFirmCards, EditorialMethodology } from "@/components/site/EditorialGuide";
 import { CategoryCards, CategoryFirmList, GuideShell, GuideSources } from "@/components/site/SpringfieldGuide";
 import {
+  categoryIsEditorial,
   categoryIsIndexable,
   categoryRows,
   categorySourceLinks,
@@ -18,6 +20,7 @@ export default function SpringfieldCategory() {
   if (!city || !category) return <NotFound />;
 
   const rows = categoryRows(city, category);
+  const editorial = categoryIsEditorial(city, category);
   const jsonLd = {
     "@context": "https://schema.org",
     "@graph": [
@@ -63,11 +66,19 @@ export default function SpringfieldCategory() {
       ]}
       jsonLd={jsonLd}
       robots={categoryIsIndexable(category) ? undefined : "noindex, follow"}
+      wide={editorial}
     >
       <p className="mt-6">
         <Link to={city.path} className="font-body text-ink text-[15px] underline underline-offset-4">Back to {city.label}</Link>
       </p>
-      <CategoryFirmList rows={rows} label={category.title} />
+      {editorial ? (
+        <>
+          <EditorialMethodology intro={category.intro} methodology={category.methodology} />
+          <EditorialFirmCards city={city} category={category} />
+        </>
+      ) : (
+        <CategoryFirmList rows={rows} label={category.title} />
+      )}
       <CategoryCards city={city} currentPath={category.path} className="mt-14" />
       <GuideSources note={city.sourcesNote} links={categorySourceLinks(city, category)} />
     </GuideShell>

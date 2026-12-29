@@ -59,7 +59,53 @@
         "registrationStatus": { "enum": ["verified", "unverified"] },
         "licenseNumber": { "type": ["string", "null"] },
         "credentialsNote": { "type": "string" },
-        "checked": { "type": "string" }
+        "checked": { "type": "string" },
+        "editorial": { "$ref": "#/$defs/editorial" }
+      }
+    },
+    "editorialImage": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["src", "alt", "author", "license", "licenseUrl", "sourceUrl"],
+      "properties": {
+        "src": { "type": "string" },
+        "alt": { "type": "string" },
+        "author": { "type": "string" },
+        "license": { "type": "string" },
+        "licenseUrl": { "type": "string" },
+        "sourceUrl": { "type": "string" }
+      }
+    },
+    "editorialProject": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "location", "year", "summary", "sourceUrl"],
+      "properties": {
+        "name": { "type": "string" },
+        "location": { "type": "string" },
+        "year": { "type": "string" },
+        "summary": { "type": "string" },
+        "sourceUrl": { "type": "string" },
+        "image": { "anyOf": [{ "$ref": "#/$defs/editorialImage" }, { "type": "null" }] }
+      }
+    },
+    "editorial": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["practiceTag", "hook", "about", "style", "services", "sourceUrl", "projects"],
+      "properties": {
+        "practiceTag": { "enum": ["Boutique", "Local", "National"] },
+        "hook": { "type": "string" },
+        "about": { "type": "string" },
+        "style": { "type": "string" },
+        "services": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
+        "sourceUrl": { "type": "string" },
+        "projects": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 3,
+          "items": { "$ref": "#/$defs/editorialProject" }
+        }
       }
     },
     "category": {
@@ -72,6 +118,8 @@
         "title": { "type": "string" },
         "card": { "type": "string" },
         "summary": { "type": "string" },
+        "intro": { "type": "string" },
+        "methodology": { "type": "string" },
         "firms": {
           "type": "array",
           "items": {

@@ -3644,6 +3644,48 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://sianaarchitecture.com/d/architects/fong-chan-architects</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://sianaarchitecture.com/d/architects/ratcliff</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://sianaarchitecture.com/d/architects/shelterwerk</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://sianaarchitecture.com/d/architects/studio-banaa</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://sianaarchitecture.com/d/architects/revel-architecture-design</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://sianaarchitecture.com/d/architects/msa-architecture-design</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://sianaarchitecture.com/d/architects/kmd-architects</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://sianaarchitecture.com/d/architects/savannah-georgia</loc>
     <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -4478,6 +4520,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://sianaarchitecture.com/projects/archaeologische-staatssammlung-muenchen</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://sianaarchitecture.com/projects/archivo-general-de-la-nacion-bogota</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
@@ -4520,6 +4568,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://sianaarchitecture.com/projects/berlin-wall-memorial-bernauer-strasse</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://sianaarchitecture.com/projects/berliner-philharmonie</loc>
     <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
@@ -4552,6 +4606,12 @@
   <url>
     <loc>https://sianaarchitecture.com/projects/bierpinsel</loc>
     <lastmod>2026-10-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://sianaarchitecture.com/projects/bikini-berlin</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -4724,6 +4784,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://sianaarchitecture.com/projects/glyptothek-muenchen</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://sianaarchitecture.com/projects/haus-der-kunst-muenchen</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
@@ -4738,6 +4804,12 @@
   <url>
     <loc>https://sianaarchitecture.com/projects/hildebrandhaus-monacensia</loc>
     <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://sianaarchitecture.com/projects/hofstatt-muenchen</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -4826,6 +4898,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://sianaarchitecture.com/projects/lefrak-center-at-lakeside-brooklyn</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://sianaarchitecture.com/projects/lenbachhaus-muenchen</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
@@ -4894,6 +4972,12 @@
   <url>
     <loc>https://sianaarchitecture.com/projects/museo-del-oro-bogota</loc>
     <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://sianaarchitecture.com/projects/museo-nacional-de-colombia-bogota</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -4990,6 +5074,18 @@
   <url>
     <loc>https://sianaarchitecture.com/projects/perelman-performing-arts-center-new-york</loc>
     <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://sianaarchitecture.com/projects/frost-museum-of-science-miami</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://sianaarchitecture.com/projects/pierre-boulez-saal-berlin</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -5098,6 +5194,12 @@
   <url>
     <loc>https://sianaarchitecture.com/projects/taz-neubau-berlin</loc>
     <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://sianaarchitecture.com/projects/teatro-el-ensueno-bogota</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

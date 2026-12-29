@@ -54,6 +54,7 @@ Siana documents notable architecture across global cities and writes about it wi
 - [Akademie der Künste, Hanseatenweg](https://sianaarchitecture.com/projects/akademie-der-kuenste-hanseatenweg): Werner Düttmann, 1960 - Berlin.
 - [Alte Pinakothek](https://sianaarchitecture.com/projects/alte-pinakothek): Leo von Klenze (reconstruction 1952-1957: Hans Döllgast), 1836 - Munich.
 - [Altes Museum](https://sianaarchitecture.com/projects/altes-museum-berlin): Karl Friedrich Schinkel, 1830 - Berlin.
+- [Archäologische Staatssammlung München](https://sianaarchitecture.com/projects/archaeologische-staatssammlung-muenchen): Nieto Sobejano Arquitectos (renovation and extension, 2024); original building by Helmut von Werz, Johann-Christoph Ottow, Erhard Bachmann, and Michel Marx (1976), 2024 - Munich.
 - [Archivo General de la Nación](https://sianaarchitecture.com/projects/archivo-general-de-la-nacion-bogota): Rogelio Salmona, with María Elvira Madriñán, 1992 - Bogotá.
 - [Atrio Torre Norte](https://sianaarchitecture.com/projects/atrio-torre-norte-bogota): Rogers Stirk Harbour + Partners and El Equipo Mazzanti, 2019 - Bogotá.
 - [Autobahnüberbauung Schlangenbader Straße](https://sianaarchitecture.com/projects/schlange-schlangenbader-strasse): Georg Heinrichs, Wolf Bertelsmann, Gerhard Krebs, Klaus Detlev Krebs, 1980 - Berlin.
@@ -61,12 +62,14 @@ Siana documents notable architecture across global cities and writes about it wi
 - [Barclays Center](https://sianaarchitecture.com/projects/barclays-center-brooklyn): SHoP Architects (exterior and public space), with Ellerbe Becket, now AECOM (arena), 2012 - New York.
 - [Bayard–Condict Building](https://sianaarchitecture.com/projects/bayard-condict-building): Louis Sullivan / Lyndon P. Smith, 1899 - New York.
 - [Bergson Kunstkraftwerk](https://sianaarchitecture.com/projects/bergson-kunstkraftwerk-muenchen): Stenger2 Architekten, with interiors by Arnold/Werner, 2024 - Munich.
+- [Berlin Wall Memorial (Gedenkstätte Berliner Mauer)](https://sianaarchitecture.com/projects/berlin-wall-memorial-bernauer-strasse): Mola + Winkelmüller Architekten with sinai. Faust. Schroll. Schwarz, 2014 - Berlin.
 - [Berliner Philharmonie](https://sianaarchitecture.com/projects/berliner-philharmonie): Hans Scharoun (later wings by Edgar Wisniewski after Scharoun's studies), 1963 - Berlin.
 - [Biblioteca Central Aduanilla de Paiba](https://sianaarchitecture.com/projects/biblioteca-aduanilla-de-paiba-bogota): Rodolfo Ulloa (restoration), 2013 - Bogotá.
 - [Biblioteca Pública El Tintal (Manuel Zapata Olivella)](https://sianaarchitecture.com/projects/biblioteca-publica-el-tintal): Daniel Bermúdez (Bermúdez Arquitectos), 2001 - Bogotá.
 - [Biblioteca Pública Gabriel García Márquez (El Tunal)](https://sianaarchitecture.com/projects/biblioteca-publica-gabriel-garcia-marquez-el-tunal): Suely Vargas Nóbrega, Manuel Antonio Guerrero and Marcia Wanderley, 2001 - Bogotá.
 - [Biblioteca Pública Virgilio Barco](https://sianaarchitecture.com/projects/biblioteca-publica-virgilio-barco): Rogelio Salmona, 2001 - Bogotá.
 - [Bierpinsel](https://sianaarchitecture.com/projects/bierpinsel): Ralf Schüler, Ursulina Schüler-Witte, 1976 - Berlin.
+- [Bikini Berlin](https://sianaarchitecture.com/projects/bikini-berlin): Hild und K Architekten (detailed design and execution) and SAQ (masterplan); original building by Paul Schwebes and Hans Schoszberger (1955 to 1957), 2014 - Berlin.
 - [Black Archives Historic Lyric Theater](https://sianaarchitecture.com/projects/historic-lyric-theater-miami): R.J. Heisenbottle Architects (restoration and glass lobby wing), 2004 - Miami.
 - [BMW Welt](https://sianaarchitecture.com/projects/bmw-welt-muenchen): Coop Himmelb(l)au, 2007 - Munich.
 - [Brooklyn Botanic Garden Visitor Center](https://sianaarchitecture.com/projects/brooklyn-botanic-garden-visitor-center): Weiss/Manfredi, 2012 - New York.
@@ -95,9 +98,11 @@ Siana documents notable architecture across global cities and writes about it wi
 - [Flughafen Tempelhof](https://sianaarchitecture.com/projects/flughafen-tempelhof): Ernst Sagebiel, 1941 - Berlin.
 - [Fragmentos, Espacio de Arte y Memoria](https://sianaarchitecture.com/projects/fragmentos-espacio-de-arte-y-memoria-bogota): Granada Garcés Arquitectos (Carlos Granada), with artist Doris Salcedo, 2018 - Bogotá.
 - [Futurium](https://sianaarchitecture.com/projects/futurium-berlin): Richter Musikowski Architekten, 2019 - Berlin.
+- [Glyptothek](https://sianaarchitecture.com/projects/glyptothek-muenchen): Leo von Klenze, 1830 - Munich.
 - [Haus der Kunst](https://sianaarchitecture.com/projects/haus-der-kunst-muenchen): Paul Ludwig Troost (completed by Gerdy Troost and Leonhard Gall), 1937 - Munich.
 - [Herz-Jesu-Kirche](https://sianaarchitecture.com/projects/herz-jesu-kirche-muenchen): Allmann Sattler Wappner Architekten, 2000 - Munich.
 - [Hildebrandhaus (Monacensia)](https://sianaarchitecture.com/projects/hildebrandhaus-monacensia): Gabriel von Seidl, built to the designs of the sculptor Adolf von Hildebrand, 1898 - Munich.
+- [Hofstatt](https://sianaarchitecture.com/projects/hofstatt-muenchen): Meili, Peter Architekten (Marcel Meili and Markus Peter), 2013 - Munich.
 - [Hospital Universitario Fundación Santa Fe de Bogotá (Expansion)](https://sianaarchitecture.com/projects/fundacion-santa-fe-de-bogota-expansion): El Equipo Mazzanti (Giancarlo Mazzanti), 2016 - Bogotá.
 - [Hotel Koenigshof](https://sianaarchitecture.com/projects/hotel-koenigshof-muenchen): Nieto Sobejano Arquitectos (Fuensanta Nieto and Enrique Sobejano), 2024 - Munich.
 - [Hufeisensiedlung Britz](https://sianaarchitecture.com/projects/hufeisensiedlung-britz): Bruno Taut and Martin Wagner; garden architects Leberecht Migge and Ottokar Wagler; client GEHAG, 1930 - Berlin.
@@ -112,6 +117,7 @@ Siana documents notable architecture across global cities and writes about it wi
 - [Kaiser Wilhelm Memorial Church](https://sianaarchitecture.com/projects/kaiser-wilhelm-gedaechtniskirche-berlin): Egon Eiermann (new church); Franz Schwechten (original church, 1895), 1961 - Berlin.
 - [Kapelle der Versöhnung](https://sianaarchitecture.com/projects/kapelle-der-versoehnung): Rudolf Reitermann and Peter Sassenroth; rammed-earth work led by Martin Rauch, 2000 - Berlin.
 - [Krematorium Baumschulenweg](https://sianaarchitecture.com/projects/krematorium-baumschulenweg): Axel Schultes, Charlotte Frank, 1999 - Berlin.
+- [LeFrak Center at Lakeside](https://sianaarchitecture.com/projects/lefrak-center-at-lakeside-brooklyn): Tod Williams Billie Tsien Architects, 2013 - New York.
 - [Lenbachhaus](https://sianaarchitecture.com/projects/lenbachhaus-muenchen): Foster + Partners (2013 wing and renovation); Gabriel von Seidl (original villa, 1887 to 1891), 2013 - Munich.
 - [MAAT](https://sianaarchitecture.com/projects/maat-lisbon): Amanda Levete (AL_A), 2016.
 - [Manhattan Savings Institution](https://sianaarchitecture.com/projects/manhattan-savings-institution): Stephen Decatur Hatch, 1891 - New York.
@@ -124,6 +130,7 @@ Siana documents notable architecture across global cities and writes about it wi
 - [Museo de Arquitectura Leopoldo Rother](https://sianaarchitecture.com/projects/museo-de-arquitectura-leopoldo-rother): Leopoldo Rother, with structural engineer Guillermo González Zuleta, 1948 - Bogotá.
 - [Museo de Arte Moderno de Bogotá (MAMBO)](https://sianaarchitecture.com/projects/museo-de-arte-moderno-de-bogota-mambo): Rogelio Salmona, 1985 - Bogotá.
 - [Museo del Oro](https://sianaarchitecture.com/projects/museo-del-oro-bogota): Germán Samper (Esguerra Sáenz Urdaneta Suárez; extension by Samper with GX Samper Arquitectos), 1968 - Bogotá.
+- [Museo Nacional de Colombia](https://sianaarchitecture.com/projects/museo-nacional-de-colombia-bogota): Thomas Reed (original penitentiary); adapted as a museum by Manuel de Vengoechea and Hernando Vargas Rubiano, 1948 - Bogotá.
 - [Museo Soumaya](https://sianaarchitecture.com/projects/museo-soumaya): FR-EE / Fernando Romero, 2011.
 - [Museum Brandhorst](https://sianaarchitecture.com/projects/museum-brandhorst): Sauerbruch Hutton, 2009 - Munich.
 - [Museum für Architekturzeichnung](https://sianaarchitecture.com/projects/museum-fuer-architekturzeichnung-berlin): SPEECH Tchoban & Kuznetsov (Sergei Tchoban and Sergey Kuznetsov), 2013 - Berlin.
@@ -140,6 +147,8 @@ Siana documents notable architecture across global cities and writes about it wi
 - [Parque Bicentenario](https://sianaarchitecture.com/projects/parque-bicentenario-bogota): El Equipo Mazzanti (Giancarlo Mazzanti), 2016 - Bogotá.
 - [Paul-Gerhardt-Kirche](https://sianaarchitecture.com/projects/paul-gerhardt-kirche-schoeneberg): Hermann Fehling, Daniel Gogel, Peter Pfankuch, 1962 - Berlin.
 - [Perelman Performing Arts Center](https://sianaarchitecture.com/projects/perelman-performing-arts-center-new-york): REX, with executive architect Davis Brody Bond, 2023 - New York.
+- [Phillip and Patricia Frost Museum of Science](https://sianaarchitecture.com/projects/frost-museum-of-science-miami): Grimshaw, with Rodriguez and Quiroga Architects Chartered, 2017 - Miami.
+- [Pierre Boulez Saal](https://sianaarchitecture.com/projects/pierre-boulez-saal-berlin): Frank Gehry (Gehry Partners); conversion of the building by HG Merz, 2017 - Berlin.
 - [Robie House](https://sianaarchitecture.com/projects/robie-house): Frank Lloyd Wright, 1910.
 - [Royal Danish Opera](https://sianaarchitecture.com/projects/royal-danish-opera): Henning Larsen, 2005.
 - [Sagrada Família](https://sianaarchitecture.com/projects/sagrada-familia): Antoni Gaudí, 1882.
@@ -158,6 +167,7 @@ Siana documents notable architecture across global cities and writes about it wi
 - [Steglitzer Kreisel](https://sianaarchitecture.com/projects/steglitzer-kreisel): Sigrid Kressmann-Zschach, 1980 - Berlin.
 - [Suhrkamp-Haus](https://sianaarchitecture.com/projects/suhrkamp-haus-berlin): Bundschuh Architekten (Roger Bundschuh), 2019 - Berlin.
 - [taz Neubau](https://sianaarchitecture.com/projects/taz-neubau-berlin): E2A Piet Eckert und Wim Eckert Architekten, 2018 - Berlin.
+- [Teatro El Ensueño](https://sianaarchitecture.com/projects/teatro-el-ensueno-bogota): Plano Base Arquitectos, 2021 - Bogotá.
 - [Ten Museum Park](https://sianaarchitecture.com/projects/ten-museum-park-miami): Oppenheim Architecture (Chad Oppenheim), 2007 - Miami.
 - [The Betsy Hotel (Betsy-Carlton Expansion and Orb)](https://sianaarchitecture.com/projects/the-betsy-hotel-miami-beach): Shulman + Associates (2016 expansion); L. Murray Dixon (1942 Ocean Drive wing); Henry Hohauser (1936 Carlton wing), 2016 - Miami.
 - [The Feuerle Collection](https://sianaarchitecture.com/projects/feuerle-collection-berlin): John Pawson, 2016 - Berlin.
@@ -775,6 +785,13 @@ Siana documents notable architecture across global cities and writes about it wi
 - [Aidlin Darling Design](https://sianaarchitecture.com/d/architects/aidlin-darling-design): San Francisco, California profile.
 - [Mork-Ulnes Architects](https://sianaarchitecture.com/d/architects/mork-ulnes-architects): San Francisco, California profile.
 - [Handel Architects (San Francisco)](https://sianaarchitecture.com/d/architects/handel-architects-san-francisco): San Francisco, California profile.
+- [Fong & Chan Architects](https://sianaarchitecture.com/d/architects/fong-chan-architects): San Francisco, California profile.
+- [Ratcliff](https://sianaarchitecture.com/d/architects/ratcliff): San Francisco, California profile.
+- [Shelterwerk](https://sianaarchitecture.com/d/architects/shelterwerk): San Francisco, California profile.
+- [Studio BANAA](https://sianaarchitecture.com/d/architects/studio-banaa): San Francisco, California profile.
+- [Revel Architecture & Design](https://sianaarchitecture.com/d/architects/revel-architecture-design): San Francisco, California profile.
+- [MSA architecture + design](https://sianaarchitecture.com/d/architects/msa-architecture-design): San Francisco, California profile.
+- [KMD Architects](https://sianaarchitecture.com/d/architects/kmd-architects): San Francisco, California profile.
 - [Savannah, Georgia](https://sianaarchitecture.com/d/architects/savannah-georgia): Best architects in Savannah, Georgia, with a shortlist and category guides.
 - [Best residential architects in Savannah, Georgia](https://sianaarchitecture.com/d/architects/savannah-georgia/residential): Houses, apartments, and residential buildings.
 - [Best commercial architects in Savannah, Georgia](https://sianaarchitecture.com/d/architects/savannah-georgia/commercial): Offices, hotels, shops, and workplace buildings.

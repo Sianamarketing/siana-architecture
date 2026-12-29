@@ -6,9 +6,9 @@
   "edition": "2026",
   "checked": "29 December 2026",
   "title": "Best architects in Tucson, Arizona",
-  "summary": "17 practices with a recorded office for Tucson, Arizona are on this guide. Category pages list firms with a named completed project in that kind of work.",
+  "summary": "29 firms with a recorded office for Tucson, Arizona are on this guide. Category pages list firms with named completed projects in that kind of work.",
   "placeLine": "Tucson, Arizona, with houses, workplaces, clinics, schools, and interiors among the recorded work.",
-  "sourcesNote": "Firms were checked on 29 December 2026. A practice is listed only with a street or office address, a named principal or practice lead, and a named completed project on a project page. Registration is marked not verified unless a license record was checked. A category is listed only with a named completed project. License records can be searched at the Arizona Board of Technical Registration search. Project photographs are not shown.",
+  "sourcesNote": "Firms were checked on 29 December 2026. A firm is listed only with a street or office address and named completed projects on project pages. Registration is marked not verified unless a license record was checked. License records can be searched at the Arizona Board of Technical Registration search. Homepage screenshots are not shown. Project photographs are not shown.",
   "licenseSearchUrl": "https://btr.az.gov/public/registered-professional-search",
   "licenseSearchLabel": "Arizona Board of Technical Registration search",
   "listed": true,
@@ -34,7 +34,7 @@
       "slug": "line-and-space",
       "name": "Line and Space, LLC",
       "website": "https://www.lineandspace.com/",
-      "summary": "Henry Tom, FAIA (Principal); Les Wallach, FAIA (Principal Emeritus) is named on the practice pages. Office recorded at 627 East Speedway, Tucson, Arizona 85705.",
+      "summary": "Line and Space completed Hansen Residence, Arroyo House, and Wolf Residence.",
       "office": "627 East Speedway, Tucson, Arizona 85705",
       "officeSourceUrl": "https://www.lineandspace.com/contact",
       "locality": "Tucson",
@@ -42,13 +42,157 @@
       "registration": "Architect registration: Not verified.",
       "registrationStatus": "unverified",
       "licenseNumber": null,
-      "checked": "29 December 2026"
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "Line and Space completed Hansen Residence, Arroyo House, and Wolf Residence.",
+        "about": "Line and Space keeps its main studio at 627 East Speedway, Tucson, Arizona 85705.",
+        "style": "Line and Space completed Hansen Residence. Line and Space acted as architect and builder, followed the steep foothill topography, and preserved nearly all existing vegetation.",
+        "services": [
+          "Architecture",
+          "Residential",
+          "Healthcare",
+          "Education and civic",
+          "Commercial"
+        ],
+        "sourceUrl": "https://www.lineandspace.com/contact",
+        "homepageScreenshot": {
+          "src": "/directory/tucson-arizona-line-and-space.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Hansen Residence",
+            "location": "Tucson, AZ",
+            "year": "Year not stated",
+            "summary": "Line and Space designed and built Hansen Residence, a desert house for a family of four in the Santa Catalina foothills.",
+            "sourceUrl": "https://www.lineandspace.com/work/hansen-residence",
+            "image": null
+          },
+          {
+            "name": "Arroyo House",
+            "location": "Tucson, AZ",
+            "year": "Year not stated",
+            "summary": "Line and Space designed and built Arroyo House on a site high above the Tucson basin.",
+            "sourceUrl": "https://www.lineandspace.com/work/arroyo-house",
+            "image": null
+          },
+          {
+            "name": "Wolf Residence",
+            "location": "Tucson, AZ",
+            "year": "Year not stated",
+            "summary": "Line and Space completed Wolf Residence in Tucson, Arizona.",
+            "sourceUrl": "https://www.lineandspace.com/work/wolf-residence",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "residential": [
+            {
+              "name": "Hansen Residence",
+              "location": "Tucson, AZ",
+              "year": "Year not stated",
+              "summary": "Line and Space designed and built Hansen Residence, a desert house for a family of four in the Santa Catalina foothills.",
+              "sourceUrl": "https://www.lineandspace.com/work/hansen-residence",
+              "image": null
+            },
+            {
+              "name": "Arroyo House",
+              "location": "Tucson, AZ",
+              "year": "Year not stated",
+              "summary": "Line and Space designed and built Arroyo House on a site high above the Tucson basin.",
+              "sourceUrl": "https://www.lineandspace.com/work/arroyo-house",
+              "image": null
+            },
+            {
+              "name": "Wolf Residence",
+              "location": "Tucson, AZ",
+              "year": "Year not stated",
+              "summary": "Line and Space completed Wolf Residence in Tucson, Arizona.",
+              "sourceUrl": "https://www.lineandspace.com/work/wolf-residence",
+              "image": null
+            }
+          ],
+          "commercial": [
+            {
+              "name": "C-Fu Fine Asian Restaurant",
+              "location": "Chandler, AZ",
+              "year": "Year not stated",
+              "summary": "Line and Space completed C-Fu Fine Asian Restaurant in Chandler, Arizona.",
+              "sourceUrl": "https://www.lineandspace.com/work/c-fu-fine-asian-restaurant",
+              "image": null
+            },
+            {
+              "name": "Arizona Sonora Desert Museum Restaurant and Gallery Complex",
+              "location": "Tucson, AZ",
+              "year": "Year not stated",
+              "summary": "Line and Space designed and built the Arizona Sonora Desert Museum Restaurant and Gallery Complex, a 20,000 square foot restaurant, gift shop, and special events complex.",
+              "sourceUrl": "https://www.lineandspace.com/work/arizona-sonora-desert-museum-restaurant-and-gallery-complex",
+              "image": null
+            }
+          ],
+          "healthcare": [
+            {
+              "name": "Andrew Weil Center for Integrative Medicine",
+              "location": "Tucson, AZ",
+              "year": "Year not stated",
+              "summary": "Line and Space completed the Andrew Weil Center for Integrative Medicine for the University of Arizona in Tucson.",
+              "sourceUrl": "https://www.lineandspace.com/work/andrew-weil-center-for-integrative-medicine",
+              "image": null
+            },
+            {
+              "name": "Pima County Northwest Service Center",
+              "location": "Tucson, AZ",
+              "year": "Year not stated",
+              "summary": "Line and Space completed the Pima County Northwest Service Center, a 39,000 square foot building that includes a public health clinic.",
+              "sourceUrl": "https://www.lineandspace.com/work/pima-county-northwest-county-service-center",
+              "image": null
+            },
+            {
+              "name": "Maricopa County Animal Care Center",
+              "location": "Mesa, AZ",
+              "year": "Year not stated",
+              "summary": "Line and Space completed the Maricopa County Animal Care Center in Mesa, a 77,000 square foot facility with a full veterinary clinic.",
+              "sourceUrl": "https://www.lineandspace.com/work/maricopa-county-animal-care-east",
+              "image": null
+            }
+          ],
+          "education-civic": [
+            {
+              "name": "The Gregory School Science and Technology Complex",
+              "location": "Tucson, AZ",
+              "year": "Year not stated",
+              "summary": "Line and Space completed The Gregory School Science and Technology Complex in Tucson.",
+              "sourceUrl": "https://www.lineandspace.com/work/the-gregory-school-science-and-technology-complex",
+              "image": null
+            },
+            {
+              "name": "University of Arizona Poetry Center",
+              "location": "Tucson, AZ",
+              "year": "Year not stated",
+              "summary": "Line and Space completed the University of Arizona Poetry Center in Tucson.",
+              "sourceUrl": "https://www.lineandspace.com/work/university-of-arizona-poetry-center",
+              "image": null
+            },
+            {
+              "name": "Martha Cooper Library Expansion",
+              "location": "Tucson, AZ",
+              "year": "Year not stated",
+              "summary": "Line and Space completed the Martha Cooper Library Expansion.",
+              "sourceUrl": "https://www.lineandspace.com/work/martha-cooper-library-expansion",
+              "image": null
+            }
+          ]
+        }
+      }
     },
     {
       "slug": "swaim-associates",
       "name": "Swaim Associates Architects",
       "website": "https://www.swaimaia.com/",
-      "summary": "Phil Swaim, AIA (Principal) is named on the practice pages. Office recorded at 7350 E. Speedway Blvd, Suite 210, Tucson, Arizona 85710.",
+      "summary": "Swaim Associates completed AC Hotel Tucson, The Refinery at The Bridges, and the Tucson Convention Center Hotel.",
       "office": "7350 E. Speedway Blvd, Suite 210, Tucson, Arizona 85710",
       "officeSourceUrl": "https://swaimaia.com/contact/",
       "locality": "Tucson",
@@ -56,13 +200,138 @@
       "registration": "Architect registration: Not verified.",
       "registrationStatus": "unverified",
       "licenseNumber": null,
-      "checked": "29 December 2026"
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "Swaim Associates completed AC Hotel Tucson, The Refinery at The Bridges, and the Tucson Convention Center Hotel.",
+        "about": "Swaim Associates keeps an office at 7350 E. Speedway Blvd, Suite 210, Tucson, Arizona 85710.",
+        "style": "Swaim Associates completed AC Hotel Tucson. The 136 room downtown hotel includes a lobby, dining, meeting rooms, and guest floors above a parking garage.",
+        "services": [
+          "Architecture",
+          "Commercial",
+          "Healthcare",
+          "Education and civic"
+        ],
+        "sourceUrl": "https://swaimaia.com/contact/",
+        "homepageScreenshot": {
+          "src": "/directory/tucson-arizona-swaim-associates.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "AC Hotel Tucson",
+            "location": "Tucson, AZ",
+            "year": "Year not stated",
+            "summary": "Swaim Associates completed AC Hotel Tucson, a 136 room downtown hotel designed with FORS architecture + interiors.",
+            "sourceUrl": "https://swaimaia.com/portfolio/ac-hotel-tucson/",
+            "image": null
+          },
+          {
+            "name": "The Refinery at The Bridges",
+            "location": "Tucson, AZ",
+            "year": "Year not stated",
+            "summary": "Swaim Associates completed The Refinery at The Bridges, the first building in the University of Arizona Tech Parks development.",
+            "sourceUrl": "https://swaimaia.com/portfolio/the-refinery-at-the-bridges/",
+            "image": null
+          },
+          {
+            "name": "Tucson Convention Center Hotel, a Doubletree by Hilton",
+            "location": "Tucson, AZ",
+            "year": "Year not stated",
+            "summary": "Swaim Associates completed the Tucson Convention Center Hotel, a Doubletree by Hilton.",
+            "sourceUrl": "https://swaimaia.com/portfolio/tucson-convention-center-hotel-a-doubletree-by-hilton/",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "commercial": [
+            {
+              "name": "AC Hotel Tucson",
+              "location": "Tucson, AZ",
+              "year": "Year not stated",
+              "summary": "Swaim Associates completed AC Hotel Tucson, a 136 room downtown hotel designed with FORS architecture + interiors.",
+              "sourceUrl": "https://swaimaia.com/portfolio/ac-hotel-tucson/",
+              "image": null
+            },
+            {
+              "name": "The Refinery at The Bridges",
+              "location": "Tucson, AZ",
+              "year": "Year not stated",
+              "summary": "Swaim Associates completed The Refinery at The Bridges, the first building in the University of Arizona Tech Parks development.",
+              "sourceUrl": "https://swaimaia.com/portfolio/the-refinery-at-the-bridges/",
+              "image": null
+            },
+            {
+              "name": "Tucson Convention Center Hotel, a Doubletree by Hilton",
+              "location": "Tucson, AZ",
+              "year": "Year not stated",
+              "summary": "Swaim Associates completed the Tucson Convention Center Hotel, a Doubletree by Hilton.",
+              "sourceUrl": "https://swaimaia.com/portfolio/tucson-convention-center-hotel-a-doubletree-by-hilton/",
+              "image": null
+            }
+          ],
+          "healthcare": [
+            {
+              "name": "University of Arizona Campus Health Center Addition",
+              "location": "Tucson, AZ",
+              "year": "1989",
+              "summary": "Swaim Associates completed the University of Arizona Campus Health Center Addition, a 12,000 square foot addition.",
+              "sourceUrl": "https://swaimaia.com/portfolio/university-of-arizona-campus-health-center-addition/",
+              "image": null
+            },
+            {
+              "name": "Carondelet St. Mary's Hospital Medical Office Building",
+              "location": "Tucson, AZ",
+              "year": "2009",
+              "summary": "Swaim Associates completed the Carondelet St. Mary's Hospital Medical Office Building, a three story building with 65,000 rentable square feet.",
+              "sourceUrl": "https://swaimaia.com/portfolio/carondelet-st-marys-hospital-medical-office-building/",
+              "image": null
+            },
+            {
+              "name": "Carondelet St. Joseph's Hospital Medical Office Building",
+              "location": "Tucson, AZ",
+              "year": "2008",
+              "summary": "Swaim Associates completed the Carondelet St. Joseph's Hospital Medical Office Building, a 103,000 square foot building on the St. Joseph's Hospital campus.",
+              "sourceUrl": "https://swaimaia.com/portfolio/carondelet-st-josephs-hospital-medical-office-building/",
+              "image": null
+            }
+          ],
+          "education-civic": [
+            {
+              "name": "Reid Park Zoo Conservation Learning Center",
+              "location": "Tucson, AZ",
+              "year": "Year not stated",
+              "summary": "Swaim Associates completed the Reid Park Zoo Conservation Learning Center, the first LEED Platinum certified project in Southern Arizona.",
+              "sourceUrl": "https://swaimaia.com/portfolio/reid-park-zoo-conservation-learning-center/",
+              "image": null
+            },
+            {
+              "name": "Mica Mountain High School",
+              "location": "Vail, AZ",
+              "year": "Year not stated",
+              "summary": "Swaim Associates completed Mica Mountain High School with the Vail School District.",
+              "sourceUrl": "https://swaimaia.com/portfolio/mica-mountain-high-school/",
+              "image": null
+            },
+            {
+              "name": "Wrightson Ridge K-8",
+              "location": "Sahuarita, AZ",
+              "year": "Year not stated",
+              "summary": "Swaim Associates completed Wrightson Ridge K-8, an 800 student school in Sahuarita.",
+              "sourceUrl": "https://swaimaia.com/portfolio/wrightson-ridge-k-8/",
+              "image": null
+            }
+          ]
+        }
+      }
     },
     {
       "slug": "rob-paulus-architects",
       "name": "Rob Paulus Architects",
       "website": "https://robpaulus.com/",
-      "summary": "Rob Paulus, AIA, LEED AP is named on the practice pages. Office recorded at 4134 E Linden Street, Tucson, AZ 85712.",
+      "summary": "Rob Paulus Architects completed DWC House, Palisades House, and Casa de Plegado.",
       "office": "4134 E Linden Street, Tucson, AZ 85712",
       "officeSourceUrl": "https://robpaulus.com/",
       "locality": "Tucson",
@@ -70,27 +339,288 @@
       "registration": "Architect registration: Not verified.",
       "registrationStatus": "unverified",
       "licenseNumber": null,
-      "checked": "29 December 2026"
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "Rob Paulus Architects completed DWC House, Palisades House, and Casa de Plegado.",
+        "about": "Rob Paulus Architects keeps an office at 4134 E Linden Street, Tucson, AZ 85712.",
+        "style": "Rob Paulus Architects completed DWC House. The house steps with the foothill terrain and uses masonry, wood, steel, and glass.",
+        "services": [
+          "Architecture",
+          "Residential",
+          "Commercial",
+          "Interior design",
+          "Education and civic"
+        ],
+        "sourceUrl": "https://robpaulus.com/",
+        "homepageScreenshot": {
+          "src": "/directory/tucson-arizona-rob-paulus-architects.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "DWC House",
+            "location": "Tucson, AZ",
+            "year": "2015",
+            "summary": "Rob Paulus Architects completed DWC House, a 1,837 square foot house in the Catalina Mountain foothills.",
+            "sourceUrl": "https://robpaulus.com/projects/dwc-house/",
+            "image": null
+          },
+          {
+            "name": "Palisades House",
+            "location": "Pacific Palisades, CA",
+            "year": "Year not stated",
+            "summary": "Rob Paulus Architects completed Palisades House, a reworked 1960s summer house on a steep site overlooking the Pacific Ocean.",
+            "sourceUrl": "https://robpaulus.com/projects/palisades-house/",
+            "image": null
+          },
+          {
+            "name": "Casa de Plegado",
+            "location": "Tucson, AZ",
+            "year": "2018",
+            "summary": "Rob Paulus Architects completed Casa de Plegado in the Catalina foothills.",
+            "sourceUrl": "https://robpaulus.com/projects/casa-de-plegado/",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "residential": [
+            {
+              "name": "DWC House",
+              "location": "Tucson, AZ",
+              "year": "2015",
+              "summary": "Rob Paulus Architects completed DWC House, a 1,837 square foot house in the Catalina Mountain foothills.",
+              "sourceUrl": "https://robpaulus.com/projects/dwc-house/",
+              "image": null
+            },
+            {
+              "name": "Palisades House",
+              "location": "Pacific Palisades, CA",
+              "year": "Year not stated",
+              "summary": "Rob Paulus Architects completed Palisades House, a reworked 1960s summer house on a steep site overlooking the Pacific Ocean.",
+              "sourceUrl": "https://robpaulus.com/projects/palisades-house/",
+              "image": null
+            },
+            {
+              "name": "Casa de Plegado",
+              "location": "Tucson, AZ",
+              "year": "2018",
+              "summary": "Rob Paulus Architects completed Casa de Plegado in the Catalina foothills.",
+              "sourceUrl": "https://robpaulus.com/projects/casa-de-plegado/",
+              "image": null
+            }
+          ],
+          "commercial": [
+            {
+              "name": "990 Office",
+              "location": "Tucson, AZ",
+              "year": "2008",
+              "summary": "Rob Paulus Architects completed 990 Office, a 4,292 square foot office adapted from a former auto shop.",
+              "sourceUrl": "https://robpaulus.com/projects/990-office/",
+              "image": null
+            },
+            {
+              "name": "Trinity Office",
+              "location": "Tucson, AZ",
+              "year": "2019",
+              "summary": "Rob Paulus Architects completed Trinity Office at Fourth Avenue and University Boulevard in Tucson.",
+              "sourceUrl": "https://robpaulus.com/projects/trinity-office/",
+              "image": null
+            },
+            {
+              "name": "LSB Office",
+              "location": "Tucson, AZ",
+              "year": "2018",
+              "summary": "Rob Paulus Architects completed LSB Office, a tenant improvement that added a linear skylight over the lobby and open work areas.",
+              "sourceUrl": "https://robpaulus.com/projects/lsb-office/",
+              "image": null
+            }
+          ],
+          "interior-design": [
+            {
+              "name": "Ice House Loft Interior",
+              "location": "Tucson, AZ",
+              "year": "2019",
+              "summary": "Rob Paulus Architects completed Ice House Loft Interior, a refresh of a loft in the Ice House with a new kitchen, lighting, and storage.",
+              "sourceUrl": "https://robpaulus.com/projects/ice-house-loft-interior/",
+              "image": null
+            },
+            {
+              "name": "Udall Foundation",
+              "location": "Tucson, AZ",
+              "year": "Year not stated",
+              "summary": "Rob Paulus Architects completed the Udall Foundation interior on the third floor of Trinity Office.",
+              "sourceUrl": "https://robpaulus.com/projects/udall-foundation/",
+              "image": null
+            }
+          ],
+          "education-civic": [
+            {
+              "name": "Eller Expansion, University of Arizona",
+              "location": "Tucson, AZ",
+              "year": "Year not stated",
+              "summary": "Rob Paulus Architects completed the Eller College of Management Expansion at the University of Arizona.",
+              "sourceUrl": "https://robpaulus.com/projects/eller-expansion/",
+              "image": null
+            },
+            {
+              "name": "Eller Professional Development Center",
+              "location": "Tucson, AZ",
+              "year": "Year not stated",
+              "summary": "Rob Paulus Architects completed the Eller Professional Development Center inside McClelland Hall at the University of Arizona.",
+              "sourceUrl": "https://robpaulus.com/projects/eller-professional-development-center/",
+              "image": null
+            }
+          ]
+        }
+      }
     },
     {
       "slug": "soloway-designs",
       "name": "Soloway Designs Architecture + Interiors",
       "website": "https://www.solowaydesigns.com/",
-      "summary": "Marc A. Soloway, AIA (Architect and Firm Principal) are named on the practice pages. Office recorded at 7230 N La Canada Dr, Tucson, AZ 85704.",
+      "summary": "Soloway Designs completed Cliff View, Parish, and Thomas-Travers.",
       "office": "7230 N La Canada Dr, Tucson, AZ 85704",
       "officeSourceUrl": "https://soloway-designs.com/contact-soloway-designs-architecture-interiors/",
       "locality": "Tucson",
       "postalCode": "85704",
-      "registration": "Interior design credentials: Not verified.",
+      "registration": "Architect registration: Not verified.",
       "registrationStatus": "unverified",
       "licenseNumber": null,
-      "checked": "29 December 2026"
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "Soloway Designs completed Cliff View, Parish, and Thomas-Travers.",
+        "about": "Soloway Designs keeps an office at 7230 N La Canada Dr, Tucson, AZ 85704.",
+        "style": "Soloway Designs completed Cliff View. The Desert Modern house uses stucco, exposed metal beams, and floor to ceiling window walls facing Pusch Ridge.",
+        "services": [
+          "Architecture",
+          "Interior design",
+          "Residential",
+          "Commercial"
+        ],
+        "sourceUrl": "https://soloway-designs.com/contact-soloway-designs-architecture-interiors/",
+        "projects": [
+          {
+            "name": "Cliff View",
+            "location": "Oro Valley, AZ",
+            "year": "2021",
+            "summary": "Soloway Designs completed Cliff View, a 2,293 square foot Desert Modern residence near Pusch Ridge in Oro Valley.",
+            "sourceUrl": "https://soloway-designs.com/project/cliff-view-desert-modern/",
+            "image": null
+          },
+          {
+            "name": "Parish",
+            "location": "Oro Valley, AZ",
+            "year": "Year not stated",
+            "summary": "Soloway Designs completed Parish, a 5,507 square foot modern residence at La Cholla Airpark in Oro Valley.",
+            "sourceUrl": "https://soloway-designs.com/project/parish/",
+            "image": null
+          },
+          {
+            "name": "Thomas-Travers",
+            "location": "Tucson, AZ",
+            "year": "2025",
+            "summary": "Soloway Designs completed Thomas-Travers, a remodel that opened the great room, kitchen, and dining areas to mountain views.",
+            "sourceUrl": "https://soloway-designs.com/project/thomas-travers/",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "residential": [
+            {
+              "name": "Cliff View",
+              "location": "Oro Valley, AZ",
+              "year": "2021",
+              "summary": "Soloway Designs completed Cliff View, a 2,293 square foot Desert Modern residence near Pusch Ridge in Oro Valley.",
+              "sourceUrl": "https://soloway-designs.com/project/cliff-view-desert-modern/",
+              "image": null
+            },
+            {
+              "name": "Parish",
+              "location": "Oro Valley, AZ",
+              "year": "Year not stated",
+              "summary": "Soloway Designs completed Parish, a 5,507 square foot modern residence at La Cholla Airpark in Oro Valley.",
+              "sourceUrl": "https://soloway-designs.com/project/parish/",
+              "image": null
+            },
+            {
+              "name": "Thomas-Travers",
+              "location": "Tucson, AZ",
+              "year": "2025",
+              "summary": "Soloway Designs completed Thomas-Travers, a remodel that opened the great room, kitchen, and dining areas to mountain views.",
+              "sourceUrl": "https://soloway-designs.com/project/thomas-travers/",
+              "image": null
+            }
+          ],
+          "commercial": [
+            {
+              "name": "Office",
+              "location": "Tucson, AZ",
+              "year": "2019",
+              "summary": "Soloway Designs completed Office, the 5,321 square foot Tucson office for Soloway Designs.",
+              "sourceUrl": "https://soloway-designs.com/project/office/",
+              "image": null
+            },
+            {
+              "name": "Imagen Salon Spa",
+              "location": "Tucson, AZ",
+              "year": "2005",
+              "summary": "Soloway Designs completed Imagen Salon Spa, a 6,610 square foot salon and spa in Tucson.",
+              "sourceUrl": "https://soloway-designs.com/project/imagen-salon-spa/",
+              "image": null
+            },
+            {
+              "name": "Car Spa",
+              "location": "Marana, AZ",
+              "year": "2002",
+              "summary": "Soloway Designs completed Car Spa, a 13,699 square foot car wash in Marana.",
+              "sourceUrl": "https://soloway-designs.com/project/car-spa/",
+              "image": null
+            }
+          ],
+          "interior-design": [
+            {
+              "name": "Thomas-Travers",
+              "location": "Tucson, AZ",
+              "year": "2025",
+              "summary": "Soloway Designs completed Thomas-Travers, a remodel that opened the great room, kitchen, and dining areas to mountain views.",
+              "sourceUrl": "https://soloway-designs.com/project/thomas-travers/",
+              "image": null
+            },
+            {
+              "name": "Basken",
+              "location": "Tucson, AZ",
+              "year": "Year not stated",
+              "summary": "Soloway Designs completed Basken, a remodel that replaced a bulky entertainment wall with a linear gas fireplace and floating shelves.",
+              "sourceUrl": "https://soloway-designs.com/project/basken/",
+              "image": null
+            },
+            {
+              "name": "Office",
+              "location": "Tucson, AZ",
+              "year": "2019",
+              "summary": "Soloway Designs completed Office, the 5,321 square foot Tucson office for Soloway Designs.",
+              "sourceUrl": "https://soloway-designs.com/project/office/",
+              "image": null
+            }
+          ]
+        },
+        "homepageScreenshot": {
+          "src": "/directory/tucson-arizona-soloway-designs.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        }
+      }
     },
     {
       "slug": "dust",
       "name": "D U S T",
       "website": "https://dustarchitects.com/",
-      "summary": "Cade Hayes and Jesus Robles (founding principals) are named on the practice pages. Office recorded at 212 E Broadway Blvd, Tucson, AZ 85701.",
+      "summary": "D U S T completed Tucson Mountain Retreat, Historic Sam Hughes, and Historic Barrio El Hoyo.",
       "office": "212 E Broadway Blvd, Tucson, AZ 85701",
       "officeSourceUrl": "https://dustarchitects.com/",
       "locality": "Tucson",
@@ -98,13 +628,56 @@
       "registration": "Architect registration: Not verified.",
       "registrationStatus": "unverified",
       "licenseNumber": null,
-      "checked": "29 December 2026"
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "D U S T completed Tucson Mountain Retreat, Historic Sam Hughes, and Historic Barrio El Hoyo.",
+        "about": "D U S T keeps an office at 212 E Broadway Blvd, Tucson, AZ 85701.",
+        "style": "D U S T completed Tucson Mountain Retreat. The rammed earth house sits beside Saguaro National Park and separates living, sleeping, and a music studio.",
+        "services": [
+          "Architecture",
+          "Residential"
+        ],
+        "sourceUrl": "https://dustarchitects.com/",
+        "homepageScreenshot": {
+          "src": "/directory/tucson-arizona-dust.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Tucson Mountain Retreat",
+            "location": "Tucson, AZ",
+            "year": "2012",
+            "summary": "D U S T completed Tucson Mountain Retreat, a rammed earth residence beside Saguaro National Park.",
+            "sourceUrl": "https://dustarchitects.com/endeavors/tucson-mountain-retreat/",
+            "image": null
+          },
+          {
+            "name": "Historic Sam Hughes",
+            "location": "Tucson, AZ",
+            "year": "Year not stated",
+            "summary": "D U S T completed Historic Sam Hughes, an accessory dwelling converted from a detached masonry garage beside a 1920 house.",
+            "sourceUrl": "https://dustarchitects.com/endeavors/historic-sam-hughes/",
+            "image": null
+          },
+          {
+            "name": "Historic Barrio El Hoyo",
+            "location": "Tucson, AZ",
+            "year": "Year not stated",
+            "summary": "D U S T completed Historic Barrio El Hoyo, a 900 square foot accessory dwelling beside a 1920s adobe market in Barrio Historico.",
+            "sourceUrl": "https://dustarchitects.com/endeavors/historic-barrio-el-hoyo/",
+            "image": null
+          }
+        ]
+      }
     },
     {
       "slug": "eglin-bresler-architects",
       "name": "Eglin + Bresler Architects, P.C.",
       "website": "https://eglinbresler.com/",
-      "summary": "Tatyana S. Bresler, AIA (Principal Architect) is named on the practice pages. Office recorded at 6303 East Tanque Verde Road #315, Tucson, Arizona 85715.",
+      "summary": "Eglin + Bresler Architects completed Tucson Mountain Residence, Parade Grounds, and Rincon Trails.",
       "office": "6303 East Tanque Verde Road #315, Tucson, Arizona 85715",
       "officeSourceUrl": "https://eglinbresler.com/contact-2/",
       "locality": "Tucson",
@@ -112,41 +685,354 @@
       "registration": "Architect registration: Not verified.",
       "registrationStatus": "unverified",
       "licenseNumber": null,
-      "checked": "29 December 2026"
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "Eglin + Bresler Architects completed Tucson Mountain Residence, Parade Grounds, and Rincon Trails.",
+        "about": "Eglin + Bresler Architects keeps an office at 6303 East Tanque Verde Road #315, Tucson, Arizona 85715.",
+        "style": "Eglin + Bresler Architects completed Tucson Mountain Residence. The house sits on a hillside and opens to outdoor living and metropolitan views.",
+        "services": [
+          "Architecture",
+          "Residential",
+          "Commercial",
+          "Healthcare",
+          "Education and civic"
+        ],
+        "sourceUrl": "https://eglinbresler.com/contact-2/",
+        "homepageScreenshot": {
+          "src": "/directory/tucson-arizona-eglin-bresler-architects.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Tucson Mountain Residence",
+            "location": "Tucson, AZ",
+            "year": "Year not stated",
+            "summary": "Eglin + Bresler Architects completed Tucson Mountain Residence on a hillside overlooking the Tucson metropolitan area.",
+            "sourceUrl": "https://eglinbresler.com/residential_project/tucson-mountain-residence/",
+            "image": null
+          },
+          {
+            "name": "Parade Grounds",
+            "location": "Tucson, AZ",
+            "year": "Year not stated",
+            "summary": "Eglin + Bresler Architects completed Parade Grounds, a 3,492 square foot desert contemporary residence.",
+            "sourceUrl": "https://eglinbresler.com/residential_project/parade-grounds/",
+            "image": null
+          },
+          {
+            "name": "Rincon Trails",
+            "location": "Vail, AZ",
+            "year": "Year not stated",
+            "summary": "Eglin + Bresler Architects completed the Haciendas at Rincon Trails model homes in Vail.",
+            "sourceUrl": "https://eglinbresler.com/residential_project/rincon-trails/",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "residential": [
+            {
+              "name": "Tucson Mountain Residence",
+              "location": "Tucson, AZ",
+              "year": "Year not stated",
+              "summary": "Eglin + Bresler Architects completed Tucson Mountain Residence on a hillside overlooking the Tucson metropolitan area.",
+              "sourceUrl": "https://eglinbresler.com/residential_project/tucson-mountain-residence/",
+              "image": null
+            },
+            {
+              "name": "Parade Grounds",
+              "location": "Tucson, AZ",
+              "year": "Year not stated",
+              "summary": "Eglin + Bresler Architects completed Parade Grounds, a 3,492 square foot desert contemporary residence.",
+              "sourceUrl": "https://eglinbresler.com/residential_project/parade-grounds/",
+              "image": null
+            },
+            {
+              "name": "Rincon Trails",
+              "location": "Vail, AZ",
+              "year": "Year not stated",
+              "summary": "Eglin + Bresler Architects completed the Haciendas at Rincon Trails model homes in Vail.",
+              "sourceUrl": "https://eglinbresler.com/residential_project/rincon-trails/",
+              "image": null
+            }
+          ],
+          "commercial": [
+            {
+              "name": "Alliance Bank, Williams Centre",
+              "location": "Tucson, AZ",
+              "year": "Year not stated",
+              "summary": "Eglin + Bresler Architects completed Alliance Bank at Williams Centre, a 17,300 square foot two story office building.",
+              "sourceUrl": "https://eglinbresler.com/commerical_project/alliance-bank-williams-center/",
+              "image": null
+            },
+            {
+              "name": "Arete Village Offices",
+              "location": "Tucson, AZ",
+              "year": "Year not stated",
+              "summary": "Eglin + Bresler Architects completed the Arete Associates headquarters, a 36,000 square foot building in the Village Offices campus.",
+              "sourceUrl": "https://eglinbresler.com/commerical_project/arete-village-offices/",
+              "image": null
+            },
+            {
+              "name": "American Board of Radiology",
+              "location": "Tucson, AZ",
+              "year": "Year not stated",
+              "summary": "Eglin + Bresler Architects completed the remodeling of the 32,000 square foot American Board of Radiology headquarters, including a 200 seat testing center.",
+              "sourceUrl": "https://eglinbresler.com/commerical_project/american-board-of-radiology/",
+              "image": null
+            }
+          ],
+          "healthcare": [
+            {
+              "name": "Camp Lowell Medical Center",
+              "location": "Tucson, AZ",
+              "year": "Year not stated",
+              "summary": "Eglin + Bresler Architects completed Camp Lowell Medical Center, a 10,000 square foot medical building at Swan and Camp Lowell Roads.",
+              "sourceUrl": "https://eglinbresler.com/commerical_project/camp-lowell-medical-center/",
+              "image": null
+            },
+            {
+              "name": "Catalina Surgery Center",
+              "location": "Tucson, AZ",
+              "year": "Year not stated",
+              "summary": "Eglin + Bresler Architects completed Catalina Surgery Center, a 5,300 square foot surgery facility in La Cholla Corporate Center.",
+              "sourceUrl": "https://eglinbresler.com/commerical_project/catalina-surgery-center/",
+              "image": null
+            },
+            {
+              "name": "Tucson Osteopathic",
+              "location": "Tucson, AZ",
+              "year": "Year not stated",
+              "summary": "Eglin + Bresler Architects completed Tucson Osteopathic, the administrative headquarters for the osteopathic foundation.",
+              "sourceUrl": "https://eglinbresler.com/commerical_project/tucson-osteopathic/",
+              "image": null
+            }
+          ],
+          "education-civic": [
+            {
+              "name": "Academy of Tucson Junior High",
+              "location": "Tucson, AZ",
+              "year": "Year not stated",
+              "summary": "Eglin + Bresler Architects completed Academy of Tucson Junior High.",
+              "sourceUrl": "https://eglinbresler.com/commerical_project/academy-of-tucson-junior-high/",
+              "image": null
+            },
+            {
+              "name": "JCC Remodel",
+              "location": "Tucson, AZ",
+              "year": "Year not stated",
+              "summary": "Eglin + Bresler Architects completed JCC Remodel, more than 30,000 square feet of interior improvements including an auditorium, youth classrooms, and an art studio.",
+              "sourceUrl": "https://eglinbresler.com/commerical_project/jcc-remodel/",
+              "image": null
+            }
+          ]
+        }
+      }
     },
     {
       "slug": "fors-architecture-interiors",
       "name": "FORS architecture + interiors",
       "website": "https://www.forsarchitecture.com/",
-      "summary": "Richard Wiehe (Principal); Miguel Fuentevilla (Partner) is named on the practice pages. Office recorded at 2020 E Broadway Blvd, Tucson, AZ 85719.",
+      "summary": "FORS architecture + interiors completed Barrio Home, Sam Hughes Home, and Finisterra Home.",
       "office": "2020 E Broadway Blvd, Tucson, AZ 85719",
-      "officeSourceUrl": "https://www.forsarchitecture.com/",
+      "officeSourceUrl": "https://www.forsarchitecture.com/contact",
       "locality": "Tucson",
       "postalCode": "85719",
-      "registration": "Interior design credentials: Not verified.",
+      "registration": "Architect registration: Not verified.",
       "registrationStatus": "unverified",
       "licenseNumber": null,
-      "checked": "29 December 2026"
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "FORS architecture + interiors completed Barrio Home, Sam Hughes Home, and Finisterra Home.",
+        "about": "FORS architecture + interiors keeps an office at 2020 E Broadway Blvd, Tucson, AZ 85719.",
+        "style": "FORS architecture + interiors completed Barrio Home. FORS architecture + interiors served as architect and interior designer for the infill house in Barrio Historico.",
+        "services": [
+          "Architecture",
+          "Interior design",
+          "Residential",
+          "Commercial"
+        ],
+        "sourceUrl": "https://www.forsarchitecture.com/contact",
+        "homepageScreenshot": {
+          "src": "/directory/tucson-arizona-fors-architecture-interiors.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Barrio Home",
+            "location": "Tucson, AZ",
+            "year": "Year not stated",
+            "summary": "FORS architecture + interiors completed Barrio Home, a ground up house on an infill lot in Barrio Historico, with FORS architecture + interiors as architect and interior designer.",
+            "sourceUrl": "https://www.forsarchitecture.com/patterson-residence",
+            "image": null
+          },
+          {
+            "name": "Sam Hughes Home",
+            "location": "Tucson, AZ",
+            "year": "Year not stated",
+            "summary": "FORS architecture + interiors completed Sam Hughes Home, an addition and remodel in Tucson.",
+            "sourceUrl": "https://www.forsarchitecture.com/sam-hughes",
+            "image": null
+          },
+          {
+            "name": "Finisterra Home",
+            "location": "Tucson, AZ",
+            "year": "Year not stated",
+            "summary": "FORS architecture + interiors completed Finisterra Home, a new house in Finisterra.",
+            "sourceUrl": "https://www.forsarchitecture.com/finisterra-residence",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "residential": [
+            {
+              "name": "Barrio Home",
+              "location": "Tucson, AZ",
+              "year": "Year not stated",
+              "summary": "FORS architecture + interiors completed Barrio Home, a ground up house on an infill lot in Barrio Historico, with FORS architecture + interiors as architect and interior designer.",
+              "sourceUrl": "https://www.forsarchitecture.com/patterson-residence",
+              "image": null
+            },
+            {
+              "name": "Sam Hughes Home",
+              "location": "Tucson, AZ",
+              "year": "Year not stated",
+              "summary": "FORS architecture + interiors completed Sam Hughes Home, an addition and remodel in Tucson.",
+              "sourceUrl": "https://www.forsarchitecture.com/sam-hughes",
+              "image": null
+            },
+            {
+              "name": "Finisterra Home",
+              "location": "Tucson, AZ",
+              "year": "Year not stated",
+              "summary": "FORS architecture + interiors completed Finisterra Home, a new house in Finisterra.",
+              "sourceUrl": "https://www.forsarchitecture.com/finisterra-residence",
+              "image": null
+            }
+          ],
+          "commercial": [
+            {
+              "name": "Connect Coworking",
+              "location": "Tucson, AZ",
+              "year": "Year not stated",
+              "summary": "FORS architecture + interiors completed Connect Coworking, an adaptive reuse of a historic downtown Tucson building.",
+              "sourceUrl": "https://www.forsarchitecture.com/connect-coworking",
+              "image": null
+            },
+            {
+              "name": "Community Foundation for Southern Arizona",
+              "location": "Tucson, AZ",
+              "year": "Year not stated",
+              "summary": "FORS architecture + interiors completed Community Foundation for Southern Arizona, a campus remodel and interior tenant improvement.",
+              "sourceUrl": "https://www.forsarchitecture.com/community-foundation",
+              "image": null
+            },
+            {
+              "name": "AC Hotel Tucson",
+              "location": "Tucson, AZ",
+              "year": "Year not stated",
+              "summary": "FORS architecture + interiors completed AC Hotel Tucson as design architect and interior designer, with Swaim Associates as architect of record.",
+              "sourceUrl": "https://www.forsarchitecture.com/ac-marriot",
+              "image": null
+            }
+          ],
+          "interior-design": [
+            {
+              "name": "Barrio Home",
+              "location": "Tucson, AZ",
+              "year": "Year not stated",
+              "summary": "FORS architecture + interiors completed Barrio Home, a ground up house on an infill lot in Barrio Historico, with FORS architecture + interiors as architect and interior designer.",
+              "sourceUrl": "https://www.forsarchitecture.com/patterson-residence",
+              "image": null
+            },
+            {
+              "name": "Connect Coworking",
+              "location": "Tucson, AZ",
+              "year": "Year not stated",
+              "summary": "FORS architecture + interiors completed Connect Coworking, an adaptive reuse of a historic downtown Tucson building.",
+              "sourceUrl": "https://www.forsarchitecture.com/connect-coworking",
+              "image": null
+            },
+            {
+              "name": "The Tuxon",
+              "location": "Tucson, AZ",
+              "year": "Year not stated",
+              "summary": "FORS architecture + interiors completed The Tuxon, a hotel remodel and new welcome building in Tucson.",
+              "sourceUrl": "https://www.forsarchitecture.com/the-tuxon",
+              "image": null
+            }
+          ]
+        }
+      }
     },
     {
       "slug": "studio-rick-joy",
       "name": "Studio Rick Joy",
       "website": "https://studiorickjoy.com/",
-      "summary": "Rick Joy, FAIA (Principal); Sofia Soto, AIA (Principal) is named on the practice pages. Office recorded at Tucson, AZ (firm says it is based in Tucson; street address 400 S Rubio Ave per MapQuest listing).",
-      "office": "Tucson, AZ (firm says it is based in Tucson; street address 400 S Rubio Ave per MapQuest listing)",
+      "summary": "Studio Rick Joy completed Tucson Mountain House, Desert Nomad House, and Convent Avenue Studios.",
+      "office": "400 S Rubio Ave, Tucson, AZ 85701",
       "officeSourceUrl": "https://studiorickjoy.com/about/",
       "locality": "Tucson",
-      "postalCode": "",
+      "postalCode": "85701",
       "registration": "Architect registration: Not verified.",
       "registrationStatus": "unverified",
       "licenseNumber": null,
-      "checked": "29 December 2026"
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "Studio Rick Joy completed Tucson Mountain House, Desert Nomad House, and Convent Avenue Studios.",
+        "about": "Studio Rick Joy keeps an office at 400 S Rubio Ave, Tucson, AZ 85701.",
+        "style": "Studio Rick Joy completed Tucson Mountain House. The house is divided into two zones, with earthen walls framing views across a desert valley.",
+        "services": [
+          "Architecture",
+          "Residential",
+          "Interiors"
+        ],
+        "sourceUrl": "https://studiorickjoy.com/about/",
+        "homepageScreenshot": {
+          "src": "/directory/tucson-arizona-studio-rick-joy.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Tucson Mountain House",
+            "location": "Tucson, AZ",
+            "year": "2001",
+            "summary": "Studio Rick Joy completed Tucson Mountain House, a house divided into two zones in a secluded desert valley.",
+            "sourceUrl": "https://studiorickjoy.com/work/tucson-mountain-house/",
+            "image": null
+          },
+          {
+            "name": "Desert Nomad House",
+            "location": "Tucson, AZ",
+            "year": "2006",
+            "summary": "Studio Rick Joy completed Desert Nomad House, three steel clad volumes on a bowl shaped desert site.",
+            "sourceUrl": "https://studiorickjoy.com/work/desert-nomad/",
+            "image": null
+          },
+          {
+            "name": "Convent Avenue Studios",
+            "location": "Tucson, AZ",
+            "year": "1997",
+            "summary": "Studio Rick Joy completed Convent Avenue Studios, three rammed earth live work houses in Barrio Historico.",
+            "sourceUrl": "https://studiorickjoy.com/work/convent-studios/",
+            "image": null
+          }
+        ]
+      }
     },
     {
       "slug": "robinette-architects",
       "name": "Robinette Architects, Inc.",
       "website": "https://robinettearchitect.com/",
-      "summary": "Ron Robinette (founder) is named on the practice pages. Office recorded at 1670 E River Road, Suite 112, Tucson, Arizona 85718.",
+      "summary": "Robinette Architects completed Tucson Hacienda, Rock Point Hillside Contemporary, and Table Mountain House.",
       "office": "1670 E River Road, Suite 112, Tucson, Arizona 85718",
       "officeSourceUrl": "https://robinettearchitect.com/our-firm/",
       "locality": "Tucson",
@@ -154,13 +1040,56 @@
       "registration": "Architect registration: Not verified.",
       "registrationStatus": "unverified",
       "licenseNumber": null,
-      "checked": "29 December 2026"
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "Robinette Architects completed Tucson Hacienda, Rock Point Hillside Contemporary, and Table Mountain House.",
+        "about": "Robinette Architects keeps an office at 1670 E River Road, Suite 112, Tucson, Arizona 85718.",
+        "style": "Robinette Architects completed Tucson Hacienda in Oro Valley.",
+        "services": [
+          "Architecture",
+          "Residential"
+        ],
+        "sourceUrl": "https://robinettearchitect.com/our-firm/",
+        "homepageScreenshot": {
+          "src": "/directory/tucson-arizona-robinette-architects.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Tucson Hacienda",
+            "location": "Oro Valley, AZ",
+            "year": "Year not stated",
+            "summary": "Robinette Architects completed Tucson Hacienda in Oro Valley.",
+            "sourceUrl": "https://robinettearchitect.com/project/0525-tucson-hacienda/",
+            "image": null
+          },
+          {
+            "name": "Rock Point Hillside Contemporary",
+            "location": "Marana, AZ",
+            "year": "Year not stated",
+            "summary": "Robinette Architects completed Rock Point Hillside Contemporary in Marana.",
+            "sourceUrl": "https://robinettearchitect.com/project/2016-rock-point-hillside-contemporary/",
+            "image": null
+          },
+          {
+            "name": "Table Mountain House",
+            "location": "Oro Valley, AZ",
+            "year": "Year not stated",
+            "summary": "Robinette Architects completed Table Mountain House in Oro Valley.",
+            "sourceUrl": "https://robinettearchitect.com/project/1919-table-mountain-house/",
+            "image": null
+          }
+        ]
+      }
     },
     {
       "slug": "lanning-architecture",
       "name": "Lanning Architecture",
       "website": "https://www.lanningarchitecture.com/",
-      "summary": "Bob Lanning (founder) is named on the practice pages. Office recorded at 1202 E. Broadway Blvd. Suite #104, Tucson, AZ 85719.",
+      "summary": "Lanning Architecture completed Mendez Residence, Foothills Residence, and Armory Park Residence.",
       "office": "1202 E. Broadway Blvd. Suite #104, Tucson, AZ 85719",
       "officeSourceUrl": "https://www.lanningarchitecture.com/contact-1",
       "locality": "Tucson",
@@ -168,13 +1097,56 @@
       "registration": "Architect registration: Not verified.",
       "registrationStatus": "unverified",
       "licenseNumber": null,
-      "checked": "29 December 2026"
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "Lanning Architecture completed Mendez Residence, Foothills Residence, and Armory Park Residence.",
+        "about": "Lanning Architecture keeps an office at 1202 E. Broadway Blvd. Suite #104, Tucson, AZ 85719.",
+        "style": "Lanning Architecture completed Armory Park Residence in 2015.",
+        "services": [
+          "Architecture",
+          "Residential"
+        ],
+        "sourceUrl": "https://www.lanningarchitecture.com/contact-1",
+        "homepageScreenshot": {
+          "src": "/directory/tucson-arizona-lanning-architecture.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Mendez Residence",
+            "location": "Tucson, AZ",
+            "year": "2003",
+            "summary": "Lanning Architecture completed Mendez Residence.",
+            "sourceUrl": "https://www.lanningarchitecture.com/mendez-residence",
+            "image": null
+          },
+          {
+            "name": "Foothills Residence",
+            "location": "Tucson, AZ",
+            "year": "2013",
+            "summary": "Lanning Architecture completed Foothills Residence.",
+            "sourceUrl": "https://www.lanningarchitecture.com/foothills-residence",
+            "image": null
+          },
+          {
+            "name": "Armory Park Residence",
+            "location": "Tucson, AZ",
+            "year": "2015",
+            "summary": "Lanning Architecture completed Armory Park Residence.",
+            "sourceUrl": "https://www.lanningarchitecture.com/armory-park-residence-1",
+            "image": null
+          }
+        ]
+      }
     },
     {
       "slug": "david-e-shambach-architects",
       "name": "David E. Shambach Architects",
       "website": "https://shambach.com/",
-      "summary": "David E. Shambach, AIA, LEED AP (Principal Architect) is named on the practice pages. Office recorded at 1202 E. Broadway Blvd., Studio 112, Tucson, AZ 85719.",
+      "summary": "David E. Shambach Architects completed Jewel Box House, Strawbale House, and Barrio House.",
       "office": "1202 E. Broadway Blvd., Studio 112, Tucson, AZ 85719",
       "officeSourceUrl": "https://shambach.com/contact",
       "locality": "Tucson",
@@ -182,13 +1154,502 @@
       "registration": "Architect registration: Not verified.",
       "registrationStatus": "unverified",
       "licenseNumber": null,
-      "checked": "29 December 2026"
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "David E. Shambach Architects completed Jewel Box House, Strawbale House, and Barrio House.",
+        "about": "David E. Shambach Architects keeps an office at 1202 E. Broadway Blvd., Studio 112, Tucson, AZ 85719.",
+        "style": "David E. Shambach Architects completed Jewel Box House in Tucson.",
+        "services": [
+          "Architecture",
+          "Residential",
+          "Commercial",
+          "Education and civic"
+        ],
+        "sourceUrl": "https://shambach.com/contact",
+        "homepageScreenshot": {
+          "src": "/directory/tucson-arizona-david-e-shambach-architects.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Jewel Box House",
+            "location": "Tucson, AZ",
+            "year": "Year not stated",
+            "summary": "David E. Shambach Architects completed Jewel Box House in Tucson.",
+            "sourceUrl": "https://shambach.com/jewel-box-gallery",
+            "image": null
+          },
+          {
+            "name": "Strawbale House",
+            "location": "Payson, AZ",
+            "year": "Year not stated",
+            "summary": "David E. Shambach Architects completed Strawbale House in Payson.",
+            "sourceUrl": "https://shambach.com/straw-bale-house-gallery",
+            "image": null
+          },
+          {
+            "name": "Barrio House",
+            "location": "Tucson, AZ",
+            "year": "Year not stated",
+            "summary": "David E. Shambach Architects completed Barrio House in Tucson.",
+            "sourceUrl": "https://shambach.com/barrio-house-gallery",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "residential": [
+            {
+              "name": "Jewel Box House",
+              "location": "Tucson, AZ",
+              "year": "Year not stated",
+              "summary": "David E. Shambach Architects completed Jewel Box House in Tucson.",
+              "sourceUrl": "https://shambach.com/jewel-box-gallery",
+              "image": null
+            },
+            {
+              "name": "Strawbale House",
+              "location": "Payson, AZ",
+              "year": "Year not stated",
+              "summary": "David E. Shambach Architects completed Strawbale House in Payson.",
+              "sourceUrl": "https://shambach.com/straw-bale-house-gallery",
+              "image": null
+            },
+            {
+              "name": "Barrio House",
+              "location": "Tucson, AZ",
+              "year": "Year not stated",
+              "summary": "David E. Shambach Architects completed Barrio House in Tucson.",
+              "sourceUrl": "https://shambach.com/barrio-house-gallery",
+              "image": null
+            }
+          ],
+          "commercial": [
+            {
+              "name": "1202 Studios",
+              "location": "Tucson, AZ",
+              "year": "Year not stated",
+              "summary": "David E. Shambach Architects completed 1202 Studios in Tucson.",
+              "sourceUrl": "https://shambach.com/1202-gallery",
+              "image": null
+            },
+            {
+              "name": "The Baffert at 5 Points",
+              "location": "Tucson, AZ",
+              "year": "Year not stated",
+              "summary": "David E. Shambach Architects completed The Baffert at 5 Points in Tucson.",
+              "sourceUrl": "https://shambach.com/baffert-at-5-points-gallery",
+              "image": null
+            },
+            {
+              "name": "Shamrock Farms Industrial Park",
+              "location": "Tucson, AZ",
+              "year": "Year not stated",
+              "summary": "David E. Shambach Architects completed Shamrock Farms Industrial Park in Tucson.",
+              "sourceUrl": "https://shambach.com/shamrock-gallery",
+              "image": null
+            }
+          ],
+          "education-civic": [
+            {
+              "name": "Corona Fire Station",
+              "location": "Tucson, AZ",
+              "year": "Year not stated",
+              "summary": "David E. Shambach Architects completed Corona Fire Station in Tucson.",
+              "sourceUrl": "https://shambach.com/corona-fire-station-gallery",
+              "image": null
+            },
+            {
+              "name": "Rincon Fire Station",
+              "location": "Tucson, AZ",
+              "year": "Year not stated",
+              "summary": "David E. Shambach Architects completed Rincon Fire Station in Tucson.",
+              "sourceUrl": "https://shambach.com/rincon-fire-station-gallery",
+              "image": null
+            },
+            {
+              "name": "Rio Rico Fire Station",
+              "location": "Rio Rico, AZ",
+              "year": "Year not stated",
+              "summary": "David E. Shambach Architects completed Rio Rico Fire Station in Rio Rico.",
+              "sourceUrl": "https://shambach.com/rio-rico-fire-station-gallery",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "seaver-franks-architects",
+      "name": "Seaver Franks Architects",
+      "website": "https://seaverfranks.com/",
+      "summary": "Seaver Franks Architects completed Saguaro Ranch Residence, Rancho Nuevo Custom Residence, and Foothills Residence.",
+      "office": "2552 N. Alvernon Way, Tucson, AZ 85712",
+      "officeSourceUrl": "https://seaverfranks.com/contact/",
+      "locality": "Tucson",
+      "postalCode": "85712",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "Seaver Franks Architects completed Saguaro Ranch Residence, Rancho Nuevo Custom Residence, and Foothills Residence.",
+        "about": "Seaver Franks Architects keeps a Tucson office at 2552 N. Alvernon Way, Tucson, AZ 85712.",
+        "style": "Seaver Franks Architects completed Saguaro Ranch Residence. Rammed earth walls organize the house, and sliding glass walls open the living area to an outdoor room.",
+        "services": [
+          "Architecture",
+          "Residential",
+          "Commercial",
+          "Healthcare"
+        ],
+        "sourceUrl": "https://seaverfranks.com/contact/",
+        "homepageScreenshot": {
+          "src": "/directory/tucson-arizona-seaver-franks-architects.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Saguaro Ranch Residence",
+            "location": "Tucson, AZ",
+            "year": "Year not stated",
+            "summary": "Seaver Franks Architects completed Saguaro Ranch Residence, a rammed earth desert house organized around an outdoor room.",
+            "sourceUrl": "https://seaverfranks.com/portfolio/saguaro-ranch/",
+            "image": null
+          },
+          {
+            "name": "Rancho Nuevo Custom Residence",
+            "location": "Tucson, AZ",
+            "year": "Year not stated",
+            "summary": "Seaver Franks Architects completed Rancho Nuevo Custom Residence, a 5,300 square foot desert retreat on a granite hillside.",
+            "sourceUrl": "https://seaverfranks.com/portfolio/rancho-nuevo-custom-residence-2/",
+            "image": null
+          },
+          {
+            "name": "Foothills Residence",
+            "location": "Tucson, AZ",
+            "year": "Year not stated",
+            "summary": "Seaver Franks Architects completed Foothills Residence, a territorial house with brick floors, beamed ceilings, and deep porches.",
+            "sourceUrl": "https://seaverfranks.com/portfolio/foothills-residence/",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "residential": [
+            {
+              "name": "Saguaro Ranch Residence",
+              "location": "Tucson, AZ",
+              "year": "Year not stated",
+              "summary": "Seaver Franks Architects completed Saguaro Ranch Residence, a rammed earth desert house organized around an outdoor room.",
+              "sourceUrl": "https://seaverfranks.com/portfolio/saguaro-ranch/",
+              "image": null
+            },
+            {
+              "name": "Rancho Nuevo Custom Residence",
+              "location": "Tucson, AZ",
+              "year": "Year not stated",
+              "summary": "Seaver Franks Architects completed Rancho Nuevo Custom Residence, a 5,300 square foot desert retreat on a granite hillside.",
+              "sourceUrl": "https://seaverfranks.com/portfolio/rancho-nuevo-custom-residence-2/",
+              "image": null
+            },
+            {
+              "name": "Foothills Residence",
+              "location": "Tucson, AZ",
+              "year": "Year not stated",
+              "summary": "Seaver Franks Architects completed Foothills Residence, a territorial house with brick floors, beamed ceilings, and deep porches.",
+              "sourceUrl": "https://seaverfranks.com/portfolio/foothills-residence/",
+              "image": null
+            }
+          ],
+          "commercial": [
+            {
+              "name": "North Italia",
+              "location": "Tucson, AZ",
+              "year": "Year not stated",
+              "summary": "Seaver Franks Architects completed North Italia.",
+              "sourceUrl": "https://seaverfranks.com/portfolio/north-italia/",
+              "image": null
+            },
+            {
+              "name": "Kinghorn Law Offices",
+              "location": "Tucson, AZ",
+              "year": "Year not stated",
+              "summary": "Seaver Franks Architects completed Kinghorn Law Offices.",
+              "sourceUrl": "https://seaverfranks.com/portfolio/kinghorn-law-offices/",
+              "image": null
+            }
+          ],
+          "healthcare": [
+            {
+              "name": "Casas Adobes Oral Surgery",
+              "location": "Tucson, AZ",
+              "year": "Year not stated",
+              "summary": "Seaver Franks Architects completed Casas Adobes Oral Surgery.",
+              "sourceUrl": "https://seaverfranks.com/portfolio/casas-adobes-oral-surgery/",
+              "image": null
+            },
+            {
+              "name": "Cortaro Dental Care",
+              "location": "Tucson, AZ",
+              "year": "Year not stated",
+              "summary": "Seaver Franks Architects completed Cortaro Dental Care.",
+              "sourceUrl": "https://seaverfranks.com/portfolio/cortaro-dental-care/",
+              "image": null
+            },
+            {
+              "name": "El Rio OBGYN",
+              "location": "Tucson, AZ",
+              "year": "Year not stated",
+              "summary": "Seaver Franks Architects completed El Rio OBGYN, a new obstetrics and gynecology facility for El Rio in Tucson.",
+              "sourceUrl": "https://seaverfranks.com/portfolio/el-rio-obgyn/",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "repp-mclain",
+      "name": "Repp + McLain",
+      "website": "https://reppmclain.com/",
+      "summary": "Repp + McLain completed Ventana House, Siegel Residence, and Repp Residence.",
+      "office": "2502 N 1st Ave, Tucson, AZ 85711",
+      "officeSourceUrl": "https://reppmclain.com/",
+      "locality": "Tucson",
+      "postalCode": "85711",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "Repp + McLain completed Ventana House, Siegel Residence, and Repp Residence.",
+        "about": "Repp + McLain keeps an office at 2502 N 1st Ave, Tucson, AZ 85719.",
+        "style": "Repp + McLain completed Ventana House. Cast in place concrete walls anchor the house to a steep hillside, and a deep roof shades the living spaces.",
+        "services": [
+          "Architecture",
+          "Construction",
+          "Residential",
+          "Commercial",
+          "Interior design"
+        ],
+        "sourceUrl": "https://reppmclain.com/",
+        "homepageScreenshot": {
+          "src": "/directory/tucson-arizona-repp-mclain.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Ventana House",
+            "location": "Tucson, AZ",
+            "year": "Year not stated",
+            "summary": "Repp + McLain completed Ventana House, a 4,400 square foot concrete and steel residence on a Tucson hillside.",
+            "sourceUrl": "https://reppmclain.com/project/ventana-house/",
+            "image": null
+          },
+          {
+            "name": "Siegel Residence",
+            "location": "Tucson, AZ",
+            "year": "Year not stated",
+            "summary": "Repp + McLain completed Siegel Residence, a 2,460 square foot house with insulated masonry, concrete, glass, and walnut.",
+            "sourceUrl": "https://reppmclain.com/project/siegel-residence-tucson-arizona/",
+            "image": null
+          },
+          {
+            "name": "Repp Residence",
+            "location": "Tucson, AZ",
+            "year": "2007",
+            "summary": "Repp + McLain completed Repp Residence, including a 2007 renovation and addition.",
+            "sourceUrl": "https://reppmclain.com/project/repp-residence-tucson-az/",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "residential": [
+            {
+              "name": "Ventana House",
+              "location": "Tucson, AZ",
+              "year": "Year not stated",
+              "summary": "Repp + McLain completed Ventana House, a 4,400 square foot concrete and steel residence on a Tucson hillside.",
+              "sourceUrl": "https://reppmclain.com/project/ventana-house/",
+              "image": null
+            },
+            {
+              "name": "Siegel Residence",
+              "location": "Tucson, AZ",
+              "year": "Year not stated",
+              "summary": "Repp + McLain completed Siegel Residence, a 2,460 square foot house with insulated masonry, concrete, glass, and walnut.",
+              "sourceUrl": "https://reppmclain.com/project/siegel-residence-tucson-arizona/",
+              "image": null
+            },
+            {
+              "name": "Repp Residence",
+              "location": "Tucson, AZ",
+              "year": "2007",
+              "summary": "Repp + McLain completed Repp Residence, including a 2007 renovation and addition.",
+              "sourceUrl": "https://reppmclain.com/project/repp-residence-tucson-az/",
+              "image": null
+            }
+          ],
+          "commercial": [
+            {
+              "name": "Repp + McLain Office",
+              "location": "Tucson, AZ",
+              "year": "Year not stated",
+              "summary": "Repp + McLain completed Repp + McLain Office, a 4,500 square foot studio at 2502 N 1st Avenue.",
+              "sourceUrl": "https://reppmclain.com/project/repp-mclain-office-tucson-arizona/",
+              "image": null
+            },
+            {
+              "name": "Gallery Row",
+              "location": "Tucson, AZ",
+              "year": "Year not stated",
+              "summary": "Repp + McLain completed Gallery Row, a 38,500 square foot renovation of a 1997 commercial complex.",
+              "sourceUrl": "https://reppmclain.com/project/gallery-row-tucson-arizona/",
+              "image": null
+            }
+          ],
+          "interior-design": [
+            {
+              "name": "Ventana House",
+              "location": "Tucson, AZ",
+              "year": "Year not stated",
+              "summary": "Repp + McLain completed Ventana House, a 4,400 square foot concrete and steel residence on a Tucson hillside.",
+              "sourceUrl": "https://reppmclain.com/project/ventana-house/",
+              "image": null
+            },
+            {
+              "name": "Repp + McLain Office",
+              "location": "Tucson, AZ",
+              "year": "Year not stated",
+              "summary": "Repp + McLain completed Repp + McLain Office, a 4,500 square foot studio at 2502 N 1st Avenue.",
+              "sourceUrl": "https://reppmclain.com/project/repp-mclain-office-tucson-arizona/",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "ibarra-rosano",
+      "name": "Ibarra Rosano Design Architects",
+      "website": "https://www.ibarrarosano.com/",
+      "summary": "Ibarra Rosano Design Architects completed Levin Residence, Casa Schneider, and Garcia Residence.",
+      "office": "2849 E Sylvia Street, Tucson, AZ 85716",
+      "officeSourceUrl": "https://www.ibarrarosano.com/",
+      "locality": "Tucson",
+      "postalCode": "85716",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "Ibarra Rosano Design Architects completed Levin Residence, Casa Schneider, and Garcia Residence.",
+        "about": "Ibarra Rosano Design Architects keeps an office at 2849 E Sylvia Street, Tucson, AZ 85716.",
+        "style": "Ibarra Rosano Design Architects completed Levin Residence. Three volumes sit above the desert floor and organize views of the Sonoran landscape.",
+        "services": [
+          "Architecture",
+          "Residential"
+        ],
+        "sourceUrl": "https://www.ibarrarosano.com/",
+        "projects": [
+          {
+            "name": "Levin Residence",
+            "location": "Tucson, AZ",
+            "year": "2012",
+            "summary": "Ibarra Rosano Design Architects completed Levin Residence, a 3,520 square foot accessible house in Tucson.",
+            "sourceUrl": "https://www.ibarrarosano.com/levin-residence",
+            "image": null
+          },
+          {
+            "name": "Casa Schneider",
+            "location": "Tucson, AZ",
+            "year": "2020",
+            "summary": "Ibarra Rosano Design Architects completed Casa Schneider, a 3,647 square foot house in Tucson.",
+            "sourceUrl": "https://www.ibarrarosano.com/casa-schneider",
+            "image": null
+          },
+          {
+            "name": "Garcia Residence",
+            "location": "Tucson, AZ",
+            "year": "2001",
+            "summary": "Ibarra Rosano Design Architects completed Garcia Residence, a 2,150 square foot house on a Tucson hillside.",
+            "sourceUrl": "https://www.ibarrarosano.com/garcia-residence",
+            "image": null
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kevin-b-howard-architects",
+      "name": "Kevin B Howard Architects",
+      "website": "https://www.kbharchitect.com/",
+      "summary": "Kevin B Howard Architects completed Sentinel House, Stone Canyon 201, and Pima Canyon Estates.",
+      "office": "8339 N Oracle Rd Suite 110, Oro Valley, AZ 85704",
+      "officeSourceUrl": "https://www.kbharchitect.com/",
+      "locality": "Oro Valley",
+      "postalCode": "85704",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "Kevin B Howard Architects completed Sentinel House, Stone Canyon 201, and Pima Canyon Estates.",
+        "about": "Kevin B Howard Architects keeps an office at 8339 N Oracle Rd Suite 110, Oro Valley, AZ 85704.",
+        "style": "Kevin B Howard Architects completed Sentinel House in Tucson in 2017.",
+        "services": [
+          "Architecture",
+          "Design build",
+          "Residential"
+        ],
+        "sourceUrl": "https://www.kbharchitect.com/",
+        "homepageScreenshot": {
+          "src": "/directory/tucson-arizona-kevin-b-howard-architects.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Sentinel House",
+            "location": "Tucson, AZ",
+            "year": "2017",
+            "summary": "Kevin B Howard Architects completed Sentinel House in Tucson.",
+            "sourceUrl": "https://www.kbharchitect.com/works/sentinel-house/",
+            "image": null
+          },
+          {
+            "name": "Stone Canyon 201",
+            "location": "Oro Valley, AZ",
+            "year": "2007",
+            "summary": "Kevin B Howard Architects completed Stone Canyon 201 in Oro Valley.",
+            "sourceUrl": "https://www.kbharchitect.com/works/stone-canyon-201/",
+            "image": null
+          },
+          {
+            "name": "Pima Canyon Estates",
+            "location": "Tucson, AZ",
+            "year": "2020",
+            "summary": "Kevin B Howard Architects completed Pima Canyon Estates in Tucson.",
+            "sourceUrl": "https://www.kbharchitect.com/works/pima-canyon-estates/",
+            "image": null
+          }
+        ]
+      }
     },
     {
       "slug": "poster-mirto-mcdonald",
       "name": "Poster Mirto McDonald",
       "website": "https://www.pmm.design/",
-      "summary": "Corky Poster (founder, architect and principal planner); Jon Mirto (architect and principal); Savannah McDonald (partner) are named on the practice pages. Office recorded at 317 North Court Avenue, Tucson, AZ 85701.",
+      "summary": "Poster Mirto McDonald completed UA Student Success District, UA Chemistry and Commons, and Ellie Towne Community Center.",
       "office": "317 North Court Avenue, Tucson, AZ 85701",
       "officeSourceUrl": "https://www.pmm.design/",
       "locality": "Tucson",
@@ -196,13 +1657,57 @@
       "registration": "Architect registration: Not verified.",
       "registrationStatus": "unverified",
       "licenseNumber": null,
-      "checked": "29 December 2026"
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "Poster Mirto McDonald completed UA Student Success District, UA Chemistry and Commons, and Ellie Towne Community Center.",
+        "about": "Poster Mirto McDonald keeps an office at 317 North Court Avenue, Tucson, AZ 85701.",
+        "style": "Poster Mirto McDonald completed UA Student Success District. The project links the Main Library, Bear Down Gym, and the Bartlett Center for Academic Success.",
+        "services": [
+          "Architecture",
+          "Preservation",
+          "Education and civic"
+        ],
+        "sourceUrl": "https://www.pmm.design/",
+        "homepageScreenshot": {
+          "src": "/directory/tucson-arizona-poster-mirto-mcdonald.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "UA Student Success District",
+            "location": "Tucson, AZ",
+            "year": "2021",
+            "summary": "Poster Mirto McDonald completed UA Student Success District, a 200,408 square foot campus project that links the Main Library, Bear Down Gym, and the Bartlett Center.",
+            "sourceUrl": "https://www.pmm.design/ua-student-success-district",
+            "image": null
+          },
+          {
+            "name": "UA Chemistry and Commons",
+            "location": "Tucson, AZ",
+            "year": "Year not stated",
+            "summary": "Poster Mirto McDonald completed UA Chemistry and Commons, a renovation and addition to the 1936 Chemistry building.",
+            "sourceUrl": "https://www.pmm.design/ua-chemistry-commons",
+            "image": null
+          },
+          {
+            "name": "Ellie Towne Community Center",
+            "location": "Tucson, AZ",
+            "year": "2005",
+            "summary": "Poster Mirto McDonald completed Ellie Towne Community Center in Tucson.",
+            "sourceUrl": "https://www.pmm.design/ellie-towne-community-center",
+            "image": null
+          }
+        ]
+      }
     },
     {
       "slug": "sears-gerbo-architecture",
       "name": "Sears Gerbo Architecture",
       "website": "https://searsgerboarch.com/",
-      "summary": "Matt Sears and Tom Gerbo are named on the practice pages. Office recorded at 4547 E. Fort Lowell Road, Suite 421, Tucson, Arizona 85712.",
+      "summary": "Sears Gerbo Architecture completed the AAA Arizona Regional Call Center, American Red Cross Tenant Improvement, and University of Arizona Bio5 Institute.",
       "office": "4547 E. Fort Lowell Road, Suite 421, Tucson, Arizona 85712",
       "officeSourceUrl": "https://searsgerboarch.com/",
       "locality": "Tucson",
@@ -210,63 +1715,1112 @@
       "registration": "Architect registration: Not verified.",
       "registrationStatus": "unverified",
       "licenseNumber": null,
-      "checked": "29 December 2026"
-    },
-    {
-      "slug": "interiors-in-design",
-      "name": "Interiors In Design LLC",
-      "website": "https://indesignaz.com/",
-      "summary": "Eva Murzaite (Founder, Principal Designer) is named on the practice pages. Office recorded at 1525 S 4th Ave, Tucson, AZ 85713.",
-      "office": "1525 S 4th Ave, Tucson, AZ 85713",
-      "officeSourceUrl": "https://indesignaz.com/contact/",
-      "locality": "Tucson",
-      "postalCode": "85713",
-      "registration": "Interior design credentials: Not verified.",
-      "registrationStatus": "unverified",
-      "licenseNumber": null,
-      "checked": "29 December 2026"
-    },
-    {
-      "slug": "lidda-design",
-      "name": "Lidda Design",
-      "website": "https://liddadesign.com/",
-      "summary": "Lidda Durazo (Director of Interior Design) is named on the practice pages. Office recorded at 803 E. Helen St., Tucson, AZ 85719.",
-      "office": "803 E. Helen St., Tucson, AZ 85719",
-      "officeSourceUrl": "https://liddadesign.com/contact/",
-      "locality": "Tucson",
-      "postalCode": "85719",
-      "registration": "Interior design credentials: Not verified.",
-      "registrationStatus": "unverified",
-      "licenseNumber": null,
-      "checked": "29 December 2026"
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "Sears Gerbo Architecture completed the AAA Arizona Regional Call Center, American Red Cross Tenant Improvement, and University of Arizona Bio5 Institute.",
+        "about": "Sears Gerbo Architecture keeps an office at 4547 E. Fort Lowell Road, Suite 421, Tucson, Arizona 85712.",
+        "style": "Sears Gerbo Architecture completed the AAA Arizona Regional Call Center in Tucson.",
+        "services": [
+          "Architecture",
+          "Commercial",
+          "Education and civic"
+        ],
+        "sourceUrl": "https://searsgerboarch.com/",
+        "homepageScreenshot": {
+          "src": "/directory/tucson-arizona-sears-gerbo-architecture.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "AAA Arizona Regional Call Center",
+            "location": "Tucson, AZ",
+            "year": "Year not stated",
+            "summary": "Sears Gerbo Architecture completed the AAA Arizona Regional Call Center in Tucson.",
+            "sourceUrl": "https://searsgerboarch.com/project/aaa-arizona-regional-call-center/",
+            "image": null
+          },
+          {
+            "name": "American Red Cross Tenant Improvement",
+            "location": "Tucson, AZ",
+            "year": "Year not stated",
+            "summary": "Sears Gerbo Architecture completed the American Red Cross Tenant Improvement, a 60,000 square foot renovation for offices and a national call center.",
+            "sourceUrl": "https://searsgerboarch.com/project/american-red-cross-tenant-improvement/",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "commercial": [
+            {
+              "name": "AAA Arizona Regional Call Center",
+              "location": "Tucson, AZ",
+              "year": "Year not stated",
+              "summary": "Sears Gerbo Architecture completed the AAA Arizona Regional Call Center in Tucson.",
+              "sourceUrl": "https://searsgerboarch.com/project/aaa-arizona-regional-call-center/",
+              "image": null
+            },
+            {
+              "name": "American Red Cross Tenant Improvement",
+              "location": "Tucson, AZ",
+              "year": "Year not stated",
+              "summary": "Sears Gerbo Architecture completed the American Red Cross Tenant Improvement, a 60,000 square foot renovation for offices and a national call center.",
+              "sourceUrl": "https://searsgerboarch.com/project/american-red-cross-tenant-improvement/",
+              "image": null
+            }
+          ],
+          "education-civic": [
+            {
+              "name": "University of Arizona Bio5 Institute, Oro Valley",
+              "location": "Oro Valley, AZ",
+              "year": "Year not stated",
+              "summary": "Sears Gerbo Architecture completed the University of Arizona Bio5 Institute renovation in Oro Valley.",
+              "sourceUrl": "https://searsgerboarch.com/project/university-of-arizona-bio-5-institute-oro-valley/",
+              "image": null
+            },
+            {
+              "name": "University of Arizona Physics and Atmospheric Science Building",
+              "location": "Tucson, AZ",
+              "year": "Year not stated",
+              "summary": "Sears Gerbo Architecture completed tenant improvement and planning work at the University of Arizona Physics and Atmospheric Science Building.",
+              "sourceUrl": "https://searsgerboarch.com/project/university-of-arizona-physics-and-atmospheric-science-building/",
+              "image": null
+            }
+          ]
+        }
+      }
     },
     {
       "slug": "within-studio",
       "name": "Within Studio",
       "website": "https://www.withinstudio.com/",
-      "summary": "Florencia DeRoussel (Principal, CEO) is named on the practice pages. Office recorded at 1820 East River Road, Suite 110, Tucson, AZ 85718 (Arizona studio; also New Orleans).",
-      "office": "1820 East River Road, Suite 110, Tucson, AZ 85718 (Arizona studio; also New Orleans)",
+      "summary": "Within Studio completed AAA Call Center, Sunquest Information Systems, and Analog Devices Corporate Offices.",
+      "office": "1820 East River Road, Suite 110, Tucson, AZ 85718",
       "officeSourceUrl": "https://www.withinstudio.com/",
       "locality": "Tucson",
       "postalCode": "85718",
       "registration": "Architect registration: Not verified.",
       "registrationStatus": "unverified",
       "licenseNumber": null,
-      "checked": "29 December 2026"
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "Within Studio completed AAA Call Center, Sunquest Information Systems, and Analog Devices Corporate Offices.",
+        "about": "Within Studio keeps an Arizona studio at 1820 East River Road, Suite 110, Tucson, AZ 85718.",
+        "style": "Within Studio completed AAA Call Center. The 12,550 square foot tenant improvement includes the call center floor, training rooms, and staff amenity rooms.",
+        "services": [
+          "Interior design",
+          "Commercial",
+          "Healthcare",
+          "Education and civic"
+        ],
+        "sourceUrl": "https://www.withinstudio.com/",
+        "homepageScreenshot": {
+          "src": "/directory/tucson-arizona-within-studio.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "AAA Call Center",
+            "location": "Tucson, AZ",
+            "year": "2017",
+            "summary": "Within Studio completed the AAA Call Center interior, a 12,550 square foot tenant improvement at the University of Arizona Tech Park.",
+            "sourceUrl": "https://www.withinstudio.com/corporate/aaa-call-center",
+            "image": null
+          },
+          {
+            "name": "Sunquest Information Systems",
+            "location": "Tucson, AZ",
+            "year": "Year not stated",
+            "summary": "Within Studio completed the Sunquest Information Systems interior in Tucson, with Seaver Franks Architects as architect.",
+            "sourceUrl": "https://www.withinstudio.com/corporate/sunquest-information-systems",
+            "image": null
+          },
+          {
+            "name": "Analog Devices Corporate Offices",
+            "location": "Cavite, Philippines",
+            "year": "2015",
+            "summary": "Within Studio completed Analog Devices Corporate Offices, a 15,000 square meter workplace in Cavite.",
+            "sourceUrl": "https://www.withinstudio.com/corporate/analog-devices-corporate-offices",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "commercial": [
+            {
+              "name": "AAA Call Center",
+              "location": "Tucson, AZ",
+              "year": "2017",
+              "summary": "Within Studio completed the AAA Call Center interior, a 12,550 square foot tenant improvement at the University of Arizona Tech Park.",
+              "sourceUrl": "https://www.withinstudio.com/corporate/aaa-call-center",
+              "image": null
+            },
+            {
+              "name": "Sunquest Information Systems",
+              "location": "Tucson, AZ",
+              "year": "Year not stated",
+              "summary": "Within Studio completed the Sunquest Information Systems interior in Tucson, with Seaver Franks Architects as architect.",
+              "sourceUrl": "https://www.withinstudio.com/corporate/sunquest-information-systems",
+              "image": null
+            },
+            {
+              "name": "Analog Devices Corporate Offices",
+              "location": "Cavite, Philippines",
+              "year": "2015",
+              "summary": "Within Studio completed Analog Devices Corporate Offices, a 15,000 square meter workplace in Cavite.",
+              "sourceUrl": "https://www.withinstudio.com/corporate/analog-devices-corporate-offices",
+              "image": null
+            }
+          ],
+          "interior-design": [
+            {
+              "name": "AAA Call Center",
+              "location": "Tucson, AZ",
+              "year": "2017",
+              "summary": "Within Studio completed the AAA Call Center interior, a 12,550 square foot tenant improvement at the University of Arizona Tech Park.",
+              "sourceUrl": "https://www.withinstudio.com/corporate/aaa-call-center",
+              "image": null
+            },
+            {
+              "name": "Sunquest Information Systems",
+              "location": "Tucson, AZ",
+              "year": "Year not stated",
+              "summary": "Within Studio completed the Sunquest Information Systems interior in Tucson, with Seaver Franks Architects as architect.",
+              "sourceUrl": "https://www.withinstudio.com/corporate/sunquest-information-systems",
+              "image": null
+            },
+            {
+              "name": "Pima Medical Institute",
+              "location": "Tucson, AZ",
+              "year": "2018",
+              "summary": "Within Studio completed Pima Medical Institute, a 50,000 square foot campus in the former Townsend Middle School.",
+              "sourceUrl": "https://www.withinstudio.com/healthcare/pima-medical-institute",
+              "image": null
+            }
+          ],
+          "healthcare": [
+            {
+              "name": "Pima Medical Institute",
+              "location": "Tucson, AZ",
+              "year": "2018",
+              "summary": "Within Studio completed Pima Medical Institute, a 50,000 square foot campus in the former Townsend Middle School.",
+              "sourceUrl": "https://www.withinstudio.com/healthcare/pima-medical-institute",
+              "image": null
+            },
+            {
+              "name": "Dermatology Center at Casas Adobes",
+              "location": "Tucson, AZ",
+              "year": "Year not stated",
+              "summary": "Within Studio completed Dermatology Center at Casas Adobes in Tucson.",
+              "sourceUrl": "https://www.withinstudio.com/healthcare/dermatology-center-at-casas-adobes",
+              "image": null
+            },
+            {
+              "name": "General Dentistry 4 Kids",
+              "location": "Tucson, AZ",
+              "year": "Year not stated",
+              "summary": "Within Studio completed General Dentistry 4 Kids.",
+              "sourceUrl": "https://www.withinstudio.com/healthcare/general-dentistry-4-kids",
+              "image": null
+            }
+          ],
+          "education-civic": [
+            {
+              "name": "Salpointe Catholic High School Center for the Arts",
+              "location": "Tucson, AZ",
+              "year": "Year not stated",
+              "summary": "Within Studio completed Salpointe Catholic High School Center for the Arts in Tucson.",
+              "sourceUrl": "https://www.withinstudio.com/private/salpointe-catholic-high-school-%2F-center-for-the-arts",
+              "image": null
+            },
+            {
+              "name": "Salpointe Foundation Hall Student Center and Click Family Library",
+              "location": "Tucson, AZ",
+              "year": "2014",
+              "summary": "Within Studio completed Salpointe Foundation Hall Student Center and the Click Family Library and Technology Center, with Seaver Franks Architects as architect.",
+              "sourceUrl": "https://www.withinstudio.com/private/salpointe-catholic-high-school-%2F-salpointe-foundation-hall-student-center-and-the-click-family-library-%26-technology-center",
+              "image": null
+            }
+          ]
+        }
+      }
     },
     {
-      "slug": "bws-architects",
-      "name": "BWS Architects",
-      "website": "https://www.bwsarchitects.com/",
-      "summary": "Robin Shambach is named on the practice pages. Office recorded at 261 North Court Avenue, Tucson, AZ 85701.",
-      "office": "261 North Court Avenue, Tucson, AZ 85701",
-      "officeSourceUrl": "https://www.bwsarchitects.com/healthcare",
+      "slug": "onyx-creative",
+      "name": "Onyx Creative",
+      "website": "https://www.onyxcreative.com/",
+      "summary": "Onyx Creative completed the GEICO Office Building, Onyx Creative Tucson, and 25E Office Building.",
+      "office": "22 E Ventura Street, Tucson, AZ 85705",
+      "officeSourceUrl": "https://www.onyxcreative.com/contact",
+      "locality": "Tucson",
+      "postalCode": "85705",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "National",
+        "hook": "Onyx Creative completed the GEICO Office Building, Onyx Creative Tucson, and 25E Office Building.",
+        "about": "Onyx Creative keeps a Tucson office at 22 E Ventura Street, Tucson, AZ 85705. Headquarters remain in Cleveland.",
+        "style": "Onyx Creative completed the GEICO Office Building. The three level Tucson office holds private and open offices, meeting rooms, a cafeteria, and a fitness center.",
+        "services": [
+          "Architecture",
+          "Interior design",
+          "Commercial",
+          "Healthcare",
+          "Education and civic"
+        ],
+        "sourceUrl": "https://www.onyxcreative.com/contact",
+        "homepageScreenshot": {
+          "src": "/directory/tucson-arizona-onyx-creative.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "GEICO Office Building",
+            "location": "Tucson, AZ",
+            "year": "Year not stated",
+            "summary": "Onyx Creative completed the GEICO Office Building, a 200,272 square foot three level office building in Tucson.",
+            "sourceUrl": "https://www.onyxcreative.com/office/geico-office-building",
+            "image": null
+          },
+          {
+            "name": "Onyx Creative Tucson",
+            "location": "Tucson, AZ",
+            "year": "2019",
+            "summary": "Onyx Creative completed Onyx Creative Tucson, a 5,800 square foot office that opened in August 2019.",
+            "sourceUrl": "https://www.onyxcreative.com/office/onyx-creative-tucson",
+            "image": null
+          },
+          {
+            "name": "25E Office Building",
+            "location": "Cleveland, OH",
+            "year": "Year not stated",
+            "summary": "Onyx Creative completed 25E Office Building, an 80,000 square foot four story office in Cleveland.",
+            "sourceUrl": "https://www.onyxcreative.com/office/25e-office-building",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "commercial": [
+            {
+              "name": "GEICO Office Building",
+              "location": "Tucson, AZ",
+              "year": "Year not stated",
+              "summary": "Onyx Creative completed the GEICO Office Building, a 200,272 square foot three level office building in Tucson.",
+              "sourceUrl": "https://www.onyxcreative.com/office/geico-office-building",
+              "image": null
+            },
+            {
+              "name": "Onyx Creative Tucson",
+              "location": "Tucson, AZ",
+              "year": "2019",
+              "summary": "Onyx Creative completed Onyx Creative Tucson, a 5,800 square foot office that opened in August 2019.",
+              "sourceUrl": "https://www.onyxcreative.com/office/onyx-creative-tucson",
+              "image": null
+            },
+            {
+              "name": "25E Office Building",
+              "location": "Cleveland, OH",
+              "year": "Year not stated",
+              "summary": "Onyx Creative completed 25E Office Building, an 80,000 square foot four story office in Cleveland.",
+              "sourceUrl": "https://www.onyxcreative.com/office/25e-office-building",
+              "image": null
+            }
+          ],
+          "interior-design": [
+            {
+              "name": "University of Arizona Campus Store",
+              "location": "Tucson, AZ",
+              "year": "Year not stated",
+              "summary": "Onyx Creative completed the University of Arizona Campus Store redesign, a 34,000 square foot retail interior on the Tucson campus.",
+              "sourceUrl": "https://www.onyxcreative.com/education/university-of-arizona-campus-store",
+              "image": null
+            },
+            {
+              "name": "Codeverse",
+              "location": "Naperville, IL",
+              "year": "Year not stated",
+              "summary": "Onyx Creative completed Codeverse, a 2,800 square foot coding studio interior in Naperville.",
+              "sourceUrl": "https://www.onyxcreative.com/education/codeverse",
+              "image": null
+            }
+          ],
+          "healthcare": [
+            {
+              "name": "Just Smile",
+              "location": "Tucson, AZ",
+              "year": "Year not stated",
+              "summary": "Onyx Creative completed Just Smile, a 6,697 square foot orthodontics building in Tucson.",
+              "sourceUrl": "https://www.onyxcreative.com/medical/just-smile",
+              "image": null
+            },
+            {
+              "name": "Palisades CC Medical Office Building",
+              "location": "Oro Valley, AZ",
+              "year": "Year not stated",
+              "summary": "Onyx Creative completed Palisades CC Medical Office Building in Oro Valley.",
+              "sourceUrl": "https://www.onyxcreative.com/medical/medical-office-building",
+              "image": null
+            },
+            {
+              "name": "GWHC Medical Office",
+              "location": "Columbus, OH",
+              "year": "Year not stated",
+              "summary": "Onyx Creative completed GWHC Medical Office, a 52,000 square foot adaptive reuse clinic in Columbus.",
+              "sourceUrl": "https://www.onyxcreative.com/medical/gwhc-medical-office",
+              "image": null
+            }
+          ],
+          "education-civic": [
+            {
+              "name": "University of Arizona Campus Store",
+              "location": "Tucson, AZ",
+              "year": "Year not stated",
+              "summary": "Onyx Creative completed the University of Arizona Campus Store redesign, a 34,000 square foot retail interior on the Tucson campus.",
+              "sourceUrl": "https://www.onyxcreative.com/education/university-of-arizona-campus-store",
+              "image": null
+            },
+            {
+              "name": "Hebrew Academy",
+              "location": "Cleveland, OH",
+              "year": "2021",
+              "summary": "Onyx Creative completed Hebrew Academy, a 100,000 square foot addition finished in late 2021.",
+              "sourceUrl": "https://www.onyxcreative.com/education/hebrew-academy",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "glhn-architects-engineers",
+      "name": "GLHN Architects and Engineers",
+      "website": "https://glhn.com/",
+      "summary": "GLHN Architects and Engineers completed the SunTran Administration and Bus Maintenance Facility and the University of Arizona Facilities Management building.",
+      "office": "2939 E Broadway Blvd, Tucson, AZ 85716",
+      "officeSourceUrl": "https://glhn.com/contact/",
+      "locality": "Tucson",
+      "postalCode": "85716",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "GLHN Architects and Engineers completed the SunTran Administration and Bus Maintenance Facility and the University of Arizona Facilities Management building.",
+        "about": "GLHN Architects and Engineers keeps a Tucson office at 2939 E Broadway Blvd, Tucson, AZ 85716.",
+        "style": "GLHN Architects and Engineers completed the SunTran Administration and Bus Maintenance Facility for the City of Tucson.",
+        "services": [
+          "Architecture",
+          "Engineering",
+          "Commercial",
+          "Healthcare",
+          "Education and civic"
+        ],
+        "sourceUrl": "https://glhn.com/contact/",
+        "homepageScreenshot": {
+          "src": "/directory/tucson-arizona-glhn-architects-engineers.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "SunTran Administration and Bus Maintenance Facility",
+            "location": "Tucson, AZ",
+            "year": "Year not stated",
+            "summary": "GLHN Architects and Engineers completed the SunTran Administration and Bus Maintenance Facility for the City of Tucson.",
+            "sourceUrl": "https://glhn.com/portfolio/suntran-bus-maintenance-facility/",
+            "image": null
+          },
+          {
+            "name": "Facilities Management Facility Relocation and Consolidation",
+            "location": "Tucson, AZ",
+            "year": "Year not stated",
+            "summary": "GLHN Architects and Engineers completed the University of Arizona Facilities Management building, a three story, 68,000 gross square foot structure.",
+            "sourceUrl": "https://glhn.com/portfolio/facilities-management-facility-relocation-and-consolidation/",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "commercial": [
+            {
+              "name": "SunTran Administration and Bus Maintenance Facility",
+              "location": "Tucson, AZ",
+              "year": "Year not stated",
+              "summary": "GLHN Architects and Engineers completed the SunTran Administration and Bus Maintenance Facility for the City of Tucson.",
+              "sourceUrl": "https://glhn.com/portfolio/suntran-bus-maintenance-facility/",
+              "image": null
+            },
+            {
+              "name": "Facilities Management Facility Relocation and Consolidation",
+              "location": "Tucson, AZ",
+              "year": "Year not stated",
+              "summary": "GLHN Architects and Engineers completed the University of Arizona Facilities Management building, a three story, 68,000 gross square foot structure.",
+              "sourceUrl": "https://glhn.com/portfolio/facilities-management-facility-relocation-and-consolidation/",
+              "image": null
+            }
+          ],
+          "healthcare": [
+            {
+              "name": "Health Sciences Building 201 First Floor Medical Imaging Improvements",
+              "location": "Tucson, AZ",
+              "year": "Year not stated",
+              "summary": "GLHN Architects and Engineers completed Health Sciences Building 201 First Floor Medical Imaging Improvements, a renovation of about 21,000 square feet.",
+              "sourceUrl": "https://glhn.com/portfolio/201-first-floor/",
+              "image": null
+            },
+            {
+              "name": "Center for Sleep, Circadian and Neurosciences Research Facility",
+              "location": "Tucson, AZ",
+              "year": "Year not stated",
+              "summary": "GLHN Architects and Engineers completed the Center for Sleep, Circadian and Neurosciences Research Facility at the University of Arizona.",
+              "sourceUrl": "https://glhn.com/portfolio/center-for-sleep-research-facility/",
+              "image": null
+            },
+            {
+              "name": "College of Pharmacy Addition and Renovation",
+              "location": "Tucson, AZ",
+              "year": "Year not stated",
+              "summary": "GLHN Architects and Engineers completed the College of Pharmacy Addition and Renovation at the University of Arizona, serving as architect.",
+              "sourceUrl": "https://glhn.com/portfolio/college-of-pharmacy-addition-and-renovation/",
+              "image": null
+            }
+          ],
+          "education-civic": [
+            {
+              "name": "Environment and Natural Resources 2 Building",
+              "location": "Tucson, AZ",
+              "year": "Year not stated",
+              "summary": "GLHN Architects and Engineers completed the Environment and Natural Resources 2 Building at the University of Arizona.",
+              "sourceUrl": "https://glhn.com/portfolio/university-of-arizona-environment-and-natural-resources-2/",
+              "image": null
+            },
+            {
+              "name": "College of Pharmacy Addition and Renovation",
+              "location": "Tucson, AZ",
+              "year": "Year not stated",
+              "summary": "GLHN Architects and Engineers completed the College of Pharmacy Addition and Renovation at the University of Arizona, serving as architect.",
+              "sourceUrl": "https://glhn.com/portfolio/college-of-pharmacy-addition-and-renovation/",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "interiors-in-design",
+      "name": "Interiors In Design LLC",
+      "website": "https://indesignaz.com/",
+      "summary": "Interiors In Design completed Lapan Residence, Sumlin Residence, and Ronald McDonald House Sibling Center.",
+      "office": "1525 S 4th Ave, Tucson, AZ 85713",
+      "officeSourceUrl": "https://indesignaz.com/contact/",
+      "locality": "Tucson",
+      "postalCode": "85713",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "Interiors In Design completed Lapan Residence, Sumlin Residence, and Ronald McDonald House Sibling Center.",
+        "about": "Interiors In Design keeps an office at 1525 S 4th Ave, Tucson, AZ 85713.",
+        "style": "Interiors In Design completed Ronald McDonald House Sibling Center.",
+        "services": [
+          "Interior design",
+          "Residential interiors",
+          "Healthcare interiors"
+        ],
+        "sourceUrl": "https://indesignaz.com/contact/",
+        "homepageScreenshot": {
+          "src": "/directory/tucson-arizona-interiors-in-design.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Lapan Residence",
+            "location": "Tucson, AZ",
+            "year": "Year not stated",
+            "summary": "Interiors In Design completed Lapan Residence.",
+            "sourceUrl": "https://indesignaz.com/residential-design/lapan-residence/",
+            "image": null
+          },
+          {
+            "name": "Sumlin Residence",
+            "location": "Tucson, AZ",
+            "year": "Year not stated",
+            "summary": "Interiors In Design completed Sumlin Residence.",
+            "sourceUrl": "https://indesignaz.com/residential-design/sumlin-residence/",
+            "image": null
+          },
+          {
+            "name": "Ronald McDonald House Sibling Center",
+            "location": "Tucson, AZ",
+            "year": "Year not stated",
+            "summary": "Interiors In Design completed Ronald McDonald House Sibling Center.",
+            "sourceUrl": "https://indesignaz.com/commercial-design/ronald-mcdonald-house-sibling-center/",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "interior-design": [
+            {
+              "name": "Lapan Residence",
+              "location": "Tucson, AZ",
+              "year": "Year not stated",
+              "summary": "Interiors In Design completed Lapan Residence.",
+              "sourceUrl": "https://indesignaz.com/residential-design/lapan-residence/",
+              "image": null
+            },
+            {
+              "name": "Sumlin Residence",
+              "location": "Tucson, AZ",
+              "year": "Year not stated",
+              "summary": "Interiors In Design completed Sumlin Residence.",
+              "sourceUrl": "https://indesignaz.com/residential-design/sumlin-residence/",
+              "image": null
+            },
+            {
+              "name": "Ronald McDonald House Sibling Center",
+              "location": "Tucson, AZ",
+              "year": "Year not stated",
+              "summary": "Interiors In Design completed Ronald McDonald House Sibling Center.",
+              "sourceUrl": "https://indesignaz.com/commercial-design/ronald-mcdonald-house-sibling-center/",
+              "image": null
+            }
+          ],
+          "healthcare": [
+            {
+              "name": "Ronald McDonald Family Room, Tucson Medical Center",
+              "location": "Tucson, AZ",
+              "year": "Year not stated",
+              "summary": "Interiors In Design completed Ronald McDonald Family Room at Tucson Medical Center.",
+              "sourceUrl": "https://indesignaz.com/commercial-design/ronald-mcdonald-family-room-tucson-medical-center/",
+              "image": null
+            },
+            {
+              "name": "Children's Clinics",
+              "location": "Tucson, AZ",
+              "year": "Year not stated",
+              "summary": "Interiors In Design completed Children's Clinics.",
+              "sourceUrl": "https://indesignaz.com/commercial-design/childrens-clinics/",
+              "image": null
+            },
+            {
+              "name": "Ronald McDonald Family Room, Banner Hospital",
+              "location": "Tucson, AZ",
+              "year": "Year not stated",
+              "summary": "Interiors In Design completed Ronald McDonald Family Room at Banner Hospital.",
+              "sourceUrl": "https://indesignaz.com/commercial-design/banner-ronald-mcdonald-house-family-room/",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "lidda-design",
+      "name": "Lidda Design",
+      "website": "https://liddadesign.com/",
+      "summary": "Lidda Design completed Hacienda Del Rey, Historic Bungalow, and Catalina.",
+      "office": "803 E. Helen St., Tucson, AZ 85719",
+      "officeSourceUrl": "https://liddadesign.com/contact/",
+      "locality": "Tucson",
+      "postalCode": "85719",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "Lidda Design completed Hacienda Del Rey, Historic Bungalow, and Catalina.",
+        "about": "Lidda Design keeps an office at 803 E. Helen St., Tucson, AZ 85719.",
+        "style": "Lidda Design completed Historic Bungalow.",
+        "services": [
+          "Interior design",
+          "Residential interiors"
+        ],
+        "sourceUrl": "https://liddadesign.com/contact/",
+        "homepageScreenshot": {
+          "src": "/directory/tucson-arizona-lidda-design.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Hacienda Del Rey",
+            "location": "Tucson, AZ",
+            "year": "Year not stated",
+            "summary": "Lidda Design completed Hacienda Del Rey.",
+            "sourceUrl": "https://liddadesign.com/portfolio/hacienda-del-rey/",
+            "image": null
+          },
+          {
+            "name": "Historic Bungalow",
+            "location": "Tucson, AZ",
+            "year": "Year not stated",
+            "summary": "Lidda Design completed Historic Bungalow.",
+            "sourceUrl": "https://liddadesign.com/portfolio/historic-bungalow/",
+            "image": null
+          },
+          {
+            "name": "Catalina",
+            "location": "Tucson, AZ",
+            "year": "Year not stated",
+            "summary": "Lidda Design completed Catalina.",
+            "sourceUrl": "https://liddadesign.com/portfolio/catalina/",
+            "image": null
+          }
+        ]
+      }
+    },
+    {
+      "slug": "designlines",
+      "name": "Designlines",
+      "website": "https://designlinesaz.com/",
+      "summary": "Designlines completed Desert Wind Circle, West Ina Home, and Mystic Canyon Modern.",
+      "office": "2080 N. Craycroft Rd., Tucson, AZ 85712",
+      "officeSourceUrl": "https://designlinesaz.com/contact-us/",
+      "locality": "Tucson",
+      "postalCode": "85712",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "Designlines completed Desert Wind Circle, West Ina Home, and Mystic Canyon Modern.",
+        "about": "Designlines keeps an office at 2080 N. Craycroft Rd., Tucson, AZ 85712.",
+        "style": "Designlines completed Desert Wind Circle. The remodel uses natural wood, stone, and tile in an open plan.",
+        "services": [
+          "Interior design",
+          "Residential interiors"
+        ],
+        "sourceUrl": "https://designlinesaz.com/contact-us/",
+        "homepageScreenshot": {
+          "src": "/directory/tucson-arizona-designlines.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Desert Wind Circle",
+            "location": "Tucson, AZ",
+            "year": "Year not stated",
+            "summary": "Designlines completed Desert Wind Circle, a remodel with natural wood, stone, and tile.",
+            "sourceUrl": "https://designlinesaz.com/portfolio/desert-wind-circle/",
+            "image": null
+          },
+          {
+            "name": "West Ina Home",
+            "location": "Tucson, AZ",
+            "year": "Year not stated",
+            "summary": "Designlines completed West Ina Home, an interior with custom cornice boxes and a painted fireplace.",
+            "sourceUrl": "https://designlinesaz.com/portfolio/west-ina-home/",
+            "image": null
+          },
+          {
+            "name": "Mystic Canyon Modern",
+            "location": "Tucson, AZ",
+            "year": "Year not stated",
+            "summary": "Designlines completed Mystic Canyon Modern, an interior with white marble floors and dark cabinetry.",
+            "sourceUrl": "https://designlinesaz.com/portfolio/mystic-canyon-modern/",
+            "image": null
+          }
+        ]
+      }
+    },
+    {
+      "slug": "dorado-designs",
+      "name": "Dorado Designs",
+      "website": "https://doradodesigns.com/",
+      "summary": "Dorado Designs completed Catalina Overlook, Joesler Rebirth, and Desert Jewel.",
+      "office": "8454 N. Oracle Road, Oro Valley, AZ 85704",
+      "officeSourceUrl": "https://doradodesigns.com/contact/",
+      "locality": "Oro Valley",
+      "postalCode": "85704",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "Dorado Designs completed Catalina Overlook, Joesler Rebirth, and Desert Jewel.",
+        "about": "Dorado Designs keeps an office at 8454 N. Oracle Road, Oro Valley, AZ 85704.",
+        "style": "Dorado Designs completed Joesler Rebirth, an interior design and remodeling project in the Catalina Foothills.",
+        "services": [
+          "Interior design",
+          "Remodeling"
+        ],
+        "sourceUrl": "https://doradodesigns.com/contact/",
+        "homepageScreenshot": {
+          "src": "/directory/tucson-arizona-dorado-designs.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Catalina Overlook",
+            "location": "Oro Valley, AZ",
+            "year": "Year not stated",
+            "summary": "Dorado Designs completed Catalina Overlook.",
+            "sourceUrl": "https://doradodesigns.com/portfolio/catalina-overlook/",
+            "image": null
+          },
+          {
+            "name": "Joesler Rebirth",
+            "location": "Tucson, AZ",
+            "year": "Year not stated",
+            "summary": "Dorado Designs completed Joesler Rebirth, an interior design and remodeling project in the Catalina Foothills.",
+            "sourceUrl": "https://doradodesigns.com/portfolio/joesler-rebirth/",
+            "image": null
+          },
+          {
+            "name": "Desert Jewel",
+            "location": "Tucson, AZ",
+            "year": "Year not stated",
+            "summary": "Dorado Designs completed Desert Jewel.",
+            "sourceUrl": "https://doradodesigns.com/portfolio/desert-jewel/",
+            "image": null
+          }
+        ]
+      }
+    },
+    {
+      "slug": "linda-robinson-design-associates",
+      "name": "Linda Robinson Design Associates",
+      "website": "https://www.lindarobinsondesign.com/",
+      "summary": "Linda Robinson Design Associates completed Tribal Spirit House, Primitive Ranch Remodel, and Old Adobe Ruins.",
+      "office": "610 South Park Avenue, Tucson, AZ 85719",
+      "officeSourceUrl": "https://www.lindarobinsondesign.com/portfolio/tribal-spirit-house",
+      "locality": "Tucson",
+      "postalCode": "85719",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "Linda Robinson Design Associates completed Tribal Spirit House, Primitive Ranch Remodel, and Old Adobe Ruins.",
+        "about": "Linda Robinson Design Associates keeps an office at 610 South Park Avenue, Tucson, AZ 85719.",
+        "style": "Linda Robinson Design Associates completed Primitive Ranch Remodel. The mud adobe ranch house uses natural materials, antique doors, and reclaimed wood ceilings.",
+        "services": [
+          "Interior design",
+          "Residential interiors"
+        ],
+        "sourceUrl": "https://www.lindarobinsondesign.com/portfolio/tribal-spirit-house",
+        "homepageScreenshot": {
+          "src": "/directory/tucson-arizona-linda-robinson-design-associates.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Tribal Spirit House",
+            "location": "Tucson, AZ",
+            "year": "Year not stated",
+            "summary": "Linda Robinson Design Associates completed Tribal Spirit House, a furnishings update of an Alan Tafoya house.",
+            "sourceUrl": "https://www.lindarobinsondesign.com/portfolio/tribal-spirit-house",
+            "image": null
+          },
+          {
+            "name": "Primitive Ranch Remodel",
+            "location": "Tucson, AZ",
+            "year": "Year not stated",
+            "summary": "Linda Robinson Design Associates completed Primitive Ranch Remodel, a mud adobe ranch house in the Tortolita Mountains.",
+            "sourceUrl": "https://www.lindarobinsondesign.com/portfolio/primitive-ranch-remodel",
+            "image": null
+          },
+          {
+            "name": "Old Adobe Ruins",
+            "location": "Tucson, AZ",
+            "year": "Year not stated",
+            "summary": "Linda Robinson Design Associates completed Old Adobe Ruins, a horse property ranch house designed, built, and furnished by Linda Robinson Design Associates.",
+            "sourceUrl": "https://www.lindarobinsondesign.com/portfolio/old-adobe-ruins",
+            "image": null
+          }
+        ]
+      }
+    },
+    {
+      "slug": "cdg-architects",
+      "name": "CDG Architects",
+      "website": "https://cdg-architects.com/",
+      "summary": "CDG Architects completed El Rio Community Health Center El Pueblo Clinic, El Rio Community Health Center Southeast Clinic, and Desert Cardiology of Tucson.",
+      "office": "1 E. Broadway #708, Tucson, AZ 85701",
+      "officeSourceUrl": "https://cdg-architects.com/",
       "locality": "Tucson",
       "postalCode": "85701",
       "registration": "Architect registration: Not verified.",
       "registrationStatus": "unverified",
       "licenseNumber": null,
-      "checked": "29 December 2026"
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "CDG Architects completed El Rio Community Health Center El Pueblo Clinic, El Rio Community Health Center Southeast Clinic, and Desert Cardiology of Tucson.",
+        "about": "CDG Architects keeps an office at 1 E. Broadway #708, Tucson, AZ 85701.",
+        "style": "CDG Architects completed El Rio Community Health Center El Pueblo Clinic. The 27,000 square foot clinic opened in August 2009.",
+        "services": [
+          "Architecture",
+          "Healthcare"
+        ],
+        "sourceUrl": "https://cdg-architects.com/",
+        "homepageScreenshot": {
+          "src": "/directory/tucson-arizona-cdg-architects.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "El Rio Community Health Center El Pueblo Clinic",
+            "location": "Tucson, AZ",
+            "year": "2009",
+            "summary": "CDG Architects completed El Rio Community Health Center El Pueblo Clinic, a 27,000 square foot LEED Gold clinic finished in August 2009.",
+            "sourceUrl": "https://cdg-architects.com/health/elrio-ep.html",
+            "image": null
+          },
+          {
+            "name": "El Rio Community Health Center Southeast Clinic",
+            "location": "Tucson, AZ",
+            "year": "2009",
+            "summary": "CDG Architects completed El Rio Community Health Center Southeast Clinic, a 14,000 square foot LEED Silver clinic finished in August 2009.",
+            "sourceUrl": "https://cdg-architects.com/health/elrio-se.html",
+            "image": null
+          },
+          {
+            "name": "Desert Cardiology of Tucson",
+            "location": "Tucson, AZ",
+            "year": "1995",
+            "summary": "CDG Architects completed Desert Cardiology of Tucson, a 35,300 square foot cardiology facility finished in May 1995.",
+            "sourceUrl": "https://cdg-architects.com/health/card.html",
+            "image": null
+          }
+        ]
+      }
+    },
+    {
+      "slug": "jsra-architects",
+      "name": "JSRa Architects",
+      "website": "https://jsra.com/",
+      "summary": "JSRa Architects completed Winslow Indian Health Care Center, Tuba City Medical Office Building, and Red Tail Hawk Health Center.",
+      "office": "5210 E. Williams Circle, Tucson, AZ 85711",
+      "officeSourceUrl": "https://jsra.com/",
+      "locality": "Tucson",
+      "postalCode": "85711",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "JSRa Architects completed Winslow Indian Health Care Center, Tuba City Medical Office Building, and Red Tail Hawk Health Center.",
+        "about": "JSRa Architects keeps an office at 5210 E. Williams Circle, Tucson, AZ 85711.",
+        "style": "JSRa Architects completed Tuba City Medical Office Building. The completed 33,000 square foot facility uses enhanced modular construction.",
+        "services": [
+          "Architecture",
+          "Healthcare"
+        ],
+        "sourceUrl": "https://jsra.com/",
+        "homepageScreenshot": {
+          "src": "/directory/tucson-arizona-jsra-architects.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Winslow Indian Health Care Center",
+            "location": "Winslow, AZ",
+            "year": "Year not stated",
+            "summary": "JSRa Architects completed Winslow Indian Health Care Center, a 35,500 square foot medical office building in Winslow.",
+            "sourceUrl": "https://www.jsra.com/index.php/projectsblog/23-wihcc",
+            "image": null
+          },
+          {
+            "name": "Tuba City Medical Office Building",
+            "location": "Tuba City, AZ",
+            "year": "Year not stated",
+            "summary": "JSRa Architects completed Tuba City Medical Office Building, a 33,000 square foot primary care building.",
+            "sourceUrl": "https://www.jsra.com/index.php/projectsblog/22-tuba-mob",
+            "image": null
+          },
+          {
+            "name": "Red Tail Hawk Health Center",
+            "location": "Chandler, AZ",
+            "year": "Year not stated",
+            "summary": "JSRa Architects completed Red Tail Hawk Health Center, a 139,500 square foot ambulatory care center in Chandler.",
+            "sourceUrl": "https://www.jsra.com/projectsblog/20-seacc",
+            "image": null
+          }
+        ]
+      }
+    },
+    {
+      "slug": "shive-hattery",
+      "name": "Shive-Hattery",
+      "website": "https://www.shive-hattery.com/",
+      "summary": "Shive-Hattery completed the JTED Innovation Learning Center at the Bridges, City of Tucson Fire Central Headquarters and Fire Station No. 1, and City of Tucson Westside Police Service Center.",
+      "office": "4330 N Campbell Ave, Suite 268, Tucson, AZ 85718",
+      "officeSourceUrl": "https://www.shive-hattery.com/locations/",
+      "locality": "Tucson",
+      "postalCode": "85718",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "National",
+        "hook": "Shive-Hattery completed the JTED Innovation Learning Center at the Bridges, City of Tucson Fire Central Headquarters and Fire Station No. 1, and City of Tucson Westside Police Service Center.",
+        "about": "Shive-Hattery keeps a Tucson office at 4330 N Campbell Ave, Suite 268, Tucson, AZ 85718.",
+        "style": "Shive-Hattery completed the JTED Innovation Learning Center at the Bridges. The 50,000 square foot building holds labs, classrooms, and shared learning spaces.",
+        "services": [
+          "Architecture",
+          "Engineering",
+          "Education and civic"
+        ],
+        "sourceUrl": "https://www.shive-hattery.com/locations/",
+        "homepageScreenshot": {
+          "src": "/directory/tucson-arizona-shive-hattery.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "JTED Innovation Learning Center at the Bridges",
+            "location": "Tucson, AZ",
+            "year": "Year not stated",
+            "summary": "Shive-Hattery completed the JTED Innovation Learning Center at the Bridges, a 50,000 square foot career and technical education building in Tucson.",
+            "sourceUrl": "https://www.shive-hattery.com/projects/jted-innovation-learning-center-at-the-bridges/",
+            "image": null
+          },
+          {
+            "name": "City of Tucson Fire Central Headquarters and Fire Station No. 1",
+            "location": "Tucson, AZ",
+            "year": "Year not stated",
+            "summary": "Shive-Hattery completed City of Tucson Fire Central Headquarters and Fire Station No. 1, a 70,000 square foot LEED Gold civic building in Barrio Viejo.",
+            "sourceUrl": "https://www.shive-hattery.com/projects/city-of-tucson-fire-central-headquarters-and-fire-station-no-1/",
+            "image": null
+          },
+          {
+            "name": "City of Tucson Westside Police Service Center",
+            "location": "Tucson, AZ",
+            "year": "Year not stated",
+            "summary": "Shive-Hattery completed City of Tucson Westside Police Service Center, an adaptive reuse of a commercial building on Miracle Mile.",
+            "sourceUrl": "https://www.shive-hattery.com/projects/city-of-tucson-westside-police-service-center/",
+            "image": null
+          }
+        ]
+      }
+    },
+    {
+      "slug": "dlr-group",
+      "name": "DLR Group",
+      "website": "https://www.dlrgroup.com/",
+      "summary": "DLR Group completed Marana Vista Academy, Canyon View High School, and Phoenix Union HSD Metro Tech High School Renovations.",
+      "office": "177 North Church Ave., Ste. 755, Tucson, AZ 85701",
+      "officeSourceUrl": "https://www.dlrgroup.com/office-location/tucson/",
+      "locality": "Tucson",
+      "postalCode": "85701",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "National",
+        "hook": "DLR Group completed Marana Vista Academy, Canyon View High School, and Phoenix Union HSD Metro Tech High School Renovations.",
+        "about": "DLR Group keeps a Tucson office at 177 North Church Ave., Ste. 755, Tucson, AZ 85701.",
+        "style": "DLR Group completed Marana Vista Academy. The project reused a vacant urgent care building as a high school and career and technical education campus.",
+        "services": [
+          "Architecture",
+          "Education and civic",
+          "Healthcare"
+        ],
+        "sourceUrl": "https://www.dlrgroup.com/office-location/tucson/",
+        "homepageScreenshot": {
+          "src": "/directory/tucson-arizona-dlr-group.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Copper Queen Community Hospital",
+            "location": "Bisbee, AZ",
+            "year": "Year not stated",
+            "summary": "DLR Group completed Copper Queen Community Hospital, a 12,000 square foot expansion and renovation in Bisbee.",
+            "sourceUrl": "https://www.dlrgroup.com/work/copper-queen-community-hospital/",
+            "image": null
+          },
+          {
+            "name": "Salt River Pima-Maricopa Indian Community Journey to Recovery Residential Treatment Campus",
+            "location": "Scottsdale, AZ",
+            "year": "Year not stated",
+            "summary": "DLR Group completed the Journey to Recovery Residential Treatment Campus, a 44,800 square foot recovery facility in Scottsdale.",
+            "sourceUrl": "https://www.dlrgroup.com/work/journey-recovery-treatment-campus/",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "healthcare": [
+            {
+              "name": "Copper Queen Community Hospital",
+              "location": "Bisbee, AZ",
+              "year": "Year not stated",
+              "summary": "DLR Group completed Copper Queen Community Hospital, a 12,000 square foot expansion and renovation in Bisbee.",
+              "sourceUrl": "https://www.dlrgroup.com/work/copper-queen-community-hospital/",
+              "image": null
+            },
+            {
+              "name": "Salt River Pima-Maricopa Indian Community Journey to Recovery Residential Treatment Campus",
+              "location": "Scottsdale, AZ",
+              "year": "Year not stated",
+              "summary": "DLR Group completed the Journey to Recovery Residential Treatment Campus, a 44,800 square foot recovery facility in Scottsdale.",
+              "sourceUrl": "https://www.dlrgroup.com/work/journey-recovery-treatment-campus/",
+              "image": null
+            }
+          ],
+          "education-civic": [
+            {
+              "name": "Marana Vista Academy",
+              "location": "Marana, AZ",
+              "year": "Year not stated",
+              "summary": "DLR Group completed Marana Vista Academy, a 35,000 square foot adaptive reuse of a vacant urgent care building into a high school.",
+              "sourceUrl": "https://www.dlrgroup.com/work/marana-vista-academy/",
+              "image": null
+            },
+            {
+              "name": "Canyon View High School",
+              "location": "Waddell, AZ",
+              "year": "Year not stated",
+              "summary": "DLR Group completed Canyon View High School, a 237,000 square foot campus in Waddell.",
+              "sourceUrl": "https://www.dlrgroup.com/work/canyon-view-high-school/",
+              "image": null
+            },
+            {
+              "name": "Phoenix Union HSD Metro Tech High School Renovations",
+              "location": "Phoenix, AZ",
+              "year": "Year not stated",
+              "summary": "DLR Group completed Phoenix Union HSD Metro Tech High School Renovations, a 175,000 square foot campus renovation.",
+              "sourceUrl": "https://www.dlrgroup.com/work/phoenix-union-hsd-metro-tech-high-school-renovations/",
+              "image": null
+            }
+          ]
+        }
+      }
     }
   ],
   "categories": [
@@ -276,66 +2830,92 @@
       "title": "Best residential architects in Tucson, Arizona",
       "card": "Houses, apartments, and residential buildings.",
       "summary": "Recorded work includes Hansen Residence, DWC House, Cliff View, Tucson Mountain Retreat. A firm is listed only with a named completed project in this category.",
+      "intro": "This page lists firms with a recorded office and a named completed residential project. The work includes houses and residential buildings. Local and boutique firms are listed first, then national firms with a Tucson office.",
+      "methodology": "A firm is listed only with a street address on that homepage or another checked office record, and with two or three named completed residential projects on project pages. National firms stay on the list only when they publish a Tucson metro office. Boutique means a small Tucson metro office. Local means headquarters in the Tucson metro. The order is editorial, not a score. Registration is marked not verified. Project photographs are not shown.",
       "firms": [
         {
           "slug": "line-and-space",
-          "evidence": "Hansen Residence, a completed residential project.",
+          "evidence": "Hansen Residence, a completed project by Line and Space, LLC.",
           "projectName": "Hansen Residence",
           "projectUrl": "https://www.lineandspace.com/work/hansen-residence"
         },
         {
           "slug": "rob-paulus-architects",
-          "evidence": "DWC House, a completed residential project.",
+          "evidence": "DWC House, a completed project by Rob Paulus Architects.",
           "projectName": "DWC House",
           "projectUrl": "https://robpaulus.com/projects/dwc-house/"
         },
         {
           "slug": "soloway-designs",
-          "evidence": "Cliff View, a completed residential project.",
+          "evidence": "Cliff View, a completed project by Soloway Designs Architecture + Interiors.",
           "projectName": "Cliff View",
           "projectUrl": "https://soloway-designs.com/project/cliff-view-desert-modern/"
         },
         {
           "slug": "dust",
-          "evidence": "Tucson Mountain Retreat, a completed residential project.",
+          "evidence": "Tucson Mountain Retreat, a completed project by D U S T.",
           "projectName": "Tucson Mountain Retreat",
           "projectUrl": "https://dustarchitects.com/endeavors/tucson-mountain-retreat/"
         },
         {
           "slug": "eglin-bresler-architects",
-          "evidence": "Tucson Mountain Residence, a completed residential project.",
+          "evidence": "Tucson Mountain Residence, a completed project by Eglin + Bresler Architects, P.C..",
           "projectName": "Tucson Mountain Residence",
           "projectUrl": "https://eglinbresler.com/residential_project/tucson-mountain-residence/"
         },
         {
           "slug": "fors-architecture-interiors",
-          "evidence": "Barrio Home (Patterson Residence), a completed residential project.",
-          "projectName": "Barrio Home (Patterson Residence)",
+          "evidence": "Barrio Home, a completed project by FORS architecture + interiors.",
+          "projectName": "Barrio Home",
           "projectUrl": "https://www.forsarchitecture.com/patterson-residence"
         },
         {
           "slug": "studio-rick-joy",
-          "evidence": "Tucson Mountain House, a completed residential project.",
+          "evidence": "Tucson Mountain House, a completed project by Studio Rick Joy.",
           "projectName": "Tucson Mountain House",
           "projectUrl": "https://studiorickjoy.com/work/tucson-mountain-house/"
         },
         {
           "slug": "robinette-architects",
-          "evidence": "Tucson Hacienda, a completed residential project.",
+          "evidence": "Tucson Hacienda, a completed project by Robinette Architects, Inc..",
           "projectName": "Tucson Hacienda",
           "projectUrl": "https://robinettearchitect.com/project/0525-tucson-hacienda/"
         },
         {
           "slug": "lanning-architecture",
-          "evidence": "Armory Park Residence, a completed residential project.",
-          "projectName": "Armory Park Residence",
-          "projectUrl": "https://www.lanningarchitecture.com/single-family-residences"
+          "evidence": "Mendez Residence, a completed project by Lanning Architecture.",
+          "projectName": "Mendez Residence",
+          "projectUrl": "https://www.lanningarchitecture.com/mendez-residence"
         },
         {
           "slug": "david-e-shambach-architects",
-          "evidence": "Jewel Box House, a completed residential project.",
+          "evidence": "Jewel Box House, a completed project by David E. Shambach Architects.",
           "projectName": "Jewel Box House",
           "projectUrl": "https://shambach.com/jewel-box-gallery"
+        },
+        {
+          "slug": "seaver-franks-architects",
+          "evidence": "Saguaro Ranch Residence, a completed project by Seaver Franks Architects.",
+          "projectName": "Saguaro Ranch Residence",
+          "projectUrl": "https://seaverfranks.com/portfolio/saguaro-ranch/"
+        },
+        {
+          "slug": "repp-mclain",
+          "evidence": "Ventana House, a completed project by Repp + McLain.",
+          "projectName": "Ventana House",
+          "projectUrl": "https://reppmclain.com/project/ventana-house/"
+        },
+        {
+          "slug": "ibarra-rosano",
+          "evidence": "Levin Residence, a completed project by Ibarra Rosano Design Architects.",
+          "projectName": "Levin Residence",
+          "projectUrl": "https://www.ibarrarosano.com/levin-residence"
+        },
+        {
+          "slug": "kevin-b-howard-architects",
+          "evidence": "Sentinel House, a completed project by Kevin B Howard Architects.",
+          "projectName": "Sentinel House",
+          "projectUrl": "https://www.kbharchitect.com/works/sentinel-house/"
         }
       ]
     },
@@ -344,61 +2924,87 @@
       "crumb": "Commercial",
       "title": "Best commercial architects in Tucson, Arizona",
       "card": "Offices, hotels, shops, and workplace buildings.",
-      "summary": "Recorded work includes AC Hotel Tucson, 990 Office, Office (Oechsner Correa), Alliance Bank, Williams Centre. A firm is listed only with a named completed project in this category.",
+      "summary": "Recorded work includes AC Hotel Tucson, 990 Office, Office, Alliance Bank, Williams Centre. A firm is listed only with a named completed project in this category.",
+      "intro": "This page lists firms with a recorded office and a named completed commercial project. The work includes offices, hotels, shops, and workplace buildings. Local and boutique firms are listed first, then national firms with a Tucson office.",
+      "methodology": "A firm is listed only with a street address on that homepage or another checked office record, and with two or three named completed commercial projects on project pages. National firms stay on the list only when they publish a Tucson metro office. Boutique means a small Tucson metro office. Local means headquarters in the Tucson metro. The order is editorial, not a score. Registration is marked not verified. Project photographs are not shown.",
       "firms": [
         {
           "slug": "swaim-associates",
-          "evidence": "AC Hotel Tucson, a completed commercial project.",
+          "evidence": "AC Hotel Tucson, a completed project by Swaim Associates Architects.",
           "projectName": "AC Hotel Tucson",
           "projectUrl": "https://swaimaia.com/portfolio/ac-hotel-tucson/"
         },
         {
           "slug": "rob-paulus-architects",
-          "evidence": "990 Office, a completed commercial project.",
+          "evidence": "990 Office, a completed project by Rob Paulus Architects.",
           "projectName": "990 Office",
           "projectUrl": "https://robpaulus.com/projects/990-office/"
         },
         {
           "slug": "soloway-designs",
-          "evidence": "Office (Oechsner Correa), a completed commercial project.",
-          "projectName": "Office (Oechsner Correa)",
+          "evidence": "Office, a completed project by Soloway Designs Architecture + Interiors.",
+          "projectName": "Office",
           "projectUrl": "https://soloway-designs.com/project/office/"
         },
         {
           "slug": "eglin-bresler-architects",
-          "evidence": "Alliance Bank, Williams Centre, a completed commercial project.",
+          "evidence": "Alliance Bank, Williams Centre, a completed project by Eglin + Bresler Architects, P.C..",
           "projectName": "Alliance Bank, Williams Centre",
           "projectUrl": "https://eglinbresler.com/commerical_project/alliance-bank-williams-center/"
         },
         {
           "slug": "fors-architecture-interiors",
-          "evidence": "Connect Coworking, a completed commercial project.",
+          "evidence": "Connect Coworking, a completed project by FORS architecture + interiors.",
           "projectName": "Connect Coworking",
           "projectUrl": "https://www.forsarchitecture.com/connect-coworking"
         },
         {
           "slug": "david-e-shambach-architects",
-          "evidence": "1202 Studios, a completed commercial project.",
+          "evidence": "1202 Studios, a completed project by David E. Shambach Architects.",
           "projectName": "1202 Studios",
           "projectUrl": "https://shambach.com/1202-gallery"
         },
         {
           "slug": "sears-gerbo-architecture",
-          "evidence": "AAA Arizona Regional Call Center, a completed commercial project.",
+          "evidence": "AAA Arizona Regional Call Center, a completed project by Sears Gerbo Architecture.",
           "projectName": "AAA Arizona Regional Call Center",
           "projectUrl": "https://searsgerboarch.com/project/aaa-arizona-regional-call-center/"
         },
         {
           "slug": "within-studio",
-          "evidence": "AAA Call Center, University of Arizona Tech Park, a completed commercial project.",
-          "projectName": "AAA Call Center, University of Arizona Tech Park",
-          "projectUrl": "https://www.withinstudio.com/corporate"
+          "evidence": "AAA Call Center, a completed project by Within Studio.",
+          "projectName": "AAA Call Center",
+          "projectUrl": "https://www.withinstudio.com/corporate/aaa-call-center"
         },
         {
-          "slug": "bws-architects",
-          "evidence": "RC Lurie Tucson Office, a completed office in Tucson.",
-          "projectName": "RC Lurie Tucson Office",
-          "projectUrl": "https://www.bwsarchitects.com/commercial-office"
+          "slug": "seaver-franks-architects",
+          "evidence": "North Italia, a completed project by Seaver Franks Architects.",
+          "projectName": "North Italia",
+          "projectUrl": "https://seaverfranks.com/portfolio/north-italia/"
+        },
+        {
+          "slug": "repp-mclain",
+          "evidence": "Repp + McLain Office, a completed project by Repp + McLain.",
+          "projectName": "Repp + McLain Office",
+          "projectUrl": "https://reppmclain.com/project/repp-mclain-office-tucson-arizona/"
+        },
+        {
+          "slug": "glhn-architects-engineers",
+          "evidence": "SunTran Administration and Bus Maintenance Facility, a completed project by GLHN Architects and Engineers.",
+          "projectName": "SunTran Administration and Bus Maintenance Facility",
+          "projectUrl": "https://glhn.com/portfolio/suntran-bus-maintenance-facility/"
+        },
+        {
+          "slug": "line-and-space",
+          "evidence": "C-Fu Fine Asian Restaurant, a completed project by Line and Space, LLC.",
+          "projectName": "C-Fu Fine Asian Restaurant",
+          "projectUrl": "https://www.lineandspace.com/work/c-fu-fine-asian-restaurant"
+        },
+        {
+          "slug": "onyx-creative",
+          "evidence": "GEICO Office Building, a completed project by Onyx Creative.",
+          "projectName": "GEICO Office Building",
+          "projectUrl": "https://www.onyxcreative.com/office/geico-office-building"
         }
       ]
     },
@@ -407,37 +3013,75 @@
       "crumb": "Interior design",
       "title": "Best interior designers in Tucson, Arizona",
       "card": "Practices with a named completed interior project.",
-      "summary": "Recorded work includes Great Rooms (interior design), Connect Coworking, Ronald McDonald House Sibling Center, Historic Bungalow. A firm is listed only with a named completed project in this category.",
+      "summary": "Recorded work includes Thomas-Travers, Barrio Home, Ice House Loft Interior, AAA Call Center. A firm is listed only with a named completed project in this category.",
+      "intro": "This page lists firms with a recorded office and a named completed interior design project. The work includes completed interior projects. Local and boutique firms are listed first, then national firms with a Tucson office.",
+      "methodology": "A firm is listed only with a street address on that homepage or another checked office record, and with two or three named completed interior-design projects on project pages. National firms stay on the list only when they publish a Tucson metro office. Boutique means a small Tucson metro office. Local means headquarters in the Tucson metro. The order is editorial, not a score. Registration is marked not verified. Project photographs are not shown.",
       "firms": [
         {
           "slug": "soloway-designs",
-          "evidence": "Great Rooms (interior design), a completed interior project.",
-          "projectName": "Great Rooms (interior design)",
-          "projectUrl": "https://soloway-designs.com/project/great-rooms/"
+          "evidence": "Thomas-Travers, a completed project by Soloway Designs Architecture + Interiors.",
+          "projectName": "Thomas-Travers",
+          "projectUrl": "https://soloway-designs.com/project/thomas-travers/"
         },
         {
           "slug": "fors-architecture-interiors",
-          "evidence": "Connect Coworking, a completed interior project.",
-          "projectName": "Connect Coworking",
-          "projectUrl": "https://www.forsarchitecture.com/connect-coworking"
+          "evidence": "Barrio Home, a completed project by FORS architecture + interiors.",
+          "projectName": "Barrio Home",
+          "projectUrl": "https://www.forsarchitecture.com/patterson-residence"
         },
         {
-          "slug": "interiors-in-design",
-          "evidence": "Ronald McDonald House Sibling Center, a completed interior project.",
-          "projectName": "Ronald McDonald House Sibling Center",
-          "projectUrl": "https://indesignaz.com/commercial-cat/medical/"
-        },
-        {
-          "slug": "lidda-design",
-          "evidence": "Historic Bungalow, a completed interior project.",
-          "projectName": "Historic Bungalow",
-          "projectUrl": "https://liddadesign.com/gallery/residential-gallery/"
+          "slug": "rob-paulus-architects",
+          "evidence": "Ice House Loft Interior, a completed project by Rob Paulus Architects.",
+          "projectName": "Ice House Loft Interior",
+          "projectUrl": "https://robpaulus.com/projects/ice-house-loft-interior/"
         },
         {
           "slug": "within-studio",
-          "evidence": "Sunquest Information Systems, a completed interior project.",
-          "projectName": "Sunquest Information Systems",
-          "projectUrl": "https://www.withinstudio.com/corporate"
+          "evidence": "AAA Call Center, a completed project by Within Studio.",
+          "projectName": "AAA Call Center",
+          "projectUrl": "https://www.withinstudio.com/corporate/aaa-call-center"
+        },
+        {
+          "slug": "interiors-in-design",
+          "evidence": "Lapan Residence, a completed project by Interiors In Design LLC.",
+          "projectName": "Lapan Residence",
+          "projectUrl": "https://indesignaz.com/residential-design/lapan-residence/"
+        },
+        {
+          "slug": "lidda-design",
+          "evidence": "Hacienda Del Rey, a completed project by Lidda Design.",
+          "projectName": "Hacienda Del Rey",
+          "projectUrl": "https://liddadesign.com/portfolio/hacienda-del-rey/"
+        },
+        {
+          "slug": "designlines",
+          "evidence": "Desert Wind Circle, a completed project by Designlines.",
+          "projectName": "Desert Wind Circle",
+          "projectUrl": "https://designlinesaz.com/portfolio/desert-wind-circle/"
+        },
+        {
+          "slug": "dorado-designs",
+          "evidence": "Catalina Overlook, a completed project by Dorado Designs.",
+          "projectName": "Catalina Overlook",
+          "projectUrl": "https://doradodesigns.com/portfolio/catalina-overlook/"
+        },
+        {
+          "slug": "linda-robinson-design-associates",
+          "evidence": "Tribal Spirit House, a completed project by Linda Robinson Design Associates.",
+          "projectName": "Tribal Spirit House",
+          "projectUrl": "https://www.lindarobinsondesign.com/portfolio/tribal-spirit-house"
+        },
+        {
+          "slug": "repp-mclain",
+          "evidence": "Ventana House, a completed project by Repp + McLain.",
+          "projectName": "Ventana House",
+          "projectUrl": "https://reppmclain.com/project/ventana-house/"
+        },
+        {
+          "slug": "onyx-creative",
+          "evidence": "University of Arizona Campus Store, a completed project by Onyx Creative.",
+          "projectName": "University of Arizona Campus Store",
+          "projectUrl": "https://www.onyxcreative.com/education/university-of-arizona-campus-store"
         }
       ]
     },
@@ -446,49 +3090,75 @@
       "crumb": "Healthcare",
       "title": "Best healthcare architects in Tucson, Arizona",
       "card": "Clinics, hospitals, and healthcare buildings.",
-      "summary": "Recorded work includes Andrew Weil Center for Integrative Medicine, University of Arizona Campus Health Center Addition, Skyline Dental, Camp Lowell Medical Center. A firm is listed only with a named completed project in this category.",
+      "summary": "Recorded work includes Andrew Weil Center for Integrative Medicine, University of Arizona Campus Health Center Addition, Camp Lowell Medical Center, Casas Adobes Oral Surgery. A firm is listed only with a named completed project in this category.",
+      "intro": "This page lists firms with a recorded office and a named completed healthcare project. The work includes clinics, hospitals, and healthcare buildings. Local and boutique firms are listed first, then national firms with a Tucson office.",
+      "methodology": "A firm is listed only with a street address on that homepage or another checked office record, and with two or three named completed healthcare projects on project pages. National firms stay on the list only when they publish a Tucson metro office. Boutique means a small Tucson metro office. Local means headquarters in the Tucson metro. The order is editorial, not a score. Registration is marked not verified. Project photographs are not shown.",
       "firms": [
         {
           "slug": "line-and-space",
-          "evidence": "Andrew Weil Center for Integrative Medicine, a completed healthcare project.",
+          "evidence": "Andrew Weil Center for Integrative Medicine, a completed project by Line and Space, LLC.",
           "projectName": "Andrew Weil Center for Integrative Medicine",
           "projectUrl": "https://www.lineandspace.com/work/andrew-weil-center-for-integrative-medicine"
         },
         {
           "slug": "swaim-associates",
-          "evidence": "University of Arizona Campus Health Center Addition, a completed healthcare project.",
+          "evidence": "University of Arizona Campus Health Center Addition, a completed project by Swaim Associates Architects.",
           "projectName": "University of Arizona Campus Health Center Addition",
           "projectUrl": "https://swaimaia.com/portfolio/university-of-arizona-campus-health-center-addition/"
         },
         {
-          "slug": "rob-paulus-architects",
-          "evidence": "Skyline Dental, a completed healthcare project.",
-          "projectName": "Skyline Dental",
-          "projectUrl": "https://robpaulus.com/projects/skyline-dental/"
-        },
-        {
           "slug": "eglin-bresler-architects",
-          "evidence": "Camp Lowell Medical Center, a completed healthcare project.",
+          "evidence": "Camp Lowell Medical Center, a completed project by Eglin + Bresler Architects, P.C..",
           "projectName": "Camp Lowell Medical Center",
           "projectUrl": "https://eglinbresler.com/commerical_project/camp-lowell-medical-center/"
         },
         {
-          "slug": "poster-mirto-mcdonald",
-          "evidence": "Pima County Office of the Medical Examiner, a completed healthcare project.",
-          "projectName": "Pima County Office of the Medical Examiner",
-          "projectUrl": "https://www.pmm.design/pima-county-office-of-the-medical-examiner"
+          "slug": "seaver-franks-architects",
+          "evidence": "Casas Adobes Oral Surgery, a completed project by Seaver Franks Architects.",
+          "projectName": "Casas Adobes Oral Surgery",
+          "projectUrl": "https://seaverfranks.com/portfolio/casas-adobes-oral-surgery/"
+        },
+        {
+          "slug": "cdg-architects",
+          "evidence": "El Rio Community Health Center El Pueblo Clinic, a completed project by CDG Architects.",
+          "projectName": "El Rio Community Health Center El Pueblo Clinic",
+          "projectUrl": "https://cdg-architects.com/health/elrio-ep.html"
+        },
+        {
+          "slug": "jsra-architects",
+          "evidence": "Winslow Indian Health Care Center, a completed project by JSRa Architects.",
+          "projectName": "Winslow Indian Health Care Center",
+          "projectUrl": "https://www.jsra.com/index.php/projectsblog/23-wihcc"
+        },
+        {
+          "slug": "within-studio",
+          "evidence": "Pima Medical Institute, a completed project by Within Studio.",
+          "projectName": "Pima Medical Institute",
+          "projectUrl": "https://www.withinstudio.com/healthcare/pima-medical-institute"
+        },
+        {
+          "slug": "glhn-architects-engineers",
+          "evidence": "Health Sciences Building 201 First Floor Medical Imaging Improvements, a completed project by GLHN Architects and Engineers.",
+          "projectName": "Health Sciences Building 201 First Floor Medical Imaging Improvements",
+          "projectUrl": "https://glhn.com/portfolio/201-first-floor/"
         },
         {
           "slug": "interiors-in-design",
-          "evidence": "Ronald McDonald Family Room, Tucson Medical Center, a completed healthcare project.",
+          "evidence": "Ronald McDonald Family Room, Tucson Medical Center, a completed project by Interiors In Design LLC.",
           "projectName": "Ronald McDonald Family Room, Tucson Medical Center",
-          "projectUrl": "https://indesignaz.com/commercial-cat/medical/"
+          "projectUrl": "https://indesignaz.com/commercial-design/ronald-mcdonald-family-room-tucson-medical-center/"
         },
         {
-          "slug": "bws-architects",
-          "evidence": "El Rio Grant Health Center, a completed clinic in Tucson.",
-          "projectName": "El Rio Grant Health Center",
-          "projectUrl": "https://biztucson.com/el-rio-healths-new-grant-health-center/"
+          "slug": "onyx-creative",
+          "evidence": "Just Smile, a completed project by Onyx Creative.",
+          "projectName": "Just Smile",
+          "projectUrl": "https://www.onyxcreative.com/medical/just-smile"
+        },
+        {
+          "slug": "dlr-group",
+          "evidence": "Copper Queen Community Hospital, a completed project by DLR Group.",
+          "projectName": "Copper Queen Community Hospital",
+          "projectUrl": "https://www.dlrgroup.com/work/copper-queen-community-hospital/"
         }
       ]
     },
@@ -498,54 +3168,80 @@
       "title": "Best education and civic architects in Tucson, Arizona",
       "card": "Schools, universities, libraries, and public buildings.",
       "summary": "Recorded work includes The Gregory School Science and Technology Complex, Reid Park Zoo Conservation Learning Center, Eller Expansion, University of Arizona, Academy of Tucson Junior High. A firm is listed only with a named completed project in this category.",
+      "intro": "This page lists firms with a recorded office and a named completed education and civic project. The work includes schools, universities, libraries, museums, and civic buildings. Local and boutique firms are listed first, then national firms with a Tucson office.",
+      "methodology": "A firm is listed only with a street address on that homepage or another checked office record, and with two or three named completed education-civic projects on project pages. National firms stay on the list only when they publish a Tucson metro office. Boutique means a small Tucson metro office. Local means headquarters in the Tucson metro. The order is editorial, not a score. Registration is marked not verified. Project photographs are not shown.",
       "firms": [
         {
           "slug": "line-and-space",
-          "evidence": "The Gregory School Science and Technology Complex, a completed education or civic project.",
+          "evidence": "The Gregory School Science and Technology Complex, a completed project by Line and Space, LLC.",
           "projectName": "The Gregory School Science and Technology Complex",
           "projectUrl": "https://www.lineandspace.com/work/the-gregory-school-science-and-technology-complex"
         },
         {
           "slug": "swaim-associates",
-          "evidence": "Reid Park Zoo Conservation Learning Center, a completed education or civic project.",
+          "evidence": "Reid Park Zoo Conservation Learning Center, a completed project by Swaim Associates Architects.",
           "projectName": "Reid Park Zoo Conservation Learning Center",
           "projectUrl": "https://swaimaia.com/portfolio/reid-park-zoo-conservation-learning-center/"
         },
         {
           "slug": "rob-paulus-architects",
-          "evidence": "Eller Expansion, University of Arizona, a completed education or civic project.",
+          "evidence": "Eller Expansion, University of Arizona, a completed project by Rob Paulus Architects.",
           "projectName": "Eller Expansion, University of Arizona",
           "projectUrl": "https://robpaulus.com/projects/eller-expansion/"
         },
         {
           "slug": "eglin-bresler-architects",
-          "evidence": "Academy of Tucson Junior High, a completed education or civic project.",
+          "evidence": "Academy of Tucson Junior High, a completed project by Eglin + Bresler Architects, P.C..",
           "projectName": "Academy of Tucson Junior High",
           "projectUrl": "https://eglinbresler.com/commerical_project/academy-of-tucson-junior-high/"
         },
         {
           "slug": "david-e-shambach-architects",
-          "evidence": "Corona Fire Station, a completed education or civic project.",
+          "evidence": "Corona Fire Station, a completed project by David E. Shambach Architects.",
           "projectName": "Corona Fire Station",
           "projectUrl": "https://shambach.com/corona-fire-station-gallery"
         },
         {
           "slug": "poster-mirto-mcdonald",
-          "evidence": "UA Student Success District, a completed education or civic project.",
+          "evidence": "UA Student Success District, a completed project by Poster Mirto McDonald.",
           "projectName": "UA Student Success District",
           "projectUrl": "https://www.pmm.design/ua-student-success-district"
         },
         {
-          "slug": "within-studio",
-          "evidence": "Salpointe Catholic High School Center for the Arts, a completed education or civic project.",
-          "projectName": "Salpointe Catholic High School Center for the Arts",
-          "projectUrl": "https://www.withinstudio.com/private"
+          "slug": "sears-gerbo-architecture",
+          "evidence": "University of Arizona Bio5 Institute, Oro Valley, a completed project by Sears Gerbo Architecture.",
+          "projectName": "University of Arizona Bio5 Institute, Oro Valley",
+          "projectUrl": "https://searsgerboarch.com/project/university-of-arizona-bio-5-institute-oro-valley/"
         },
         {
-          "slug": "bws-architects",
-          "evidence": "Eckstrom-Columbus Branch Library, a completed library in Tucson.",
-          "projectName": "Eckstrom-Columbus Branch Library",
-          "projectUrl": "https://www.bwsarchitects.com/libraries"
+          "slug": "within-studio",
+          "evidence": "Salpointe Catholic High School Center for the Arts, a completed project by Within Studio.",
+          "projectName": "Salpointe Catholic High School Center for the Arts",
+          "projectUrl": "https://www.withinstudio.com/private/salpointe-catholic-high-school-%2F-center-for-the-arts"
+        },
+        {
+          "slug": "glhn-architects-engineers",
+          "evidence": "Environment and Natural Resources 2 Building, a completed project by GLHN Architects and Engineers.",
+          "projectName": "Environment and Natural Resources 2 Building",
+          "projectUrl": "https://glhn.com/portfolio/university-of-arizona-environment-and-natural-resources-2/"
+        },
+        {
+          "slug": "onyx-creative",
+          "evidence": "University of Arizona Campus Store, a completed project by Onyx Creative.",
+          "projectName": "University of Arizona Campus Store",
+          "projectUrl": "https://www.onyxcreative.com/education/university-of-arizona-campus-store"
+        },
+        {
+          "slug": "shive-hattery",
+          "evidence": "JTED Innovation Learning Center at the Bridges, a completed project by Shive-Hattery.",
+          "projectName": "JTED Innovation Learning Center at the Bridges",
+          "projectUrl": "https://www.shive-hattery.com/projects/jted-innovation-learning-center-at-the-bridges/"
+        },
+        {
+          "slug": "dlr-group",
+          "evidence": "Marana Vista Academy, a completed project by DLR Group.",
+          "projectName": "Marana Vista Academy",
+          "projectUrl": "https://www.dlrgroup.com/work/marana-vista-academy/"
         }
       ]
     }

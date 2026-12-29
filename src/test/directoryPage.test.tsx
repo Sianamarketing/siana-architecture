@@ -345,6 +345,24 @@ describe("directory page", () => {
     }
   });
 
+  it("opens Portland, Phoenix, Tucson, and Palm Beach category pages as editorial cards", async () => {
+    for (const [path, heading, minProfiles] of [
+      ["/d/architects/portland-oregon/healthcare", "Best healthcare architects in Portland, Oregon", 10],
+      ["/d/architects/phoenix-arizona/residential", "Best residential architects in Phoenix, Arizona", 10],
+      ["/d/architects/tucson-arizona/commercial", "Best commercial architects in Tucson, Arizona", 10],
+      ["/d/architects/palm-beach-florida/education-civic", "Best education and civic architects in Palm Beach, Florida", 10],
+    ] as const) {
+      const view = renderAt(path);
+      expect(await screen.findByRole("heading", { name: heading })).toBeInTheDocument();
+      expect(screen.getByText("How this list was checked")).toBeInTheDocument();
+      expect(screen.getAllByRole("link", { name: "View profile" }).length).toBeGreaterThanOrEqual(minProfiles);
+      expect(screen.queryByRole("table")).not.toBeInTheDocument();
+      expect(document.body.textContent).not.toMatch(/\u2014/);
+      expect(document.body.textContent).not.toMatch(/\b(the practice|the firm|the studio)\b/i);
+      view.unmount();
+    }
+  });
+
   it("opens New York healthcare as editorial cards", async () => {
     renderAt("/d/architects/new-york-new-york/healthcare");
     expect(await screen.findByRole("heading", { name: "Best healthcare architects in New York, New York" })).toBeInTheDocument();

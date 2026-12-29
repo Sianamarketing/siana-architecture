@@ -3,25 +3,25 @@
   "city": "Palm Beach",
   "region": "Florida",
   "regionCode": "FL",
+  "listed": true,
   "edition": "2026",
   "checked": "29 December 2026",
   "title": "Best architects in Palm Beach, Florida",
-  "summary": "18 practices with a recorded office for Palm Beach, Florida are on this guide. Category pages list firms with a named completed project in that kind of work.",
+  "summary": "34 firms with a recorded office for Palm Beach, Florida are on this guide. Category pages list firms with named completed projects in that kind of work.",
   "placeLine": "Palm Beach, Florida, with houses, workplaces, clinics, schools, and interiors among the recorded work.",
-  "sourcesNote": "Firms were checked on 29 December 2026. A practice is listed only with a street or office address, a named principal or practice lead, and a named completed project on a project page. Registration is marked not verified unless a license record was checked. A category is listed only with a named completed project. License records can be searched at the Florida license search. Project photographs are not shown.",
+  "sourcesNote": "Firms were checked on 29 December 2026. A firm is listed only with a street or office address and named completed projects on project pages. Registration is marked not verified unless a license record was checked. License records can be searched at the Florida license search. Project photographs are not shown.",
   "licenseSearchUrl": "https://www.myfloridalicense.com/wl11.asp",
   "licenseSearchLabel": "Florida license search",
-  "listed": true,
   "shortlist": [
-    "leo-a-daly-west-palm-beach",
     "spina-orourke-partners",
     "song-and-associates",
+    "dailey-janssen-architects",
+    "garcia-stromberg",
     "reg-architects",
-    "pbk-west-palm-beach",
     "aha-alfonso-hernandez-architect",
+    "leo-a-daly-west-palm-beach",
     "pgal-boca-raton",
-    "smith-and-moore-architects",
-    "dailey-janssen-architects"
+    "kemble-interiors"
   ],
   "hashRedirects": {
     "residential": "residential",
@@ -31,24 +31,614 @@
   },
   "firms": [
     {
-      "slug": "leo-a-daly-west-palm-beach",
-      "name": "LEO A DALY (West Palm Beach)",
-      "website": "https://leoadaly.com/locations/west-palm-beach",
-      "summary": "West Palm Beach Studio Leadership is named on the practice pages. Office recorded at 1400 Centrepark Blvd, Suite 500, West Palm Beach, FL 33401.",
-      "office": "1400 Centrepark Blvd, Suite 500, West Palm Beach, FL 33401",
-      "officeSourceUrl": "https://www.miamiarchitect.org/the-best-commercial-architects-in-west-palm-beach-florida/",
+      "slug": "dailey-janssen-architects",
+      "name": "Dailey Janssen Architects",
+      "website": "https://www.daileyjanssen.com/",
+      "summary": "Dailey Janssen Architects completed Palm Beach Residence 15, Palm Beach Residence 17, and Jupiter Residence 01.",
+      "office": "400 Clematis Street, Suite 200, West Palm Beach, FL 33401",
+      "officeSourceUrl": "https://www.daileyjanssen.com/contact",
       "locality": "West Palm Beach",
       "postalCode": "33401",
       "registration": "Architect registration: Not verified.",
       "registrationStatus": "unverified",
       "licenseNumber": null,
-      "checked": "29 December 2026"
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "Dailey Janssen Architects completed Palm Beach Residence 15, Palm Beach Residence 17, and Jupiter Residence 01.",
+        "about": "Dailey Janssen Architects keeps an office at 400 Clematis Street, Suite 200, West Palm Beach, FL 33401. Dailey Janssen Architects designs houses on Palm Beach and in Jupiter.",
+        "style": "Dailey Janssen Architects completed Palm Beach Residence 15. The house is an Island Colonial residence of 6,250 square feet of air-conditioned space.",
+        "services": [
+          "Residential architecture",
+          "Houses"
+        ],
+        "sourceUrl": "https://www.daileyjanssen.com/contact",
+        "homepageScreenshot": {
+          "src": "/directory/palm-beach-florida-dailey-janssen-architects.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Palm Beach Residence 15",
+            "location": "Palm Beach, FL",
+            "year": "Year not stated",
+            "summary": "Dailey Janssen Architects completed Palm Beach Residence 15. The Island Colonial house has 6,250 square feet of air-conditioned space.",
+            "sourceUrl": "https://www.daileyjanssen.com/work/palm-beach-residence-15",
+            "image": null
+          },
+          {
+            "name": "Palm Beach Residence 17",
+            "location": "Palm Beach, FL",
+            "year": "Year not stated",
+            "summary": "Dailey Janssen Architects completed Palm Beach Residence 17. The project page presents the completed Palm Beach house.",
+            "sourceUrl": "https://www.daileyjanssen.com/work/palm-beach-residence-17",
+            "image": null
+          },
+          {
+            "name": "Jupiter Residence 01",
+            "location": "Jupiter, FL",
+            "year": "Year not stated",
+            "summary": "Dailey Janssen Architects completed Jupiter Residence 01. The modern house sits on the Loxahatchee River and has 6,400 square feet of air-conditioned space.",
+            "sourceUrl": "https://www.daileyjanssen.com/work/jupiter-private-residence",
+            "image": null
+          }
+        ]
+      }
+    },
+    {
+      "slug": "asbacher-architecture",
+      "name": "Asbacher Architecture",
+      "website": "https://asbacherarchitecture.com/",
+      "summary": "Asbacher Architecture completed Island Colonial in North Palm Beach, Landmark Regency Residence, and Georgian Residence.",
+      "office": "120 S Olive Avenue, Suite 404, West Palm Beach, FL 33401",
+      "officeSourceUrl": "https://asbacherarchitecture.com/contact/",
+      "locality": "West Palm Beach",
+      "postalCode": "33401",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "Asbacher Architecture completed Island Colonial in North Palm Beach, Landmark Regency Residence, and Georgian Residence.",
+        "about": "Asbacher Architecture keeps an office at 120 S Olive Avenue, Suite 404, West Palm Beach, FL 33401. Asbacher Architecture designs and renovates houses in Palm Beach County.",
+        "style": "Asbacher Architecture completed Island Colonial in North Palm Beach. The 5,500 square foot house combines traditional architecture with colonial Caribbean details.",
+        "services": [
+          "Residential architecture",
+          "Historic renovation"
+        ],
+        "sourceUrl": "https://asbacherarchitecture.com/contact/",
+        "homepageScreenshot": {
+          "src": "/directory/palm-beach-florida-asbacher-architecture.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Island Colonial, North Palm Beach",
+            "location": "North Palm Beach, FL",
+            "year": "Year not stated",
+            "summary": "Asbacher Architecture completed Island Colonial in North Palm Beach. The 5,500 square foot house uses traditional architecture and colonial Caribbean details.",
+            "sourceUrl": "https://asbacherarchitecture.com/project/island-colonial-north-palm-beach-2/",
+            "image": null
+          },
+          {
+            "name": "Landmark Regency Residence",
+            "location": "Palm Beach, FL",
+            "year": "Year not stated",
+            "summary": "Asbacher Architecture completed Landmark Regency Residence. Asbacher Architecture preserved and renovated a Palm Beach house on a street designated as a historic landmark.",
+            "sourceUrl": "https://asbacherarchitecture.com/project/landmark-regency-residence/",
+            "image": null
+          },
+          {
+            "name": "Georgian Residence",
+            "location": "North Palm Beach, FL",
+            "year": "Year not stated",
+            "summary": "Asbacher Architecture completed Georgian Residence. Asbacher Architecture renovated a 6,000 square foot North Palm Beach house and restored Georgian details.",
+            "sourceUrl": "https://asbacherarchitecture.com/project/georgian-residence/",
+            "image": null
+          }
+        ]
+      }
+    },
+    {
+      "slug": "robert-bucher-architects",
+      "name": "Robert Bucher Architects",
+      "website": "https://www.bucherarchitects.com/",
+      "summary": "Robert Bucher Architects completed Ocean Hill House, Banyan Tree House, and Waterpoint House.",
+      "office": "1551 North Flagler Drive, Suite PHL 16, West Palm Beach, FL 33401",
+      "officeSourceUrl": "https://www.bucherarchitects.com/contact",
+      "locality": "West Palm Beach",
+      "postalCode": "33401",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "Robert Bucher Architects completed Ocean Hill House, Banyan Tree House, and Waterpoint House.",
+        "about": "Robert Bucher Architects keeps an office at 1551 North Flagler Drive, Suite PHL 16, West Palm Beach, FL 33401. Robert Bucher Architects designs contemporary houses in South Florida.",
+        "style": "Robert Bucher Architects completed Ocean Hill House. The house occupies a sloping lot in Juno Beach across from a beach access.",
+        "services": [
+          "Residential architecture",
+          "Interior design"
+        ],
+        "sourceUrl": "https://www.bucherarchitects.com/contact",
+        "homepageScreenshot": {
+          "src": "/directory/palm-beach-florida-robert-bucher-architects.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Ocean Hill House",
+            "location": "Juno Beach, FL",
+            "year": "Year not stated",
+            "summary": "Robert Bucher Architects completed Ocean Hill House. The house sits on a sloping lot in Juno Beach with an ocean view.",
+            "sourceUrl": "https://www.bucherarchitects.com/individual-projects/ocean-hill-house",
+            "image": null
+          },
+          {
+            "name": "Banyan Tree House",
+            "location": "West Palm Beach, FL",
+            "year": "Year not stated",
+            "summary": "Robert Bucher Architects completed Banyan Tree House. The contemporary house occupies a double lot in Northwood Shores.",
+            "sourceUrl": "https://www.bucherarchitects.com/individual-projects/banyan-tree-house",
+            "image": null
+          },
+          {
+            "name": "Waterpoint House",
+            "location": "West Palm Beach, FL",
+            "year": "Year not stated",
+            "summary": "Robert Bucher Architects completed Waterpoint House. The house sits on a long, narrow infill lot in Providencia Park.",
+            "sourceUrl": "https://www.bucherarchitects.com/individual-projects/waterpoint-house",
+            "image": null
+          }
+        ]
+      }
+    },
+    {
+      "slug": "yates-associates-architecture",
+      "name": "Yates Associates Architecture",
+      "website": "https://www.yatesarchitecture.com/",
+      "summary": "Yates Associates Architecture completed West Palm Beach Modern, Jupiter Modern, Wine Dive, Inlet Plaza, and Field of Greens.",
+      "office": "330 Clematis Street, Suite 210, West Palm Beach, FL 33401",
+      "officeSourceUrl": "https://www.yatesarchitecture.com/",
+      "locality": "West Palm Beach",
+      "postalCode": "33401",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "Yates Associates Architecture completed West Palm Beach Modern, Jupiter Modern, Wine Dive, Inlet Plaza, and Field of Greens.",
+        "about": "Yates Associates Architecture keeps an office at 330 Clematis Street, Suite 210, West Palm Beach, FL 33401. Yates Associates Architecture designs houses and restaurants in Palm Beach County.",
+        "style": "Yates Associates Architecture completed West Palm Beach Modern. The project page presents the completed modern residence.",
+        "services": [
+          "Residential architecture",
+          "Commercial architecture",
+          "Restaurant design"
+        ],
+        "sourceUrl": "https://www.yatesarchitecture.com/",
+        "homepageScreenshot": {
+          "src": "/directory/palm-beach-florida-yates-associates-architecture.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "West Palm Beach Modern",
+            "location": "West Palm Beach, FL",
+            "year": "Year not stated",
+            "summary": "Yates Associates Architecture completed West Palm Beach Modern. The project page presents the completed modern residence.",
+            "sourceUrl": "https://yatesarchitecture.com/west-palm-beach-modern",
+            "image": null
+          },
+          {
+            "name": "Jupiter Modern",
+            "location": "Jupiter, FL",
+            "year": "Year not stated",
+            "summary": "Yates Associates Architecture completed Jupiter Modern. The project page presents the completed modern residence in Jupiter.",
+            "sourceUrl": "https://yatesarchitecture.com/jupiter-modern",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "residential": [
+            {
+              "name": "West Palm Beach Modern",
+              "location": "West Palm Beach, FL",
+              "year": "Year not stated",
+              "summary": "Yates Associates Architecture completed West Palm Beach Modern. The project page presents the completed modern residence.",
+              "sourceUrl": "https://yatesarchitecture.com/west-palm-beach-modern",
+              "image": null
+            },
+            {
+              "name": "Jupiter Modern",
+              "location": "Jupiter, FL",
+              "year": "Year not stated",
+              "summary": "Yates Associates Architecture completed Jupiter Modern. The project page presents the completed modern residence in Jupiter.",
+              "sourceUrl": "https://yatesarchitecture.com/jupiter-modern",
+              "image": null
+            }
+          ],
+          "commercial": [
+            {
+              "name": "Wine Dive",
+              "location": "West Palm Beach, FL",
+              "year": "2012",
+              "summary": "Yates Associates Architecture completed Wine Dive. Snooty's Wine Dive opened at 319 Clematis Street in January 2012.",
+              "sourceUrl": "https://yatesarchitecture.com/wine-dive",
+              "image": null
+            },
+            {
+              "name": "Inlet Plaza",
+              "location": "Jupiter, FL",
+              "year": "Year not stated",
+              "summary": "Yates Associates Architecture completed Inlet Plaza. The page marks the work as a completed project for Lynora's Italian Restaurant.",
+              "sourceUrl": "https://yatesarchitecture.com/inlet-plaza",
+              "image": null
+            },
+            {
+              "name": "Field of Greens",
+              "location": "West Palm Beach, FL",
+              "year": "Year not stated",
+              "summary": "Yates Associates Architecture completed Field of Greens. The restaurant is on Clematis Street in downtown West Palm Beach.",
+              "sourceUrl": "https://yatesarchitecture.com/field-of-greens",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "smith-and-moore-architects",
+      "name": "Smith and Moore Architects",
+      "website": "https://www.smithmoorearchitects.com/",
+      "summary": "Smith and Moore Architects completed New Spanish Colonial Residence, Oceanfront Moderne Residence, and Island Colonial Family Home.",
+      "office": "1500 South Olive Avenue, West Palm Beach, FL 33401",
+      "officeSourceUrl": "https://www.smithmoorearchitects.com/",
+      "locality": "West Palm Beach",
+      "postalCode": "33401",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "Smith and Moore Architects completed New Spanish Colonial Residence, Oceanfront Moderne Residence, and Island Colonial Family Home.",
+        "about": "Smith and Moore Architects keeps an office at 1500 South Olive Avenue, West Palm Beach, FL 33401. Smith and Moore Architects designs houses in Palm Beach and North Palm Beach.",
+        "style": "Smith and Moore Architects completed New Spanish Colonial Residence. The project page presents the completed Palm Beach house.",
+        "services": [
+          "Residential architecture"
+        ],
+        "sourceUrl": "https://www.smithmoorearchitects.com/",
+        "projects": [
+          {
+            "name": "New Spanish Colonial Residence",
+            "location": "Palm Beach, FL",
+            "year": "Year not stated",
+            "summary": "Smith and Moore Architects completed New Spanish Colonial Residence. The project page presents the completed Palm Beach house.",
+            "sourceUrl": "https://www.smithmoorearchitects.com/portfolio-detail/new-spanish-colonial-residence",
+            "image": null
+          },
+          {
+            "name": "Oceanfront Moderne Residence",
+            "location": "Palm Beach, FL",
+            "year": "Year not stated",
+            "summary": "Smith and Moore Architects completed Oceanfront Moderne Residence. The project page presents the completed Palm Beach house.",
+            "sourceUrl": "https://www.smithmoorearchitects.com/portfolio-detail/oceanfront-moderne-residence",
+            "image": null
+          },
+          {
+            "name": "Island Colonial Family Home",
+            "location": "North Palm Beach, FL",
+            "year": "Year not stated",
+            "summary": "Smith and Moore Architects completed Island Colonial Family Home. The project page presents the completed North Palm Beach house.",
+            "sourceUrl": "https://www.smithmoorearchitects.com/portfolio-detail/island-colonial-family-home",
+            "image": null
+          }
+        ],
+        "homepageScreenshot": {
+          "src": "/directory/palm-beach-florida-smith-and-moore-architects.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        }
+      }
+    },
+    {
+      "slug": "affiniti-architects",
+      "name": "Affiniti Architects",
+      "website": "https://affinitiarchitects.com/",
+      "summary": "Affiniti Architects completed Classic Mediterranean, Georgian Palm Beach, Renewed Tropical Paradise, Sunrise Clubhouse, Town Park Clubhouse, and Deco Delray.",
+      "office": "6100 Broken Sound Parkway NW, Suite 8, Boca Raton, FL 33487",
+      "officeSourceUrl": "https://affinitiarchitects.com/contact/",
+      "locality": "Boca Raton",
+      "postalCode": "33487",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "Affiniti Architects completed Classic Mediterranean, Georgian Palm Beach, Renewed Tropical Paradise, Sunrise Clubhouse, Town Park Clubhouse, and Deco Delray.",
+        "about": "Affiniti Architects keeps an office at 6100 Broken Sound Parkway NW, Suite 8, Boca Raton, FL 33487. Affiniti Architects designs estate houses and clubhouses in Palm Beach County.",
+        "style": "Affiniti Architects completed Classic Mediterranean. The 8,744 square foot estate orients the main rooms toward the water.",
+        "services": [
+          "Residential architecture",
+          "Clubhouse architecture",
+          "Commercial architecture"
+        ],
+        "sourceUrl": "https://affinitiarchitects.com/contact/",
+        "homepageScreenshot": {
+          "src": "/directory/palm-beach-florida-affiniti-architects.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Classic Mediterranean",
+            "location": "Palm Beach County, FL",
+            "year": "Year not stated",
+            "summary": "Affiniti Architects completed Classic Mediterranean. The 8,744 square foot estate uses cast stone panels and orients the main rooms toward the water.",
+            "sourceUrl": "https://affinitiarchitects.com/portfolio/classic-mediterranean/",
+            "image": null
+          },
+          {
+            "name": "Georgian Palm Beach",
+            "location": "Palm Beach, FL",
+            "year": "Year not stated",
+            "summary": "Affiniti Architects completed Georgian Palm Beach. The project page presents the completed estate house.",
+            "sourceUrl": "https://affinitiarchitects.com/portfolio/georgian-palm-beach/",
+            "image": null
+          },
+          {
+            "name": "Renewed Tropical Paradise",
+            "location": "Palm Beach County, FL",
+            "year": "Year not stated",
+            "summary": "Affiniti Architects completed Renewed Tropical Paradise. Affiniti Architects joined a historic Coast Guard station and detached buildings into one estate house.",
+            "sourceUrl": "https://affinitiarchitects.com/portfolio/renewed-tropical-paradise/",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "residential": [
+            {
+              "name": "Classic Mediterranean",
+              "location": "Palm Beach County, FL",
+              "year": "Year not stated",
+              "summary": "Affiniti Architects completed Classic Mediterranean. The 8,744 square foot estate uses cast stone panels and orients the main rooms toward the water.",
+              "sourceUrl": "https://affinitiarchitects.com/portfolio/classic-mediterranean/",
+              "image": null
+            },
+            {
+              "name": "Georgian Palm Beach",
+              "location": "Palm Beach, FL",
+              "year": "Year not stated",
+              "summary": "Affiniti Architects completed Georgian Palm Beach. The project page presents the completed estate house.",
+              "sourceUrl": "https://affinitiarchitects.com/portfolio/georgian-palm-beach/",
+              "image": null
+            },
+            {
+              "name": "Renewed Tropical Paradise",
+              "location": "Palm Beach County, FL",
+              "year": "Year not stated",
+              "summary": "Affiniti Architects completed Renewed Tropical Paradise. Affiniti Architects joined a historic Coast Guard station and detached buildings into one estate house.",
+              "sourceUrl": "https://affinitiarchitects.com/portfolio/renewed-tropical-paradise/",
+              "image": null
+            }
+          ],
+          "commercial": [
+            {
+              "name": "Sunrise Clubhouse",
+              "location": "Florida",
+              "year": "Year not stated",
+              "summary": "Affiniti Architects completed Sunrise Clubhouse. The LEED certified clubhouse includes rental offices, recreation, exercise, and lifestyle amenities.",
+              "sourceUrl": "https://affinitiarchitects.com/portfolio/sunrise-clubhouse/",
+              "image": null
+            },
+            {
+              "name": "Town Park Clubhouse",
+              "location": "Florida",
+              "year": "Year not stated",
+              "summary": "Affiniti Architects completed Town Park Clubhouse. The clubhouse serves a 600 residence community and uses a southern colonial theme.",
+              "sourceUrl": "https://affinitiarchitects.com/portfolio/town-park-clubhouse/",
+              "image": null
+            },
+            {
+              "name": "Deco Delray",
+              "location": "Delray Beach, FL",
+              "year": "Year not stated",
+              "summary": "Affiniti Architects completed Deco Delray. The project page lists the work as commercial.",
+              "sourceUrl": "https://affinitiarchitects.com/portfolio/deco-delray/",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "garcia-stromberg",
+      "name": "Garcia Stromberg",
+      "website": "https://garciastromberg.com/",
+      "summary": "Garcia Stromberg completed One Thousand Ocean, 3550 South Ocean, Coach House, The Boca Raton, Boca Raton Beach Club, and Admirals Cove Country Club.",
+      "office": "2365 Vista Parkway, Suite 16, West Palm Beach, FL 33411",
+      "officeSourceUrl": "https://garciastromberg.com/contact/",
+      "locality": "West Palm Beach",
+      "postalCode": "33411",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "Garcia Stromberg completed One Thousand Ocean, 3550 South Ocean, Coach House, The Boca Raton, Boca Raton Beach Club, and Admirals Cove Country Club.",
+        "about": "Garcia Stromberg keeps an office at 2365 Vista Parkway, Suite 16, West Palm Beach, FL 33411. Garcia Stromberg designs residences, hotels, and club buildings in South Florida.",
+        "style": "Garcia Stromberg completed One Thousand Ocean. The eight story condominium holds 52 waterfront units at the Boca Raton Inlet.",
+        "services": [
+          "Residential architecture",
+          "Hospitality architecture",
+          "Interior design"
+        ],
+        "sourceUrl": "https://garciastromberg.com/contact/",
+        "homepageScreenshot": {
+          "src": "/directory/palm-beach-florida-garcia-stromberg.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "One Thousand Ocean",
+            "location": "Boca Raton, FL",
+            "year": "2010",
+            "summary": "Garcia Stromberg completed One Thousand Ocean. The eight story condominium holds 52 waterfront units at the Boca Raton Inlet.",
+            "sourceUrl": "https://garciastromberg.com/portfolio/one-thousand-ocean/",
+            "image": null
+          },
+          {
+            "name": "3550 South Ocean",
+            "location": "South Palm Beach, FL",
+            "year": "2018",
+            "summary": "Garcia Stromberg completed 3550 South Ocean. The seven story building holds 30 oceanfront condominium units.",
+            "sourceUrl": "https://garciastromberg.com/portfolio/3550-south-ocean/",
+            "image": null
+          },
+          {
+            "name": "Coach House",
+            "location": "Wellington, FL",
+            "year": "2019",
+            "summary": "Garcia Stromberg completed Coach House. The three story building holds 30 residences over parking.",
+            "sourceUrl": "https://garciastromberg.com/portfolio/coach-house/",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "residential": [
+            {
+              "name": "One Thousand Ocean",
+              "location": "Boca Raton, FL",
+              "year": "2010",
+              "summary": "Garcia Stromberg completed One Thousand Ocean. The eight story condominium holds 52 waterfront units at the Boca Raton Inlet.",
+              "sourceUrl": "https://garciastromberg.com/portfolio/one-thousand-ocean/",
+              "image": null
+            },
+            {
+              "name": "3550 South Ocean",
+              "location": "South Palm Beach, FL",
+              "year": "2018",
+              "summary": "Garcia Stromberg completed 3550 South Ocean. The seven story building holds 30 oceanfront condominium units.",
+              "sourceUrl": "https://garciastromberg.com/portfolio/3550-south-ocean/",
+              "image": null
+            },
+            {
+              "name": "Coach House",
+              "location": "Wellington, FL",
+              "year": "2019",
+              "summary": "Garcia Stromberg completed Coach House. The three story building holds 30 residences over parking.",
+              "sourceUrl": "https://garciastromberg.com/portfolio/coach-house/",
+              "image": null
+            }
+          ],
+          "commercial": [
+            {
+              "name": "The Boca Raton",
+              "location": "Boca Raton, FL",
+              "year": "Year not stated",
+              "summary": "Garcia Stromberg completed The Boca Raton. Garcia Stromberg renovated arrival spaces, public rooms, hotel rooms, and restaurants, and added a pool club.",
+              "sourceUrl": "https://garciastromberg.com/portfolio/the-boca-raton/",
+              "image": null
+            },
+            {
+              "name": "Boca Raton Beach Club",
+              "location": "Boca Raton, FL",
+              "year": "2010",
+              "summary": "Garcia Stromberg completed Boca Raton Beach Club. The renovation covered 400 rooms, three restaurants, two bars, and an amenity deck.",
+              "sourceUrl": "https://garciastromberg.com/portfolio/boca-raton-beach-club/",
+              "image": null
+            },
+            {
+              "name": "Admirals Cove Country Club",
+              "location": "Jupiter, FL",
+              "year": "Year not stated",
+              "summary": "Garcia Stromberg completed Admirals Cove Country Club. Garcia Stromberg added a two story spa building and renovated the arrival, lobby, restaurant, and bar.",
+              "sourceUrl": "https://garciastromberg.com/portfolio/admirals-cove-country-club/",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "fairfax-and-sammons-architecture",
+      "name": "Fairfax and Sammons Architecture",
+      "website": "https://www.fairfaxandsammons.com/",
+      "summary": "Fairfax and Sammons Architecture completed Il Cortile, La Claridad, and 9 Golfview.",
+      "office": "189 Bradley Place, Palm Beach, FL 33480",
+      "officeSourceUrl": "https://www.fairfaxandsammons.com/contact/",
+      "locality": "Palm Beach",
+      "postalCode": "33480",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "Fairfax and Sammons Architecture completed Il Cortile, La Claridad, and 9 Golfview.",
+        "about": "Fairfax and Sammons Architecture keeps an office at 189 Bradley Place, Palm Beach, FL 33480. Fairfax and Sammons Architecture designs and renovates classical houses.",
+        "style": "Fairfax and Sammons Architecture completed Il Cortile. The project page presents the completed Palm Beach house.",
+        "services": [
+          "Residential architecture",
+          "Historic renovation"
+        ],
+        "sourceUrl": "https://www.fairfaxandsammons.com/contact/",
+        "homepageScreenshot": {
+          "src": "/directory/palm-beach-florida-fairfax-and-sammons-architecture.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Il Cortile",
+            "location": "Palm Beach, FL",
+            "year": "Year not stated",
+            "summary": "Fairfax and Sammons Architecture completed Il Cortile. The project page presents the completed Palm Beach house.",
+            "sourceUrl": "https://www.fairfaxandsammons.com/portfolio/seaside/il-cortile/",
+            "image": null
+          },
+          {
+            "name": "La Claridad",
+            "location": "Palm Beach, FL",
+            "year": "Year not stated",
+            "summary": "Fairfax and Sammons Architecture completed La Claridad. Fairfax and Sammons Architecture renovated a 1920s Mediterranean Revival house by Marion Sims Wyeth.",
+            "sourceUrl": "https://www.fairfaxandsammons.com/portfolio/seaside/la-claridad/",
+            "image": null
+          },
+          {
+            "name": "9 Golfview",
+            "location": "Palm Beach, FL",
+            "year": "Year not stated",
+            "summary": "Fairfax and Sammons Architecture completed 9 Golfview. Fairfax and Sammons Architecture renovated a 1925 house by Clark Lawrence.",
+            "sourceUrl": "https://www.fairfaxandsammons.com/portfolio/seaside/9-golfview/",
+            "image": null
+          }
+        ]
+      }
     },
     {
       "slug": "spina-orourke-partners",
       "name": "Spina O'Rourke + Partners",
       "website": "https://www.spinaorourke.com/",
-      "summary": "Keith M. Spina, Jessica Gomes, and William Caldwell are named on the practice pages. Office recorded at 285 Banyan Blvd, West Palm Beach, FL 33401.",
+      "summary": "Spina O'Rourke + Partners completed Anya, Oversea Apartments, The Alexander, Gulfstream Bath and Tennis Club, Hopkins Marine, and Braman Porsche.",
       "office": "285 Banyan Blvd, West Palm Beach, FL 33401",
       "officeSourceUrl": "https://www.spinaorourke.com/contact/",
       "locality": "West Palm Beach",
@@ -56,27 +646,131 @@
       "registration": "Architect registration: Not verified.",
       "registrationStatus": "unverified",
       "licenseNumber": null,
-      "checked": "29 December 2026"
-    },
-    {
-      "slug": "song-and-associates",
-      "name": "Song + Associates",
-      "website": "https://www.songandassociates.com/",
-      "summary": "Young Song is named on the practice pages. Office recorded at 1545 Centrepark Dr N, West Palm Beach, FL 33401.",
-      "office": "1545 Centrepark Dr N, West Palm Beach, FL 33401",
-      "officeSourceUrl": "https://www.mapquest.com/us/florida/song--associates-inc-375939748",
-      "locality": "West Palm Beach",
-      "postalCode": "33401",
-      "registration": "Architect registration: Not verified.",
-      "registrationStatus": "unverified",
-      "licenseNumber": null,
-      "checked": "29 December 2026"
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "Spina O'Rourke + Partners completed Anya, Oversea Apartments, The Alexander, Gulfstream Bath and Tennis Club, Hopkins Marine, and Braman Porsche.",
+        "about": "Spina O'Rourke + Partners keeps an office at 285 Banyan Blvd, West Palm Beach, FL 33401. Spina O'Rourke + Partners designs housing, clubs, and commercial buildings in West Palm Beach.",
+        "style": "Spina O'Rourke + Partners completed Anya. The 15 story building holds 233 residences, and Spina O'Rourke + Partners provided architecture and interior design.",
+        "services": [
+          "Residential architecture",
+          "Commercial architecture",
+          "Interior design"
+        ],
+        "sourceUrl": "https://www.spinaorourke.com/contact/",
+        "projects": [
+          {
+            "name": "Anya",
+            "location": "West Palm Beach, FL",
+            "year": "2023",
+            "summary": "Spina O'Rourke + Partners completed Anya. The 15 story building holds 233 residences.",
+            "sourceUrl": "https://www.spinaorourke.com/projects/anya/",
+            "image": null
+          },
+          {
+            "name": "Oversea Apartments",
+            "location": "West Palm Beach, FL",
+            "year": "2021",
+            "summary": "Spina O'Rourke + Partners completed Oversea Apartments. The 10 story building holds 254 apartments.",
+            "sourceUrl": "https://www.spinaorourke.com/projects/oversea-apartments/",
+            "image": null
+          },
+          {
+            "name": "The Alexander",
+            "location": "West Palm Beach, FL",
+            "year": "2017",
+            "summary": "Spina O'Rourke + Partners completed The Alexander. The 16 story building holds 205 residences.",
+            "sourceUrl": "https://www.spinaorourke.com/projects/the-alexander/",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "residential": [
+            {
+              "name": "Anya",
+              "location": "West Palm Beach, FL",
+              "year": "2023",
+              "summary": "Spina O'Rourke + Partners completed Anya. The 15 story building holds 233 residences.",
+              "sourceUrl": "https://www.spinaorourke.com/projects/anya/",
+              "image": null
+            },
+            {
+              "name": "Oversea Apartments",
+              "location": "West Palm Beach, FL",
+              "year": "2021",
+              "summary": "Spina O'Rourke + Partners completed Oversea Apartments. The 10 story building holds 254 apartments.",
+              "sourceUrl": "https://www.spinaorourke.com/projects/oversea-apartments/",
+              "image": null
+            },
+            {
+              "name": "The Alexander",
+              "location": "West Palm Beach, FL",
+              "year": "2017",
+              "summary": "Spina O'Rourke + Partners completed The Alexander. The 16 story building holds 205 residences.",
+              "sourceUrl": "https://www.spinaorourke.com/projects/the-alexander/",
+              "image": null
+            }
+          ],
+          "commercial": [
+            {
+              "name": "Gulfstream Bath and Tennis Club",
+              "location": "Delray Beach, FL",
+              "year": "2017",
+              "summary": "Spina O'Rourke + Partners completed Gulfstream Bath and Tennis Club. Spina O'Rourke + Partners provided architecture for the club at 2401 N. Ocean Blvd.",
+              "sourceUrl": "https://www.spinaorourke.com/projects/gulfstream/",
+              "image": null
+            },
+            {
+              "name": "Hopkins Marine",
+              "location": "West Palm Beach, FL",
+              "year": "2016",
+              "summary": "Spina O'Rourke + Partners completed Hopkins Marine. The historic renovation covers 11,200 square feet at 207 6th Street.",
+              "sourceUrl": "https://www.spinaorourke.com/projects/hopkins-marine/",
+              "image": null
+            },
+            {
+              "name": "Braman Porsche",
+              "location": "West Palm Beach, FL",
+              "year": "2023",
+              "summary": "Spina O'Rourke + Partners completed Braman Porsche. The dealership covers 21,800 square feet at 1466 N. Military Trail.",
+              "sourceUrl": "https://www.spinaorourke.com/projects/braman-porsche/",
+              "image": null
+            }
+          ],
+          "interior-design": [
+            {
+              "name": "Anya",
+              "location": "West Palm Beach, FL",
+              "year": "2023",
+              "summary": "Spina O'Rourke + Partners completed Anya. The project page lists architecture and interior design for the 233 residence building.",
+              "sourceUrl": "https://www.spinaorourke.com/projects/anya/",
+              "image": null
+            },
+            {
+              "name": "Oversea Apartments",
+              "location": "West Palm Beach, FL",
+              "year": "2021",
+              "summary": "Spina O'Rourke + Partners completed Oversea Apartments. The project page lists architecture and interior design for the 254 apartment building.",
+              "sourceUrl": "https://www.spinaorourke.com/projects/oversea-apartments/",
+              "image": null
+            },
+            {
+              "name": "Hopkins Marine",
+              "location": "West Palm Beach, FL",
+              "year": "2016",
+              "summary": "Spina O'Rourke + Partners completed Hopkins Marine. The project page lists architecture and interior design for the historic renovation.",
+              "sourceUrl": "https://www.spinaorourke.com/projects/hopkins-marine/",
+              "image": null
+            }
+          ]
+        }
+      }
     },
     {
       "slug": "reg-architects",
       "name": "REG Architects",
       "website": "https://www.regarchitects.com/",
-      "summary": "Rick Gonzalez is named on the practice pages. Office recorded at 120 South Olive Avenue, Suite 210, West Palm Beach, FL 33401.",
+      "summary": "REG Architects completed Private Residence, Private Residence at Old Palm Golf Club, Admirals Crossing Office Building, Eastpointe Country Club, 1916 Courthouse, and Fire Station Five.",
       "office": "120 South Olive Avenue, Suite 210, West Palm Beach, FL 33401",
       "officeSourceUrl": "https://www.regarchitects.com/contact-us/",
       "locality": "West Palm Beach",
@@ -84,83 +778,236 @@
       "registration": "Architect registration: Not verified.",
       "registrationStatus": "unverified",
       "licenseNumber": null,
-      "checked": "29 December 2026"
-    },
-    {
-      "slug": "pbk-west-palm-beach",
-      "name": "PBK (formerly Harvard Jolly Architecture)",
-      "website": "https://pbk.com/location/west-palm-beach/",
-      "summary": "West Palm Beach Office Leadership is named on the practice pages. Office recorded at 2090 Palm Beach Lakes Blvd, Suite 600, West Palm Beach, FL 33409.",
-      "office": "2090 Palm Beach Lakes Blvd, Suite 600, West Palm Beach, FL 33409",
-      "officeSourceUrl": "https://pbk.com/location/west-palm-beach/",
-      "locality": "West Palm Beach",
-      "postalCode": "33409",
-      "registration": "Architect registration: Not verified.",
-      "registrationStatus": "unverified",
-      "licenseNumber": null,
-      "checked": "29 December 2026"
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "REG Architects completed Private Residence, Private Residence at Old Palm Golf Club, Admirals Crossing Office Building, Eastpointe Country Club, 1916 Courthouse, and Fire Station Five.",
+        "about": "REG Architects keeps an office at 120 South Olive Avenue, Suite 210, West Palm Beach, FL 33401. REG Architects designs houses, clubhouses, and civic buildings in Palm Beach County.",
+        "style": "REG Architects completed Private Residence. REG Architects renovated a 1922 Italianate Victorian house in Prospect Park.",
+        "services": [
+          "Residential architecture",
+          "Commercial architecture",
+          "Civic architecture",
+          "Historic preservation"
+        ],
+        "sourceUrl": "https://www.regarchitects.com/contact-us/",
+        "homepageScreenshot": {
+          "src": "/directory/palm-beach-florida-reg-architects.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Private Residence",
+            "location": "West Palm Beach, FL",
+            "year": "2020",
+            "summary": "REG Architects completed Private Residence. REG Architects renovated a 1922 Italianate Victorian house of 2,700 square feet in Prospect Park.",
+            "sourceUrl": "https://www.regarchitects.com/portfolio-item/private-residence-2/",
+            "image": null
+          },
+          {
+            "name": "Private Residence at Old Palm Golf Club",
+            "location": "Palm Beach Gardens, FL",
+            "year": "2004",
+            "summary": "REG Architects completed Private Residence at Old Palm Golf Club. The Mediterranean house has 13,500 square feet and a tennis pavilion.",
+            "sourceUrl": "https://www.regarchitects.com/portfolio-item/private-residence-old-palm/",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "residential": [
+            {
+              "name": "Private Residence",
+              "location": "West Palm Beach, FL",
+              "year": "2020",
+              "summary": "REG Architects completed Private Residence. REG Architects renovated a 1922 Italianate Victorian house of 2,700 square feet in Prospect Park.",
+              "sourceUrl": "https://www.regarchitects.com/portfolio-item/private-residence-2/",
+              "image": null
+            },
+            {
+              "name": "Private Residence at Old Palm Golf Club",
+              "location": "Palm Beach Gardens, FL",
+              "year": "2004",
+              "summary": "REG Architects completed Private Residence at Old Palm Golf Club. The Mediterranean house has 13,500 square feet and a tennis pavilion.",
+              "sourceUrl": "https://www.regarchitects.com/portfolio-item/private-residence-old-palm/",
+              "image": null
+            }
+          ],
+          "commercial": [
+            {
+              "name": "Admirals Crossing Office Building",
+              "location": "Jupiter, FL",
+              "year": "2014",
+              "summary": "REG Architects completed Admirals Crossing Office Building. The 8,000 square foot medical office building uses an Anglo Caribbean design and is occupied by medical offices.",
+              "sourceUrl": "https://www.regarchitects.com/portfolio-item/admirals-crossing-office/",
+              "image": null
+            },
+            {
+              "name": "Eastpointe Country Club",
+              "location": "Palm Beach Gardens, FL",
+              "year": "2022",
+              "summary": "REG Architects completed Eastpointe Country Club. REG Architects designed a clubhouse of about 15,000 square feet with a commercial kitchen, pool, and event lawn.",
+              "sourceUrl": "https://www.regarchitects.com/portfolio-item/eastpointe-country-club/",
+              "image": null
+            }
+          ],
+          "education-civic": [
+            {
+              "name": "1916 Courthouse",
+              "location": "West Palm Beach, FL",
+              "year": "2008",
+              "summary": "REG Architects completed 1916 Courthouse. REG Architects restored the 1916 County Courthouse as the Richard and Pat Johnson History Museum.",
+              "sourceUrl": "https://www.regarchitects.com/portfolio-item/1916-courthouse/",
+              "image": null
+            },
+            {
+              "name": "Fire Station Five Emergency Operations Center",
+              "location": "West Palm Beach, FL",
+              "year": "2018",
+              "summary": "REG Architects completed Fire Station Five Emergency Operations Center. The 27,000 square foot building houses the fire station, emergency operations, and a backup 911 call center.",
+              "sourceUrl": "https://www.regarchitects.com/portfolio-item/firestation-five/",
+              "image": null
+            },
+            {
+              "name": "Loggerhead Marinelife Center",
+              "location": "Juno Beach, FL",
+              "year": "Year not stated",
+              "summary": "REG Architects completed Loggerhead Marinelife Center. REG Architects designed a gift shop, museum, marine surgery area, wet lab, and classrooms.",
+              "sourceUrl": "https://www.regarchitects.com/portfolio-item/loggerhead-marinelife/",
+              "image": null
+            }
+          ]
+        }
+      }
     },
     {
       "slug": "aha-alfonso-hernandez-architect",
       "name": "AHA (Alfonso Hernandez Architect)",
       "website": "https://www.aha-wpb.com/",
-      "summary": "Alfonso Hernandez is named on the practice pages. Office recorded at West Palm Beach, FL.",
-      "office": "West Palm Beach, FL",
-      "officeSourceUrl": "https://www.aha-wpb.com/about-us",
-      "locality": "West Palm Beach",
-      "postalCode": "",
-      "registration": "Architect registration: Not verified.",
-      "registrationStatus": "unverified",
-      "licenseNumber": null,
-      "checked": "29 December 2026"
-    },
-    {
-      "slug": "pgal-boca-raton",
-      "name": "PGAL (Boca Raton)",
-      "website": "https://www.pgal.com/",
-      "summary": "Boca Raton Office Leadership is named on the practice pages. Office recorded at 791 Park of Commerce Blvd, Suite 400, Boca Raton, FL 33487.",
-      "office": "791 Park of Commerce Blvd, Suite 400, Boca Raton, FL 33487",
-      "officeSourceUrl": "https://boca.guide/item/pgal/",
-      "locality": "Boca Raton",
-      "postalCode": "33487",
-      "registration": "Architect registration: Not verified.",
-      "registrationStatus": "unverified",
-      "licenseNumber": null,
-      "checked": "29 December 2026"
-    },
-    {
-      "slug": "smith-and-moore-architects",
-      "name": "Smith and Moore Architects",
-      "website": "https://www.smithmoorearchitects.com/",
-      "summary": "Daniel Smith and Jonathan Moore are named on the practice pages. Office recorded at 1500 S Olive Ave, West Palm Beach, FL 33401.",
-      "office": "1500 S Olive Ave, West Palm Beach, FL 33401",
-      "officeSourceUrl": "https://www.smithmoorearchitects.com/spaces",
+      "summary": "AHA completed Shoaf Residence, Mission Hill Residence, AHA + HBG Studio, Too Bizaare Restaurant, Howard Park Community Center, and Pleasant City Community Center.",
+      "office": "105 S. Narcissus Avenue, Suite 200, West Palm Beach, FL 33401",
+      "officeSourceUrl": "https://www.aha-wpb.com/contact-us",
       "locality": "West Palm Beach",
       "postalCode": "33401",
       "registration": "Architect registration: Not verified.",
       "registrationStatus": "unverified",
       "licenseNumber": null,
-      "checked": "29 December 2026"
-    },
-    {
-      "slug": "dailey-janssen-architects",
-      "name": "Dailey Janssen Architects",
-      "website": "https://www.daileyjanssen.com/",
-      "summary": "Dailey Janssen Partners is named on the practice pages. Office recorded at West Palm Beach, FL.",
-      "office": "West Palm Beach, FL",
-      "officeSourceUrl": "https://bisprofiles.com/fl/dailey-janssen-architects-p-a-l80358",
-      "locality": "West Palm Beach",
-      "postalCode": "",
-      "registration": "Architect registration: Not verified.",
-      "registrationStatus": "unverified",
-      "licenseNumber": null,
-      "checked": "29 December 2026"
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "AHA completed Shoaf Residence, Mission Hill Residence, AHA + HBG Studio, Too Bizaare Restaurant, Howard Park Community Center, and Pleasant City Community Center.",
+        "about": "AHA keeps an office at 105 S. Narcissus Avenue, Suite 200, West Palm Beach, FL 33401. AHA designs houses, commercial buildings, and civic buildings in West Palm Beach.",
+        "style": "AHA completed Shoaf Residence. AHA restored a Mediterranean Revival house in West Palm Beach.",
+        "services": [
+          "Residential architecture",
+          "Commercial architecture",
+          "Civic architecture"
+        ],
+        "sourceUrl": "https://www.aha-wpb.com/contact-us",
+        "homepageScreenshot": {
+          "src": "/directory/palm-beach-florida-aha-alfonso-hernandez-architect.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Shoaf Residence",
+            "location": "West Palm Beach, FL",
+            "year": "Year not stated",
+            "summary": "AHA completed Shoaf Residence. AHA restored a Mediterranean Revival house and kept the stucco facade, gable parapets, and wrought iron balconies.",
+            "sourceUrl": "https://www.aha-wpb.com/projects/shoaf-residence",
+            "image": null
+          },
+          {
+            "name": "Mission Hill Residence",
+            "location": "Boynton Beach, FL",
+            "year": "Year not stated",
+            "summary": "AHA completed Mission Hill Residence. AHA renovated the ranch house at 720 Mission Hill Road.",
+            "sourceUrl": "https://www.aha-wpb.com/projects/mission-hill-residence",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "residential": [
+            {
+              "name": "Shoaf Residence",
+              "location": "West Palm Beach, FL",
+              "year": "Year not stated",
+              "summary": "AHA completed Shoaf Residence. AHA restored a Mediterranean Revival house and kept the stucco facade, gable parapets, and wrought iron balconies.",
+              "sourceUrl": "https://www.aha-wpb.com/projects/shoaf-residence",
+              "image": null
+            },
+            {
+              "name": "Mission Hill Residence",
+              "location": "Boynton Beach, FL",
+              "year": "Year not stated",
+              "summary": "AHA completed Mission Hill Residence. AHA renovated the ranch house at 720 Mission Hill Road.",
+              "sourceUrl": "https://www.aha-wpb.com/projects/mission-hill-residence",
+              "image": null
+            }
+          ],
+          "commercial": [
+            {
+              "name": "AHA + HBG Studio",
+              "location": "West Palm Beach, FL",
+              "year": "Year not stated",
+              "summary": "AHA completed AHA + HBG Studio. AHA designed two office buildings in West Palm Beach for AHA and Harnett Building Group.",
+              "sourceUrl": "https://www.aha-wpb.com/projects/aha-hbg-studio",
+              "image": null
+            },
+            {
+              "name": "Too Bizaare Restaurant",
+              "location": "Jupiter, FL",
+              "year": "Year not stated",
+              "summary": "AHA completed Too Bizaare Restaurant. AHA renovated the Jupiter restaurant and lounge.",
+              "sourceUrl": "https://www.aha-wpb.com/projects/too-bizaare",
+              "image": null
+            },
+            {
+              "name": "B&B at Sarasota",
+              "location": "Sarasota, FL",
+              "year": "Year not stated",
+              "summary": "AHA completed B&B at Sarasota. AHA designed the Burger and Beer Joint with a beer garden and dining terrace.",
+              "sourceUrl": "https://www.aha-wpb.com/projects/b-b-at-sarasota",
+              "image": null
+            }
+          ],
+          "education-civic": [
+            {
+              "name": "Howard Park Community Center",
+              "location": "West Palm Beach, FL",
+              "year": "Year not stated",
+              "summary": "AHA completed Howard Park Community Center. AHA designed the civic building around the Royal Poinciana canopy.",
+              "sourceUrl": "https://www.aha-wpb.com/projects/howard-park-community-center",
+              "image": null
+            },
+            {
+              "name": "Pleasant City Community Center",
+              "location": "West Palm Beach, FL",
+              "year": "Year not stated",
+              "summary": "AHA completed Pleasant City Community Center. AHA designed a gymnasium with movable partitions and bleachers.",
+              "sourceUrl": "https://www.aha-wpb.com/projects/pleasant-city-community-center",
+              "image": null
+            },
+            {
+              "name": "Maude Ford Lee Community Services",
+              "location": "West Palm Beach, FL",
+              "year": "Year not stated",
+              "summary": "AHA completed Maude Ford Lee Community Services. The two story civic building houses outreach, senior, veteran, and human services.",
+              "sourceUrl": "https://www.aha-wpb.com/projects/maude-ford-lee-community-services",
+              "image": null
+            }
+          ]
+        }
+      }
     },
     {
       "slug": "mhk-architecture",
       "name": "MHK Architecture",
       "website": "https://mhkarchitecture.com/",
-      "summary": "MHK Architecture Leadership is named on the practice pages. Office recorded at 211 Seaview Avenue, Palm Beach, FL 33480.",
+      "summary": "MHK Architecture completed Wells Residence, Dunbar Residence, Plantation Road Residence, Robb and Stucky, Tide Dry Cleaners, and Kravet.",
       "office": "211 Seaview Avenue, Palm Beach, FL 33480",
       "officeSourceUrl": "https://mhkarchitecture.com/contact-commercial/",
       "locality": "Palm Beach",
@@ -168,111 +1015,410 @@
       "registration": "Architect registration: Not verified.",
       "registrationStatus": "unverified",
       "licenseNumber": null,
-      "checked": "29 December 2026"
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "National",
+        "hook": "MHK Architecture completed Wells Residence, Dunbar Residence, Plantation Road Residence, Robb and Stucky, Tide Dry Cleaners, and Kravet.",
+        "about": "MHK Architecture keeps an office at 211 Seaview Avenue, Palm Beach, FL 33480. MHK Architecture designs houses and commercial buildings, with headquarters in Naples.",
+        "style": "MHK Architecture completed Wells Residence. The project page places the residence in Palm Beach.",
+        "services": [
+          "Residential architecture",
+          "Commercial architecture"
+        ],
+        "sourceUrl": "https://mhkarchitecture.com/contact-commercial/",
+        "projects": [
+          {
+            "name": "Wells Residence",
+            "location": "Palm Beach, FL",
+            "year": "Year not stated",
+            "summary": "MHK Architecture completed Wells Residence. The project page places the residence in Palm Beach.",
+            "sourceUrl": "https://mhkarchitecture.com/projects/wells-residence/",
+            "image": null
+          },
+          {
+            "name": "Dunbar Residence",
+            "location": "Palm Beach, FL",
+            "year": "Year not stated",
+            "summary": "MHK Architecture completed Dunbar Residence. The project page places the residence in Palm Beach.",
+            "sourceUrl": "https://mhkarchitecture.com/projects/dunbar-residence/",
+            "image": null
+          },
+          {
+            "name": "Plantation Road Residence",
+            "location": "Palm Beach, FL",
+            "year": "Year not stated",
+            "summary": "MHK Architecture completed Plantation Road Residence. The project page places the residence in Palm Beach.",
+            "sourceUrl": "https://mhkarchitecture.com/projects/plantation-road-residence/",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "residential": [
+            {
+              "name": "Wells Residence",
+              "location": "Palm Beach, FL",
+              "year": "Year not stated",
+              "summary": "MHK Architecture completed Wells Residence. The project page places the residence in Palm Beach.",
+              "sourceUrl": "https://mhkarchitecture.com/projects/wells-residence/",
+              "image": null
+            },
+            {
+              "name": "Dunbar Residence",
+              "location": "Palm Beach, FL",
+              "year": "Year not stated",
+              "summary": "MHK Architecture completed Dunbar Residence. The project page places the residence in Palm Beach.",
+              "sourceUrl": "https://mhkarchitecture.com/projects/dunbar-residence/",
+              "image": null
+            },
+            {
+              "name": "Plantation Road Residence",
+              "location": "Palm Beach, FL",
+              "year": "Year not stated",
+              "summary": "MHK Architecture completed Plantation Road Residence. The project page places the residence in Palm Beach.",
+              "sourceUrl": "https://mhkarchitecture.com/projects/plantation-road-residence/",
+              "image": null
+            }
+          ],
+          "commercial": [
+            {
+              "name": "Robb and Stucky",
+              "location": "West Palm Beach, FL",
+              "year": "2016",
+              "summary": "MHK Architecture completed Robb and Stucky. The West Palm Beach showroom covers 27,357 square feet.",
+              "sourceUrl": "https://mhkarchitecture.com/projects/robb-stucky-2/",
+              "image": null
+            },
+            {
+              "name": "Tide Dry Cleaners",
+              "location": "Florida",
+              "year": "2018",
+              "summary": "MHK Architecture completed Tide Dry Cleaners. MHK Architecture designed prototypes for locations that include West Palm Beach, with completion from 2018 to 2022.",
+              "sourceUrl": "https://mhkarchitecture.com/projects/tide/",
+              "image": null
+            },
+            {
+              "name": "Kravet",
+              "location": "Naples, FL",
+              "year": "2016",
+              "summary": "MHK Architecture completed Kravet. MHK Architecture renovated the former Old Naples Millwork building, including the front facade.",
+              "sourceUrl": "https://mhkarchitecture.com/projects/kravet-2/",
+              "image": null
+            }
+          ]
+        }
+      }
     },
     {
-      "slug": "affiniti-architects",
-      "name": "Affiniti Architects",
-      "website": "https://affinitiarchitects.com/",
-      "summary": "Affiniti Architects Leadership is named on the practice pages. Office recorded at 6100 Broken Sound Parkway NW, Suite 8, Boca Raton, FL 33487.",
-      "office": "6100 Broken Sound Parkway NW, Suite 8, Boca Raton, FL 33487",
-      "officeSourceUrl": "https://oropalmbeach.com/agent/affiniti-architects",
-      "locality": "Boca Raton",
-      "postalCode": "33487",
-      "registration": "Architect registration: Not verified.",
-      "registrationStatus": "unverified",
-      "licenseNumber": null,
-      "checked": "29 December 2026"
-    },
-    {
-      "slug": "garcia-stromberg",
-      "name": "Garcia Stromberg (GS4 Studios)",
-      "website": "https://garciastromberg.com/",
-      "summary": "Peter T. Stromberg and Jorge Garcia are named on the practice pages. Office recorded at 2365 Vista Parkway, Suite 16, West Palm Beach, FL 33411.",
-      "office": "2365 Vista Parkway, Suite 16, West Palm Beach, FL 33411",
-      "officeSourceUrl": "https://www.city-data.com/business-entities/FL/GS4-STUDIOS-LLC-45-2558354-FL.html",
+      "slug": "wannemacher-jensen-architects",
+      "name": "Wannemacher Jensen Architects",
+      "website": "https://www.wjarc.com/",
+      "summary": "Wannemacher Jensen Architects completed Royal Poinciana, Hoffman Residence, Perry's Porch, Johnson Pope Clearwater, Jupiter Medical Center projects, and Palm Beach State College Public Safety Training Center.",
+      "office": "901 Northpoint Parkway, Suite 101, West Palm Beach, FL 33407",
+      "officeSourceUrl": "https://www.wjarc.com/contact/",
       "locality": "West Palm Beach",
-      "postalCode": "33411",
+      "postalCode": "33407",
       "registration": "Architect registration: Not verified.",
       "registrationStatus": "unverified",
       "licenseNumber": null,
-      "checked": "29 December 2026"
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "National",
+        "hook": "Wannemacher Jensen Architects completed Royal Poinciana, Hoffman Residence, Perry's Porch, Johnson Pope Clearwater, Jupiter Medical Center projects, and Palm Beach State College Public Safety Training Center.",
+        "about": "Wannemacher Jensen Architects keeps the Boruff Studio at 901 Northpoint Parkway, Suite 101, West Palm Beach, FL 33407. Wannemacher Jensen Architects designs housing, healthcare, schools, and commercial interiors, with headquarters in St. Petersburg.",
+        "style": "Wannemacher Jensen Architects completed Royal Poinciana. Wannemacher Jensen Architects renovated the 158 unit Palm Beach condominium.",
+        "services": [
+          "Residential architecture",
+          "Commercial architecture",
+          "Healthcare architecture",
+          "Education architecture"
+        ],
+        "sourceUrl": "https://www.wjarc.com/contact/",
+        "homepageScreenshot": {
+          "src": "/directory/palm-beach-florida-wannemacher-jensen-architects.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Royal Poinciana",
+            "location": "Palm Beach, FL",
+            "year": "Year not stated",
+            "summary": "Wannemacher Jensen Architects completed Royal Poinciana. Wannemacher Jensen Architects renovated the 158 unit art deco condominium, including the lobby and amenity rooms.",
+            "sourceUrl": "https://www.wjarc.com/projects/royal-poinciana/",
+            "image": null
+          },
+          {
+            "name": "Hoffman Residence",
+            "location": "Tarpon Springs, FL",
+            "year": "2006",
+            "summary": "Wannemacher Jensen Architects completed Hoffman Residence. The three story house of 3,500 square feet was completed in December 2006.",
+            "sourceUrl": "https://www.wjarc.com/projects/hoffman-residence/",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "residential": [
+            {
+              "name": "Royal Poinciana",
+              "location": "Palm Beach, FL",
+              "year": "Year not stated",
+              "summary": "Wannemacher Jensen Architects completed Royal Poinciana. Wannemacher Jensen Architects renovated the 158 unit art deco condominium, including the lobby and amenity rooms.",
+              "sourceUrl": "https://www.wjarc.com/projects/royal-poinciana/",
+              "image": null
+            },
+            {
+              "name": "Hoffman Residence",
+              "location": "Tarpon Springs, FL",
+              "year": "2006",
+              "summary": "Wannemacher Jensen Architects completed Hoffman Residence. The three story house of 3,500 square feet was completed in December 2006.",
+              "sourceUrl": "https://www.wjarc.com/projects/hoffman-residence/",
+              "image": null
+            }
+          ],
+          "commercial": [
+            {
+              "name": "Perry's Porch",
+              "location": "St. Petersburg, FL",
+              "year": "Year not stated",
+              "summary": "Wannemacher Jensen Architects completed Perry's Porch. The restaurant sits at the start of the St. Pete Pier Approach.",
+              "sourceUrl": "https://www.wjarc.com/projects/perrys-porch/",
+              "image": null
+            },
+            {
+              "name": "Johnson Pope Clearwater",
+              "location": "Clearwater, FL",
+              "year": "Year not stated",
+              "summary": "Wannemacher Jensen Architects completed Johnson Pope Clearwater. The interior renovation holds 39 offices on the third floor of a commercial building.",
+              "sourceUrl": "https://www.wjarc.com/projects/johnson-pope-clearwater/",
+              "image": null
+            }
+          ],
+          "healthcare": [
+            {
+              "name": "Jupiter Medical Center Rita and Burt Tansky Concierge Suites",
+              "location": "Jupiter, FL",
+              "year": "Year not stated",
+              "summary": "Wannemacher Jensen Architects completed Jupiter Medical Center Rita and Burt Tansky Concierge Suites. The suites support concierge medicine at Jupiter Medical Center.",
+              "sourceUrl": "https://www.wjarc.com/projects/jupiter-medical-center-rita-burt-tansky-concierge-suites/",
+              "image": null
+            },
+            {
+              "name": "Jupiter Medical Center Main Entrance and Neonatal Care Unit",
+              "location": "Jupiter, FL",
+              "year": "Year not stated",
+              "summary": "Wannemacher Jensen Architects completed Jupiter Medical Center Main Entrance and Neonatal Care Unit. The addition includes a 16 bed neonatal intensive care unit.",
+              "sourceUrl": "https://www.wjarc.com/projects/jupiter-medical-center-main-entrance-neonatal-care-unit/",
+              "image": null
+            },
+            {
+              "name": "Veterans Affairs Medical Center Domiciliary",
+              "location": "West Palm Beach, FL",
+              "year": "Year not stated",
+              "summary": "Wannemacher Jensen Architects completed Veterans Affairs Medical Center Domiciliary. The two story, 60 bed facility houses veterans in West Palm Beach.",
+              "sourceUrl": "https://www.wjarc.com/projects/veterans-affairs-medical-center-domiciliary/",
+              "image": null
+            }
+          ],
+          "education-civic": [
+            {
+              "name": "YMCA Partnership Middle School",
+              "location": "St. Petersburg, FL",
+              "year": "Year not stated",
+              "summary": "Wannemacher Jensen Architects completed YMCA Partnership Middle School. The campus joins Mangrove Bay Middle School with a YMCA.",
+              "sourceUrl": "https://www.wjarc.com/projects/ymca-partnership-middle-school/",
+              "image": null
+            },
+            {
+              "name": "Saint Paul's Technology and Engineering Building",
+              "location": "Clearwater, FL",
+              "year": "Year not stated",
+              "summary": "Wannemacher Jensen Architects completed Saint Paul's Technology and Engineering Building. Wannemacher Jensen Architects converted a 4,000 square foot media center into labs, a wood shop, and a maker space.",
+              "sourceUrl": "https://www.wjarc.com/projects/saint-pauls-technology-engineering-building-2/",
+              "image": null
+            },
+            {
+              "name": "Palm Beach State College Public Safety Training Center",
+              "location": "Lake Worth, FL",
+              "year": "Year not stated",
+              "summary": "Wannemacher Jensen Architects completed Palm Beach State College Public Safety Training Center. The building holds criminal justice, fire safety, emergency medical, and crime scene programs.",
+              "sourceUrl": "https://www.wjarc.com/projects/palm-beach-state-college-public-safety/",
+              "image": null
+            }
+          ]
+        }
+      }
     },
     {
-      "slug": "kemble-interiors",
-      "name": "Kemble Interiors",
-      "website": "https://www.kembleinteriors.com/",
-      "summary": "Mimi Maddock McMakin and Celerie Kemble are named on the practice pages. Office recorded at 294 Hibiscus Avenue, Palm Beach, FL 33480.",
-      "office": "294 Hibiscus Avenue, Palm Beach, FL 33480",
-      "officeSourceUrl": "https://opengovus.com/florida-corporation/J79550",
-      "locality": "Palm Beach",
-      "postalCode": "33480",
-      "registration": "Interior design credentials: Not verified.",
-      "registrationStatus": "unverified",
-      "licenseNumber": null,
-      "checked": "29 December 2026"
-    },
-    {
-      "slug": "meg-braff-designs",
-      "name": "Meg Braff Designs",
-      "website": "https://megbraffdesigns.com/",
-      "summary": "Meg Braff is named on the practice pages. Office recorded at 6417 Georgia Avenue, West Palm Beach, FL 33405.",
-      "office": "6417 Georgia Avenue, West Palm Beach, FL 33405",
-      "officeSourceUrl": "https://www.mckinnonharris.com/locations/partners/meg-braff-designs-palm-beach",
+      "slug": "song-and-associates",
+      "name": "Song + Associates",
+      "website": "https://www.songandassociates.com/",
+      "summary": "Song + Associates completed Brooks International, Moments Cafe, Blind Monk II, The Hanley Center, Found Care, Manatee Lagoon, and Jupiter Town Hall.",
+      "office": "1545 Centrepark Drive North, West Palm Beach, FL 33401",
+      "officeSourceUrl": "https://www.palmbeachcountyleagueofcities.com/membership/associateintergovernmental.htm",
       "locality": "West Palm Beach",
-      "postalCode": "33405",
-      "registration": "Interior design credentials: Not verified.",
-      "registrationStatus": "unverified",
-      "licenseNumber": null,
-      "checked": "29 December 2026"
-    },
-    {
-      "slug": "amanda-lindroth-design",
-      "name": "Amanda Lindroth Design",
-      "website": "https://amandalindroth.com/",
-      "summary": "Amanda Lindroth is named on the practice pages. Office recorded at 312 S County Rd, Palm Beach, FL 33480.",
-      "office": "312 S County Rd, Palm Beach, FL 33480",
-      "officeSourceUrl": "https://www.mapquest.com/us/florida/amanda-lindroth-467095261",
-      "locality": "Palm Beach",
-      "postalCode": "33480",
-      "registration": "Interior design credentials: Not verified.",
-      "registrationStatus": "unverified",
-      "licenseNumber": null,
-      "checked": "29 December 2026"
-    },
-    {
-      "slug": "fairfax-and-sammons-architecture",
-      "name": "Fairfax & Sammons Architecture",
-      "website": "https://www.fairfaxandsammons.com/",
-      "summary": "Anne Fairfax and Richard Sammons is named on the practice pages. Office recorded at 189 Bradley Place, Palm Beach, FL 33480.",
-      "office": "189 Bradley Place, Palm Beach, FL 33480",
-      "officeSourceUrl": "https://www.fairfaxandsammons.com/portfolio/seaside/il-cortile/",
-      "locality": "Palm Beach",
-      "postalCode": "33480",
+      "postalCode": "33401",
       "registration": "Architect registration: Not verified.",
       "registrationStatus": "unverified",
       "licenseNumber": null,
-      "checked": "29 December 2026"
-    },
-    {
-      "slug": "stantec-west-palm-beach",
-      "name": "Stantec (West Palm Beach)",
-      "website": "https://www.stantec.com/en/offices/united-states-locations/florida-offices-filtered/west-palm-beach-florida-office",
-      "summary": "West Palm Beach office leadership is named on the practice pages. Office recorded at 2056 Vista Parkway, Suite 100, West Palm Beach, FL 33411.",
-      "office": "2056 Vista Parkway, Suite 100, West Palm Beach, FL 33411",
-      "officeSourceUrl": "https://www.stantec.com/en/offices/united-states-locations/florida-offices-filtered/west-palm-beach-florida-office",
-      "locality": "West Palm Beach",
-      "postalCode": "33411",
-      "registration": "Architect registration: Not verified.",
-      "registrationStatus": "unverified",
-      "licenseNumber": null,
-      "checked": "29 December 2026"
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "Song + Associates completed Brooks International, Moments Cafe, Blind Monk II, The Hanley Center, Found Care, Manatee Lagoon, and Jupiter Town Hall.",
+        "about": "Song + Associates keeps a headquarters office at 1545 Centrepark Drive North, West Palm Beach, FL 33401. Song + Associates designs commercial, healthcare, civic, and interior projects.",
+        "style": "Song + Associates completed Brooks International. Song + Associates designed the four story office building in West Palm Beach.",
+        "services": [
+          "Architecture",
+          "Interior design",
+          "Healthcare",
+          "Civic"
+        ],
+        "sourceUrl": "https://www.palmbeachcountyleagueofcities.com/membership/associateintergovernmental.htm",
+        "homepageScreenshot": {
+          "src": "/directory/palm-beach-florida-song-and-associates.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Brooks International",
+            "location": "West Palm Beach, FL",
+            "year": "Year not stated",
+            "summary": "Song + Associates completed Brooks International. Song + Associates designed the four story office building and the first floor bank lobby.",
+            "sourceUrl": "https://www.songandassociates.com/portfolio-1-3/manatee-lagoon-pw4rs-mjrsg-zs6ab-e9wjw",
+            "image": null
+          },
+          {
+            "name": "Moments Cafe",
+            "location": "Juno Beach, FL",
+            "year": "Year not stated",
+            "summary": "Song + Associates completed Moments Cafe. Song + Associates designed an in-house cafe for an office of more than 100 employees.",
+            "sourceUrl": "https://www.songandassociates.com/portfolio-1-3/manatee-lagoon-pw4rs-mjrsg-s2kpc",
+            "image": null
+          },
+          {
+            "name": "Blind Monk Wine Bar",
+            "location": "West Palm Beach, FL",
+            "year": "Year not stated",
+            "summary": "Song + Associates completed Blind Monk Wine Bar. The project page places the wine bar in West Palm Beach.",
+            "sourceUrl": "https://www.songandassociates.com/portfolio-1-3/manatee-lagoon-pw4rs-4yd7p",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "commercial": [
+            {
+              "name": "Brooks International",
+              "location": "West Palm Beach, FL",
+              "year": "Year not stated",
+              "summary": "Song + Associates completed Brooks International. Song + Associates designed the four story office building and the first floor bank lobby.",
+              "sourceUrl": "https://www.songandassociates.com/portfolio-1-3/manatee-lagoon-pw4rs-mjrsg-zs6ab-e9wjw",
+              "image": null
+            },
+            {
+              "name": "Moments Cafe",
+              "location": "Juno Beach, FL",
+              "year": "Year not stated",
+              "summary": "Song + Associates completed Moments Cafe. Song + Associates designed an in-house cafe for an office of more than 100 employees.",
+              "sourceUrl": "https://www.songandassociates.com/portfolio-1-3/manatee-lagoon-pw4rs-mjrsg-s2kpc",
+              "image": null
+            },
+            {
+              "name": "Blind Monk Wine Bar",
+              "location": "West Palm Beach, FL",
+              "year": "Year not stated",
+              "summary": "Song + Associates completed Blind Monk Wine Bar. The project page places the wine bar in West Palm Beach.",
+              "sourceUrl": "https://www.songandassociates.com/portfolio-1-3/manatee-lagoon-pw4rs-4yd7p",
+              "image": null
+            }
+          ],
+          "interior-design": [
+            {
+              "name": "Moments Cafe",
+              "location": "Juno Beach, FL",
+              "year": "Year not stated",
+              "summary": "Song + Associates completed Moments Cafe. The project included interior design renovations for a communal cafe and lounge.",
+              "sourceUrl": "https://www.songandassociates.com/portfolio-1-3/manatee-lagoon-pw4rs-mjrsg-s2kpc",
+              "image": null
+            },
+            {
+              "name": "Blind Monk II",
+              "location": "West Palm Beach, FL",
+              "year": "Year not stated",
+              "summary": "Song + Associates completed Blind Monk II. Song + Associates designed the Olive Avenue restaurant with dark woods, exposed concrete, and pendant lights.",
+              "sourceUrl": "https://www.songandassociates.com/home-2-1-2-1-1",
+              "image": null
+            },
+            {
+              "name": "Florida Atlantic University General Classroom Building",
+              "location": "Boca Raton, FL",
+              "year": "Year not stated",
+              "summary": "Song + Associates completed Florida Atlantic University General Classroom Building. Song + Associates renovated 26,000 square feet into tutoring areas and student gathering spaces.",
+              "sourceUrl": "https://www.songandassociates.com/higher-education/project-six-6f87e-5dece-npwxa",
+              "image": null
+            }
+          ],
+          "healthcare": [
+            {
+              "name": "The Hanley Center",
+              "location": "West Palm Beach, FL",
+              "year": "Year not stated",
+              "summary": "Song + Associates completed The Hanley Center. Song + Associates renovated the resource center on the rehabilitation campus next to St. Mary's Medical Center.",
+              "sourceUrl": "https://www.songandassociates.com/portfolio-1-4/project-one-f5w4d-by7ae-tw4d7",
+              "image": null
+            },
+            {
+              "name": "Found Care",
+              "location": "Palm Springs, FL",
+              "year": "Year not stated",
+              "summary": "Song + Associates completed Found Care. Song + Associates renovated the building into a walk-in clinic with exam rooms, dentistry, x-ray, lab, and a pharmacy.",
+              "sourceUrl": "https://www.songandassociates.com/portfolio-1-4/project-one-f5w4d-by7ae-xpede-ntzpw",
+              "image": null
+            },
+            {
+              "name": "Flagler Medical Associates",
+              "location": "West Palm Beach, FL",
+              "year": "Year not stated",
+              "summary": "Song + Associates completed Flagler Medical Associates. The project page places the medical office in West Palm Beach.",
+              "sourceUrl": "https://www.songandassociates.com/portfolio-1-4/project-one-f5w4d-by7ae-xpede-85a43-wlkhx",
+              "image": null
+            }
+          ],
+          "education-civic": [
+            {
+              "name": "Manatee Lagoon",
+              "location": "West Palm Beach, FL",
+              "year": "2016",
+              "summary": "Song + Associates completed Manatee Lagoon. The 17,300 square foot eco-discovery center opened as an education building on the Intracoastal Waterway.",
+              "sourceUrl": "https://www.songandassociates.com/portfolio-1-3/manatee-lagoon-bp594",
+              "image": null
+            },
+            {
+              "name": "Jupiter Town Hall",
+              "location": "Jupiter, FL",
+              "year": "2024",
+              "summary": "Song + Associates completed Jupiter Town Hall. The 40,000 square foot town hall was completed in January 2024.",
+              "sourceUrl": "https://www.songandassociates.com/portfolio-1/project-one-f5w4d-2l8kt-z3c2w-7tcmy",
+              "image": null
+            },
+            {
+              "name": "Seminole State College Student Center",
+              "location": "Sanford, FL",
+              "year": "2017",
+              "summary": "Song + Associates completed Seminole State College Student Center. The 76,000 square foot student services building was completed in 2017.",
+              "sourceUrl": "https://www.songandassociates.com/higher-education/project-one-f5w4d-4llze-cp6fe",
+              "image": null
+            }
+          ]
+        }
+      }
     },
     {
       "slug": "csa-architects",
       "name": "CSA Architects",
       "website": "https://www.csa-architects.com/",
-      "summary": "Currie Sowards Aguila Architects is named on the practice pages. Office recorded at 185 Northeast 4th Avenue, Suite 101, Delray Beach, FL 33483.",
+      "summary": "CSA Architects completed 501 Palm Studio, Paradise Bank, Pompano Beach Pier Garage, Lighthouse Point Fire Rescue Headquarters, and Riviera Beach Fire Stations 87 and 88.",
       "office": "185 Northeast 4th Avenue, Suite 101, Delray Beach, FL 33483",
       "officeSourceUrl": "https://www.csa-architects.com/",
       "locality": "Delray Beach",
@@ -280,7 +1426,1438 @@
       "registration": "Architect registration: Not verified.",
       "registrationStatus": "unverified",
       "licenseNumber": null,
-      "checked": "29 December 2026"
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "CSA Architects completed 501 Palm Studio, Paradise Bank, Pompano Beach Pier Garage, Lighthouse Point Fire Rescue Headquarters, and Riviera Beach Fire Stations 87 and 88.",
+        "about": "CSA Architects keeps an office at 185 Northeast 4th Avenue, Suite 101, Delray Beach, FL 33483. CSA Architects designs commercial buildings and public safety buildings.",
+        "style": "CSA Architects completed 501 Palm Studio. The 9,935 square foot commercial office complex was completed in 2019.",
+        "services": [
+          "Commercial architecture",
+          "Civic architecture",
+          "Public safety"
+        ],
+        "sourceUrl": "https://www.csa-architects.com/",
+        "homepageScreenshot": {
+          "src": "/directory/palm-beach-florida-csa-architects.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "501 Palm Studio",
+            "location": "West Palm Beach, FL",
+            "year": "2019",
+            "summary": "CSA Architects completed 501 Palm Studio. The 9,935 square foot complex holds design studios, retail, and office space.",
+            "sourceUrl": "https://www.csa-architects.com/copy-of-commercial-1-3",
+            "image": null
+          },
+          {
+            "name": "Paradise Bank",
+            "location": "Boca Raton, FL",
+            "year": "2025",
+            "summary": "CSA Architects completed Paradise Bank. The three story, 22,000 square foot headquarters was completed in 2025.",
+            "sourceUrl": "https://www.csa-architects.com/copy-of-commercial-1-2",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "commercial": [
+            {
+              "name": "501 Palm Studio",
+              "location": "West Palm Beach, FL",
+              "year": "2019",
+              "summary": "CSA Architects completed 501 Palm Studio. The 9,935 square foot complex holds design studios, retail, and office space.",
+              "sourceUrl": "https://www.csa-architects.com/copy-of-commercial-1-3",
+              "image": null
+            },
+            {
+              "name": "Paradise Bank",
+              "location": "Boca Raton, FL",
+              "year": "2025",
+              "summary": "CSA Architects completed Paradise Bank. The three story, 22,000 square foot headquarters was completed in 2025.",
+              "sourceUrl": "https://www.csa-architects.com/copy-of-commercial-1-2",
+              "image": null
+            }
+          ],
+          "education-civic": [
+            {
+              "name": "Pompano Beach Pier Garage",
+              "location": "Pompano Beach, FL",
+              "year": "2016",
+              "summary": "CSA Architects completed Pompano Beach Pier Garage. The 239,400 square foot municipal garage includes retail, a welcome center, and lifeguard storage.",
+              "sourceUrl": "https://www.csa-architects.com/copy-of-featured-maltz",
+              "image": null
+            },
+            {
+              "name": "Lighthouse Point Fire Rescue Headquarters and EOC",
+              "location": "Lighthouse Point, FL",
+              "year": "2022",
+              "summary": "CSA Architects completed Lighthouse Point Fire Rescue Headquarters and EOC. The fire station and emergency operations center was completed in 2022.",
+              "sourceUrl": "https://www.csa-architects.com/copy-of-featured-stations-87-88",
+              "image": null
+            },
+            {
+              "name": "Riviera Beach Fire Stations 87 and 88",
+              "location": "Riviera Beach, FL",
+              "year": "2023",
+              "summary": "CSA Architects completed Riviera Beach Fire Stations 87 and 88. Station 88 was completed in 2023, and Station 87 was completed in 2025.",
+              "sourceUrl": "https://www.csa-architects.com/copy-of-featured-507-palm",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "peacock-and-lewis",
+      "name": "Peacock + Lewis",
+      "website": "https://peacockandlewis.com/",
+      "summary": "Peacock + Lewis completed North Palm Beach Country Club, Lost Tree Club, and Jupiter Hills Club.",
+      "office": "1295 US Highway One, Suite 200, North Palm Beach, FL 33408",
+      "officeSourceUrl": "https://peacockandlewis.com/contact/",
+      "locality": "North Palm Beach",
+      "postalCode": "33408",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "Peacock + Lewis completed North Palm Beach Country Club, Lost Tree Club, and Jupiter Hills Club.",
+        "about": "Peacock + Lewis keeps an office at 1295 US Highway One, Suite 200, North Palm Beach, FL 33408. Peacock + Lewis designs clubhouses in Palm Beach County.",
+        "style": "Peacock + Lewis completed North Palm Beach Country Club. Peacock + Lewis provided architecture and interior architecture for the clubhouse renovation.",
+        "services": [
+          "Clubhouse architecture",
+          "Interior architecture"
+        ],
+        "sourceUrl": "https://peacockandlewis.com/contact/",
+        "homepageScreenshot": {
+          "src": "/directory/palm-beach-florida-peacock-and-lewis.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "North Palm Beach Country Club",
+            "location": "North Palm Beach, FL",
+            "year": "Year not stated",
+            "summary": "Peacock + Lewis completed North Palm Beach Country Club. Peacock + Lewis provided architecture and interior architecture for the clubhouse renovation.",
+            "sourceUrl": "https://peacockandlewis.com/our-work/north-palm-beach-country-club/",
+            "image": null
+          },
+          {
+            "name": "Lost Tree Club",
+            "location": "North Palm Beach, FL",
+            "year": "Year not stated",
+            "summary": "Peacock + Lewis completed Lost Tree Club. Peacock + Lewis provided architecture and interior architecture for the clubhouse.",
+            "sourceUrl": "https://peacockandlewis.com/our-work/lost-tree-club/",
+            "image": null
+          },
+          {
+            "name": "Jupiter Hills Club",
+            "location": "Jupiter, FL",
+            "year": "Year not stated",
+            "summary": "Peacock + Lewis completed Jupiter Hills Club. The project page presents the completed club work.",
+            "sourceUrl": "https://peacockandlewis.com/our-work/jupiter-hills-club/",
+            "image": null
+          }
+        ]
+      }
+    },
+    {
+      "slug": "leo-a-daly-west-palm-beach",
+      "name": "LEO A DALY (West Palm Beach)",
+      "website": "https://leoadaly.com/locations/west-palm-beach",
+      "summary": "LEO A DALY completed 360 Rosemary, Mizner Country Club, The Madyson at Palm Beach Gardens, Palm Beach State College Public Safety Building, and Palm Beach Sheriff Forensics Facility.",
+      "office": "1400 Centrepark Blvd, Suite 500, West Palm Beach, FL 33401",
+      "officeSourceUrl": "https://leoadaly.com/locations/west-palm-beach",
+      "locality": "West Palm Beach",
+      "postalCode": "33401",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "National",
+        "hook": "LEO A DALY completed 360 Rosemary, Mizner Country Club, The Madyson at Palm Beach Gardens, Palm Beach State College Public Safety Building, and Palm Beach Sheriff Forensics Facility.",
+        "about": "LEO A DALY keeps an office at 1400 Centrepark Blvd, Suite 500, West Palm Beach, FL 33401. LEO A DALY designs commercial, healthcare, and civic buildings from the West Palm Beach office.",
+        "style": "LEO A DALY completed 360 Rosemary. The 20 story office building holds 250,000 square feet of office space and ground floor retail.",
+        "services": [
+          "Commercial architecture",
+          "Healthcare architecture",
+          "Civic architecture"
+        ],
+        "sourceUrl": "https://leoadaly.com/locations/west-palm-beach",
+        "homepageScreenshot": {
+          "src": "/directory/palm-beach-florida-leo-a-daly-west-palm-beach.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "360 Rosemary",
+            "location": "West Palm Beach, FL",
+            "year": "Year not stated",
+            "summary": "LEO A DALY completed 360 Rosemary. The 20 story building holds 250,000 square feet of office space and 22,600 square feet of retail.",
+            "sourceUrl": "https://leoadaly.com/project/360-rosemary",
+            "image": null
+          },
+          {
+            "name": "Mizner Country Club",
+            "location": "Delray Beach, FL",
+            "year": "Year not stated",
+            "summary": "LEO A DALY completed Mizner Country Club. The lifestyle and wellness center includes restaurants, fitness rooms, a spa, and an aquatic complex.",
+            "sourceUrl": "https://leoadaly.com/project/mizner-country-club",
+            "image": null
+          },
+          {
+            "name": "Arthrex Corporate Campus",
+            "location": "Naples, FL",
+            "year": "Year not stated",
+            "summary": "LEO A DALY completed Arthrex Corporate Campus. The campus includes a 300,000 square foot administrative complex, a hotel, and a wellness center.",
+            "sourceUrl": "https://leoadaly.com/project/arthrex-corporate-campus",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "commercial": [
+            {
+              "name": "360 Rosemary",
+              "location": "West Palm Beach, FL",
+              "year": "Year not stated",
+              "summary": "LEO A DALY completed 360 Rosemary. The 20 story building holds 250,000 square feet of office space and 22,600 square feet of retail.",
+              "sourceUrl": "https://leoadaly.com/project/360-rosemary",
+              "image": null
+            },
+            {
+              "name": "Mizner Country Club",
+              "location": "Delray Beach, FL",
+              "year": "Year not stated",
+              "summary": "LEO A DALY completed Mizner Country Club. The lifestyle and wellness center includes restaurants, fitness rooms, a spa, and an aquatic complex.",
+              "sourceUrl": "https://leoadaly.com/project/mizner-country-club",
+              "image": null
+            },
+            {
+              "name": "Arthrex Corporate Campus",
+              "location": "Naples, FL",
+              "year": "Year not stated",
+              "summary": "LEO A DALY completed Arthrex Corporate Campus. The campus includes a 300,000 square foot administrative complex, a hotel, and a wellness center.",
+              "sourceUrl": "https://leoadaly.com/project/arthrex-corporate-campus",
+              "image": null
+            }
+          ],
+          "healthcare": [
+            {
+              "name": "The Madyson at Palm Beach Gardens",
+              "location": "Palm Beach Gardens, FL",
+              "year": "Year not stated",
+              "summary": "LEO A DALY completed The Madyson at Palm Beach Gardens. The 234,000 square foot community holds 161 assisted living units and 95 memory care units.",
+              "sourceUrl": "https://leoadaly.com/project/madyson-palm-beach-gardens",
+              "image": null
+            },
+            {
+              "name": "Cleveland Clinic Scully-Welsh Cancer Center",
+              "location": "Vero Beach, FL",
+              "year": "Year not stated",
+              "summary": "LEO A DALY completed Cleveland Clinic Scully-Welsh Cancer Center. The project includes 20,000 square feet of new construction and a 14,000 square foot radiation oncology renovation.",
+              "sourceUrl": "https://leoadaly.com/project/cleveland-clinic-indian-river-cancer-center",
+              "image": null
+            }
+          ],
+          "education-civic": [
+            {
+              "name": "Palm Beach State College Public Safety Building",
+              "location": "Palm Beach County, FL",
+              "year": "Year not stated",
+              "summary": "LEO A DALY completed Palm Beach State College Public Safety Building. The building holds criminal justice, fire safety, and emergency medical training.",
+              "sourceUrl": "https://leoadaly.com/project/palm-beach-state-college-publicsafety",
+              "image": null
+            },
+            {
+              "name": "Palm Beach Sheriff's Office Forensics and Technology Facility",
+              "location": "Palm Beach County, FL",
+              "year": "Year not stated",
+              "summary": "LEO A DALY completed Palm Beach Sheriff's Office Forensics and Technology Facility. The building joins property and evidence with forensic sciences.",
+              "sourceUrl": "https://leoadaly.com/project/palm-beach-sheriff-forensics",
+              "image": null
+            },
+            {
+              "name": "Rinker Sports Center, Palm Beach Atlantic University",
+              "location": "West Palm Beach, FL",
+              "year": "Year not stated",
+              "summary": "LEO A DALY completed Rinker Sports Center, Palm Beach Atlantic University. The 32,342 square foot building holds training rooms, locker rooms, and offices.",
+              "sourceUrl": "https://leoadaly.com/project/rinker-sports-complex",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "kemble-interiors",
+      "name": "Kemble Interiors",
+      "website": "https://www.kembleinteriors.com/",
+      "summary": "Kemble Interiors completed Palm Beach Home, West Palm Home, and Palm Beach Penthouse.",
+      "office": "294 Hibiscus Avenue, Palm Beach, FL 33480",
+      "officeSourceUrl": "https://www.kembleinteriors.com/contact",
+      "locality": "Palm Beach",
+      "postalCode": "33480",
+      "registration": "Interior design credentials: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "Kemble Interiors completed Palm Beach Home, West Palm Home, and Palm Beach Penthouse.",
+        "about": "Kemble Interiors keeps an office at 294 Hibiscus Avenue, Palm Beach, FL 33480. Kemble Interiors designs residential interiors in Palm Beach and West Palm Beach.",
+        "style": "Kemble Interiors completed Palm Beach Home. The project page presents the completed Palm Beach interior.",
+        "services": [
+          "Interior design"
+        ],
+        "sourceUrl": "https://www.kembleinteriors.com/contact",
+        "homepageScreenshot": {
+          "src": "/directory/palm-beach-florida-kemble-interiors.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Palm Beach Home",
+            "location": "Palm Beach, FL",
+            "year": "Year not stated",
+            "summary": "Kemble Interiors completed Palm Beach Home. The project page presents the completed Palm Beach interior.",
+            "sourceUrl": "https://www.kembleinteriors.com/project/palm-beach-home-i",
+            "image": null
+          },
+          {
+            "name": "West Palm Home",
+            "location": "West Palm Beach, FL",
+            "year": "Year not stated",
+            "summary": "Kemble Interiors completed West Palm Home. The project page presents the completed West Palm Beach interior.",
+            "sourceUrl": "https://www.kembleinteriors.com/project/west-palm-home-ii",
+            "image": null
+          },
+          {
+            "name": "Palm Beach Penthouse",
+            "location": "Palm Beach, FL",
+            "year": "Year not stated",
+            "summary": "Kemble Interiors completed Palm Beach Penthouse. The project page presents the completed Palm Beach interior.",
+            "sourceUrl": "https://www.kembleinteriors.com/project/palm-beach-penthouse",
+            "image": null
+          }
+        ]
+      }
+    },
+    {
+      "slug": "meg-braff-designs",
+      "name": "Meg Braff Designs",
+      "website": "https://megbraffdesigns.com/",
+      "summary": "Meg Braff Designs completed Palm Beach Estate, 2019 Kips Bay Show House Palm Beach, and Vero Beach Bungalow.",
+      "office": "6417 Georgia Avenue, West Palm Beach, FL 33405",
+      "officeSourceUrl": "https://megbraffdesigns.com/pages/contact",
+      "locality": "West Palm Beach",
+      "postalCode": "33405",
+      "registration": "Interior design credentials: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "Meg Braff Designs completed Palm Beach Estate, 2019 Kips Bay Show House Palm Beach, and Vero Beach Bungalow.",
+        "about": "Meg Braff Designs keeps an office at 6417 Georgia Avenue, West Palm Beach, FL 33405. Meg Braff Designs designs residential interiors.",
+        "style": "Meg Braff Designs completed Palm Beach Estate. The project page presents the completed Palm Beach interior.",
+        "services": [
+          "Interior design"
+        ],
+        "sourceUrl": "https://megbraffdesigns.com/pages/contact",
+        "homepageScreenshot": {
+          "src": "/directory/palm-beach-florida-meg-braff-designs.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Palm Beach Estate",
+            "location": "Palm Beach, FL",
+            "year": "Year not stated",
+            "summary": "Meg Braff Designs completed Palm Beach Estate. The project page presents the completed Palm Beach interior.",
+            "sourceUrl": "https://megbraffdesigns.com/blogs/interior-design/palm-beach-estate",
+            "image": null
+          },
+          {
+            "name": "2019 Kips Bay Show House Palm Beach",
+            "location": "Palm Beach, FL",
+            "year": "2019",
+            "summary": "Meg Braff Designs completed 2019 Kips Bay Show House Palm Beach. The project page presents the completed show house interior.",
+            "sourceUrl": "https://megbraffdesigns.com/blogs/interior-design/2019-kips-bay-show-house-palm-beach",
+            "image": null
+          },
+          {
+            "name": "Vero Beach Bungalow",
+            "location": "Vero Beach, FL",
+            "year": "Year not stated",
+            "summary": "Meg Braff Designs completed Vero Beach Bungalow. The project page presents the completed bungalow interior.",
+            "sourceUrl": "https://megbraffdesigns.com/blogs/interior-design/vero-beach-bungalow",
+            "image": null
+          }
+        ]
+      }
+    },
+    {
+      "slug": "amanda-lindroth-design",
+      "name": "Amanda Lindroth Design",
+      "website": "https://www.amandalindrothdesign.com/",
+      "summary": "Amanda Lindroth Design completed Gina Lisa, 400 South Ocean Blvd, and Littlegate.",
+      "office": "6000 Georgia Avenue, Unit 1, West Palm Beach, FL 33405",
+      "officeSourceUrl": "https://www.amandalindrothdesign.com/residential/gina-lisa",
+      "locality": "West Palm Beach",
+      "postalCode": "33405",
+      "registration": "Interior design credentials: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "Amanda Lindroth Design completed Gina Lisa, 400 South Ocean Blvd, and Littlegate.",
+        "about": "Amanda Lindroth Design keeps an office at 6000 Georgia Avenue, Unit 1, West Palm Beach, FL 33405. Amanda Lindroth Design designs residential interiors.",
+        "style": "Amanda Lindroth Design completed Gina Lisa. The project page places the residence in Palm Beach.",
+        "services": [
+          "Interior design"
+        ],
+        "sourceUrl": "https://www.amandalindrothdesign.com/residential/gina-lisa",
+        "homepageScreenshot": {
+          "src": "/directory/palm-beach-florida-amanda-lindroth-design.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Gina Lisa",
+            "location": "Palm Beach, FL",
+            "year": "Year not stated",
+            "summary": "Amanda Lindroth Design completed Gina Lisa. The project page places the residence in Palm Beach.",
+            "sourceUrl": "https://www.amandalindrothdesign.com/residential/gina-lisa",
+            "image": null
+          },
+          {
+            "name": "400 South Ocean Blvd",
+            "location": "Palm Beach, FL",
+            "year": "Year not stated",
+            "summary": "Amanda Lindroth Design completed 400 South Ocean Blvd. The project page presents the completed residence.",
+            "sourceUrl": "https://www.amandalindrothdesign.com/residential/400-south-ocean-blvd",
+            "image": null
+          },
+          {
+            "name": "Littlegate",
+            "location": "Palm Beach, FL",
+            "year": "Year not stated",
+            "summary": "Amanda Lindroth Design completed Littlegate. The project page presents the completed residence.",
+            "sourceUrl": "https://www.amandalindrothdesign.com/residential/littlegate",
+            "image": null
+          }
+        ]
+      }
+    },
+    {
+      "slug": "caroline-rafferty-interiors",
+      "name": "Caroline Rafferty Interiors",
+      "website": "https://www.carolinerafferty.com/",
+      "summary": "Caroline Rafferty Interiors completed Palm Beach Casita, Romantic Home in Palm Beach, and Palm Beach Jewel Box.",
+      "office": "317 Peruvian Avenue, #202, Palm Beach, FL 33480",
+      "officeSourceUrl": "https://www.carolinerafferty.com/contact",
+      "locality": "Palm Beach",
+      "postalCode": "33480",
+      "registration": "Interior design credentials: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "Caroline Rafferty Interiors completed Palm Beach Casita, Romantic Home in Palm Beach, and Palm Beach Jewel Box.",
+        "about": "Caroline Rafferty Interiors keeps an office at 317 Peruvian Avenue, #202, Palm Beach, FL 33480. Caroline Rafferty Interiors designs residential interiors in Palm Beach.",
+        "style": "Caroline Rafferty Interiors completed Palm Beach Casita. The project page presents the 1920s Palm Beach casita.",
+        "services": [
+          "Interior design"
+        ],
+        "sourceUrl": "https://www.carolinerafferty.com/contact",
+        "homepageScreenshot": {
+          "src": "/directory/palm-beach-florida-caroline-rafferty-interiors.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Palm Beach Casita",
+            "location": "Palm Beach, FL",
+            "year": "Year not stated",
+            "summary": "Caroline Rafferty Interiors completed Palm Beach Casita. The project page presents the 1920s historical casita.",
+            "sourceUrl": "https://www.carolinerafferty.com/projects/palm-beach-casita",
+            "image": null
+          },
+          {
+            "name": "Romantic Home in Palm Beach",
+            "location": "Palm Beach, FL",
+            "year": "Year not stated",
+            "summary": "Caroline Rafferty Interiors completed Romantic Home in Palm Beach. The project page presents the completed interior.",
+            "sourceUrl": "https://www.carolinerafferty.com/projects/romantic-home-in-palm-beach",
+            "image": null
+          },
+          {
+            "name": "Palm Beach Jewel Box",
+            "location": "Palm Beach, FL",
+            "year": "Year not stated",
+            "summary": "Caroline Rafferty Interiors completed Palm Beach Jewel Box. The project page presents the completed interior.",
+            "sourceUrl": "https://www.carolinerafferty.com/projects/palm-beach-jewel-box",
+            "image": null
+          }
+        ]
+      }
+    },
+    {
+      "slug": "chad-renfro-design",
+      "name": "Chad Renfro Design",
+      "website": "https://chadrenfrodesign.com/",
+      "summary": "Chad Renfro Design completed Ocean Ridge, Palm Beach, and McBirney Mansion.",
+      "office": "277 Royal Poinciana Way, #122, Palm Beach, FL 33480",
+      "officeSourceUrl": "https://chadrenfrodesign.com/contact/",
+      "locality": "Palm Beach",
+      "postalCode": "33480",
+      "registration": "Interior design credentials: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "Chad Renfro Design completed Ocean Ridge, Palm Beach, and McBirney Mansion.",
+        "about": "Chad Renfro Design keeps an office at 277 Royal Poinciana Way, #122, Palm Beach, FL 33480. Chad Renfro Design designs residential interiors.",
+        "style": "Chad Renfro Design completed Ocean Ridge. The project page presents the Florida kitchen and interior.",
+        "services": [
+          "Interior design"
+        ],
+        "sourceUrl": "https://chadrenfrodesign.com/contact/",
+        "homepageScreenshot": {
+          "src": "/directory/palm-beach-florida-chad-renfro-design.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Ocean Ridge",
+            "location": "Ocean Ridge, FL",
+            "year": "Year not stated",
+            "summary": "Chad Renfro Design completed Ocean Ridge. The project page presents the completed Florida interior.",
+            "sourceUrl": "https://chadrenfrodesign.com/ocean-ridge-fl/",
+            "image": null
+          },
+          {
+            "name": "Palm Beach",
+            "location": "Palm Beach, FL",
+            "year": "Year not stated",
+            "summary": "Chad Renfro Design completed Palm Beach. The project page presents the completed Palm Beach interior.",
+            "sourceUrl": "https://chadrenfrodesign.com/palm-beach-fl/",
+            "image": null
+          },
+          {
+            "name": "McBirney Mansion",
+            "location": "Location not stated",
+            "year": "Year not stated",
+            "summary": "Chad Renfro Design completed McBirney Mansion. The project page presents the completed interior.",
+            "sourceUrl": "https://chadrenfrodesign.com/mcbirney-mansion/",
+            "image": null
+          }
+        ]
+      }
+    },
+    {
+      "slug": "gil-walsh-interiors",
+      "name": "Gil Walsh Interiors",
+      "website": "https://gwifl.com/",
+      "summary": "Gil Walsh Interiors completed Palm Beach Pink, Coastal Chic, and Lost Tree Village.",
+      "office": "5505 South Dixie Highway, Suite 2, West Palm Beach, FL 33405",
+      "officeSourceUrl": "https://gwifl.com/contact/",
+      "locality": "West Palm Beach",
+      "postalCode": "33405",
+      "registration": "Interior design credentials: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "Gil Walsh Interiors completed Palm Beach Pink, Coastal Chic, and Lost Tree Village.",
+        "about": "Gil Walsh Interiors keeps an office at 5505 South Dixie Highway, Suite 2, West Palm Beach, FL 33405. Gil Walsh Interiors designs residential interiors.",
+        "style": "Gil Walsh Interiors completed Palm Beach Pink. The project page presents the completed residential interior.",
+        "services": [
+          "Interior design"
+        ],
+        "sourceUrl": "https://gwifl.com/contact/",
+        "homepageScreenshot": {
+          "src": "/directory/palm-beach-florida-gil-walsh-interiors.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Palm Beach Pink",
+            "location": "Palm Beach, FL",
+            "year": "Year not stated",
+            "summary": "Gil Walsh Interiors completed Palm Beach Pink. The project page presents the completed residential interior.",
+            "sourceUrl": "https://gwifl.com/projects/palm-beach-pink/",
+            "image": null
+          },
+          {
+            "name": "Coastal Chic",
+            "location": "Palm Beach County, FL",
+            "year": "Year not stated",
+            "summary": "Gil Walsh Interiors completed Coastal Chic. The project page presents the completed residential interior.",
+            "sourceUrl": "https://gwifl.com/projects/coastal-chic/",
+            "image": null
+          },
+          {
+            "name": "Lost Tree Village",
+            "location": "North Palm Beach, FL",
+            "year": "Year not stated",
+            "summary": "Gil Walsh Interiors completed Lost Tree Village. The project page presents the completed residential interior.",
+            "sourceUrl": "https://gwifl.com/projects/lost-tree-village/",
+            "image": null
+          }
+        ]
+      }
+    },
+    {
+      "slug": "mccann-design-group",
+      "name": "McCann Design Group",
+      "website": "https://mccanndesigngroup.com/",
+      "summary": "McCann Design Group completed Old Florida Bungalow, Palm Beach Contemporary, and Southampton Oceanfront.",
+      "office": "1600 S. Dixie, West Palm Beach, FL 33401",
+      "officeSourceUrl": "https://mccanndesigngroup.com/contact/",
+      "locality": "West Palm Beach",
+      "postalCode": "33401",
+      "registration": "Interior design credentials: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "McCann Design Group completed Old Florida Bungalow, Palm Beach Contemporary, and Southampton Oceanfront.",
+        "about": "McCann Design Group keeps an office at 1600 S. Dixie, West Palm Beach, FL 33401. McCann Design Group designs residential interiors.",
+        "style": "McCann Design Group completed Old Florida Bungalow. McCann Design Group renovated a 1950s Palm Beach bungalow.",
+        "services": [
+          "Interior design"
+        ],
+        "sourceUrl": "https://mccanndesigngroup.com/contact/",
+        "homepageScreenshot": {
+          "src": "/directory/palm-beach-florida-mccann-design-group.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Old Florida Bungalow",
+            "location": "Palm Beach, FL",
+            "year": "Year not stated",
+            "summary": "McCann Design Group completed Old Florida Bungalow. McCann Design Group renovated a 1950s Florida bungalow.",
+            "sourceUrl": "https://mccanndesigngroup.com/portfolio/old-florida-bungalow/",
+            "image": null
+          },
+          {
+            "name": "Palm Beach Contemporary",
+            "location": "Palm Beach, FL",
+            "year": "Year not stated",
+            "summary": "McCann Design Group completed Palm Beach Contemporary. The project page presents the completed Palm Beach interior.",
+            "sourceUrl": "https://mccanndesigngroup.com/portfolio/palm-beach-contemporary/",
+            "image": null
+          },
+          {
+            "name": "Southampton Oceanfront",
+            "location": "Southampton, NY",
+            "year": "Year not stated",
+            "summary": "McCann Design Group completed Southampton Oceanfront. The project page presents the completed oceanfront interior.",
+            "sourceUrl": "https://mccanndesigngroup.com/portfolio/southampton-oceanfront/",
+            "image": null
+          }
+        ]
+      }
+    },
+    {
+      "slug": "cece-bowman-interiors",
+      "name": "Cece Bowman Interiors",
+      "website": "https://www.cecebowmaninteriors.com/",
+      "summary": "Cece Bowman Interiors completed The Bungalow, The Jewel Box, and The Petite Palm.",
+      "office": "214 Brazilian Avenue, Suite 100, Palm Beach, FL 33480",
+      "officeSourceUrl": "https://www.cecebowmaninteriors.com/pages/contact",
+      "locality": "Palm Beach",
+      "postalCode": "33480",
+      "registration": "Interior design credentials: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "Cece Bowman Interiors completed The Bungalow, The Jewel Box, and The Petite Palm.",
+        "about": "Cece Bowman Interiors keeps an office at 214 Brazilian Avenue, Suite 100, Palm Beach, FL 33480. Cece Bowman Interiors designs residential interiors.",
+        "style": "Cece Bowman Interiors completed The Bungalow. Cece Bowman Interiors renovated a West Palm Beach cottage.",
+        "services": [
+          "Interior design"
+        ],
+        "sourceUrl": "https://www.cecebowmaninteriors.com/pages/contact",
+        "homepageScreenshot": {
+          "src": "/directory/palm-beach-florida-cece-bowman-interiors.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "The Bungalow",
+            "location": "West Palm Beach, FL",
+            "year": "Year not stated",
+            "summary": "Cece Bowman Interiors completed The Bungalow. Cece Bowman Interiors renovated a West Palm Beach cottage without changing the original footprint.",
+            "sourceUrl": "https://www.cecebowmaninteriors.com/blogs/interiors/the-bungalow",
+            "image": null
+          },
+          {
+            "name": "The Jewel Box",
+            "location": "Palm Beach, FL",
+            "year": "Year not stated",
+            "summary": "Cece Bowman Interiors completed The Jewel Box. The project page presents the completed interior.",
+            "sourceUrl": "https://www.cecebowmaninteriors.com/blogs/interiors/the-jewel-box",
+            "image": null
+          },
+          {
+            "name": "The Petite Palm",
+            "location": "Palm Beach, FL",
+            "year": "Year not stated",
+            "summary": "Cece Bowman Interiors completed The Petite Palm. The project page presents the completed interior.",
+            "sourceUrl": "https://www.cecebowmaninteriors.com/blogs/interiors/the-petite-palm",
+            "image": null
+          }
+        ]
+      }
+    },
+    {
+      "slug": "lozano-jolas-interiors",
+      "name": "Lozano Jolas Interiors",
+      "website": "https://lozanojolasinteriors.com/",
+      "summary": "Lozano Jolas Interiors completed West Palm Beach Old Northwood Historic District, Palm Beach Office, and Miami Beach Spanish Mediterranean Home.",
+      "office": "815 North Dixie Highway, West Palm Beach, FL 33401",
+      "officeSourceUrl": "https://lozanojolasinteriors.com/contact/",
+      "locality": "West Palm Beach",
+      "postalCode": "33401",
+      "registration": "Interior design credentials: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "National",
+        "hook": "Lozano Jolas Interiors completed West Palm Beach Old Northwood Historic District, Palm Beach Office, and Miami Beach Spanish Mediterranean Home.",
+        "about": "Lozano Jolas Interiors keeps an office at 815 North Dixie Highway, West Palm Beach, FL 33401. Lozano Jolas Interiors designs residential and office interiors, with headquarters in Chicago.",
+        "style": "Lozano Jolas Interiors completed West Palm Beach Old Northwood Historic District. Lozano Jolas Interiors designed the West Palm Beach residence and outdoor rooms.",
+        "services": [
+          "Interior design"
+        ],
+        "sourceUrl": "https://lozanojolasinteriors.com/contact/",
+        "homepageScreenshot": {
+          "src": "/directory/palm-beach-florida-lozano-jolas-interiors.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "West Palm Beach Old Northwood Historic District",
+            "location": "West Palm Beach, FL",
+            "year": "Year not stated",
+            "summary": "Lozano Jolas Interiors completed West Palm Beach Old Northwood Historic District. Lozano Jolas Interiors designed the residence and the outdoor rooms.",
+            "sourceUrl": "https://lozanojolasinteriors.com/habitats/project/west-palm-beach-old-northwood-historic-district/",
+            "image": null
+          },
+          {
+            "name": "Palm Beach Office",
+            "location": "West Palm Beach, FL",
+            "year": "Year not stated",
+            "summary": "Lozano Jolas Interiors completed Palm Beach Office. The project page presents the West Palm Beach office interior.",
+            "sourceUrl": "https://lozanojolasinteriors.com/habitats/project/west-palm-beach-office/",
+            "image": null
+          },
+          {
+            "name": "Miami Beach Spanish Mediterranean Home",
+            "location": "Miami Beach, FL",
+            "year": "Year not stated",
+            "summary": "Lozano Jolas Interiors completed Miami Beach Spanish Mediterranean Home. The project page presents the completed interior.",
+            "sourceUrl": "https://lozanojolasinteriors.com/habitats/project/miami-beach-spanish-revival-interior-design/",
+            "image": null
+          }
+        ]
+      }
+    },
+    {
+      "slug": "ak-architects",
+      "name": "AK Architects",
+      "website": "https://www.akarchitectsinc.com/",
+      "summary": "AK Architects completed South Medical Office Building, Boca Surgery Center, and St. Lucie County Health Unit.",
+      "office": "100 NE 6th St., #102, Boynton Beach, FL 33435",
+      "officeSourceUrl": "https://www.akarchitectsinc.com/healthcare-a/project-south-medical-office-building",
+      "locality": "Boynton Beach",
+      "postalCode": "33435",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "AK Architects completed South Medical Office Building, Boca Surgery Center, and St. Lucie County Health Unit.",
+        "about": "AK Architects keeps an office at 100 NE 6th St., #102, Boynton Beach, FL 33435. AK Architects designs medical office buildings and outpatient centers.",
+        "style": "AK Architects completed South Medical Office Building. The 27,000 square foot building holds exam rooms and a gastroenterology surgical center.",
+        "services": [
+          "Healthcare architecture",
+          "Medical office buildings"
+        ],
+        "sourceUrl": "https://www.akarchitectsinc.com/",
+        "homepageScreenshot": {
+          "src": "/directory/palm-beach-florida-ak-architects.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "South Medical Office Building",
+            "location": "Wellington, FL",
+            "year": "Year not stated",
+            "summary": "AK Architects completed South Medical Office Building. The medical office building includes exam rooms and a gastroenterology surgical center.",
+            "sourceUrl": "https://www.akarchitectsinc.com/healthcare-a/project-south-medical-office-building",
+            "image": null
+          },
+          {
+            "name": "Boca Surgery Center",
+            "location": "Boca Raton, FL",
+            "year": "Year not stated",
+            "summary": "AK Architects completed Boca Surgery Center. The two story outpatient building holds surgical suites, recovery, and waiting areas.",
+            "sourceUrl": "https://www.akarchitectsinc.com/healthcare-a/project-boca-surgery-center",
+            "image": null
+          },
+          {
+            "name": "St. Lucie County Health Unit",
+            "location": "Port St. Lucie, FL",
+            "year": "Year not stated",
+            "summary": "AK Architects completed St. Lucie County Health Unit. The project page places the health unit in Port St. Lucie.",
+            "sourceUrl": "https://www.akarchitectsinc.com/healthcare-a/project-st-lucie-county-health-unit",
+            "image": null
+          }
+        ]
+      }
+    },
+    {
+      "slug": "david-porter-associates",
+      "name": "David Porter Associates",
+      "website": "https://www.porterarchitects.com/",
+      "summary": "David Porter Associates completed Palm Beach Research Center, Forest Hill Physical Therapy, and Medical Center of the Palm Beaches on Okeechobee Boulevard.",
+      "office": "11 Kintyre Road, Palm Beach Gardens, FL 33418",
+      "officeSourceUrl": "https://www.porterarchitects.com/about/contact-information/",
+      "locality": "Palm Beach Gardens",
+      "postalCode": "33418",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "David Porter Associates completed Palm Beach Research Center, Forest Hill Physical Therapy, and Medical Center of the Palm Beaches on Okeechobee Boulevard.",
+        "about": "David Porter Associates keeps an office at 11 Kintyre Road, Palm Beach Gardens, FL 33418. David Porter Associates designs medical and dental offices.",
+        "style": "David Porter Associates completed Palm Beach Research Center. The project page shows before and after plans, exterior, and interior photographs.",
+        "services": [
+          "Healthcare architecture",
+          "Medical office renovation"
+        ],
+        "sourceUrl": "https://www.porterarchitects.com/about/contact-information/",
+        "homepageScreenshot": {
+          "src": "/directory/palm-beach-florida-david-porter-associates.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Palm Beach Research Center",
+            "location": "West Palm Beach, FL",
+            "year": "Year not stated",
+            "summary": "David Porter Associates completed Palm Beach Research Center. The project page shows the renovated exterior and interior.",
+            "sourceUrl": "https://www.porterarchitects.com/projects/palm-beach-research-center/",
+            "image": null
+          },
+          {
+            "name": "Forest Hill Physical Therapy",
+            "location": "West Palm Beach, FL",
+            "year": "Year not stated",
+            "summary": "David Porter Associates completed Forest Hill Physical Therapy. The project page shows the renovated therapy rooms and staff areas.",
+            "sourceUrl": "https://www.porterarchitects.com/projects/medical-center-of-the-palm-beaches-physical-therapy/",
+            "image": null
+          },
+          {
+            "name": "Medical Center of the Palm Beaches, Okeechobee Blvd.",
+            "location": "West Palm Beach, FL",
+            "year": "Year not stated",
+            "summary": "David Porter Associates completed Medical Center of the Palm Beaches on Okeechobee Boulevard. The project page shows the renovated front, corridors, and clinical stations.",
+            "sourceUrl": "https://www.porterarchitects.com/projects/medical-center-of-the-palm-beaches-okeechobee-blvd/",
+            "image": null
+          }
+        ]
+      }
+    },
+    {
+      "slug": "steven-l-cohen-and-associates",
+      "name": "Steven L. Cohen and Associates",
+      "website": "https://slcarchitects.com/",
+      "summary": "Steven L. Cohen and Associates completed Sanctuary MedSpa Boca Raton, Plastic Surgery Office, and Center for Orthopedic Mobility.",
+      "office": "851 Broken Sound Pkwy NW, Suite 115, Boca Raton, FL 33487",
+      "officeSourceUrl": "https://slcarchitects.com/contact/",
+      "locality": "Boca Raton",
+      "postalCode": "33487",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "Steven L. Cohen and Associates completed Sanctuary MedSpa Boca Raton, Plastic Surgery Office, and Center for Orthopedic Mobility.",
+        "about": "Steven L. Cohen and Associates keeps an office at 851 Broken Sound Pkwy NW, Suite 115, Boca Raton, FL 33487. Steven L. Cohen and Associates designs medical offices and outpatient interiors.",
+        "style": "Steven L. Cohen and Associates completed Sanctuary MedSpa Boca Raton. The 5,044 square foot renovation holds patient rooms, treatment rooms, and exam rooms.",
+        "services": [
+          "Healthcare architecture",
+          "Interior design"
+        ],
+        "sourceUrl": "https://slcarchitects.com/contact/",
+        "homepageScreenshot": {
+          "src": "/directory/palm-beach-florida-steven-l-cohen-and-associates.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Sanctuary MedSpa Boca Raton",
+            "location": "Boca Raton, FL",
+            "year": "Year not stated",
+            "summary": "Steven L. Cohen and Associates completed Sanctuary MedSpa Boca Raton. The renovation created a 5,044 square foot medical spa with patient, treatment, and exam rooms.",
+            "sourceUrl": "https://slcarchitects.com/portfolio/sanctuary-medspa-boca-raton/",
+            "image": null
+          },
+          {
+            "name": "Plastic Surgery Office",
+            "location": "Florida",
+            "year": "Year not stated",
+            "summary": "Steven L. Cohen and Associates completed Plastic Surgery Office. The project page presents the completed medical office.",
+            "sourceUrl": "https://slcarchitects.com/portfolio/plastic-surgery-office/",
+            "image": null
+          },
+          {
+            "name": "Center for Orthopedic Mobility",
+            "location": "West Palm Beach, FL",
+            "year": "Year not stated",
+            "summary": "Steven L. Cohen and Associates completed Center for Orthopedic Mobility. The project page presents the completed orthopedic medical office.",
+            "sourceUrl": "https://slcarchitects.com/portfolio/center-for-orthopedic-mobility/",
+            "image": null
+          }
+        ]
+      }
+    },
+    {
+      "slug": "pbk-west-palm-beach",
+      "name": "PBK (West Palm Beach)",
+      "website": "https://pbk.com/location/west-palm-beach/",
+      "summary": "PBK completed Cardiac Rehabilitation Clinic, Pines of Sarasota Senior Skilled Center, Lemon Bay High School, Dunedin City Hall, and YMCA Partnership Middle School.",
+      "office": "2047 Vista Parkway, Suite 100, West Palm Beach, FL 33411",
+      "officeSourceUrl": "https://pbk.com/location/west-palm-beach/",
+      "locality": "West Palm Beach",
+      "postalCode": "33411",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "National",
+        "hook": "PBK completed Cardiac Rehabilitation Clinic, Pines of Sarasota Senior Skilled Center, Lemon Bay High School, Dunedin City Hall, and YMCA Partnership Middle School.",
+        "about": "PBK keeps an office at 2047 Vista Parkway, Suite 100, West Palm Beach, FL 33411. PBK designs healthcare, school, and civic buildings.",
+        "style": "PBK completed Cardiac Rehabilitation Clinic. The clinic holds consultation, examination, a rehabilitation gymnasium, and staff rooms.",
+        "services": [
+          "Healthcare architecture",
+          "Education architecture",
+          "Civic architecture"
+        ],
+        "sourceUrl": "https://pbk.com/location/west-palm-beach/",
+        "homepageScreenshot": {
+          "src": "/directory/palm-beach-florida-pbk-west-palm-beach.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Cardiac Rehabilitation Clinic",
+            "location": "Texas",
+            "year": "Year not stated",
+            "summary": "PBK completed Cardiac Rehabilitation Clinic. The relocated clinic holds consultation, examination, a rehabilitation gymnasium, and staff rooms.",
+            "sourceUrl": "https://pbk.com/project/cardiac-rehabilitation-clinic/",
+            "image": null
+          },
+          {
+            "name": "Pines of Sarasota Senior Skilled Center",
+            "location": "Sarasota, FL",
+            "year": "Year not stated",
+            "summary": "PBK completed Pines of Sarasota Senior Skilled Center. PBK added a two story, 90 bed skilled nursing unit of about 82,000 square feet.",
+            "sourceUrl": "https://pbk.com/project/pines-of-sarasota-senior-skilled-center/",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "healthcare": [
+            {
+              "name": "Cardiac Rehabilitation Clinic",
+              "location": "Texas",
+              "year": "Year not stated",
+              "summary": "PBK completed Cardiac Rehabilitation Clinic. The relocated clinic holds consultation, examination, a rehabilitation gymnasium, and staff rooms.",
+              "sourceUrl": "https://pbk.com/project/cardiac-rehabilitation-clinic/",
+              "image": null
+            },
+            {
+              "name": "Pines of Sarasota Senior Skilled Center",
+              "location": "Sarasota, FL",
+              "year": "Year not stated",
+              "summary": "PBK completed Pines of Sarasota Senior Skilled Center. PBK added a two story, 90 bed skilled nursing unit of about 82,000 square feet.",
+              "sourceUrl": "https://pbk.com/project/pines-of-sarasota-senior-skilled-center/",
+              "image": null
+            }
+          ],
+          "education-civic": [
+            {
+              "name": "Lemon Bay High School",
+              "location": "Englewood, FL",
+              "year": "Year not stated",
+              "summary": "PBK completed Lemon Bay High School. The replacement campus of 366,000 square feet sits above the flood plain.",
+              "sourceUrl": "https://pbk.com/project/lemon-bay-high-school/",
+              "image": null
+            },
+            {
+              "name": "Dunedin City Hall",
+              "location": "Dunedin, FL",
+              "year": "Year not stated",
+              "summary": "PBK completed Dunedin City Hall. The 39,000 square foot building joins city administration, finance, and community services.",
+              "sourceUrl": "https://pbk.com/project/dunedin-city-hall/",
+              "image": null
+            },
+            {
+              "name": "YMCA Partnership Middle School",
+              "location": "Pinellas County, FL",
+              "year": "Year not stated",
+              "summary": "PBK completed YMCA Partnership Middle School. The campus joins Mangrove Bay Middle School with a YMCA.",
+              "sourceUrl": "https://pbk.com/project/ymca-partnership-middle-school/",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "pgal-boca-raton",
+      "name": "PGAL (Boca Raton)",
+      "website": "https://www.pgal.com/",
+      "summary": "PGAL completed UTMB Specialty Care Center, Saguaro Surgical Center, Minimally Invasive Hand Institute, City of Boca Raton Downtown Library, and Florida Atlantic University Stiles-Nicholson Brain Institute.",
+      "office": "791 Park of Commerce Boulevard, Suite 400, Boca Raton, FL 33487",
+      "officeSourceUrl": "https://www.pgal.com/locations/",
+      "locality": "Boca Raton",
+      "postalCode": "33487",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "National",
+        "hook": "PGAL completed UTMB Specialty Care Center, Saguaro Surgical Center, Minimally Invasive Hand Institute, City of Boca Raton Downtown Library, and Florida Atlantic University Stiles-Nicholson Brain Institute.",
+        "about": "PGAL keeps an office at 791 Park of Commerce Boulevard, Suite 400, Boca Raton, FL 33487. PGAL designs healthcare, library, and university buildings.",
+        "style": "PGAL completed UTMB Specialty Care Center. The three story outpatient building was completed in 2010.",
+        "services": [
+          "Healthcare architecture",
+          "Civic architecture",
+          "Education architecture"
+        ],
+        "sourceUrl": "https://www.pgal.com/locations/",
+        "homepageScreenshot": {
+          "src": "/directory/palm-beach-florida-pgal-boca-raton.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "UTMB Specialty Care Center",
+            "location": "League City, TX",
+            "year": "2010",
+            "summary": "PGAL completed UTMB Specialty Care Center. The three story, 110,000 square foot outpatient building holds clinics, imaging, a laboratory, and a pharmacy.",
+            "sourceUrl": "https://www.pgal.com/portfolio/utmb-specialty-care-center/",
+            "image": null
+          },
+          {
+            "name": "Saguaro Surgical Center",
+            "location": "Las Vegas, NV",
+            "year": "2024",
+            "summary": "PGAL completed Saguaro Surgical Center. The 14,000 square foot center holds operating rooms and endoscopy suites.",
+            "sourceUrl": "https://www.pgal.com/portfolio/saguaro-surgical-center/",
+            "image": null
+          },
+          {
+            "name": "Minimally Invasive Hand Institute",
+            "location": "Las Vegas, NV",
+            "year": "2020",
+            "summary": "PGAL completed Minimally Invasive Hand Institute. The 11,688 square foot surgery center holds four operating rooms and procedure rooms.",
+            "sourceUrl": "https://www.pgal.com/portfolio/minimally-invasive-hand-institute/",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "healthcare": [
+            {
+              "name": "UTMB Specialty Care Center",
+              "location": "League City, TX",
+              "year": "2010",
+              "summary": "PGAL completed UTMB Specialty Care Center. The three story, 110,000 square foot outpatient building holds clinics, imaging, a laboratory, and a pharmacy.",
+              "sourceUrl": "https://www.pgal.com/portfolio/utmb-specialty-care-center/",
+              "image": null
+            },
+            {
+              "name": "Saguaro Surgical Center",
+              "location": "Las Vegas, NV",
+              "year": "2024",
+              "summary": "PGAL completed Saguaro Surgical Center. The 14,000 square foot center holds operating rooms and endoscopy suites.",
+              "sourceUrl": "https://www.pgal.com/portfolio/saguaro-surgical-center/",
+              "image": null
+            },
+            {
+              "name": "Minimally Invasive Hand Institute",
+              "location": "Las Vegas, NV",
+              "year": "2020",
+              "summary": "PGAL completed Minimally Invasive Hand Institute. The 11,688 square foot surgery center holds four operating rooms and procedure rooms.",
+              "sourceUrl": "https://www.pgal.com/portfolio/minimally-invasive-hand-institute/",
+              "image": null
+            }
+          ],
+          "education-civic": [
+            {
+              "name": "City of Boca Raton Downtown Library",
+              "location": "Boca Raton, FL",
+              "year": "2011",
+              "summary": "PGAL completed City of Boca Raton Downtown Library. The 42,000 square foot library was completed in 2011.",
+              "sourceUrl": "https://www.pgal.com/portfolio/city-of-boca-raton-downtown-library/",
+              "image": null
+            },
+            {
+              "name": "Florida Atlantic University Stiles-Nicholson Brain Institute",
+              "location": "Jupiter, FL",
+              "year": "2022",
+              "summary": "PGAL completed Florida Atlantic University Stiles-Nicholson Brain Institute. The 60,000 square foot research and teaching building was completed in 2022.",
+              "sourceUrl": "https://www.pgal.com/portfolio/florida-atlantic-university-stiles-nicholson-brain-institute/",
+              "image": null
+            },
+            {
+              "name": "Temple Beth El",
+              "location": "Boca Raton, FL",
+              "year": "2018",
+              "summary": "PGAL completed Temple Beth El. The campus expansion added a chapel, a learning center, and an expanded lobby in 2018.",
+              "sourceUrl": "https://www.pgal.com/portfolio/temple-beth-el/",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "stantec-west-palm-beach",
+      "name": "Stantec (West Palm Beach)",
+      "website": "https://www.stantec.com/en/offices/united-states-locations/florida-offices-filtered/west-palm-beach-florida-office",
+      "summary": "Stantec completed South Florida Proton Therapy Institute, Texas Children's Hospital North Austin Campus, Desmond T. Doss Health Clinic, Mary Idema Pew Library, and Lamar University Mary and John Gray Library Renovation.",
+      "office": "2056 Vista Parkway, Suite 100, West Palm Beach, FL 33411",
+      "officeSourceUrl": "https://www.stantec.com/en/offices/united-states-locations/florida-offices-filtered/west-palm-beach-florida-office",
+      "locality": "West Palm Beach",
+      "postalCode": "33411",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "National",
+        "hook": "Stantec completed South Florida Proton Therapy Institute, Texas Children's Hospital North Austin Campus, Desmond T. Doss Health Clinic, Mary Idema Pew Library, and Lamar University Mary and John Gray Library Renovation.",
+        "about": "Stantec keeps an office at 2056 Vista Parkway, Suite 100, West Palm Beach, FL 33411. Stantec designs healthcare and education buildings.",
+        "style": "Stantec completed South Florida Proton Therapy Institute. The 40,000 square foot cancer treatment center is in Delray Beach.",
+        "services": [
+          "Healthcare architecture",
+          "Education architecture"
+        ],
+        "sourceUrl": "https://www.stantec.com/en/offices/united-states-locations/florida-offices-filtered/west-palm-beach-florida-office",
+        "homepageScreenshot": {
+          "src": "/directory/palm-beach-florida-stantec-west-palm-beach.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "South Florida Proton Therapy Institute",
+            "location": "Delray Beach, FL",
+            "year": "Year not stated",
+            "summary": "Stantec completed South Florida Proton Therapy Institute. The 40,000 square foot center holds proton and photon treatment rooms, exam rooms, and a CT suite.",
+            "sourceUrl": "https://www.stantec.com/en/projects/united-states-projects/s/south-florida-proton-therapy-institute",
+            "image": null
+          },
+          {
+            "name": "Texas Children's Hospital North Austin Campus",
+            "location": "Austin, TX",
+            "year": "Year not stated",
+            "summary": "Stantec completed Texas Children's Hospital North Austin Campus. The four building campus includes a NICU, PICU, operating rooms, and an emergency center.",
+            "sourceUrl": "https://www.stantec.com/en/projects/united-states-projects/t/texas-childrens-hospital-north-austin-campus",
+            "image": null
+          },
+          {
+            "name": "Desmond T. Doss Health Clinic",
+            "location": "Schofield Barracks, HI",
+            "year": "Year not stated",
+            "summary": "Stantec completed Desmond T. Doss Health Clinic. The 73,000 square foot clinic holds dental, behavioral health, and physical therapy floors.",
+            "sourceUrl": "https://www.stantec.com/en/projects/united-states-projects/d/desmond-t-doss-health-clinic-design-engineering-services",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "healthcare": [
+            {
+              "name": "South Florida Proton Therapy Institute",
+              "location": "Delray Beach, FL",
+              "year": "Year not stated",
+              "summary": "Stantec completed South Florida Proton Therapy Institute. The 40,000 square foot center holds proton and photon treatment rooms, exam rooms, and a CT suite.",
+              "sourceUrl": "https://www.stantec.com/en/projects/united-states-projects/s/south-florida-proton-therapy-institute",
+              "image": null
+            },
+            {
+              "name": "Texas Children's Hospital North Austin Campus",
+              "location": "Austin, TX",
+              "year": "Year not stated",
+              "summary": "Stantec completed Texas Children's Hospital North Austin Campus. The four building campus includes a NICU, PICU, operating rooms, and an emergency center.",
+              "sourceUrl": "https://www.stantec.com/en/projects/united-states-projects/t/texas-childrens-hospital-north-austin-campus",
+              "image": null
+            },
+            {
+              "name": "Desmond T. Doss Health Clinic",
+              "location": "Schofield Barracks, HI",
+              "year": "Year not stated",
+              "summary": "Stantec completed Desmond T. Doss Health Clinic. The 73,000 square foot clinic holds dental, behavioral health, and physical therapy floors.",
+              "sourceUrl": "https://www.stantec.com/en/projects/united-states-projects/d/desmond-t-doss-health-clinic-design-engineering-services",
+              "image": null
+            }
+          ],
+          "education-civic": [
+            {
+              "name": "Mary Idema Pew Library",
+              "location": "Allendale, MI",
+              "year": "Year not stated",
+              "summary": "Stantec completed Mary Idema Pew Library. The Grand Valley State University library holds 1,500 seats and an automated storage system.",
+              "sourceUrl": "https://www.stantec.com/en/projects/united-states-projects/g/mary-idema-pew-library",
+              "image": null
+            },
+            {
+              "name": "Lamar University Mary and John Gray Library Renovation",
+              "location": "Beaumont, TX",
+              "year": "Year not stated",
+              "summary": "Stantec completed Lamar University Mary and John Gray Library Renovation. Stantec renovated the eight story library as an academic center.",
+              "sourceUrl": "https://www.stantec.com/en/projects/united-states-projects/l/lamar-university-mary-john-gray-library-renovation",
+              "image": null
+            },
+            {
+              "name": "Brooke Point High School Library Renovation",
+              "location": "Stafford, VA",
+              "year": "Year not stated",
+              "summary": "Stantec completed Brooke Point High School Library Renovation. After construction, daily visits before school rose from about 10 students to about 150.",
+              "sourceUrl": "https://www.stantec.com/en/projects/united-states-projects/b/brooke-point-high-school-library-renovation",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "tpg-architecture-west-palm-beach",
+      "name": "TPG Architecture (West Palm Beach)",
+      "website": "https://www.tpgarchitecture.com/",
+      "summary": "TPG Architecture completed Hospital for Special Surgery, Northwell Health at 733 Sunrise Highway, and EmblemHealth.",
+      "office": "700 South Rosemary Avenue, Suite 204-156, West Palm Beach, FL 33401",
+      "officeSourceUrl": "https://www.tpgarchitecture.com/contact",
+      "locality": "West Palm Beach",
+      "postalCode": "33401",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "National",
+        "hook": "TPG Architecture completed Hospital for Special Surgery, Northwell Health at 733 Sunrise Highway, and EmblemHealth.",
+        "about": "TPG Architecture keeps an office at 700 South Rosemary Avenue, Suite 204-156, West Palm Beach, FL 33401. TPG Architecture designs healthcare interiors and medical office buildings.",
+        "style": "TPG Architecture completed Hospital for Special Surgery. TPG Architecture expanded the Uniondale outpatient center and converted a research building into an outpatient center.",
+        "services": [
+          "Healthcare architecture",
+          "Interior design"
+        ],
+        "sourceUrl": "https://www.tpgarchitecture.com/contact",
+        "homepageScreenshot": {
+          "src": "/directory/palm-beach-florida-tpg-architecture-west-palm-beach.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Hospital for Special Surgery",
+            "location": "Uniondale and New York, NY",
+            "year": "Year not stated",
+            "summary": "TPG Architecture completed Hospital for Special Surgery. TPG Architecture expanded the Uniondale clinic and designed outpatient floors in the Pavilion.",
+            "sourceUrl": "https://www.tpgarchitecture.com/casestudies/Hospital-for-Special-Surgery",
+            "image": null
+          },
+          {
+            "name": "Northwell Health, 733 Sunrise Highway",
+            "location": "Lynbrook, NY",
+            "year": "2018",
+            "summary": "TPG Architecture completed Northwell Health, 733 Sunrise Highway. The renovated medical office building opened in May 2018.",
+            "sourceUrl": "https://www.tpgarchitecture.com/casestudies/Northwell-Health-733-Sunrise-Highway",
+            "image": null
+          },
+          {
+            "name": "EmblemHealth",
+            "location": "Brooklyn, NY",
+            "year": "Year not stated",
+            "summary": "TPG Architecture completed EmblemHealth. TPG Architecture designed the 46,000 square foot medical facility and the interior fit-out.",
+            "sourceUrl": "https://www.tpgarchitecture.com/casestudies/EmblemHealth",
+            "image": null
+          }
+        ]
+      }
+    },
+    {
+      "slug": "hdr-west-palm-beach",
+      "name": "HDR (West Palm Beach)",
+      "website": "https://www.hdrinc.com/locations/US/Florida/West%20Palm%20Beach",
+      "summary": "HDR completed Orlando Health Medical Pavilion at Institute Square, Johns Hopkins All Children's Research and Education Facility, Christine E. Lynn Rehabilitation Center, and Community College of Philadelphia Library and Learning Commons.",
+      "office": "222 Lakeview Avenue, Suite 800, West Palm Beach, FL 33401",
+      "officeSourceUrl": "https://www.hdrinc.com/locations/US/Florida/West%20Palm%20Beach",
+      "locality": "West Palm Beach",
+      "postalCode": "33401",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "National",
+        "hook": "HDR completed Orlando Health Medical Pavilion at Institute Square, Johns Hopkins All Children's Research and Education Facility, Christine E. Lynn Rehabilitation Center, and Community College of Philadelphia Library and Learning Commons.",
+        "about": "HDR keeps an office at 222 Lakeview Avenue, Suite 800, West Palm Beach, FL 33401. HDR designs healthcare and education buildings.",
+        "style": "HDR completed Orlando Health Medical Pavilion at Institute Square. The 138,830 square foot pavilion provides outpatient cancer care in St. Petersburg.",
+        "services": [
+          "Healthcare architecture",
+          "Education architecture"
+        ],
+        "sourceUrl": "https://www.hdrinc.com/locations/US/Florida/West%20Palm%20Beach",
+        "homepageScreenshot": {
+          "src": "/directory/palm-beach-florida-hdr-west-palm-beach.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Orlando Health Medical Pavilion at Institute Square",
+            "location": "St. Petersburg, FL",
+            "year": "Year not stated",
+            "summary": "HDR completed Orlando Health Medical Pavilion at Institute Square. The pavilion provides outpatient cancer care, including radiation therapy.",
+            "sourceUrl": "https://www.hdrinc.com/portfolio/orlando-health-medical-pavilion-institute-square",
+            "image": null
+          },
+          {
+            "name": "Christine E. Lynn Rehabilitation Center",
+            "location": "Miami, FL",
+            "year": "Year not stated",
+            "summary": "HDR completed Christine E. Lynn Rehabilitation Center. The rehabilitation hospital holds 72 inpatient beds and places clinical care with research.",
+            "sourceUrl": "https://www.hdrinc.com/portfolio/christine-e-lynn-rehabilitation-center",
+            "image": null
+          },
+          {
+            "name": "Johns Hopkins All Children's Research and Education Facility",
+            "location": "St. Petersburg, FL",
+            "year": "Year not stated",
+            "summary": "HDR completed Johns Hopkins All Children's Research and Education Facility. The 235,000 square foot building holds research labs, academic offices, and a simulation center.",
+            "sourceUrl": "https://www.hdrinc.com/portfolio/johns-hopkins-all-childrens-research-education-facility",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "healthcare": [
+            {
+              "name": "Orlando Health Medical Pavilion at Institute Square",
+              "location": "St. Petersburg, FL",
+              "year": "Year not stated",
+              "summary": "HDR completed Orlando Health Medical Pavilion at Institute Square. The pavilion provides outpatient cancer care, including radiation therapy.",
+              "sourceUrl": "https://www.hdrinc.com/portfolio/orlando-health-medical-pavilion-institute-square",
+              "image": null
+            },
+            {
+              "name": "Christine E. Lynn Rehabilitation Center",
+              "location": "Miami, FL",
+              "year": "Year not stated",
+              "summary": "HDR completed Christine E. Lynn Rehabilitation Center. The rehabilitation hospital holds 72 inpatient beds and places clinical care with research.",
+              "sourceUrl": "https://www.hdrinc.com/portfolio/christine-e-lynn-rehabilitation-center",
+              "image": null
+            },
+            {
+              "name": "Johns Hopkins All Children's Research and Education Facility",
+              "location": "St. Petersburg, FL",
+              "year": "Year not stated",
+              "summary": "HDR completed Johns Hopkins All Children's Research and Education Facility. The 235,000 square foot building holds research labs, academic offices, and a simulation center.",
+              "sourceUrl": "https://www.hdrinc.com/portfolio/johns-hopkins-all-childrens-research-education-facility",
+              "image": null
+            }
+          ],
+          "education-civic": [
+            {
+              "name": "Johns Hopkins All Children's Research and Education Facility",
+              "location": "St. Petersburg, FL",
+              "year": "Year not stated",
+              "summary": "HDR completed Johns Hopkins All Children's Research and Education Facility. The building holds research labs, medical education, and a simulation center.",
+              "sourceUrl": "https://www.hdrinc.com/portfolio/johns-hopkins-all-childrens-research-education-facility",
+              "image": null
+            },
+            {
+              "name": "Community College of Philadelphia Library and Learning Commons",
+              "location": "Philadelphia, PA",
+              "year": "Year not stated",
+              "summary": "HDR completed Community College of Philadelphia Library and Learning Commons. HDR renovated the historic Mint Building into a library and learning commons.",
+              "sourceUrl": "https://www.hdrinc.com/portfolio/community-college-philadelphia-library-and-learning-commons",
+              "image": null
+            },
+            {
+              "name": "UNMC Wittson Hall and Wigton Heritage Center",
+              "location": "Omaha, NE",
+              "year": "Year not stated",
+              "summary": "HDR completed UNMC Wittson Hall and Wigton Heritage Center. HDR renovated the health sciences library and built the 10,000 square foot heritage center.",
+              "sourceUrl": "https://www.hdrinc.com/portfolio/unmc-wittson-hall-and-wigton-heritage-center",
+              "image": null
+            }
+          ]
+        }
+      }
     }
   ],
   "categories": [
@@ -289,37 +2866,87 @@
       "crumb": "Residential",
       "title": "Best residential architects in Palm Beach, Florida",
       "card": "Houses, apartments, and residential buildings.",
-      "summary": "Recorded work includes The Sound, Palm Beach Residence 17, Artistry Palm Beach Gardens, Pine Street Multifamily. A firm is listed only with a named completed project in this category.",
+      "summary": "Recorded work includes Palm Beach Residence 15, Island Colonial, North Palm Beach, Ocean Hill House, West Palm Beach Modern, New Spanish Colonial Residence. A firm is listed only with a named completed project in this category.",
+      "intro": "This page lists firms with a recorded Palm Beach metro office and named completed residential projects. Local and boutique firms are listed first, then national firms with a Palm Beach metro office.",
+      "methodology": "A firm is listed only with a street address on a checked office record, and with two or three named completed projects on project pages. National firms stay on the list only when a Palm Beach metro street office was checked. Boutique means a small Palm Beach metro office. Local means headquarters in the Palm Beach metro. The order is editorial, not a score. Registration is marked not verified. Homepage screenshots are not shown. Project photographs are not shown.",
       "firms": [
         {
-          "slug": "spina-orourke-partners",
-          "evidence": "The Sound, a completed residential project.",
-          "projectName": "The Sound",
-          "projectUrl": "https://www.oftmw.com/projects/the-sound/"
+          "slug": "dailey-janssen-architects",
+          "evidence": "Palm Beach Residence 15, a completed project by Dailey Janssen Architects.",
+          "projectName": "Palm Beach Residence 15",
+          "projectUrl": "https://www.daileyjanssen.com/work/palm-beach-residence-15"
         },
         {
-          "slug": "dailey-janssen-architects",
-          "evidence": "Palm Beach Residence 17, a completed residential project.",
-          "projectName": "Palm Beach Residence 17",
-          "projectUrl": "https://www.daileyjanssen.com/work/palm-beach-residence-17"
+          "slug": "asbacher-architecture",
+          "evidence": "Island Colonial, North Palm Beach, a completed project by Asbacher Architecture.",
+          "projectName": "Island Colonial, North Palm Beach",
+          "projectUrl": "https://asbacherarchitecture.com/project/island-colonial-north-palm-beach-2/"
+        },
+        {
+          "slug": "robert-bucher-architects",
+          "evidence": "Ocean Hill House, a completed project by Robert Bucher Architects.",
+          "projectName": "Ocean Hill House",
+          "projectUrl": "https://www.bucherarchitects.com/individual-projects/ocean-hill-house"
+        },
+        {
+          "slug": "yates-associates-architecture",
+          "evidence": "West Palm Beach Modern, a completed project by Yates Associates Architecture.",
+          "projectName": "West Palm Beach Modern",
+          "projectUrl": "https://yatesarchitecture.com/west-palm-beach-modern"
+        },
+        {
+          "slug": "smith-and-moore-architects",
+          "evidence": "New Spanish Colonial Residence, a completed project by Smith and Moore Architects.",
+          "projectName": "New Spanish Colonial Residence",
+          "projectUrl": "https://www.smithmoorearchitects.com/portfolio-detail/new-spanish-colonial-residence"
         },
         {
           "slug": "affiniti-architects",
-          "evidence": "Artistry Palm Beach Gardens, a completed residential project.",
-          "projectName": "Artistry Palm Beach Gardens",
-          "projectUrl": "https://affinitiarchitects.com/portfolio/artistry-palm-beach-gardens/"
+          "evidence": "Classic Mediterranean, a completed project by Affiniti Architects.",
+          "projectName": "Classic Mediterranean",
+          "projectUrl": "https://affinitiarchitects.com/portfolio/classic-mediterranean/"
         },
         {
           "slug": "garcia-stromberg",
-          "evidence": "Pine Street Multifamily, a completed residential project.",
-          "projectName": "Pine Street Multifamily",
-          "projectUrl": "https://garciastromberg.com/portfolio/pine-st-muti-family/"
+          "evidence": "One Thousand Ocean, a completed project by Garcia Stromberg.",
+          "projectName": "One Thousand Ocean",
+          "projectUrl": "https://garciastromberg.com/portfolio/one-thousand-ocean/"
         },
         {
           "slug": "fairfax-and-sammons-architecture",
-          "evidence": "Il Cortile, a completed house in Palm Beach.",
+          "evidence": "Il Cortile, a completed project by Fairfax and Sammons Architecture.",
           "projectName": "Il Cortile",
           "projectUrl": "https://www.fairfaxandsammons.com/portfolio/seaside/il-cortile/"
+        },
+        {
+          "slug": "spina-orourke-partners",
+          "evidence": "Anya, a completed project by Spina O'Rourke + Partners.",
+          "projectName": "Anya",
+          "projectUrl": "https://www.spinaorourke.com/projects/anya/"
+        },
+        {
+          "slug": "reg-architects",
+          "evidence": "Private Residence, a completed project by REG Architects.",
+          "projectName": "Private Residence",
+          "projectUrl": "https://www.regarchitects.com/portfolio-item/private-residence-2/"
+        },
+        {
+          "slug": "aha-alfonso-hernandez-architect",
+          "evidence": "Shoaf Residence, a completed project by AHA (Alfonso Hernandez Architect).",
+          "projectName": "Shoaf Residence",
+          "projectUrl": "https://www.aha-wpb.com/projects/shoaf-residence"
+        },
+        {
+          "slug": "mhk-architecture",
+          "evidence": "Wells Residence, a completed project by MHK Architecture.",
+          "projectName": "Wells Residence",
+          "projectUrl": "https://mhkarchitecture.com/projects/wells-residence/"
+        },
+        {
+          "slug": "wannemacher-jensen-architects",
+          "evidence": "Royal Poinciana, a completed project by Wannemacher Jensen Architects.",
+          "projectName": "Royal Poinciana",
+          "projectUrl": "https://www.wjarc.com/projects/royal-poinciana/"
         }
       ]
     },
@@ -327,44 +2954,82 @@
       "id": "commercial",
       "crumb": "Commercial",
       "title": "Best commercial architects in Palm Beach, Florida",
-      "card": "Offices, hotels, shops, and workplace buildings.",
-      "summary": "Recorded work includes 2000 Wynwood, Gulfstream Bath and Tennis Club, Palm Beach Par 3 Clubhouse, Palm Beach Mixed-Use Project. A firm is listed only with a named completed project in this category.",
+      "card": "Offices, hotels, shops, clubs, and workplace buildings.",
+      "summary": "Recorded work includes Wine Dive, Sunrise Clubhouse, The Boca Raton, Gulfstream Bath and Tennis Club, Admirals Crossing Office Building. A firm is listed only with a named completed project in this category.",
+      "intro": "This page lists firms with a recorded Palm Beach metro office and named completed commercial projects. Local and boutique firms are listed first, then national firms with a Palm Beach metro office.",
+      "methodology": "A firm is listed only with a street address on a checked office record, and with two or three named completed projects on project pages. National firms stay on the list only when a Palm Beach metro street office was checked. Boutique means a small Palm Beach metro office. Local means headquarters in the Palm Beach metro. The order is editorial, not a score. Registration is marked not verified. Homepage screenshots are not shown. Project photographs are not shown.",
       "firms": [
         {
-          "slug": "leo-a-daly-west-palm-beach",
-          "evidence": "2000 Wynwood, a completed commercial project.",
-          "projectName": "2000 Wynwood",
-          "projectUrl": "https://leoadaly.com/news/2000-wynwood-miami-breaks-ground"
+          "slug": "yates-associates-architecture",
+          "evidence": "Wine Dive, a completed project by Yates Associates Architecture.",
+          "projectName": "Wine Dive",
+          "projectUrl": "https://yatesarchitecture.com/wine-dive"
+        },
+        {
+          "slug": "affiniti-architects",
+          "evidence": "Sunrise Clubhouse, a completed project by Affiniti Architects.",
+          "projectName": "Sunrise Clubhouse",
+          "projectUrl": "https://affinitiarchitects.com/portfolio/sunrise-clubhouse/"
+        },
+        {
+          "slug": "garcia-stromberg",
+          "evidence": "The Boca Raton, a completed project by Garcia Stromberg.",
+          "projectName": "The Boca Raton",
+          "projectUrl": "https://garciastromberg.com/portfolio/the-boca-raton/"
         },
         {
           "slug": "spina-orourke-partners",
-          "evidence": "Gulfstream Bath and Tennis Club, a completed commercial project.",
+          "evidence": "Gulfstream Bath and Tennis Club, a completed project by Spina O'Rourke + Partners.",
           "projectName": "Gulfstream Bath and Tennis Club",
           "projectUrl": "https://www.spinaorourke.com/projects/gulfstream/"
         },
         {
-          "slug": "smith-and-moore-architects",
-          "evidence": "Palm Beach Par 3 Clubhouse, a completed commercial project.",
-          "projectName": "Palm Beach Par 3 Clubhouse",
-          "projectUrl": "https://www.sianamarketing.com/directories/architecture/palm-beach/smith-and-moore-architects"
+          "slug": "reg-architects",
+          "evidence": "Admirals Crossing Office Building, a completed project by REG Architects.",
+          "projectName": "Admirals Crossing Office Building",
+          "projectUrl": "https://www.regarchitects.com/portfolio-item/admirals-crossing-office/"
         },
         {
-          "slug": "dailey-janssen-architects",
-          "evidence": "Palm Beach Mixed-Use Project, a completed commercial project.",
-          "projectName": "Palm Beach Mixed-Use Project",
-          "projectUrl": "https://www.azcentral.com/story/business/real-estate/2023/11/10/palm-beach-house-mixed-use-project-earn-awards-for-architecture-firm/71491552007/"
+          "slug": "aha-alfonso-hernandez-architect",
+          "evidence": "AHA + HBG Studio, a completed project by AHA (Alfonso Hernandez Architect).",
+          "projectName": "AHA + HBG Studio",
+          "projectUrl": "https://www.aha-wpb.com/projects/aha-hbg-studio"
         },
         {
-          "slug": "mhk-architecture",
-          "evidence": "Robb & Stucky, a completed commercial project.",
-          "projectName": "Robb & Stucky",
-          "projectUrl": "https://mhkarchitecture.com/projects/robb-stucky-2/"
+          "slug": "song-and-associates",
+          "evidence": "Brooks International, a completed project by Song + Associates.",
+          "projectName": "Brooks International",
+          "projectUrl": "https://www.songandassociates.com/portfolio-1-3/manatee-lagoon-pw4rs-mjrsg-zs6ab-e9wjw"
         },
         {
           "slug": "csa-architects",
-          "evidence": "501 Palm Studio, a completed office building in West Palm Beach.",
+          "evidence": "501 Palm Studio, a completed project by CSA Architects.",
           "projectName": "501 Palm Studio",
           "projectUrl": "https://www.csa-architects.com/copy-of-commercial-1-3"
+        },
+        {
+          "slug": "peacock-and-lewis",
+          "evidence": "North Palm Beach Country Club, a completed project by Peacock + Lewis.",
+          "projectName": "North Palm Beach Country Club",
+          "projectUrl": "https://peacockandlewis.com/our-work/north-palm-beach-country-club/"
+        },
+        {
+          "slug": "mhk-architecture",
+          "evidence": "Robb and Stucky, a completed project by MHK Architecture.",
+          "projectName": "Robb and Stucky",
+          "projectUrl": "https://mhkarchitecture.com/projects/robb-stucky-2/"
+        },
+        {
+          "slug": "wannemacher-jensen-architects",
+          "evidence": "Perry's Porch, a completed project by Wannemacher Jensen Architects.",
+          "projectName": "Perry's Porch",
+          "projectUrl": "https://www.wjarc.com/projects/perrys-porch/"
+        },
+        {
+          "slug": "leo-a-daly-west-palm-beach",
+          "evidence": "360 Rosemary, a completed project by LEO A DALY (West Palm Beach).",
+          "projectName": "360 Rosemary",
+          "projectUrl": "https://leoadaly.com/project/360-rosemary"
         }
       ]
     },
@@ -372,44 +3037,76 @@
       "id": "interior-design",
       "crumb": "Interior design",
       "title": "Best interior designers in Palm Beach, Florida",
-      "card": "Practices with a named completed interior project.",
-      "summary": "Recorded work includes Palm Beach Atlantic University, Gulfstream Bath and Tennis Club, Manatee Lagoon, West Palm Beach Home. A firm is listed only with a named completed project in this category.",
+      "card": "Firms with a named completed interior project.",
+      "summary": "Recorded work includes Anya, Moments Cafe, Palm Beach Home, Palm Beach Estate, Gina Lisa. A firm is listed only with a named completed project in this category.",
+      "intro": "This page lists firms with a recorded Palm Beach metro office and named completed interior projects. Local and boutique firms are listed first, then national firms with a Palm Beach metro office.",
+      "methodology": "A firm is listed only with a street address on a checked office record, and with two or three named completed projects on project pages. National firms stay on the list only when a Palm Beach metro street office was checked. Boutique means a small Palm Beach metro office. Local means headquarters in the Palm Beach metro. The order is editorial, not a score. Registration is marked not verified. Homepage screenshots are not shown. Project photographs are not shown.",
       "firms": [
         {
-          "slug": "leo-a-daly-west-palm-beach",
-          "evidence": "Palm Beach Atlantic University, a completed interior project.",
-          "projectName": "Palm Beach Atlantic University",
-          "projectUrl": "https://leoadaly.com/news/miami-dade-school-of-justice-aia-palm-beach-honor-award"
-        },
-        {
           "slug": "spina-orourke-partners",
-          "evidence": "Gulfstream Bath and Tennis Club, a completed interior project.",
-          "projectName": "Gulfstream Bath and Tennis Club",
-          "projectUrl": "https://www.spinaorourke.com/projects/gulfstream/"
+          "evidence": "Anya, a completed project by Spina O'Rourke + Partners.",
+          "projectName": "Anya",
+          "projectUrl": "https://www.spinaorourke.com/projects/anya/"
         },
         {
           "slug": "song-and-associates",
-          "evidence": "Manatee Lagoon, a completed interior project.",
-          "projectName": "Manatee Lagoon",
-          "projectUrl": "https://www.songandassociates.com/projects-1-1"
+          "evidence": "Moments Cafe, a completed project by Song + Associates.",
+          "projectName": "Moments Cafe",
+          "projectUrl": "https://www.songandassociates.com/portfolio-1-3/manatee-lagoon-pw4rs-mjrsg-s2kpc"
         },
         {
           "slug": "kemble-interiors",
-          "evidence": "West Palm Beach Home, a completed interior project.",
-          "projectName": "West Palm Beach Home",
-          "projectUrl": "https://www.housebeautiful.com/design-inspiration/house-tours/a74108642/digital-home-tour-kemble-interiors-west-palm-beach-fl/"
+          "evidence": "Palm Beach Home, a completed project by Kemble Interiors.",
+          "projectName": "Palm Beach Home",
+          "projectUrl": "https://www.kembleinteriors.com/project/palm-beach-home-i"
         },
         {
           "slug": "meg-braff-designs",
-          "evidence": "Palm Beach Studio & Showroom, a completed interior project.",
-          "projectName": "Palm Beach Studio & Showroom",
-          "projectUrl": "https://www.mckinnonharris.com/locations/partners/meg-braff-designs-palm-beach"
+          "evidence": "Palm Beach Estate, a completed project by Meg Braff Designs.",
+          "projectName": "Palm Beach Estate",
+          "projectUrl": "https://megbraffdesigns.com/blogs/interior-design/palm-beach-estate"
         },
         {
           "slug": "amanda-lindroth-design",
-          "evidence": "400 South Ocean Boulevard Residence, a completed interior project.",
-          "projectName": "400 South Ocean Boulevard Residence",
-          "projectUrl": "https://www.sianamarketing.com/directories/interior-design/palm-beach/amanda-lindroth"
+          "evidence": "Gina Lisa, a completed project by Amanda Lindroth Design.",
+          "projectName": "Gina Lisa",
+          "projectUrl": "https://www.amandalindrothdesign.com/residential/gina-lisa"
+        },
+        {
+          "slug": "caroline-rafferty-interiors",
+          "evidence": "Palm Beach Casita, a completed project by Caroline Rafferty Interiors.",
+          "projectName": "Palm Beach Casita",
+          "projectUrl": "https://www.carolinerafferty.com/projects/palm-beach-casita"
+        },
+        {
+          "slug": "chad-renfro-design",
+          "evidence": "Ocean Ridge, a completed project by Chad Renfro Design.",
+          "projectName": "Ocean Ridge",
+          "projectUrl": "https://chadrenfrodesign.com/ocean-ridge-fl/"
+        },
+        {
+          "slug": "gil-walsh-interiors",
+          "evidence": "Palm Beach Pink, a completed project by Gil Walsh Interiors.",
+          "projectName": "Palm Beach Pink",
+          "projectUrl": "https://gwifl.com/projects/palm-beach-pink/"
+        },
+        {
+          "slug": "mccann-design-group",
+          "evidence": "Old Florida Bungalow, a completed project by McCann Design Group.",
+          "projectName": "Old Florida Bungalow",
+          "projectUrl": "https://mccanndesigngroup.com/portfolio/old-florida-bungalow/"
+        },
+        {
+          "slug": "cece-bowman-interiors",
+          "evidence": "The Bungalow, a completed project by Cece Bowman Interiors.",
+          "projectName": "The Bungalow",
+          "projectUrl": "https://www.cecebowmaninteriors.com/blogs/interiors/the-bungalow"
+        },
+        {
+          "slug": "lozano-jolas-interiors",
+          "evidence": "West Palm Beach Old Northwood Historic District, a completed project by Lozano Jolas Interiors.",
+          "projectName": "West Palm Beach Old Northwood Historic District",
+          "projectUrl": "https://lozanojolasinteriors.com/habitats/project/west-palm-beach-old-northwood-historic-district/"
         }
       ]
     },
@@ -418,19 +3115,75 @@
       "crumb": "Healthcare",
       "title": "Best healthcare architects in Palm Beach, Florida",
       "card": "Clinics, hospitals, and healthcare buildings.",
-      "summary": "Recorded work includes HSS Medical & Surgical Center, South Florida Proton Therapy Institute. A firm is listed only with a named completed project in this category.",
+      "summary": "Recorded work includes The Hanley Center, South Medical Office Building, Palm Beach Research Center, Sanctuary MedSpa Boca Raton, Jupiter Medical Center Rita and Burt Tansky Concierge Suites. A firm is listed only with a named completed project in this category.",
+      "intro": "This page lists firms with a recorded Palm Beach metro office and named completed healthcare projects. Local and boutique firms are listed first, then national firms with a Palm Beach metro office.",
+      "methodology": "A firm is listed only with a street address on a checked office record, and with two or three named completed projects on project pages. National firms stay on the list only when a Palm Beach metro street office was checked. Boutique means a small Palm Beach metro office. Local means headquarters in the Palm Beach metro. The order is editorial, not a score. Registration is marked not verified. Homepage screenshots are not shown. Project photographs are not shown.",
       "firms": [
         {
-          "slug": "aha-alfonso-hernandez-architect",
-          "evidence": "HSS Medical & Surgical Center, a completed healthcare project.",
-          "projectName": "HSS Medical & Surgical Center",
-          "projectUrl": "https://www.aha-wpb.com/projects/hss-medical-surgical-center"
+          "slug": "song-and-associates",
+          "evidence": "The Hanley Center, a completed project by Song + Associates.",
+          "projectName": "The Hanley Center",
+          "projectUrl": "https://www.songandassociates.com/portfolio-1-4/project-one-f5w4d-by7ae-tw4d7"
+        },
+        {
+          "slug": "ak-architects",
+          "evidence": "South Medical Office Building, a completed project by AK Architects.",
+          "projectName": "South Medical Office Building",
+          "projectUrl": "https://www.akarchitectsinc.com/healthcare-a/project-south-medical-office-building"
+        },
+        {
+          "slug": "david-porter-associates",
+          "evidence": "Palm Beach Research Center, a completed project by David Porter Associates.",
+          "projectName": "Palm Beach Research Center",
+          "projectUrl": "https://www.porterarchitects.com/projects/palm-beach-research-center/"
+        },
+        {
+          "slug": "steven-l-cohen-and-associates",
+          "evidence": "Sanctuary MedSpa Boca Raton, a completed project by Steven L. Cohen and Associates.",
+          "projectName": "Sanctuary MedSpa Boca Raton",
+          "projectUrl": "https://slcarchitects.com/portfolio/sanctuary-medspa-boca-raton/"
+        },
+        {
+          "slug": "wannemacher-jensen-architects",
+          "evidence": "Jupiter Medical Center Rita and Burt Tansky Concierge Suites, a completed project by Wannemacher Jensen Architects.",
+          "projectName": "Jupiter Medical Center Rita and Burt Tansky Concierge Suites",
+          "projectUrl": "https://www.wjarc.com/projects/jupiter-medical-center-rita-burt-tansky-concierge-suites/"
+        },
+        {
+          "slug": "leo-a-daly-west-palm-beach",
+          "evidence": "The Madyson at Palm Beach Gardens, a completed project by LEO A DALY (West Palm Beach).",
+          "projectName": "The Madyson at Palm Beach Gardens",
+          "projectUrl": "https://leoadaly.com/project/madyson-palm-beach-gardens"
+        },
+        {
+          "slug": "pbk-west-palm-beach",
+          "evidence": "Cardiac Rehabilitation Clinic, a completed project by PBK (West Palm Beach).",
+          "projectName": "Cardiac Rehabilitation Clinic",
+          "projectUrl": "https://pbk.com/project/cardiac-rehabilitation-clinic/"
+        },
+        {
+          "slug": "pgal-boca-raton",
+          "evidence": "UTMB Specialty Care Center, a completed project by PGAL (Boca Raton).",
+          "projectName": "UTMB Specialty Care Center",
+          "projectUrl": "https://www.pgal.com/portfolio/utmb-specialty-care-center/"
         },
         {
           "slug": "stantec-west-palm-beach",
-          "evidence": "South Florida Proton Therapy Institute, a completed cancer treatment center in Delray Beach.",
+          "evidence": "South Florida Proton Therapy Institute, a completed project by Stantec (West Palm Beach).",
           "projectName": "South Florida Proton Therapy Institute",
           "projectUrl": "https://www.stantec.com/en/projects/united-states-projects/s/south-florida-proton-therapy-institute"
+        },
+        {
+          "slug": "tpg-architecture-west-palm-beach",
+          "evidence": "Hospital for Special Surgery, a completed project by TPG Architecture (West Palm Beach).",
+          "projectName": "Hospital for Special Surgery",
+          "projectUrl": "https://www.tpgarchitecture.com/casestudies/Hospital-for-Special-Surgery"
+        },
+        {
+          "slug": "hdr-west-palm-beach",
+          "evidence": "Orlando Health Medical Pavilion at Institute Square, a completed project by HDR (West Palm Beach).",
+          "projectName": "Orlando Health Medical Pavilion at Institute Square",
+          "projectUrl": "https://www.hdrinc.com/portfolio/orlando-health-medical-pavilion-institute-square"
         }
       ]
     },
@@ -439,49 +3192,69 @@
       "crumb": "Education and civic",
       "title": "Best education and civic architects in Palm Beach, Florida",
       "card": "Schools, universities, libraries, and public buildings.",
-      "summary": "Recorded work includes Palm Beach Atlantic University, Manatee Lagoon, Palm Beach County School District Facilities, Lemon Bay High School. A firm is listed only with a named completed project in this category.",
+      "summary": "Recorded work includes 1916 Courthouse, Howard Park Community Center, Manatee Lagoon, Pompano Beach Pier Garage, YMCA Partnership Middle School. A firm is listed only with a named completed project in this category.",
+      "intro": "This page lists firms with a recorded Palm Beach metro office and named completed education and civic projects. Local and boutique firms are listed first, then national firms with a Palm Beach metro office.",
+      "methodology": "A firm is listed only with a street address on a checked office record, and with two or three named completed projects on project pages. National firms stay on the list only when a Palm Beach metro street office was checked. Boutique means a small Palm Beach metro office. Local means headquarters in the Palm Beach metro. The order is editorial, not a score. Registration is marked not verified. Homepage screenshots are not shown. Project photographs are not shown.",
       "firms": [
         {
-          "slug": "leo-a-daly-west-palm-beach",
-          "evidence": "Palm Beach Atlantic University, a completed education or civic project.",
-          "projectName": "Palm Beach Atlantic University",
-          "projectUrl": "https://leoadaly.com/news/miami-dade-school-of-justice-aia-palm-beach-honor-award"
+          "slug": "reg-architects",
+          "evidence": "1916 Courthouse, a completed project by REG Architects.",
+          "projectName": "1916 Courthouse",
+          "projectUrl": "https://www.regarchitects.com/portfolio-item/1916-courthouse/"
+        },
+        {
+          "slug": "aha-alfonso-hernandez-architect",
+          "evidence": "Howard Park Community Center, a completed project by AHA (Alfonso Hernandez Architect).",
+          "projectName": "Howard Park Community Center",
+          "projectUrl": "https://www.aha-wpb.com/projects/howard-park-community-center"
         },
         {
           "slug": "song-and-associates",
-          "evidence": "Manatee Lagoon, a completed education or civic project.",
+          "evidence": "Manatee Lagoon, a completed project by Song + Associates.",
           "projectName": "Manatee Lagoon",
-          "projectUrl": "https://www.songandassociates.com/projects-1-1"
+          "projectUrl": "https://www.songandassociates.com/portfolio-1-3/manatee-lagoon-bp594"
         },
         {
-          "slug": "reg-architects",
-          "evidence": "Palm Beach County School District Facilities, a completed education or civic project.",
-          "projectName": "Palm Beach County School District Facilities",
-          "projectUrl": "https://www.regarchitects.com/portfolio-item/pbc-school-district/"
+          "slug": "csa-architects",
+          "evidence": "Pompano Beach Pier Garage, a completed project by CSA Architects.",
+          "projectName": "Pompano Beach Pier Garage",
+          "projectUrl": "https://www.csa-architects.com/copy-of-featured-maltz"
+        },
+        {
+          "slug": "wannemacher-jensen-architects",
+          "evidence": "YMCA Partnership Middle School, a completed project by Wannemacher Jensen Architects.",
+          "projectName": "YMCA Partnership Middle School",
+          "projectUrl": "https://www.wjarc.com/projects/ymca-partnership-middle-school/"
+        },
+        {
+          "slug": "leo-a-daly-west-palm-beach",
+          "evidence": "Palm Beach State College Public Safety Building, a completed project by LEO A DALY (West Palm Beach).",
+          "projectName": "Palm Beach State College Public Safety Building",
+          "projectUrl": "https://leoadaly.com/project/palm-beach-state-college-publicsafety"
         },
         {
           "slug": "pbk-west-palm-beach",
-          "evidence": "Lemon Bay High School, a completed education or civic project.",
+          "evidence": "Lemon Bay High School, a completed project by PBK (West Palm Beach).",
           "projectName": "Lemon Bay High School",
           "projectUrl": "https://pbk.com/project/lemon-bay-high-school/"
         },
         {
           "slug": "pgal-boca-raton",
-          "evidence": "City of Boca Raton Downtown Library, a completed education or civic project.",
+          "evidence": "City of Boca Raton Downtown Library, a completed project by PGAL (Boca Raton).",
           "projectName": "City of Boca Raton Downtown Library",
           "projectUrl": "https://www.pgal.com/portfolio/city-of-boca-raton-downtown-library/"
         },
         {
-          "slug": "affiniti-architects",
-          "evidence": "Palm Beach Synagogue, a completed education or civic project.",
-          "projectName": "Palm Beach Synagogue",
-          "projectUrl": "https://affinitiarchitects.com/portfolio/palm-beach-synagogue/"
+          "slug": "stantec-west-palm-beach",
+          "evidence": "Mary Idema Pew Library, a completed project by Stantec (West Palm Beach).",
+          "projectName": "Mary Idema Pew Library",
+          "projectUrl": "https://www.stantec.com/en/projects/united-states-projects/g/mary-idema-pew-library"
         },
         {
-          "slug": "stantec-west-palm-beach",
-          "evidence": "Palm Beach Atlantic University Student Housing, a completed student residence in West Palm Beach.",
-          "projectName": "Palm Beach Atlantic University Student Housing",
-          "projectUrl": "https://www.stantec.com/en/projects/united-states-projects/p/palm-beach-atlantic-university-student-housing"
+          "slug": "hdr-west-palm-beach",
+          "evidence": "Johns Hopkins All Children's Research and Education Facility, a completed project by HDR (West Palm Beach).",
+          "projectName": "Johns Hopkins All Children's Research and Education Facility",
+          "projectUrl": "https://www.hdrinc.com/portfolio/johns-hopkins-all-childrens-research-education-facility"
         }
       ]
     }

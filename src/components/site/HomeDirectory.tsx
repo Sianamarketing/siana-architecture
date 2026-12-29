@@ -4,7 +4,7 @@ import { supabase } from "@/integrations/supabase/client";
 import DirectoryTabs, { type DirectoryTab } from "@/components/site/DirectoryTabs";
 import Reveal from "@/components/site/Reveal";
 import EditorialButton from "@/components/site/EditorialButton";
-import { architectEntries, usableDirectoryImage, type DirectoryEntry } from "@/lib/directory";
+import { selectHomeDirectoryEntries, usableDirectoryImage, type DirectoryEntry } from "@/lib/directory";
 
 /**
  * Replaces Field Notes. The card grid is the same shape as that section:
@@ -19,10 +19,16 @@ export default function HomeDirectory() {
   useEffect(() => {
     let cancelled = false;
     (async () => {
-      const { data: projects } = await supabase
+      const withScores = await supabase
         .from("projects")
-        .select("id, slug, name, architect, updated_at")
+        .select("id, slug, name, architect, updated_at, review_scores")
         .eq("status", "published");
+      const rows = withScores.error
+        ? (await supabase
+            .from("projects")
+            .select("id, slug, name, architect, updated_at")
+            .eq("status", "published")).data
+        : withScores.data;
       const { data: images } = await supabase
         .from("project_images")
         .select("project_id, alt, storage_path, is_hero, position")
@@ -35,7 +41,7 @@ export default function HomeDirectory() {
         const current = imageByProject.get(image.project_id);
         if (!current || image.is_hero) imageByProject.set(image.project_id, { src, alt: image.alt });
       });
-      setEntries(architectEntries((projects || []).map((project) => {
+      setEntries(selectHomeDirectoryEntries((rows || []).map((project) => {
         const image = imageByProject.get(project.id);
         return {
           id: project.id,
@@ -43,6 +49,7 @@ export default function HomeDirectory() {
           name: project.name,
           architect: project.architect,
           updated_at: project.updated_at,
+          review_scores: "review_scores" in project ? project.review_scores : null,
           image: image?.src || null,
           imageAlt: image?.alt || null,
         };

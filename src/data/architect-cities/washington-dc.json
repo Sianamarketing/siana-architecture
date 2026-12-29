@@ -1,0 +1,869 @@
+{
+  "slug": "washington-dc",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "regionCode": "DC",
+  "edition": "2026",
+  "checked": "29 December 2026",
+  "title": "Best architects in Washington, DC",
+  "summary": "28 practices with a recorded office for Washington, DC are on this guide. Category pages list firms with a named completed project in that kind of work.",
+  "placeLine": "Washington, DC, with houses, workplaces, clinics, schools, and interiors among the recorded work.",
+  "sourcesNote": "Firms were checked on 29 December 2026. A practice is listed only with a street or office address, a named principal or practice lead, and a named completed project on a project page. Registration is marked not verified unless a license record was checked. A category is listed only with a named completed project. License records can be searched at the DC Board of Architecture license information. Project photographs are not shown.",
+  "licenseSearchUrl": "https://dlcp.dc.gov/page/board-architecture-interior-design-and-landscape-architecture",
+  "licenseSearchLabel": "DC Board of Architecture license information",
+  "listed": true,
+  "shortlist": [
+    "perkins-and-will-dc",
+    "smithgroup-dc",
+    "perkins-eastman-dc",
+    "gensler-dc",
+    "hok-dc",
+    "hks-dc",
+    "stantec-dc",
+    "zgf-architects-dc",
+    "array-architects-dc"
+  ],
+  "hashRedirects": {
+    "residential": "residential",
+    "commercial": "commercial",
+    "healthcare": "healthcare",
+    "interiors": "interior-design"
+  },
+  "firms": [
+    {
+      "slug": "perkins-and-will-dc",
+      "name": "Perkins&Will",
+      "website": "https://perkinswill.com/studio/washington-dc/",
+      "summary": "Damon Sheppard (Managing Director) is named on the practice pages. Office recorded at 1222 22nd Street NW, Suite 200, Washington, DC 20037.",
+      "office": "1222 22nd Street NW, Suite 200, Washington, DC 20037",
+      "officeSourceUrl": "https://perkinswill.com/studio/washington-dc/",
+      "locality": "Washington",
+      "postalCode": "20037",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "smithgroup-dc",
+      "name": "SmithGroup",
+      "website": "https://www.smithgroup.com/locations/washington-dc",
+      "summary": "Robert Bull (Vice President, East Region Director) is named on the practice pages. Office recorded at 1700 New York Avenue NW, Suite 100, Washington, DC 20006.",
+      "office": "1700 New York Avenue NW, Suite 100, Washington, DC 20006",
+      "officeSourceUrl": "https://www.smithgroup.com/locations/washington-dc",
+      "locality": "Washington",
+      "postalCode": "20006",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "perkins-eastman-dc",
+      "name": "Perkins Eastman",
+      "website": "https://www.perkinseastman.com/studios/washington-dc/",
+      "summary": "Mary Rose Rankin (Managing Principal, DC Managing Director) is named on the practice pages. Office recorded at One Thomas Circle NW, Suite 200, Washington, DC 20005.",
+      "office": "One Thomas Circle NW, Suite 200, Washington, DC 20005",
+      "officeSourceUrl": "https://www.perkinseastman.com/studios/washington-dc/",
+      "locality": "Washington",
+      "postalCode": "20005",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "gensler-dc",
+      "name": "Gensler",
+      "website": "https://www.gensler.com/offices/washington-d-c",
+      "summary": "The Washington office is named on the practice pages. Office recorded at 2020 K Street NW, Washington, DC 20006.",
+      "office": "2020 K Street NW, Washington, DC 20006",
+      "officeSourceUrl": "https://www.gensler.com/offices/washington-d-c",
+      "locality": "Washington",
+      "postalCode": "20006",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "hok-dc",
+      "name": "HOK",
+      "website": "https://www.hok.com/studios/washington-dc/",
+      "summary": "Sarah Keane (Marketing Principal) is named on the practice pages. Office recorded at 3223 Grace Street NW, Washington, DC 20007.",
+      "office": "3223 Grace Street NW, Washington, DC 20007",
+      "officeSourceUrl": "https://www.hok.com/studios/washington-dc/",
+      "locality": "Washington",
+      "postalCode": "20007",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "hks-dc",
+      "name": "HKS",
+      "website": "https://www.hksinc.com/locations/washington-d-c/",
+      "summary": "Shantee Blain (Office Director) is named on the practice pages. Office recorded at 975 F Street NW, Suite 200, Washington, DC 20004.",
+      "office": "975 F Street NW, Suite 200, Washington, DC 20004",
+      "officeSourceUrl": "https://www.hksinc.com/locations/washington-d-c/",
+      "locality": "Washington",
+      "postalCode": "20004",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "stantec-dc",
+      "name": "Stantec",
+      "website": "https://www.stantec.com/en/offices/united-states-locations/district-of-columbia-offices-filtered/washington-district-of-columbia-office",
+      "summary": "The Washington office is named on the practice pages. Office recorded at 2101 L Street NW, Suite 300, Washington, DC 20037.",
+      "office": "2101 L Street NW, Suite 300, Washington, DC 20037",
+      "officeSourceUrl": "https://www.stantec.com/en/offices/united-states-locations/district-of-columbia-offices-filtered/washington-district-of-columbia-office",
+      "locality": "Washington",
+      "postalCode": "20037",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "zgf-architects-dc",
+      "name": "ZGF Architects",
+      "website": "https://www.zgf.com/contact",
+      "summary": "The Washington office is named on the practice pages. Office recorded at 600 14th Street NW, Suite 800, Washington, DC 20005.",
+      "office": "600 14th Street NW, Suite 800, Washington, DC 20005",
+      "officeSourceUrl": "https://www.zgf.com/contact",
+      "locality": "Washington",
+      "postalCode": "20005",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "array-architects-dc",
+      "name": "Array Architects",
+      "website": "https://www.array-architects.com/contact",
+      "summary": "The Washington office is named on the practice pages. Office recorded at 1100 15th Street NW, 4th Floor, Suite 4-119, Washington, DC 20005.",
+      "office": "1100 15th Street NW, 4th Floor, Suite 4-119, Washington, DC 20005",
+      "officeSourceUrl": "https://www.array-architects.com/contact",
+      "locality": "Washington",
+      "postalCode": "20005",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "cannondesign-dc",
+      "name": "CannonDesign",
+      "website": "https://www.cannondesign.com/contact/washington-dc",
+      "summary": "The Washington office is named on the practice pages. Office recorded at 805 15th Street NW, Washington, DC 20005.",
+      "office": "805 15th Street NW, Washington, DC 20005",
+      "officeSourceUrl": "https://www.cannondesign.com/contact/washington-dc",
+      "locality": "Washington",
+      "postalCode": "20005",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "hdr-dc-metro",
+      "name": "HDR",
+      "website": "https://www.hdrinc.com/location/arlington",
+      "summary": "The Washington office is named on the practice pages. Office recorded at 3001 Washington Blvd, Suite 200, Arlington, VA 22201.",
+      "office": "3001 Washington Blvd, Suite 200, Arlington, VA 22201",
+      "officeSourceUrl": "https://www.hdrinc.com/location/arlington",
+      "locality": "Washington",
+      "postalCode": "22201",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "wilmot-sanz-dc-metro",
+      "name": "Wilmot Sanz",
+      "website": "https://www.wilmotsanz.com/",
+      "summary": "The Washington office is named on the practice pages. Office recorded at 77 Upper Rock Circle, Suite 100, Rockville, MD 20850.",
+      "office": "77 Upper Rock Circle, Suite 100, Rockville, MD 20850",
+      "officeSourceUrl": "https://opengovus.com/sam-entity/X27HJFEL53J1",
+      "locality": "Washington",
+      "postalCode": "20850",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "leo-a-daly-dc",
+      "name": "LEO A DALY",
+      "website": "https://leoadaly.com/locations/washington-d-c",
+      "summary": "The Washington office is named on the practice pages. Office recorded at 1200 19th Street NW, Suite 220, Washington, DC 20036.",
+      "office": "1200 19th Street NW, Suite 220, Washington, DC 20036",
+      "officeSourceUrl": "https://leoadaly.com/locations/washington-d-c",
+      "locality": "Washington",
+      "postalCode": "20036",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "shalom-baranes-associates",
+      "name": "Shalom Baranes Associates",
+      "website": "https://www.sbaranes.com/",
+      "summary": "Shalom Baranes, FAIA (Founding Principal) is named on the practice pages. Office recorded at 1010 Wisconsin Avenue NW, Suite 900, Washington, DC 20007.",
+      "office": "1010 Wisconsin Avenue NW, Suite 900, Washington, DC 20007",
+      "officeSourceUrl": "https://www.sbaranes.com/contact/",
+      "locality": "Washington",
+      "postalCode": "20007",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "hickok-cole",
+      "name": "Hickok Cole",
+      "website": "https://hickokcole.com/",
+      "summary": "Yolanda Cole, FAIA (Senior Principal) is named on the practice pages. Office recorded at 301 N Street NE, Suite 300, Washington, DC 20002.",
+      "office": "301 N Street NE, Suite 300, Washington, DC 20002",
+      "officeSourceUrl": "https://hickokcole.com/contact/",
+      "locality": "Washington",
+      "postalCode": "20002",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "beyer-blinder-belle-dc",
+      "name": "Beyer Blinder Belle",
+      "website": "https://www.beyerblinderbelle.com/",
+      "summary": "The Washington office is named on the practice pages. Office recorded at 3307 M Street NW, Suite 301, Washington, DC 20007.",
+      "office": "3307 M Street NW, Suite 301, Washington, DC 20007",
+      "officeSourceUrl": "https://www.beyerblinderbelle.com/about/contact/",
+      "locality": "Washington",
+      "postalCode": "20007",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "quinn-evans-dc",
+      "name": "Quinn Evans",
+      "website": "https://www.quinnevans.com/",
+      "summary": "The Washington office is named on the practice pages. Office recorded at 2101 L Street NW, Suite 950, Washington, DC 20037.",
+      "office": "2101 L Street NW, Suite 950, Washington, DC 20037",
+      "officeSourceUrl": "https://www.quinnevans.com/contact",
+      "locality": "Washington",
+      "postalCode": "20037",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "hartman-cox-architects",
+      "name": "Hartman-Cox Architects",
+      "website": "https://www.hartmancox.com/",
+      "summary": "Hartman-Cox Partners is named on the practice pages. Office recorded at 1074 Thomas Jefferson Street NW, Washington, DC 20007.",
+      "office": "1074 Thomas Jefferson Street NW, Washington, DC 20007",
+      "officeSourceUrl": "https://www.hartmancox.com/contact",
+      "locality": "Washington",
+      "postalCode": "20007",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "studios-architecture-dc",
+      "name": "STUDIOS Architecture",
+      "website": "https://studios.com/",
+      "summary": "The Washington office is named on the practice pages. Office recorded at 1625 M Street NW, Washington, DC 20036.",
+      "office": "1625 M Street NW, Washington, DC 20036",
+      "officeSourceUrl": "https://studios.com/contact",
+      "locality": "Washington",
+      "postalCode": "20036",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "otj-architects-dc",
+      "name": "OTJ Architects",
+      "website": "https://otj.com/",
+      "summary": "The Washington office is named on the practice pages. Office recorded at 580 Water Street SW, Suite 300, Washington, DC 20024.",
+      "office": "580 Water Street SW, Suite 300, Washington, DC 20024",
+      "officeSourceUrl": "https://otj.com/contact/",
+      "locality": "Washington",
+      "postalCode": "20024",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "bonstra-haresign-architects",
+      "name": "Bonstra | Haresign ARCHITECTS",
+      "website": "https://www.bonstra.com/",
+      "summary": "Bill Bonstra, FAIA and David Haresign, FAIA is named on the practice pages. Office recorded at 1728 14th Street NW, Suite 300, Washington, DC 20009.",
+      "office": "1728 14th Street NW, Suite 300, Washington, DC 20009",
+      "officeSourceUrl": "https://www.bonstra.com/contact/",
+      "locality": "Washington",
+      "postalCode": "20009",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "cunningham-quill-architects",
+      "name": "Cunningham | Quill Architects",
+      "website": "https://www.cunninghamquill.com/",
+      "summary": "Ralph Cunningham, FAIA and Lee Quill, FAIA is named on the practice pages. Office recorded at 1054 31st Street NW, Suite 315, Washington, DC 20007.",
+      "office": "1054 31st Street NW, Suite 315, Washington, DC 20007",
+      "officeSourceUrl": "https://www.cunninghamquill.com/contact",
+      "locality": "Washington",
+      "postalCode": "20007",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "teass-warren-architects",
+      "name": "Teass \\ Warren Architects",
+      "website": "https://teass-warren.com/",
+      "summary": "Will Teass, AIA and Charles Warren, AIA is named on the practice pages. Office recorded at 609 H Street NE, Suite 600, Washington, DC 20002.",
+      "office": "609 H Street NE, Suite 600, Washington, DC 20002",
+      "officeSourceUrl": "https://www.mapquest.com/us/district-of-columbia/teass-388065520",
+      "locality": "Washington",
+      "postalCode": "20002",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "3877-design",
+      "name": "//3877",
+      "website": "https://www.3877.design/",
+      "summary": "David Shove-Brown and David Tracz is named on the practice pages. Office recorded at 3299 K Street NW, Suite 300, Washington, DC 20007.",
+      "office": "3299 K Street NW, Suite 300, Washington, DC 20007",
+      "officeSourceUrl": "https://www.3877.design/contact",
+      "locality": "Washington",
+      "postalCode": "20007",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "studiomb",
+      "name": "StudioMB",
+      "website": "https://studiombdc.com/",
+      "summary": "John McGraw and David C. Bagnoli is named on the practice pages. Office recorded at 2031 Florida Avenue NW, Washington, DC 20009.",
+      "office": "2031 Florida Avenue NW, Washington, DC 20009",
+      "officeSourceUrl": "https://opengovus.com/washington-dc-certified-business/LSR16488112021",
+      "locality": "Washington",
+      "postalCode": "20009",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "shinberg-levinas-architects",
+      "name": "Shinberg.Levinas Architects",
+      "website": "https://www.shinberglevinas.com/",
+      "summary": "Milton Shinberg and Salo Levinas is named on the practice pages. Office recorded at 5101 Wisconsin Avenue NW, Suite 310, Washington, DC 20016.",
+      "office": "5101 Wisconsin Avenue NW, Suite 310, Washington, DC 20016",
+      "officeSourceUrl": "https://www.shinberglevinas.com/contact",
+      "locality": "Washington",
+      "postalCode": "20016",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "barnesvanze-architects",
+      "name": "BarnesVanze Architects",
+      "website": "https://www.barnesvanze.com/",
+      "summary": "Wayne Adams, Ellen Hatton, and Melanie B. Giordano, AIA is named on the practice pages. Office recorded at 3299 K Street NW, Suite 305, Washington, DC 20007.",
+      "office": "3299 K Street NW, Suite 305, Washington, DC 20007",
+      "officeSourceUrl": "https://www.barnesvanze.com/inquire/",
+      "locality": "Washington",
+      "postalCode": "20007",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "square-134-architects",
+      "name": "Square 134 Architects",
+      "website": "https://square134.com/",
+      "summary": "The Washington office is named on the practice pages. Office recorded at 1432 K Street NW, Suite 200, Washington, DC 20005.",
+      "office": "1432 K Street NW, Suite 200, Washington, DC 20005",
+      "officeSourceUrl": "https://square134.com/contact/",
+      "locality": "Washington",
+      "postalCode": "20005",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    }
+  ],
+  "categories": [
+    {
+      "id": "residential",
+      "crumb": "Residential",
+      "title": "Best residential architects in Washington, DC",
+      "card": "Houses, apartments, and residential buildings.",
+      "summary": "Houses, apartments, and residential buildings. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "perkins-eastman-dc",
+          "evidence": "The Channel Apartments, a completed residential project.",
+          "projectName": "The Channel Apartments",
+          "projectUrl": "https://perkinseastman.com/projects/the-channel-apartments/"
+        },
+        {
+          "slug": "zgf-architects-dc",
+          "evidence": "Phase One of the Bridge District, a completed residential project.",
+          "projectName": "Phase One of the Bridge District",
+          "projectUrl": "https://www.zgf.com/work/8710-redbrick-lmd-phase-one-of-the-bridge-district"
+        },
+        {
+          "slug": "leo-a-daly-dc",
+          "evidence": "The Aya, a completed residential project.",
+          "projectName": "The Aya",
+          "projectUrl": "https://leoadaly.com/project/the-aya"
+        },
+        {
+          "slug": "shalom-baranes-associates",
+          "evidence": "1000 South Capitol Street, SE, a completed residential project.",
+          "projectName": "1000 South Capitol Street, SE",
+          "projectUrl": "https://www.sbaranes.com/project/1000-south-capitol-street-se"
+        },
+        {
+          "slug": "hickok-cole",
+          "evidence": "The Iris, a completed residential project.",
+          "projectName": "The Iris",
+          "projectUrl": "https://hickokcole.com/project/the-iris/"
+        },
+        {
+          "slug": "beyer-blinder-belle-dc",
+          "evidence": "Gallery 64, a completed residential project.",
+          "projectName": "Gallery 64",
+          "projectUrl": "https://www.beyerblinderbelle.com/work/view/gallery-64-dedicated-page-for-resi-project/"
+        },
+        {
+          "slug": "bonstra-haresign-architects",
+          "evidence": "5 Logan Circle NW, a completed residential project.",
+          "projectName": "5 Logan Circle NW",
+          "projectUrl": "https://www.bonstra.com/5-logan-circle-nw/"
+        },
+        {
+          "slug": "cunningham-quill-architects",
+          "evidence": "Dumbarton Oaks & Harvard University Fellowship House, a completed residential project.",
+          "projectName": "Dumbarton Oaks & Harvard University Fellowship House",
+          "projectUrl": "https://www.cunninghamquill.com/dumbartonoaksfellowshiphouse"
+        },
+        {
+          "slug": "teass-warren-architects",
+          "evidence": "LeDroit Park Residence, a completed residential project.",
+          "projectName": "LeDroit Park Residence",
+          "projectUrl": "https://teass-warren.com/portfolio/ledroit-park-residence/"
+        },
+        {
+          "slug": "studiomb",
+          "evidence": "Parcel B at Audi Field, a completed residential project.",
+          "projectName": "Parcel B at Audi Field",
+          "projectUrl": "https://studiombdc.com/projects/parcel-b-at-audi-field/"
+        },
+        {
+          "slug": "shinberg-levinas-architects",
+          "evidence": "W.J. Rolark Building, a completed residential project.",
+          "projectName": "W.J. Rolark Building",
+          "projectUrl": "https://www.shinberglevinas.com/projects/residential-portfolio/wj-rolark-building"
+        },
+        {
+          "slug": "barnesvanze-architects",
+          "evidence": "Marwood, a completed residential project.",
+          "projectName": "Marwood",
+          "projectUrl": "https://www.barnesvanze.com/projects/renovations/marwood/"
+        },
+        {
+          "slug": "square-134-architects",
+          "evidence": "The Arbor, a completed residential project.",
+          "projectName": "The Arbor",
+          "projectUrl": "https://square134.com/portfolio/the-arbor/"
+        }
+      ]
+    },
+    {
+      "id": "commercial",
+      "crumb": "Commercial",
+      "title": "Best commercial architects in Washington, DC",
+      "card": "Offices, hotels, shops, and workplace buildings.",
+      "summary": "Offices, hotels, shops, and workplace buildings. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "perkins-and-will-dc",
+          "evidence": "1222 22nd Street NW, a completed commercial project.",
+          "projectName": "1222 22nd Street NW",
+          "projectUrl": "https://perkinswill.com/project/1222-22nd-street-nw/"
+        },
+        {
+          "slug": "smithgroup-dc",
+          "evidence": "Southwest Waterfront Hotels at The Wharf, a completed commercial project.",
+          "projectName": "Southwest Waterfront Hotels at The Wharf",
+          "projectUrl": "https://www.smithgroup.com/projects/southwest-waterfront-hotels-at-the-wharf"
+        },
+        {
+          "slug": "perkins-eastman-dc",
+          "evidence": "DC Department of General Services Headquarters Offices, a completed commercial project.",
+          "projectName": "DC Department of General Services Headquarters Offices",
+          "projectUrl": "https://www.perkinseastman.com/projects/dc-department-of-general-services-headquarters-offices-a-case-study/"
+        },
+        {
+          "slug": "gensler-dc",
+          "evidence": "Signal House, a completed commercial project.",
+          "projectName": "Signal House",
+          "projectUrl": "https://www.gensler.com/projects/signal-house"
+        },
+        {
+          "slug": "hok-dc",
+          "evidence": "Constitution Square, a completed commercial project.",
+          "projectName": "Constitution Square",
+          "projectUrl": "https://www.hok.com/projects/view/constitution-square/"
+        },
+        {
+          "slug": "stantec-dc",
+          "evidence": "1800 K Street NW, a completed commercial project.",
+          "projectName": "1800 K Street NW",
+          "projectUrl": "https://www.stantec.com/en/projects/united-states-projects/-/1800-k-street-nw"
+        },
+        {
+          "slug": "zgf-architects-dc",
+          "evidence": "Amazon HQ2 at Metropolitan Park, a completed commercial project.",
+          "projectName": "Amazon HQ2 at Metropolitan Park",
+          "projectUrl": "https://www.zgf.com/work/1847-amazon-jbg-smith-hq2-at-met-park"
+        },
+        {
+          "slug": "leo-a-daly-dc",
+          "evidence": "20 Mass, a completed commercial project.",
+          "projectName": "20 Mass",
+          "projectUrl": "https://leoadaly.com/project/20-mass"
+        },
+        {
+          "slug": "hickok-cole",
+          "evidence": "Reunion Square, a completed commercial project.",
+          "projectName": "Reunion Square",
+          "projectUrl": "https://hickokcole.com/project/reunion-square/"
+        },
+        {
+          "slug": "beyer-blinder-belle-dc",
+          "evidence": "1055 Wisconsin Avenue, a completed commercial project.",
+          "projectName": "1055 Wisconsin Avenue",
+          "projectUrl": "https://www.beyerblinderbelle.com/work/view/1055-wisconsin-avenue/"
+        },
+        {
+          "slug": "studios-architecture-dc",
+          "evidence": "Federal Financial Regulatory Agency, a completed commercial project.",
+          "projectName": "Federal Financial Regulatory Agency",
+          "projectUrl": "https://studios.com/federal-financial-regulatory-agency.html"
+        },
+        {
+          "slug": "otj-architects-dc",
+          "evidence": "1399 New York Avenue, a completed commercial project.",
+          "projectName": "1399 New York Avenue",
+          "projectUrl": "https://otj.com/projects/1399-new-york-avenue/"
+        },
+        {
+          "slug": "cunningham-quill-architects",
+          "evidence": "Capital Yacht Club, a completed commercial project.",
+          "projectName": "Capital Yacht Club",
+          "projectUrl": "https://www.cunninghamquill.com/capitalyachtclub"
+        },
+        {
+          "slug": "teass-warren-architects",
+          "evidence": "The Collection at R Street, a completed commercial project.",
+          "projectName": "The Collection at R Street",
+          "projectUrl": "https://teass-warren.com/portfolio/the-collection-at-r-st/"
+        },
+        {
+          "slug": "3877-design",
+          "evidence": "Junction Bakery Capitol Hill, a completed commercial project.",
+          "projectName": "Junction Bakery Capitol Hill",
+          "projectUrl": "https://www.3877.design/restaurants/junction-bakery-capitol-hill"
+        },
+        {
+          "slug": "studiomb",
+          "evidence": "Pier 4, a completed commercial project.",
+          "projectName": "Pier 4",
+          "projectUrl": "https://studiombdc.com/projects/pier-4/"
+        }
+      ]
+    },
+    {
+      "id": "interior-design",
+      "crumb": "Interior design",
+      "title": "Best interior designers in Washington, DC",
+      "card": "Practices with a named completed interior project.",
+      "summary": "Practices with a named completed interior project. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "perkins-and-will-dc",
+          "evidence": "Williams & Connolly Headquarters, a completed interior project.",
+          "projectName": "Williams & Connolly Headquarters",
+          "projectUrl": "https://perkinswill.com/project/williams-connolly-headquarters/"
+        },
+        {
+          "slug": "smithgroup-dc",
+          "evidence": "OSSE & DISB at Sentinel Square, a completed interior project.",
+          "projectName": "OSSE & DISB at Sentinel Square",
+          "projectUrl": "https://www.smithgroup.com/projects/osse-disb-at-sentinel-square"
+        },
+        {
+          "slug": "perkins-eastman-dc",
+          "evidence": "DC Department of General Services Headquarters Offices, a completed interior project.",
+          "projectName": "DC Department of General Services Headquarters Offices",
+          "projectUrl": "https://www.perkinseastman.com/projects/dc-department-of-general-services-headquarters-offices-a-case-study/"
+        },
+        {
+          "slug": "gensler-dc",
+          "evidence": "Urban Land Institute, a completed interior project.",
+          "projectName": "Urban Land Institute",
+          "projectUrl": "https://www.gensler.com/projects/urban-land-institute"
+        },
+        {
+          "slug": "hok-dc",
+          "evidence": "1771 N Street NW, a completed interior project.",
+          "projectName": "1771 N Street NW",
+          "projectUrl": "https://www.hok.com/projects/view/1771-n-street-nw/"
+        },
+        {
+          "slug": "hks-dc",
+          "evidence": "American Anthropological Association Workplace Optimization, a completed interior project.",
+          "projectName": "American Anthropological Association Workplace Optimization",
+          "projectUrl": "https://www.hksinc.com/what-we-do/projects/american-anthropological-association-workplace-optimization/"
+        },
+        {
+          "slug": "hickok-cole",
+          "evidence": "The Ritz-Carlton Georgetown, a completed interior project.",
+          "projectName": "The Ritz-Carlton Georgetown",
+          "projectUrl": "https://hickokcole.com/project/the-ritz-carlton-georgetown/"
+        },
+        {
+          "slug": "beyer-blinder-belle-dc",
+          "evidence": "Carnegie Endowment for International Peace, a completed interior project.",
+          "projectName": "Carnegie Endowment for International Peace",
+          "projectUrl": "https://www.beyerblinderbelle.com/work/view/carnegie-endowment-for-international-peace/"
+        },
+        {
+          "slug": "quinn-evans-dc",
+          "evidence": "Sant Ocean Hall, a completed interior project.",
+          "projectName": "Sant Ocean Hall",
+          "projectUrl": "https://www.quinnevans.com/projects/sant-ocean-hall"
+        },
+        {
+          "slug": "studios-architecture-dc",
+          "evidence": "Federal Financial Regulatory Agency, a completed interior project.",
+          "projectName": "Federal Financial Regulatory Agency",
+          "projectUrl": "https://studios.com/federal-financial-regulatory-agency.html"
+        },
+        {
+          "slug": "otj-architects-dc",
+          "evidence": "1399 New York Avenue, a completed interior project.",
+          "projectName": "1399 New York Avenue",
+          "projectUrl": "https://otj.com/projects/1399-new-york-avenue/"
+        },
+        {
+          "slug": "3877-design",
+          "evidence": "Junction Bakery Capitol Hill, a completed interior project.",
+          "projectName": "Junction Bakery Capitol Hill",
+          "projectUrl": "https://www.3877.design/restaurants/junction-bakery-capitol-hill"
+        },
+        {
+          "slug": "barnesvanze-architects",
+          "evidence": "Marwood, a completed interior project.",
+          "projectName": "Marwood",
+          "projectUrl": "https://www.barnesvanze.com/projects/renovations/marwood/"
+        }
+      ]
+    },
+    {
+      "id": "healthcare",
+      "crumb": "Healthcare",
+      "title": "Best healthcare architects in Washington, DC",
+      "card": "Clinics, hospitals, and healthcare buildings.",
+      "summary": "Clinics, hospitals, and healthcare buildings. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "perkins-and-will-dc",
+          "evidence": "Whitman-Walker Health, Max Robinson Center, a completed healthcare project.",
+          "projectName": "Whitman-Walker Health, Max Robinson Center",
+          "projectUrl": "https://perkinswill.com/project/whitman-walker-health-max-robinson-center/"
+        },
+        {
+          "slug": "smithgroup-dc",
+          "evidence": "Kaiser Permanente Alexandria MOB Tenant Fit-Out, a completed healthcare project.",
+          "projectName": "Kaiser Permanente Alexandria MOB Tenant Fit-Out",
+          "projectUrl": "https://www.smithgroup.com/projects/kaiser-permanente-alexandria-mob-tenant-fit-out"
+        },
+        {
+          "slug": "perkins-eastman-dc",
+          "evidence": "Children's National Outpatient Center, a completed healthcare project.",
+          "projectName": "Children's National Outpatient Center",
+          "projectUrl": "https://www.perkinseastman.com/projects/childrens-national-outpatient-center/"
+        },
+        {
+          "slug": "gensler-dc",
+          "evidence": "Community of Hope Family Health and Birth Center, a completed healthcare project.",
+          "projectName": "Community of Hope Family Health and Birth Center",
+          "projectUrl": "https://www.gensler.com/projects/community-of-hope-family-health-and-birth-center"
+        },
+        {
+          "slug": "hok-dc",
+          "evidence": "Cedar Hill Regional Medical Center GW Health, a completed healthcare project.",
+          "projectName": "Cedar Hill Regional Medical Center GW Health",
+          "projectUrl": "https://www.hok.com/news/2025-04/cedar-hill-regional-medical-center-gw-health-a-model-for-community-centered-healthcare-design/"
+        },
+        {
+          "slug": "hks-dc",
+          "evidence": "MedStar Georgetown University Hospital Verstandig Pavilion, a completed healthcare project.",
+          "projectName": "MedStar Georgetown University Hospital Verstandig Pavilion",
+          "projectUrl": "https://www.hksinc.com/what-we-do/projects/medstar-georgetown-university-hospital-medical-surgical-pavilion/"
+        },
+        {
+          "slug": "stantec-dc",
+          "evidence": "Johns Hopkins Proton Therapy Center at Sibley Memorial Hospital, a completed healthcare project.",
+          "projectName": "Johns Hopkins Proton Therapy Center at Sibley Memorial Hospital",
+          "projectUrl": "https://www.stantec.com/en/projects/united-states-projects/j/johns-hopkins-sibley-memorial-proton-center"
+        },
+        {
+          "slug": "zgf-architects-dc",
+          "evidence": "National Institutes of Health, Mark O. Hatfield Clinical Research Center, a completed healthcare project.",
+          "projectName": "National Institutes of Health, Mark O. Hatfield Clinical Research Center",
+          "projectUrl": "https://www.zgf.com/work/1169-national-institutes-of-health-mark-o-hatfield-clinical-research-center"
+        },
+        {
+          "slug": "array-architects-dc",
+          "evidence": "Children's National Research and Innovation Campus, Building 52, a completed healthcare project.",
+          "projectName": "Children's National Research and Innovation Campus, Building 52",
+          "projectUrl": "https://www.array-architects.com/work-insight/research-and-innovation-campus"
+        },
+        {
+          "slug": "cannondesign-dc",
+          "evidence": "Sheppard Pratt Baltimore/Washington Campus, a completed healthcare project.",
+          "projectName": "Sheppard Pratt Baltimore/Washington Campus",
+          "projectUrl": "https://www.cannondesign.com/work/sheppard-pratt-behavioral-health-hospital"
+        },
+        {
+          "slug": "hdr-dc-metro",
+          "evidence": "Walter Reed National Military Medical Center, a completed healthcare project.",
+          "projectName": "Walter Reed National Military Medical Center",
+          "projectUrl": "https://www.hdrinc.com/portfolio/walter-reed-national-military-medical-center"
+        },
+        {
+          "slug": "wilmot-sanz-dc-metro",
+          "evidence": "Inova Schar Cancer, a completed healthcare project.",
+          "projectName": "Inova Schar Cancer",
+          "projectUrl": "https://www.wilmotsanz.com/pulse/a-beacon-for-personalized-cancer-care"
+        }
+      ]
+    },
+    {
+      "id": "education-civic",
+      "crumb": "Education and civic",
+      "title": "Best education and civic architects in Washington, DC",
+      "card": "Schools, universities, libraries, and public buildings.",
+      "summary": "Schools, universities, libraries, and public buildings. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "perkins-and-will-dc",
+          "evidence": "Congress Heights Library, a completed education or civic project.",
+          "projectName": "Congress Heights Library",
+          "projectUrl": "https://perkinswill.com/project/congress-heights-library/"
+        },
+        {
+          "slug": "smithgroup-dc",
+          "evidence": "Johns Hopkins University Bloomberg Center, a completed education or civic project.",
+          "projectName": "Johns Hopkins University Bloomberg Center",
+          "projectUrl": "https://www.smithgroup.com/projects/johns-hopkins-university-bloomberg-center"
+        },
+        {
+          "slug": "perkins-eastman-dc",
+          "evidence": "Bard High School Early College DC, a completed education or civic project.",
+          "projectName": "Bard High School Early College DC",
+          "projectUrl": "https://perkinseastman.com/projects/bard-high-school-early-college-dc-a-case-study/"
+        },
+        {
+          "slug": "gensler-dc",
+          "evidence": "Georgetown Day School, a completed education or civic project.",
+          "projectName": "Georgetown Day School",
+          "projectUrl": "https://www.gensler.com/projects/georgetown-day-school"
+        },
+        {
+          "slug": "hok-dc",
+          "evidence": "U.S. Coast Guard Headquarters, a completed education or civic project.",
+          "projectName": "U.S. Coast Guard Headquarters",
+          "projectUrl": "https://www.hok.com/projects/view/u-s-coast-guard-headquarters/"
+        },
+        {
+          "slug": "stantec-dc",
+          "evidence": "National Museum of African American History and Culture, a completed education or civic project.",
+          "projectName": "National Museum of African American History and Culture",
+          "projectUrl": "https://www.stantec.com/en/projects/united-states-projects/n/national-museum-african-american-history-culture"
+        },
+        {
+          "slug": "shalom-baranes-associates",
+          "evidence": "U.S. Department of the Interior Headquarters Modernization, a completed education or civic project.",
+          "projectName": "U.S. Department of the Interior Headquarters Modernization",
+          "projectUrl": "https://www.sbaranes.com/project/us-department-of-the-interior-headquarters-modernization"
+        },
+        {
+          "slug": "beyer-blinder-belle-dc",
+          "evidence": "Planet Word, a completed education or civic project.",
+          "projectName": "Planet Word",
+          "projectUrl": "https://www.beyerblinderbelle.com/work/view/planet-word-2/"
+        },
+        {
+          "slug": "quinn-evans-dc",
+          "evidence": "Southeast Library, a completed education or civic project.",
+          "projectName": "Southeast Library",
+          "projectUrl": "https://www.quinnevans.com/projects/southeast-library"
+        },
+        {
+          "slug": "hartman-cox-architects",
+          "evidence": "The George Washington University Museum and The Textile Museum, a completed education or civic project.",
+          "projectName": "The George Washington University Museum and The Textile Museum",
+          "projectUrl": "https://www.hartmancox.com/the-george-washington-university-museum-preservation"
+        },
+        {
+          "slug": "studiomb",
+          "evidence": "Capitol Hill Montessori at Logan, a completed education or civic project.",
+          "projectName": "Capitol Hill Montessori at Logan",
+          "projectUrl": "https://studiombdc.com/projects/capitol-hill-montessori-at-logan/"
+        },
+        {
+          "slug": "shinberg-levinas-architects",
+          "evidence": "Eagle Academy Public Charter School Congress Heights Campus, a completed education or civic project.",
+          "projectName": "Eagle Academy Public Charter School Congress Heights Campus",
+          "projectUrl": "https://www.shinberglevinas.com/projects/education-portfolio/eagle-academy-public-charter-school-congress-heights-campus"
+        }
+      ]
+    }
+  ]
+}

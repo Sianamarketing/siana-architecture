@@ -1,0 +1,297 @@
+{
+  "slug": "savannah-georgia",
+  "city": "Savannah",
+  "region": "Georgia",
+  "regionCode": "GA",
+  "edition": "2026",
+  "checked": "29 December 2026",
+  "title": "Best architects in Savannah, Georgia",
+  "summary": "7 practices with a recorded office for Savannah, Georgia are on this guide. Category pages list firms with a named completed project in that kind of work.",
+  "placeLine": "Savannah, Georgia, with houses, workplaces, clinics, schools, and interiors among the recorded work.",
+  "sourcesNote": "Firms were checked on 29 December 2026. A practice is listed only with a street or office address, a named principal or practice lead, and a named completed project on a project page. Registration is marked not verified unless a license record was checked. A category is listed only with a named completed project. License records can be searched at the Georgia Secretary of State license verification. Project photographs are not shown.",
+  "licenseSearchUrl": "https://verify.sos.ga.gov/verification/",
+  "licenseSearchLabel": "Georgia Secretary of State license verification",
+  "listed": true,
+  "shortlist": [
+    "ls3p-savannah",
+    "cogdell-mendrala-architects",
+    "greenline-architecture",
+    "gunn-meyerhoff-shay-architects",
+    "felder-and-associates",
+    "hansen-architects",
+    "lynch-associates-architects"
+  ],
+  "hashRedirects": {
+    "residential": "residential",
+    "commercial": "commercial",
+    "healthcare": "healthcare",
+    "interiors": "interior-design"
+  },
+  "firms": [
+    {
+      "slug": "ls3p-savannah",
+      "name": "LS3P",
+      "website": "https://www.ls3p.com/ls3p-savannah/",
+      "summary": "The Savannah office is named on the practice pages. Office recorded at 321 West Congress Street, Suite 301, Savannah, GA 31401.",
+      "office": "321 West Congress Street, Suite 301, Savannah, GA 31401",
+      "officeSourceUrl": "https://www.ls3p.com/ls3p-savannah/",
+      "locality": "Savannah",
+      "postalCode": "31401",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "cogdell-mendrala-architects",
+      "name": "Cogdell & Mendrala Architects",
+      "website": "https://cogdellmendrala.com/",
+      "summary": "Donald Cogdell, AIA and Thomas Mendrala, AIA is named on the practice pages. Office recorded at 517 East Congress Street, Savannah, GA 31401.",
+      "office": "517 East Congress Street, Savannah, GA 31401",
+      "officeSourceUrl": "https://cogdellmendrala.com/about/",
+      "locality": "Savannah",
+      "postalCode": "31401",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "greenline-architecture",
+      "name": "Greenline Architecture",
+      "website": "https://www.greenlinearch.com/",
+      "summary": "Greenline Architecture Principals is named on the practice pages. Office recorded at 611 East Bay Street, Savannah, GA 31401.",
+      "office": "611 East Bay Street, Savannah, GA 31401",
+      "officeSourceUrl": "https://www.greenlinearch.com/contact",
+      "locality": "Savannah",
+      "postalCode": "31401",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "gunn-meyerhoff-shay-architects",
+      "name": "Gunn Meyerhoff Shay Architects (GMSHAY)",
+      "website": "https://www.savannaharchitects.com/",
+      "summary": "Patrick Shay, FAIA (Principal) is named on the practice pages. Office recorded at 1923 Bull Street, Savannah, GA 31401.",
+      "office": "1923 Bull Street, Savannah, GA 31401",
+      "officeSourceUrl": "https://www.savannaharchitects.com/about",
+      "locality": "Savannah",
+      "postalCode": "31401",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "felder-and-associates",
+      "name": "Felder & Associates",
+      "website": "https://felderassociates.net/",
+      "summary": "Brian Felder, AIA (Principal) is named on the practice pages. Office recorded at 1020 Drayton Street, Suite 200, Savannah, GA 31401.",
+      "office": "1020 Drayton Street, Suite 200, Savannah, GA 31401",
+      "officeSourceUrl": "https://felderassociates.net/about-us/",
+      "locality": "Savannah",
+      "postalCode": "31401",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "hansen-architects",
+      "name": "Hansen Architects",
+      "website": "https://www.hansensavannah.com/",
+      "summary": "The Savannah office is named on the practice pages. Office recorded at 347 Abercorn Street, Savannah, GA 31401.",
+      "office": "347 Abercorn Street, Savannah, GA 31401",
+      "officeSourceUrl": "https://www.hansensavannah.com/firm-profile",
+      "locality": "Savannah",
+      "postalCode": "31401",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "lynch-associates-architects",
+      "name": "Lynch Associates Architects",
+      "website": "https://www.lyncharch.com/",
+      "summary": "Andrew Lynch, AIA (Principal) is named on the practice pages. Office recorded at 200 East 31st Street, Savannah, GA 31401.",
+      "office": "200 East 31st Street, Savannah, GA 31401",
+      "officeSourceUrl": "https://www.lyncharch.com/contact",
+      "locality": "Savannah",
+      "postalCode": "31401",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    }
+  ],
+  "categories": [
+    {
+      "id": "residential",
+      "crumb": "Residential",
+      "title": "Best residential architects in Savannah, Georgia",
+      "card": "Houses, apartments, and residential buildings.",
+      "summary": "Houses, apartments, and residential buildings. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "ls3p-savannah",
+          "evidence": "The Baxly, a completed residential project.",
+          "projectName": "The Baxly",
+          "projectUrl": "https://www.ls3p.com/portfolio/the-baxly/"
+        },
+        {
+          "slug": "gunn-meyerhoff-shay-architects",
+          "evidence": "Drayton Street Work Force Housing, a completed residential project.",
+          "projectName": "Drayton Street Work Force Housing",
+          "projectUrl": "https://www.savannaharchitects.com/residential/drayton-street-work-force-housing"
+        },
+        {
+          "slug": "hansen-architects",
+          "evidence": "Private Residence in Historic Landmark District, a completed residential project.",
+          "projectName": "Private Residence in Historic Landmark District",
+          "projectUrl": "https://www.hansensavannah.com/habersham-savannah"
+        }
+      ]
+    },
+    {
+      "id": "commercial",
+      "crumb": "Commercial",
+      "title": "Best commercial architects in Savannah, Georgia",
+      "card": "Offices, hotels, shops, and workplace buildings.",
+      "summary": "Offices, hotels, shops, and workplace buildings. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "ls3p-savannah",
+          "evidence": "Hotel Bardo, a completed commercial project.",
+          "projectName": "Hotel Bardo",
+          "projectUrl": "https://www.ls3p.com/portfolio/hotel-bardo/"
+        },
+        {
+          "slug": "cogdell-mendrala-architects",
+          "evidence": "Joe Murray Rivers, Jr. Intermodal Transit Center, a completed commercial project.",
+          "projectName": "Joe Murray Rivers, Jr. Intermodal Transit Center",
+          "projectUrl": "https://cogdellmendrala.com/project-portfolio/joe-murray-rivers-jr-intermodal-transit-center/"
+        },
+        {
+          "slug": "greenline-architecture",
+          "evidence": "Hotel Indigo Savannah Historic District, a completed commercial project.",
+          "projectName": "Hotel Indigo Savannah Historic District",
+          "projectUrl": "https://www.greenlinearch.com/hotel-indigo-savannah"
+        },
+        {
+          "slug": "gunn-meyerhoff-shay-architects",
+          "evidence": "AC Hotel Savannah Historic District, a completed commercial project.",
+          "projectName": "AC Hotel Savannah Historic District",
+          "projectUrl": "https://www.savannaharchitects.com/post/savannah-ac-hotel-acheives-leed-platinum-certification"
+        },
+        {
+          "slug": "felder-and-associates",
+          "evidence": "The Grey, a completed commercial project.",
+          "projectName": "The Grey",
+          "projectUrl": "https://felderassociates.net/portfolio-item/the-grey/"
+        },
+        {
+          "slug": "hansen-architects",
+          "evidence": "The Marshall House Hotel, a completed commercial project.",
+          "projectName": "The Marshall House Hotel",
+          "projectUrl": "https://www.hansensavannah.com/marshall-house"
+        },
+        {
+          "slug": "lynch-associates-architects",
+          "evidence": "Service Brewing Co., a completed commercial project.",
+          "projectName": "Service Brewing Co.",
+          "projectUrl": "https://www.lyncharch.com/projects/service-brewing-co"
+        }
+      ]
+    },
+    {
+      "id": "interior-design",
+      "crumb": "Interior design",
+      "title": "Best interior designers in Savannah, Georgia",
+      "card": "Practices with a named completed interior project.",
+      "summary": "Practices with a named completed interior project. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "ls3p-savannah",
+          "evidence": "Hotel Bardo, a completed interior project.",
+          "projectName": "Hotel Bardo",
+          "projectUrl": "https://www.ls3p.com/portfolio/hotel-bardo/"
+        },
+        {
+          "slug": "greenline-architecture",
+          "evidence": "The Philbrick-Eastman House (The Parker Companies), a completed interior project.",
+          "projectName": "The Philbrick-Eastman House (The Parker Companies)",
+          "projectUrl": "https://www.greenlinearch.com/the-philbrick-eastman-house"
+        },
+        {
+          "slug": "felder-and-associates",
+          "evidence": "The Grey, a completed interior project.",
+          "projectName": "The Grey",
+          "projectUrl": "https://felderassociates.net/portfolio-item/the-grey/"
+        },
+        {
+          "slug": "hansen-architects",
+          "evidence": "The Marshall House Hotel, a completed interior project.",
+          "projectName": "The Marshall House Hotel",
+          "projectUrl": "https://www.hansensavannah.com/marshall-house"
+        }
+      ]
+    },
+    {
+      "id": "healthcare",
+      "crumb": "Healthcare",
+      "title": "Best healthcare architects in Savannah, Georgia",
+      "card": "Clinics, hospitals, and healthcare buildings.",
+      "summary": "Clinics, hospitals, and healthcare buildings. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "lynch-associates-architects",
+          "evidence": "Shrink Savannah, a completed healthcare project.",
+          "projectName": "Shrink Savannah",
+          "projectUrl": "https://www.lyncharch.com/projects/shrink-savannah"
+        }
+      ]
+    },
+    {
+      "id": "education-civic",
+      "crumb": "Education and civic",
+      "title": "Best education and civic architects in Savannah, Georgia",
+      "card": "Schools, universities, libraries, and public buildings.",
+      "summary": "Schools, universities, libraries, and public buildings. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "ls3p-savannah",
+          "evidence": "Davis-Edwards-Harris Educational Complex, a completed education or civic project.",
+          "projectName": "Davis-Edwards-Harris Educational Complex",
+          "projectUrl": "https://www.ls3p.com/portfolio/groves-k-12-school/"
+        },
+        {
+          "slug": "cogdell-mendrala-architects",
+          "evidence": "Bull Street Library, a completed education or civic project.",
+          "projectName": "Bull Street Library",
+          "projectUrl": "https://cogdellmendrala.com/project-portfolio/bull-street-library/"
+        },
+        {
+          "slug": "greenline-architecture",
+          "evidence": "Yamacraw Center for the Performing Arts, a completed education or civic project.",
+          "projectName": "Yamacraw Center for the Performing Arts",
+          "projectUrl": "https://www.greenlinearch.com/yamacrawcenter"
+        },
+        {
+          "slug": "hansen-architects",
+          "evidence": "Savannah Culinary Institute, a completed education or civic project.",
+          "projectName": "Savannah Culinary Institute",
+          "projectUrl": "https://www.hansensavannah.com/savannah-culinary-institute"
+        },
+        {
+          "slug": "lynch-associates-architects",
+          "evidence": "Georgia Historical Society, Hodgson Hall, a completed education or civic project.",
+          "projectName": "Georgia Historical Society, Hodgson Hall",
+          "projectUrl": "https://www.lyncharch.com/projects/georgia-historical-society-hodgson-hall"
+        }
+      ]
+    }
+  ]
+}

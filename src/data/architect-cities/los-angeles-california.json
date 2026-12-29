@@ -1,0 +1,885 @@
+{
+  "slug": "los-angeles-california",
+  "city": "Los Angeles",
+  "region": "California",
+  "regionCode": "CA",
+  "edition": "2026",
+  "checked": "29 December 2026",
+  "title": "Best architects in Los Angeles, California",
+  "summary": "30 practices with a recorded office for Los Angeles, California are on this guide. Category pages list firms with a named completed project in that kind of work.",
+  "placeLine": "Los Angeles, California, with houses, workplaces, clinics, schools, and interiors among the recorded work.",
+  "sourcesNote": "Firms were checked on 29 December 2026. A practice is listed only with a street or office address, a named principal or practice lead, and a named completed project on a project page. Registration is marked not verified unless a license record was checked. A category is listed only with a named completed project. License records can be searched at the California Architects Board license lookup. Project photographs are not shown.",
+  "licenseSearchUrl": "https://www.cab.ca.gov/consumers/license_lookup.shtml",
+  "licenseSearchLabel": "California Architects Board license lookup",
+  "listed": true,
+  "shortlist": [
+    "marmol-radziner",
+    "brooks-scarpa-huber-architects",
+    "koning-eizenberg-architecture",
+    "eyrc-architects",
+    "rios",
+    "frederick-fisher-and-partners",
+    "co-architects",
+    "michael-maltzan-architecture",
+    "johnston-marklee"
+  ],
+  "hashRedirects": {
+    "residential": "residential",
+    "commercial": "commercial",
+    "healthcare": "healthcare",
+    "interiors": "interior-design"
+  },
+  "firms": [
+    {
+      "slug": "marmol-radziner",
+      "name": "Marmol Radziner",
+      "website": "https://www.marmol-radziner.com/",
+      "summary": "Leo Marmol, FAIA (Co-Founder) and Ron Radziner, FAIA (Co-Founder and Design Partner) is named on the practice pages. Office recorded at 12210 Nebraska Avenue, Los Angeles, CA 90025.",
+      "office": "12210 Nebraska Avenue, Los Angeles, CA 90025",
+      "officeSourceUrl": "https://www.marmol-radziner.com/contact/",
+      "locality": "Los Angeles",
+      "postalCode": "12210",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "brooks-scarpa-huber-architects",
+      "name": "Brooks Scarpa Huber Architects",
+      "website": "https://bsharchitects.com/",
+      "summary": "Angela Brooks, FAIA; Lawrence Scarpa, FAIA; Jeffrey Huber, FAIA, ASLA is named on the practice pages. Office recorded at 3929 W. 139th Street, Hawthorne, CA 90250.",
+      "office": "3929 W. 139th Street, Hawthorne, CA 90250",
+      "officeSourceUrl": "https://bsharchitects.com/contact",
+      "locality": "Los Angeles",
+      "postalCode": "90250",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "koning-eizenberg-architecture",
+      "name": "Koning Eizenberg Architecture",
+      "website": "https://www.kearch.com/",
+      "summary": "Julie Eizenberg, FAIA, LFRAIA (Partner) and Hank Koning, FAIA is named on the practice pages. Office recorded at 1454 25th Street, Second Floor, Santa Monica, CA 90404.",
+      "office": "1454 25th Street, Second Floor, Santa Monica, CA 90404",
+      "officeSourceUrl": "https://www.kearch.com/contact",
+      "locality": "Los Angeles",
+      "postalCode": "90404",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "eyrc-architects",
+      "name": "Ehrlich Yanai Rhee Chaney Architects (EYRC)",
+      "website": "https://www.eyrc.com/",
+      "summary": "Steven Ehrlich, FAIA; Takashi Yanai, FAIA; Patricia Rhee, FAIA; Mathew Chaney, AIA is named on the practice pages. Office recorded at 12524 W Washington Blvd, Los Angeles, CA 90066.",
+      "office": "12524 W Washington Blvd, Los Angeles, CA 90066",
+      "officeSourceUrl": "https://www.eyrc.com/contact",
+      "locality": "Los Angeles",
+      "postalCode": "12524",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "rios",
+      "name": "RIOS",
+      "website": "https://rios.com/",
+      "summary": "Mark Rios, FAIA, FASLA (Founding Partner) is named on the practice pages. Office recorded at 3101 W. Exposition Place, Los Angeles, CA 90018.",
+      "office": "3101 W. Exposition Place, Los Angeles, CA 90018",
+      "officeSourceUrl": "https://rios.com/contact/",
+      "locality": "Los Angeles",
+      "postalCode": "90018",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "frederick-fisher-and-partners",
+      "name": "Frederick Fisher and Partners",
+      "website": "https://fisherpartners.net/",
+      "summary": "Frederick Fisher, FAIA (Founding Partner) is named on the practice pages. Office recorded at 12248 Santa Monica Blvd., Los Angeles, CA 90025.",
+      "office": "12248 Santa Monica Blvd., Los Angeles, CA 90025",
+      "officeSourceUrl": "https://fisherpartners.net/team-2/",
+      "locality": "Los Angeles",
+      "postalCode": "12248",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "co-architects",
+      "name": "CO Architects",
+      "website": "https://coarchitects.com/",
+      "summary": "Gina Chang, AIA; Parini Mehta, AIA; Lauren Coles, AIA (Principals) is named on the practice pages. Office recorded at 5750 Wilshire Boulevard, Suite 550, Los Angeles, CA 90036.",
+      "office": "5750 Wilshire Boulevard, Suite 550, Los Angeles, CA 90036",
+      "officeSourceUrl": "https://coarchitects.com/practice/contact",
+      "locality": "Los Angeles",
+      "postalCode": "90036",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "michael-maltzan-architecture",
+      "name": "Michael Maltzan Architecture",
+      "website": "https://www.mmaltzan.com/",
+      "summary": "Michael Maltzan, FAIA, NCARB (Principal) is named on the practice pages. Office recorded at 2801 Hyperion Avenue, Studio 107, Los Angeles, CA 90027.",
+      "office": "2801 Hyperion Avenue, Studio 107, Los Angeles, CA 90027",
+      "officeSourceUrl": "https://www.mmaltzan.com/contact/",
+      "locality": "Los Angeles",
+      "postalCode": "90027",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "johnston-marklee",
+      "name": "Johnston Marklee",
+      "website": "https://www.johnstonmarklee.com/",
+      "summary": "Sharon Johnston, FAIA and Mark Lee (Founding Partners) is named on the practice pages. Office recorded at 1545 Pontius Avenue, Los Angeles, CA 90025.",
+      "office": "1545 Pontius Avenue, Los Angeles, CA 90025",
+      "officeSourceUrl": "https://www.johnstonmarklee.com/contact",
+      "locality": "Los Angeles",
+      "postalCode": "90025",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "bestor-architecture",
+      "name": "Bestor Architecture",
+      "website": "https://www.bestorarchitecture.com/",
+      "summary": "Barbara Bestor, FAIA (Founder and Principal) is named on the practice pages. Office recorded at 2030 Hyperion Ave, Los Angeles, CA 90027.",
+      "office": "2030 Hyperion Ave, Los Angeles, CA 90027",
+      "officeSourceUrl": "https://www.bestorarchitecture.com/contact",
+      "locality": "Los Angeles",
+      "postalCode": "90027",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "kevin-daly-architects",
+      "name": "Kevin Daly Architects (kdA)",
+      "website": "https://kevindalyarchitects.com/",
+      "summary": "Kevin Daly, FAIA (Founder and Principal) is named on the practice pages. Office recorded at 3617 Exposition Blvd, Los Angeles, CA 90016.",
+      "office": "3617 Exposition Blvd, Los Angeles, CA 90016",
+      "officeSourceUrl": "https://kevindalyarchitects.com/",
+      "locality": "Los Angeles",
+      "postalCode": "90016",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "gruen-associates",
+      "name": "Gruen Associates",
+      "website": "https://www.gruenassociates.com/",
+      "summary": "Debra Gerod, FAIA and Michael Enomoto, FAIA (Partners) is named on the practice pages. Office recorded at 6330 San Vicente Boulevard, Suite 200, Los Angeles, CA 90048.",
+      "office": "6330 San Vicente Boulevard, Suite 200, Los Angeles, CA 90048",
+      "officeSourceUrl": "https://www.gruenassociates.com/contact/",
+      "locality": "Los Angeles",
+      "postalCode": "90048",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "moore-ruble-yudell",
+      "name": "Moore Ruble Yudell",
+      "website": "https://www.moorerubleyudell.com/",
+      "summary": "John Ruble, FAIA and Mario J. Violich, FAIA (Principals) is named on the practice pages. Office recorded at 933 Pico Boulevard, Santa Monica, CA 90405.",
+      "office": "933 Pico Boulevard, Santa Monica, CA 90405",
+      "officeSourceUrl": "https://www.moorerubleyudell.com/contact/",
+      "locality": "Los Angeles",
+      "postalCode": "90405",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "hmc-architects",
+      "name": "HMC Architects",
+      "website": "https://hmcarchitects.com/",
+      "summary": "Brian Staton, AIA (President and CEO) is named on the practice pages. Office recorded at 633 W. 5th Street, Third Floor, Los Angeles, CA 90071.",
+      "office": "633 W. 5th Street, Third Floor, Los Angeles, CA 90071",
+      "officeSourceUrl": "https://hmcarchitects.com/contact/",
+      "locality": "Los Angeles",
+      "postalCode": "90071",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "gensler-los-angeles",
+      "name": "Gensler (Los Angeles)",
+      "website": "https://www.gensler.com/offices/los-angeles",
+      "summary": "The Los Angeles office is named on the practice pages. Office recorded at 500 South Figueroa Street, Los Angeles, CA 90071.",
+      "office": "500 South Figueroa Street, Los Angeles, CA 90071",
+      "officeSourceUrl": "https://www.gensler.com/offices/los-angeles",
+      "locality": "Los Angeles",
+      "postalCode": "90071",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "hok-los-angeles",
+      "name": "HOK (Los Angeles)",
+      "website": "https://www.hok.com/studios/los-angeles/",
+      "summary": "The Los Angeles office is named on the practice pages. Office recorded at 757 South Alameda Street, Suite 400, Los Angeles, CA 90021.",
+      "office": "757 South Alameda Street, Suite 400, Los Angeles, CA 90021",
+      "officeSourceUrl": "https://www.hok.com/studios/los-angeles/",
+      "locality": "Los Angeles",
+      "postalCode": "90021",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "perkins-will-los-angeles",
+      "name": "Perkins&Will (Los Angeles)",
+      "website": "https://perkinswill.com/studio/los-angeles/",
+      "summary": "The Los Angeles office is named on the practice pages. Office recorded at 646 N Spring St, Los Angeles, CA 90012.",
+      "office": "646 N Spring St, Los Angeles, CA 90012",
+      "officeSourceUrl": "https://perkinswill.com/studio/los-angeles/",
+      "locality": "Los Angeles",
+      "postalCode": "90012",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "zgf-architects-los-angeles",
+      "name": "ZGF Architects (Los Angeles)",
+      "website": "https://www.zgf.com/",
+      "summary": "The Los Angeles office is named on the practice pages. Office recorded at 515 South Flower Street, Suite 3700, Los Angeles, CA 90071.",
+      "office": "515 South Flower Street, Suite 3700, Los Angeles, CA 90071",
+      "officeSourceUrl": "https://www.zgf.com/contact",
+      "locality": "Los Angeles",
+      "postalCode": "90071",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "nbbj-los-angeles",
+      "name": "NBBJ (Los Angeles)",
+      "website": "https://www.nbbj.com/our-story/locations/los-angeles",
+      "summary": "The Los Angeles office is named on the practice pages. Office recorded at 523 W. 6th Street, Suite 300, Los Angeles, CA 90014.",
+      "office": "523 W. 6th Street, Suite 300, Los Angeles, CA 90014",
+      "officeSourceUrl": "https://www.nbbj.com/our-story/locations/los-angeles",
+      "locality": "Los Angeles",
+      "postalCode": "90014",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "smithgroup-los-angeles",
+      "name": "SmithGroup (Los Angeles)",
+      "website": "https://www.smithgroup.com/our-firm/locations/los-angeles",
+      "summary": "The Los Angeles office is named on the practice pages. Office recorded at 350 S Grand Ave, Suite 1800, Los Angeles, CA 90071.",
+      "office": "350 S Grand Ave, Suite 1800, Los Angeles, CA 90071",
+      "officeSourceUrl": "https://www.smithgroup.com/our-firm/locations/los-angeles",
+      "locality": "Los Angeles",
+      "postalCode": "90071",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "cannondesign-los-angeles",
+      "name": "CannonDesign (Los Angeles)",
+      "website": "https://www.cannondesign.com/contact/los-angeles",
+      "summary": "The Los Angeles office is named on the practice pages. Office recorded at 444 S. Flower St., 47th Floor, Los Angeles, CA 90071.",
+      "office": "444 S. Flower St., 47th Floor, Los Angeles, CA 90071",
+      "officeSourceUrl": "https://www.cannondesign.com/contact/los-angeles",
+      "locality": "Los Angeles",
+      "postalCode": "90071",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "hdr-los-angeles",
+      "name": "HDR (Los Angeles)",
+      "website": "https://www.hdrinc.com/locations/US/California/Los%20Angeles",
+      "summary": "The Los Angeles office is named on the practice pages. Office recorded at 350 South Grand Avenue, Suite 2900, Los Angeles, CA 90071.",
+      "office": "350 South Grand Avenue, Suite 2900, Los Angeles, CA 90071",
+      "officeSourceUrl": "https://www.hdrinc.com/locations/US/California/Los%20Angeles",
+      "locality": "Los Angeles",
+      "postalCode": "90071",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "hks-los-angeles",
+      "name": "HKS (Los Angeles)",
+      "website": "https://www.hksinc.com/locations/los-angeles/",
+      "summary": "The Los Angeles office is named on the practice pages. Office recorded at 8665 Hayden Place, Culver City, CA 90232.",
+      "office": "8665 Hayden Place, Culver City, CA 90232",
+      "officeSourceUrl": "https://www.hksinc.com/locations/los-angeles/",
+      "locality": "Los Angeles",
+      "postalCode": "90232",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "studio-shamshiri",
+      "name": "Studio Shamshiri",
+      "website": "https://studioshamshiri.com/",
+      "summary": "Pamela Shamshiri and Ramin Shamshiri (Co-Founders) is named on the practice pages. Office recorded at 6540 Sunset Blvd, Los Angeles, CA 90028.",
+      "office": "6540 Sunset Blvd, Los Angeles, CA 90028",
+      "officeSourceUrl": "https://studioshamshiri.com/studio/",
+      "locality": "Los Angeles",
+      "postalCode": "90028",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "commune-design",
+      "name": "Commune Design",
+      "website": "https://www.communedesign.com/",
+      "summary": "Roman Alonso and Steven Johanknecht (Principals) is named on the practice pages. Office recorded at 2504 W 7th St., Suite A, Los Angeles, CA 90057.",
+      "office": "2504 W 7th St., Suite A, Los Angeles, CA 90057",
+      "officeSourceUrl": "https://www.communedesign.com/contact/",
+      "locality": "Los Angeles",
+      "postalCode": "90057",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "studio-unltd",
+      "name": "Studio UNLTD",
+      "website": "https://www.studiounltd.com/",
+      "summary": "Greg Bleier and Terri Robison (Principals) is named on the practice pages. Office recorded at 1321 W Sunset Boulevard, Los Angeles, CA 90026.",
+      "office": "1321 W Sunset Boulevard, Los Angeles, CA 90026",
+      "officeSourceUrl": "https://www.studiounltd.com/contact",
+      "locality": "Los Angeles",
+      "postalCode": "90026",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "woods-dangaran",
+      "name": "Woods + Dangaran",
+      "website": "https://www.woodsdangaran.com/",
+      "summary": "Brett Woods and Joseph Dangaran, AIA (Founding Partners) is named on the practice pages. Office recorded at 5059 West Pico Boulevard, Los Angeles, CA 90019.",
+      "office": "5059 West Pico Boulevard, Los Angeles, CA 90019",
+      "officeSourceUrl": "https://www.woodsdangaran.com/contact",
+      "locality": "Los Angeles",
+      "postalCode": "90019",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "kaa-design-group",
+      "name": "KAA Design Group",
+      "website": "https://www.kaadesigngroup.com/",
+      "summary": "Grant Kirkpatrick, FAIA (Founding Partner) is named on the practice pages. Office recorded at 12921 West Washington Blvd, Los Angeles, CA 90066.",
+      "office": "12921 West Washington Blvd, Los Angeles, CA 90066",
+      "officeSourceUrl": "https://www.kaadesigngroup.com/contact",
+      "locality": "Los Angeles",
+      "postalCode": "12921",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "walker-workshop",
+      "name": "Walker Workshop",
+      "website": "https://www.walkerworkshop.com/",
+      "summary": "Noah Walker, AIA, LEED AP (Founder and Principal) is named on the practice pages. Office recorded at 8567 Venice Blvd, Los Angeles, CA 90034.",
+      "office": "8567 Venice Blvd, Los Angeles, CA 90034",
+      "officeSourceUrl": "https://www.walkerworkshop.com/info-contact",
+      "locality": "Los Angeles",
+      "postalCode": "90034",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "hga-los-angeles",
+      "name": "HGA (Los Angeles)",
+      "website": "https://hga.com/locations/los-angeles/",
+      "summary": "Peter Wilson, Los Angeles and San Diego Office Director is named on the practice pages. Office recorded at 1301 Colorado Avenue, Santa Monica, CA 90404.",
+      "office": "1301 Colorado Avenue, Santa Monica, CA 90404",
+      "officeSourceUrl": "https://hga.com/locations/",
+      "locality": "Santa Monica",
+      "postalCode": "90404",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    }
+  ],
+  "categories": [
+    {
+      "id": "residential",
+      "crumb": "Residential",
+      "title": "Best residential architects in Los Angeles, California",
+      "card": "Houses, apartments, and residential buildings.",
+      "summary": "Houses, apartments, and residential buildings. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "marmol-radziner",
+          "evidence": "Carlyle, a completed residential project.",
+          "projectName": "Carlyle",
+          "projectUrl": "https://www.marmol-radziner.com/carlyle-architecture/"
+        },
+        {
+          "slug": "brooks-scarpa-huber-architects",
+          "evidence": "Solar Umbrella House, a completed residential project.",
+          "projectName": "Solar Umbrella House",
+          "projectUrl": "https://bsharchitects.com/solar-umbrella-house"
+        },
+        {
+          "slug": "koning-eizenberg-architecture",
+          "evidence": "Belmar Apartments, a completed residential project.",
+          "projectName": "Belmar Apartments",
+          "projectUrl": "https://www.kearch.com/belmar-apartments"
+        },
+        {
+          "slug": "eyrc-architects",
+          "evidence": "700 Palms Residence, a completed residential project.",
+          "projectName": "700 Palms Residence",
+          "projectUrl": "https://www.eyrc.com/work/700-palms"
+        },
+        {
+          "slug": "michael-maltzan-architecture",
+          "evidence": "Star Apartments, a completed residential project.",
+          "projectName": "Star Apartments",
+          "projectUrl": "https://www.mmaltzan.com/projects/star-apartments/"
+        },
+        {
+          "slug": "johnston-marklee",
+          "evidence": "Hill House, a completed residential project.",
+          "projectName": "Hill House",
+          "projectUrl": "https://www.johnstonmarklee.com/work/hill-house"
+        },
+        {
+          "slug": "bestor-architecture",
+          "evidence": "Silvertop, a completed residential project.",
+          "projectName": "Silvertop",
+          "projectUrl": "https://www.bestorarchitecture.com/portfolio-2/silvertop"
+        },
+        {
+          "slug": "studio-shamshiri",
+          "evidence": "Trousdale, a completed residential project.",
+          "projectName": "Trousdale",
+          "projectUrl": "https://studioshamshiri.com/projects/trousdale/"
+        },
+        {
+          "slug": "commune-design",
+          "evidence": "Beverly Hills Spanish Colonial, a completed residential project.",
+          "projectName": "Beverly Hills Spanish Colonial",
+          "projectUrl": "https://www.communedesign.com/portfolio/residential/beverly-hills-spanish-colonial/"
+        },
+        {
+          "slug": "woods-dangaran",
+          "evidence": "Mar Vista, a completed residential project.",
+          "projectName": "Mar Vista",
+          "projectUrl": "https://www.woodsdangaran.com/project/mar-vista"
+        },
+        {
+          "slug": "kaa-design-group",
+          "evidence": "3rd and The Strand, a completed residential project.",
+          "projectName": "3rd and The Strand",
+          "projectUrl": "https://www.kaadesigngroup.com/3rd-and-the-strand"
+        },
+        {
+          "slug": "walker-workshop",
+          "evidence": "Carla Ridge House, a completed residential project.",
+          "projectName": "Carla Ridge House",
+          "projectUrl": "https://www.walkerworkshop.com/carlahouse"
+        }
+      ]
+    },
+    {
+      "id": "commercial",
+      "crumb": "Commercial",
+      "title": "Best commercial architects in Los Angeles, California",
+      "card": "Offices, hotels, shops, and workplace buildings.",
+      "summary": "Offices, hotels, shops, and workplace buildings. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "marmol-radziner",
+          "evidence": "Pico Offices, a completed commercial project.",
+          "projectName": "Pico Offices",
+          "projectUrl": "https://www.marmol-radziner.com/pico-offices-interiors/"
+        },
+        {
+          "slug": "brooks-scarpa-huber-architects",
+          "evidence": "Bergamot Station Artist Lofts, a completed commercial project.",
+          "projectName": "Bergamot Station Artist Lofts",
+          "projectUrl": "https://bsharchitects.com/bergamot-station-artist-lofts"
+        },
+        {
+          "slug": "eyrc-architects",
+          "evidence": "Ivy Station Creative Office Building, a completed commercial project.",
+          "projectName": "Ivy Station Creative Office Building",
+          "projectUrl": "https://www.eyrc.com/work/ivy-station-creative-office-building"
+        },
+        {
+          "slug": "rios",
+          "evidence": "ROW DTLA, a completed commercial project.",
+          "projectName": "ROW DTLA",
+          "projectUrl": "https://rios.com/projects/row-dtla/"
+        },
+        {
+          "slug": "frederick-fisher-and-partners",
+          "evidence": "2600 Colorado Lobby Renovation, a completed commercial project.",
+          "projectName": "2600 Colorado Lobby Renovation",
+          "projectUrl": "https://fisherpartners.net/project/2600-colorado-lobby-renovation/"
+        },
+        {
+          "slug": "michael-maltzan-architecture",
+          "evidence": "One Santa Fe, a completed commercial project.",
+          "projectName": "One Santa Fe",
+          "projectUrl": "https://www.mmaltzan.com/projects/one-santa-fe/"
+        },
+        {
+          "slug": "johnston-marklee",
+          "evidence": "Marian Goodman Gallery Los Angeles, a completed commercial project.",
+          "projectName": "Marian Goodman Gallery Los Angeles",
+          "projectUrl": "https://www.johnstonmarklee.com/work/marian-goodman-gallery"
+        },
+        {
+          "slug": "bestor-architecture",
+          "evidence": "Jellyman, a completed commercial project.",
+          "projectName": "Jellyman",
+          "projectUrl": "https://www.bestorarchitecture.com/portfolio-2-1/jellyman"
+        },
+        {
+          "slug": "gruen-associates",
+          "evidence": "Opus at 3545 Wilshire, a completed commercial project.",
+          "projectName": "Opus at 3545 Wilshire",
+          "projectUrl": "https://www.gruenassociates.com/project/opus-at-3545-wilshire/"
+        },
+        {
+          "slug": "gensler-los-angeles",
+          "evidence": "EPIC, a completed commercial project.",
+          "projectName": "EPIC",
+          "projectUrl": "https://www.gensler.com/projects/epic"
+        },
+        {
+          "slug": "perkins-will-los-angeles",
+          "evidence": "Third & Traction, a completed commercial project.",
+          "projectName": "Third & Traction",
+          "projectUrl": "https://perkinswill.com/project/third-and-traction/"
+        },
+        {
+          "slug": "nbbj-los-angeles",
+          "evidence": "Warner Bros. Discovery Second Century Project, a completed commercial project.",
+          "projectName": "Warner Bros. Discovery Second Century Project",
+          "projectUrl": "https://www.nbbj.com/work/warner-bros-discovery-second-century-project"
+        },
+        {
+          "slug": "hks-los-angeles",
+          "evidence": "Hollywood Park, a completed commercial project.",
+          "projectName": "Hollywood Park",
+          "projectUrl": "https://www.hksinc.com/what-we-do/projects/hollywood-park/"
+        },
+        {
+          "slug": "studio-unltd",
+          "evidence": "Bestia, a completed commercial project.",
+          "projectName": "Bestia",
+          "projectUrl": "https://www.studiounltd.com/work/bestia"
+        }
+      ]
+    },
+    {
+      "id": "interior-design",
+      "crumb": "Interior design",
+      "title": "Best interior designers in Los Angeles, California",
+      "card": "Practices with a named completed interior project.",
+      "summary": "Practices with a named completed interior project. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "marmol-radziner",
+          "evidence": "Maytor Place, a completed interior project.",
+          "projectName": "Maytor Place",
+          "projectUrl": "https://www.marmol-radziner.com/maytor-place-interiors/"
+        },
+        {
+          "slug": "rios",
+          "evidence": "Spotify Content Campus, a completed interior project.",
+          "projectName": "Spotify Content Campus",
+          "projectUrl": "https://rios.com/projects/spotify-content-campus/"
+        },
+        {
+          "slug": "co-architects",
+          "evidence": "UCLA Pritzker Hall Psychology Tower Modernization, a completed interior project.",
+          "projectName": "UCLA Pritzker Hall Psychology Tower Modernization",
+          "projectUrl": "https://coarchitects.com/projects/interior-design/ucla-psychology-tower-modernization"
+        },
+        {
+          "slug": "gensler-los-angeles",
+          "evidence": "CBRE Headquarters, a completed interior project.",
+          "projectName": "CBRE Headquarters",
+          "projectUrl": "https://www.gensler.com/projects/cbre-headquarters"
+        },
+        {
+          "slug": "hok-los-angeles",
+          "evidence": "HOK's Los Angeles Studio, a completed interior project.",
+          "projectName": "HOK's Los Angeles Studio",
+          "projectUrl": "https://www.hok.com/projects/view/hok-los-angeles-studio/"
+        },
+        {
+          "slug": "perkins-will-los-angeles",
+          "evidence": "Third & Traction, a completed interior project.",
+          "projectName": "Third & Traction",
+          "projectUrl": "https://perkinswill.com/project/third-and-traction/"
+        },
+        {
+          "slug": "zgf-architects-los-angeles",
+          "evidence": "Cedars-Sinai, 6500 Wilshire Boulevard, 20th Floor, FPDC Relocation, a completed interior project.",
+          "projectName": "Cedars-Sinai, 6500 Wilshire Boulevard, 20th Floor, FPDC Relocation",
+          "projectUrl": "https://www.zgf.com/work/434-cedars-sinai-6500-wilshire-boulevard-20th-floor-fpdc-relocation"
+        },
+        {
+          "slug": "studio-shamshiri",
+          "evidence": "Trousdale, a completed interior project.",
+          "projectName": "Trousdale",
+          "projectUrl": "https://studioshamshiri.com/projects/trousdale/"
+        },
+        {
+          "slug": "commune-design",
+          "evidence": "Beverly Hills Spanish Colonial, a completed interior project.",
+          "projectName": "Beverly Hills Spanish Colonial",
+          "projectUrl": "https://www.communedesign.com/portfolio/residential/beverly-hills-spanish-colonial/"
+        },
+        {
+          "slug": "studio-unltd",
+          "evidence": "Otium, a completed interior project.",
+          "projectName": "Otium",
+          "projectUrl": "https://www.studiounltd.com/work/otium"
+        },
+        {
+          "slug": "woods-dangaran",
+          "evidence": "Mar Vista, a completed interior project.",
+          "projectName": "Mar Vista",
+          "projectUrl": "https://www.woodsdangaran.com/project/mar-vista"
+        }
+      ]
+    },
+    {
+      "id": "healthcare",
+      "crumb": "Healthcare",
+      "title": "Best healthcare architects in Los Angeles, California",
+      "card": "Clinics, hospitals, and healthcare buildings.",
+      "summary": "Clinics, hospitals, and healthcare buildings. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "co-architects",
+          "evidence": "UCLA Health Santa Monica Medical Center, a completed healthcare project.",
+          "projectName": "UCLA Health Santa Monica Medical Center",
+          "projectUrl": "https://coarchitects.com/projects/healthcare/ucla-health-santa-monica-medical-center/"
+        },
+        {
+          "slug": "hmc-architects",
+          "evidence": "North Hollywood Integrated Care Clinic, a completed healthcare project.",
+          "projectName": "North Hollywood Integrated Care Clinic",
+          "projectUrl": "https://hmcarchitects.com/portfolio/healthcare/north-hollywood-integrated-care-clinic/"
+        },
+        {
+          "slug": "gensler-los-angeles",
+          "evidence": "Star Clinic and Housing for Health Office, a completed healthcare project.",
+          "projectName": "Star Clinic and Housing for Health Office",
+          "projectUrl": "https://www.gensler.com/projects/star-clinic-and-housing-for-health-office"
+        },
+        {
+          "slug": "hok-los-angeles",
+          "evidence": "Kaiser Permanente Baldwin Hills-Crenshaw Medical Offices, a completed healthcare project.",
+          "projectName": "Kaiser Permanente Baldwin Hills-Crenshaw Medical Offices",
+          "projectUrl": "https://www.hok.com/projects/view/kaiser-permanente-baldwin-hills-crenshaw-medical-offices/"
+        },
+        {
+          "slug": "perkins-will-los-angeles",
+          "evidence": "Kaiser Permanente Watts Health and Learning Pavilion, a completed healthcare project.",
+          "projectName": "Kaiser Permanente Watts Health and Learning Pavilion",
+          "projectUrl": "https://perkinswill.com/project/kaiser-permanente-watts-health-and-learning-pavilion/"
+        },
+        {
+          "slug": "zgf-architects-los-angeles",
+          "evidence": "Children's Hospital Los Angeles, Marion and John E. Anderson Pavilion, a completed healthcare project.",
+          "projectName": "Children's Hospital Los Angeles, Marion and John E. Anderson Pavilion",
+          "projectUrl": "https://www.zgf.com/work/1143-children-s-hospital-los-angeles-marion-and-john-e-anderson-pavilion"
+        },
+        {
+          "slug": "nbbj-los-angeles",
+          "evidence": "Loma Linda University Medical Center, a completed healthcare project.",
+          "projectName": "Loma Linda University Medical Center",
+          "projectUrl": "https://www.nbbj.com/work/loma-linda-university-medical-center"
+        },
+        {
+          "slug": "smithgroup-los-angeles",
+          "evidence": "Kaiser Los Angeles Medical Center, a completed healthcare project.",
+          "projectName": "Kaiser Los Angeles Medical Center",
+          "projectUrl": "https://www.smithgroup.com/projects/kaiser-permanente-los-angeles-medical-center"
+        },
+        {
+          "slug": "cannondesign-los-angeles",
+          "evidence": "LAC + USC Restorative Care Village, a completed healthcare project.",
+          "projectName": "LAC + USC Restorative Care Village",
+          "projectUrl": "https://www.cannondesign.com/work/lac-usc-restorative-care-village"
+        },
+        {
+          "slug": "hdr-los-angeles",
+          "evidence": "The Los Angeles County Public Health Laboratory, a completed healthcare project.",
+          "projectName": "The Los Angeles County Public Health Laboratory",
+          "projectUrl": "https://www.hdrinc.com/portfolio/los-angeles-county-public-health-laboratory"
+        },
+        {
+          "slug": "hks-los-angeles",
+          "evidence": "USC Norris Healthcare Center, a completed healthcare project.",
+          "projectName": "USC Norris Healthcare Center",
+          "projectUrl": "https://www.hksinc.com/what-we-do/projects/usc-norris-healthcare-center/"
+        },
+        {
+          "slug": "hga-los-angeles",
+          "evidence": "Cedars-Sinai Guerin Children's Pediatric Unit, a completed healthcare project.",
+          "projectName": "Cedars-Sinai Guerin Children's Pediatric Unit",
+          "projectUrl": "https://hga.com/projects/cedars-sinai-guerin-childrens-pediatric-unit/"
+        }
+      ]
+    },
+    {
+      "id": "education-civic",
+      "crumb": "Education and civic",
+      "title": "Best education and civic architects in Los Angeles, California",
+      "card": "Schools, universities, libraries, and public buildings.",
+      "summary": "Schools, universities, libraries, and public buildings. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "brooks-scarpa-huber-architects",
+          "evidence": "Santa Monica Public Parking Structure, a completed education or civic project.",
+          "projectName": "Santa Monica Public Parking Structure",
+          "projectUrl": "https://bsharchitects.com/santa-monica-public-parking-structure"
+        },
+        {
+          "slug": "koning-eizenberg-architecture",
+          "evidence": "SMMUSD: Malibu High School, a completed education or civic project.",
+          "projectName": "SMMUSD: Malibu High School",
+          "projectUrl": "https://www.kearch.com/smmusd-malibu-high-school"
+        },
+        {
+          "slug": "eyrc-architects",
+          "evidence": "Stoneview Nature Center, a completed education or civic project.",
+          "projectName": "Stoneview Nature Center",
+          "projectUrl": "https://www.eyrc.com/work/stoneview-nature-center"
+        },
+        {
+          "slug": "rios",
+          "evidence": "Gloria Molina Grand Park, a completed education or civic project.",
+          "projectName": "Gloria Molina Grand Park",
+          "projectUrl": "https://rios.com/projects/grand-park/"
+        },
+        {
+          "slug": "frederick-fisher-and-partners",
+          "evidence": "City of Santa Monica: City Hall East Building, a completed education or civic project.",
+          "projectName": "City of Santa Monica: City Hall East Building",
+          "projectUrl": "https://fisherpartners.net/project/city-of-santa-monica-city-hall-east-building/"
+        },
+        {
+          "slug": "co-architects",
+          "evidence": "Natural History Museum of Los Angeles County, a completed education or civic project.",
+          "projectName": "Natural History Museum of Los Angeles County",
+          "projectUrl": "https://coarchitects.com/projects/civic-cultural/natural-history-museum-of-los-angeles-county"
+        },
+        {
+          "slug": "michael-maltzan-architecture",
+          "evidence": "Hammer Museum, a completed education or civic project.",
+          "projectName": "Hammer Museum",
+          "projectUrl": "https://www.mmaltzan.com/projects/hammer-museum-main/"
+        },
+        {
+          "slug": "johnston-marklee",
+          "evidence": "UCLA Margo Leavin Graduate Art Studios, a completed education or civic project.",
+          "projectName": "UCLA Margo Leavin Graduate Art Studios",
+          "projectUrl": "https://www.johnstonmarklee.com/work/ucla-graduate-art-studios"
+        },
+        {
+          "slug": "kevin-daly-architects",
+          "evidence": "Camino Nuevo Charter Academy, a completed education or civic project.",
+          "projectName": "Camino Nuevo Charter Academy",
+          "projectUrl": "https://kevindalyarchitects.com/practices/reclaiming-overlooked-urban-resources-camino-nuevo-charter-academy/"
+        },
+        {
+          "slug": "gruen-associates",
+          "evidence": "Olympic Police Station, a completed education or civic project.",
+          "projectName": "Olympic Police Station",
+          "projectUrl": "https://www.gruenassociates.com/project/olympic-police-station/"
+        },
+        {
+          "slug": "moore-ruble-yudell",
+          "evidence": "Santa Monica Main Library, a completed education or civic project.",
+          "projectName": "Santa Monica Main Library",
+          "projectUrl": "https://www.moorerubleyudell.com/project/santa-monica-public-library/"
+        },
+        {
+          "slug": "hok-los-angeles",
+          "evidence": "USC Michelson Hall, a completed education or civic project.",
+          "projectName": "USC Michelson Hall",
+          "projectUrl": "https://www.hok.com/projects/view/university-of-southern-california-michelson-hall/"
+        },
+        {
+          "slug": "zgf-architects-los-angeles",
+          "evidence": "UCLA Center for Health Sciences South Tower Seismic Renovation, a completed education or civic project.",
+          "projectName": "UCLA Center for Health Sciences South Tower Seismic Renovation",
+          "projectUrl": "https://www.zgf.com/work/1017-university-of-california-los-angeles-center-for-health-sciences-south-tower-seismic-renovation"
+        },
+        {
+          "slug": "smithgroup-los-angeles",
+          "evidence": "USC Mark and Mary Stevens Neuroimaging and Informatics Institute, a completed education or civic project.",
+          "projectName": "USC Mark and Mary Stevens Neuroimaging and Informatics Institute",
+          "projectUrl": "https://www.smithgroup.com/projects/university-of-southern-california-mark-and-mary-stevens-neuroimaging-and-informatics-0"
+        },
+        {
+          "slug": "hdr-los-angeles",
+          "evidence": "Puente Hills Regional Park and Hilda L. Solis Environmental Justice Center, a completed education or civic project.",
+          "projectName": "Puente Hills Regional Park and Hilda L. Solis Environmental Justice Center",
+          "projectUrl": "https://www.hdrinc.com/portfolio/puente-hills-regional-park-and-hilda-l-solis-environmental-justice-center"
+        }
+      ]
+    }
+  ]
+}

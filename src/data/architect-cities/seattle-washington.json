@@ -1,0 +1,697 @@
+{
+  "slug": "seattle-washington",
+  "city": "Seattle",
+  "region": "Washington",
+  "regionCode": "WA",
+  "edition": "2026",
+  "checked": "29 December 2026",
+  "title": "Best architects in Seattle, Washington",
+  "summary": "23 practices with a recorded office for Seattle, Washington are on this guide. Category pages list firms with a named completed project in that kind of work.",
+  "placeLine": "Seattle, Washington, with houses, workplaces, clinics, schools, and interiors among the recorded work.",
+  "sourcesNote": "Firms were checked on 29 December 2026. A practice is listed only with a street or office address, a named principal or practice lead, and a named completed project on a project page. Registration is marked not verified unless a license record was checked. A category is listed only with a named completed project. License records can be searched at the Washington Department of Licensing lookup. Project photographs are not shown.",
+  "licenseSearchUrl": "https://professions.dol.wa.gov/s/license-lookup",
+  "licenseSearchLabel": "Washington Department of Licensing lookup",
+  "listed": true,
+  "shortlist": [
+    "olson-kundig",
+    "miller-hull-partnership",
+    "lmn-architects",
+    "mithun",
+    "nbbj-seattle",
+    "zgf-architects-seattle",
+    "mahlum-architects",
+    "weber-thompson",
+    "weinstein-au"
+  ],
+  "hashRedirects": {
+    "residential": "residential",
+    "commercial": "commercial",
+    "healthcare": "healthcare",
+    "interiors": "interior-design"
+  },
+  "firms": [
+    {
+      "slug": "olson-kundig",
+      "name": "Olson Kundig",
+      "website": "https://olsonkundig.com/",
+      "summary": "Jim Olson, FAIA; Tom Kundig, FAIA; Kirsten Ring Murray, FAIA; Alan Maskin is named on the practice pages. Office recorded at 159 South Jackson Street, Suite 600, Seattle, WA 98104.",
+      "office": "159 South Jackson Street, Suite 600, Seattle, WA 98104",
+      "officeSourceUrl": "https://folio.aiaseattle.org/folio/olson-kundig/",
+      "locality": "Seattle",
+      "postalCode": "98104",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "miller-hull-partnership",
+      "name": "The Miller Hull Partnership",
+      "website": "https://millerhull.com/",
+      "summary": "Brian Court, FAIA; Mike Jobes, AIA; Ruth Baleiko, AIA (Partners) is named on the practice pages. Office recorded at 71 Columbia, 6th Floor, Seattle, WA 98104.",
+      "office": "71 Columbia, 6th Floor, Seattle, WA 98104",
+      "officeSourceUrl": "https://millerhull.com/connect/studios/",
+      "locality": "Seattle",
+      "postalCode": "98104",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "lmn-architects",
+      "name": "LMN Architects",
+      "website": "https://lmnarchitects.com/",
+      "summary": "Mark Reddington, FAIA; Stephen Van Dyck, AIA; Wendy Pautz, FAIA (Partners) is named on the practice pages. Office recorded at 801 2nd Ave, Suite 501, Seattle, WA 98104.",
+      "office": "801 2nd Ave, Suite 501, Seattle, WA 98104",
+      "officeSourceUrl": "https://lmnarchitects.com/contact",
+      "locality": "Seattle",
+      "postalCode": "98104",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "mithun",
+      "name": "Mithun",
+      "website": "https://mithun.com/",
+      "summary": "Dave Goldberg, AIA (President and Managing Partner) is named on the practice pages. Office recorded at 1201 Alaskan Way #200, Seattle, WA 98101.",
+      "office": "1201 Alaskan Way #200, Seattle, WA 98101",
+      "officeSourceUrl": "https://mithun.com/contact/",
+      "locality": "Seattle",
+      "postalCode": "98101",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "nbbj-seattle",
+      "name": "NBBJ",
+      "website": "https://www.nbbj.com/our-story/locations/seattle",
+      "summary": "The Seattle office is named on the practice pages. Office recorded at 223 Yale Avenue North, Seattle, WA 98109.",
+      "office": "223 Yale Avenue North, Seattle, WA 98109",
+      "officeSourceUrl": "https://www.nbbj.com/our-story/locations/seattle",
+      "locality": "Seattle",
+      "postalCode": "98109",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "zgf-architects-seattle",
+      "name": "ZGF Architects (Seattle)",
+      "website": "https://www.zgf.com/",
+      "summary": "The Seattle office is named on the practice pages. Office recorded at 925 Fourth Avenue, Suite 2400, Seattle, WA 98104.",
+      "office": "925 Fourth Avenue, Suite 2400, Seattle, WA 98104",
+      "officeSourceUrl": "https://www.zgf.com/contact",
+      "locality": "Seattle",
+      "postalCode": "98104",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "mahlum-architects",
+      "name": "Mahlum Architects",
+      "website": "https://www.mahlum.com/",
+      "summary": "The Seattle office is named on the practice pages. Office recorded at 1932 1st Avenue, Floor 3, Seattle, WA 98101.",
+      "office": "1932 1st Avenue, Floor 3, Seattle, WA 98101",
+      "officeSourceUrl": "https://www.mahlum.com/contact",
+      "locality": "Seattle",
+      "postalCode": "98101",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "weber-thompson",
+      "name": "Weber Thompson",
+      "website": "https://www.weberthompson.com/",
+      "summary": "Kristen Scott, AIA and Blaine Weber, FAIA (Principals) is named on the practice pages. Office recorded at 900 N 34th St, Suite 200, Seattle, WA 98103.",
+      "office": "900 N 34th St, Suite 200, Seattle, WA 98103",
+      "officeSourceUrl": "https://www.weberthompson.com/contact/",
+      "locality": "Seattle",
+      "postalCode": "98103",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "weinstein-au",
+      "name": "Weinstein A+U",
+      "website": "https://www.weinsteinau.com/",
+      "summary": "Ed Weinstein, FAIA; Dan Foltz, AIA; Matt Aalfs, AIA (Principals) is named on the practice pages. Office recorded at 2200 Western Avenue, Suite 301, Seattle, WA 98121.",
+      "office": "2200 Western Avenue, Suite 301, Seattle, WA 98121",
+      "officeSourceUrl": "https://www.weinsteinau.com/contact",
+      "locality": "Seattle",
+      "postalCode": "98121",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "shed-architecture-design",
+      "name": "SHED Architecture & Design",
+      "website": "https://www.shedbuilt.com/",
+      "summary": "Thomas Schaer, AIA; Prentis Hale; Damon Smith (Principals) is named on the practice pages. Office recorded at 1401 S Jackson Street, Seattle, WA 98144.",
+      "office": "1401 S Jackson Street, Seattle, WA 98144",
+      "officeSourceUrl": "https://www.shedbuilt.com/contact/",
+      "locality": "Seattle",
+      "postalCode": "98144",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "best-practice-architecture",
+      "name": "Best Practice Architecture",
+      "website": "https://bestpracticearchitecture.com/",
+      "summary": "Ian Butcher, AIA and Kailin Gregga, AIA (Principals) is named on the practice pages. Office recorded at 300 E Pike St, Suite 2001, Seattle, WA 98122.",
+      "office": "300 E Pike St, Suite 2001, Seattle, WA 98122",
+      "officeSourceUrl": "https://bestpracticearchitecture.com/contact/",
+      "locality": "Seattle",
+      "postalCode": "98122",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "heliotrope-architects",
+      "name": "Heliotrope Architects",
+      "website": "https://heliotropearchitects.com/",
+      "summary": "Joe Herrin, FAIA and Mike Mora, AIA (Principals) is named on the practice pages. Office recorded at 5140 Ballard Avenue NW, Suite B, Seattle, WA 98107.",
+      "office": "5140 Ballard Avenue NW, Suite B, Seattle, WA 98107",
+      "officeSourceUrl": "https://heliotropearchitects.com/contact",
+      "locality": "Seattle",
+      "postalCode": "98107",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "hoedemaker-pfeiffer",
+      "name": "Hoedemaker Pfeiffer",
+      "website": "https://hoedemakerpfeiffer.com/",
+      "summary": "Steve Hoedemaker, AIA and Tim Pfeiffer (Principals) is named on the practice pages. Office recorded at 6113 13th Avenue South, Seattle, WA 98108.",
+      "office": "6113 13th Avenue South, Seattle, WA 98108",
+      "officeSourceUrl": "https://hoedemakerpfeiffer.com/contact",
+      "locality": "Seattle",
+      "postalCode": "98108",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "collinswoerman",
+      "name": "CollinsWoerman",
+      "website": "https://www.collinswoerman.com/",
+      "summary": "Arlan Collins, AIA and Mark Woerman, AIA (Principals) is named on the practice pages. Office recorded at 720 3rd Ave, Suite 1500, Seattle, WA 98104.",
+      "office": "720 3rd Ave, Suite 1500, Seattle, WA 98104",
+      "officeSourceUrl": "https://www.collinswoerman.com/contact",
+      "locality": "Seattle",
+      "postalCode": "98104",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "perkins-will-seattle",
+      "name": "Perkins&Will (Seattle)",
+      "website": "https://perkinswill.com/studio/seattle/",
+      "summary": "The Seattle office is named on the practice pages. Office recorded at 1301 Fifth Avenue, Suite 2300, Seattle, WA 98101.",
+      "office": "1301 Fifth Avenue, Suite 2300, Seattle, WA 98101",
+      "officeSourceUrl": "https://perkinswill.com/studio/seattle/",
+      "locality": "Seattle",
+      "postalCode": "98101",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "gensler-seattle",
+      "name": "Gensler (Seattle)",
+      "website": "https://www.gensler.com/offices/seattle",
+      "summary": "The Seattle office is named on the practice pages. Office recorded at 1200 Sixth Avenue, Suite 500, Seattle, WA 98101.",
+      "office": "1200 Sixth Avenue, Suite 500, Seattle, WA 98101",
+      "officeSourceUrl": "https://www.gensler.com/offices/seattle",
+      "locality": "Seattle",
+      "postalCode": "98101",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "hok-seattle",
+      "name": "HOK (Seattle)",
+      "website": "https://www.hok.com/studios/seattle/",
+      "summary": "The Seattle office is named on the practice pages. Office recorded at 1200 Fifth Avenue, Suite 500, Seattle, WA 98101.",
+      "office": "1200 Fifth Avenue, Suite 500, Seattle, WA 98101",
+      "officeSourceUrl": "https://www.hok.com/studios/seattle/",
+      "locality": "Seattle",
+      "postalCode": "98101",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "hdr-seattle",
+      "name": "HDR (Seattle)",
+      "website": "https://www.hdrinc.com/locations/US/Washington/Seattle",
+      "summary": "The Seattle office is named on the practice pages. Office recorded at 999 3rd Avenue, Suite 2300, Seattle, WA 98104.",
+      "office": "999 3rd Avenue, Suite 2300, Seattle, WA 98104",
+      "officeSourceUrl": "https://www.hdrinc.com/locations/US/Washington/Seattle",
+      "locality": "Seattle",
+      "postalCode": "98104",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "cannondesign-seattle",
+      "name": "CannonDesign (Seattle)",
+      "website": "https://www.cannondesign.com/contact/seattle",
+      "summary": "The Seattle office is named on the practice pages. Office recorded at 110 Union St. #300, Seattle, WA 98101.",
+      "office": "110 Union St. #300, Seattle, WA 98101",
+      "officeSourceUrl": "https://www.cannondesign.com/contact/seattle",
+      "locality": "Seattle",
+      "postalCode": "98101",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "dlr-group-seattle",
+      "name": "DLR Group (Seattle)",
+      "website": "https://www.dlrgroup.com/office-location/seattle/",
+      "summary": "The Seattle office is named on the practice pages. Office recorded at 51 University St., Ste. 600, Seattle, WA 98101.",
+      "office": "51 University St., Ste. 600, Seattle, WA 98101",
+      "officeSourceUrl": "https://www.dlrgroup.com/office-location/seattle/",
+      "locality": "Seattle",
+      "postalCode": "98101",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "nac-architecture-seattle",
+      "name": "NAC Architecture (Seattle)",
+      "website": "https://www.nacarchitecture.com/",
+      "summary": "The Seattle office is named on the practice pages. Office recorded at 2025 1st Ave, Suite 300, Seattle, WA 98121.",
+      "office": "2025 1st Ave, Suite 300, Seattle, WA 98121",
+      "officeSourceUrl": "https://www.nacarchitecture.com/contact",
+      "locality": "Seattle",
+      "postalCode": "98121",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "bohlin-cywinski-jackson-seattle",
+      "name": "Bohlin Cywinski Jackson (Seattle)",
+      "website": "https://www.bcj.com/",
+      "summary": "The Seattle office is named on the practice pages. Office recorded at 1932 1st Avenue, Suite 916, Seattle, WA 98101.",
+      "office": "1932 1st Avenue, Suite 916, Seattle, WA 98101",
+      "officeSourceUrl": "https://www.bcj.com/contact",
+      "locality": "Seattle",
+      "postalCode": "98101",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "graham-baba-architects",
+      "name": "Graham Baba Architects",
+      "website": "https://grahambaba.com/",
+      "summary": "Jim Graham, AIA and Brett Baba, AIA is named on the practice pages. Office recorded at 1507 Belmont Avenue, Suite 200, Seattle, WA 98122.",
+      "office": "1507 Belmont Avenue, Suite 200, Seattle, WA 98122",
+      "officeSourceUrl": "https://grahambaba.com/contact-alt",
+      "locality": "Seattle",
+      "postalCode": "98122",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    }
+  ],
+  "categories": [
+    {
+      "id": "residential",
+      "crumb": "Residential",
+      "title": "Best residential architects in Seattle, Washington",
+      "card": "Houses, apartments, and residential buildings.",
+      "summary": "Houses, apartments, and residential buildings. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "olson-kundig",
+          "evidence": "Pattern House, a completed residential project.",
+          "projectName": "Pattern House",
+          "projectUrl": "https://olsonkundig.com/projects/pattern-house/"
+        },
+        {
+          "slug": "mithun",
+          "evidence": "13th and Fir Family Housing, a completed residential project.",
+          "projectName": "13th and Fir Family Housing",
+          "projectUrl": "https://mithun.com/project/13th-and-fir-family-housing/"
+        },
+        {
+          "slug": "weber-thompson",
+          "evidence": "Solis Passive House, a completed residential project.",
+          "projectName": "Solis Passive House",
+          "projectUrl": "https://www.weberthompson.com/project/solis-passive-house/"
+        },
+        {
+          "slug": "weinstein-au",
+          "evidence": "Midtown, a completed residential project.",
+          "projectName": "Midtown",
+          "projectUrl": "https://www.weinsteinau.com/projects/midtown"
+        },
+        {
+          "slug": "shed-architecture-design",
+          "evidence": "Gordon-Walker Remodel, a completed residential project.",
+          "projectName": "Gordon-Walker Remodel",
+          "projectUrl": "https://www.shedbuilt.com/portfolio/gordon-walker-remodel/"
+        },
+        {
+          "slug": "best-practice-architecture",
+          "evidence": "Moca House, a completed residential project.",
+          "projectName": "Moca House",
+          "projectUrl": "https://bestpracticearchitecture.com/work/moca-house/"
+        },
+        {
+          "slug": "heliotrope-architects",
+          "evidence": "Madison Park, a completed residential project.",
+          "projectName": "Madison Park",
+          "projectUrl": "https://heliotropearchitects.com/work/madison_park"
+        },
+        {
+          "slug": "hoedemaker-pfeiffer",
+          "evidence": "Bluff, a completed residential project.",
+          "projectName": "Bluff",
+          "projectUrl": "https://hoedemakerpfeiffer.com/work/bluff"
+        },
+        {
+          "slug": "collinswoerman",
+          "evidence": "3ZERO3, a completed residential project.",
+          "projectName": "3ZERO3",
+          "projectUrl": "https://www.collinswoerman.com/3ZERO3"
+        }
+      ]
+    },
+    {
+      "id": "commercial",
+      "crumb": "Commercial",
+      "title": "Best commercial architects in Seattle, Washington",
+      "card": "Offices, hotels, shops, and workplace buildings.",
+      "summary": "Offices, hotels, shops, and workplace buildings. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "olson-kundig",
+          "evidence": "Space Needle Century Project, a completed commercial project.",
+          "projectName": "Space Needle Century Project",
+          "projectUrl": "https://olsonkundig.com/projects/century-project/"
+        },
+        {
+          "slug": "miller-hull-partnership",
+          "evidence": "8th & Republican, a completed commercial project.",
+          "projectName": "8th & Republican",
+          "projectUrl": "https://millerhull.com/project/8th-republican"
+        },
+        {
+          "slug": "lmn-architects",
+          "evidence": "Seattle Convention Center Summit Addition, a completed commercial project.",
+          "projectName": "Seattle Convention Center Summit Addition",
+          "projectUrl": "https://lmnarchitects.com/project/washington-state-convention-center-addition"
+        },
+        {
+          "slug": "nbbj-seattle",
+          "evidence": "Amazon in the Regrade, a completed commercial project.",
+          "projectName": "Amazon in the Regrade",
+          "projectUrl": "https://www.nbbj.com/work/amazon-in-the-regrade"
+        },
+        {
+          "slug": "weinstein-au",
+          "evidence": "Midtown, a completed commercial project.",
+          "projectName": "Midtown",
+          "projectUrl": "https://www.weinsteinau.com/projects/midtown"
+        },
+        {
+          "slug": "best-practice-architecture",
+          "evidence": "Fairview Food Hall, a completed commercial project.",
+          "projectName": "Fairview Food Hall",
+          "projectUrl": "https://bestpracticearchitecture.com/work/fairview-food-hall/"
+        },
+        {
+          "slug": "heliotrope-architects",
+          "evidence": "Filson Flagship, a completed commercial project.",
+          "projectName": "Filson Flagship",
+          "projectUrl": "https://heliotropearchitects.com/work/filson_flagship"
+        },
+        {
+          "slug": "gensler-seattle",
+          "evidence": "222 Fifth, a completed commercial project.",
+          "projectName": "222 Fifth",
+          "projectUrl": "https://www.gensler.com/projects/222-fifth"
+        },
+        {
+          "slug": "graham-baba-architects",
+          "evidence": "Saint Bread, a completed commercial project.",
+          "projectName": "Saint Bread",
+          "projectUrl": "https://grahambaba.com/saint-bread"
+        }
+      ]
+    },
+    {
+      "id": "interior-design",
+      "crumb": "Interior design",
+      "title": "Best interior designers in Seattle, Washington",
+      "card": "Practices with a named completed interior project.",
+      "summary": "Practices with a named completed interior project. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "olson-kundig",
+          "evidence": "Space Needle Century Project, a completed interior project.",
+          "projectName": "Space Needle Century Project",
+          "projectUrl": "https://olsonkundig.com/projects/century-project/"
+        },
+        {
+          "slug": "lmn-architects",
+          "evidence": "Seattle Convention Center Summit Addition, a completed interior project.",
+          "projectName": "Seattle Convention Center Summit Addition",
+          "projectUrl": "https://lmnarchitects.com/project/washington-state-convention-center-addition"
+        },
+        {
+          "slug": "nbbj-seattle",
+          "evidence": "Amazon in the Regrade, a completed interior project.",
+          "projectName": "Amazon in the Regrade",
+          "projectUrl": "https://www.nbbj.com/work/amazon-in-the-regrade"
+        },
+        {
+          "slug": "zgf-architects-seattle",
+          "evidence": "Seattle Children's Autism and Behavioral Health Clinic, a completed interior project.",
+          "projectName": "Seattle Children's Autism and Behavioral Health Clinic",
+          "projectUrl": "https://www.zgf.com/work/4587-seattle-children-s-autism-behavioral-health-clinic"
+        },
+        {
+          "slug": "weber-thompson",
+          "evidence": "The Carrick Interior Design, a completed interior project.",
+          "projectName": "The Carrick Interior Design",
+          "projectUrl": "https://www.weberthompson.com/project/carrick-interior-design/"
+        },
+        {
+          "slug": "shed-architecture-design",
+          "evidence": "Gordon-Walker Remodel, a completed interior project.",
+          "projectName": "Gordon-Walker Remodel",
+          "projectUrl": "https://www.shedbuilt.com/portfolio/gordon-walker-remodel/"
+        },
+        {
+          "slug": "best-practice-architecture",
+          "evidence": "Fairview Food Hall, a completed interior project.",
+          "projectName": "Fairview Food Hall",
+          "projectUrl": "https://bestpracticearchitecture.com/work/fairview-food-hall/"
+        },
+        {
+          "slug": "heliotrope-architects",
+          "evidence": "Filson Flagship, a completed interior project.",
+          "projectName": "Filson Flagship",
+          "projectUrl": "https://heliotropearchitects.com/work/filson_flagship"
+        },
+        {
+          "slug": "hoedemaker-pfeiffer",
+          "evidence": "Bluff, a completed interior project.",
+          "projectName": "Bluff",
+          "projectUrl": "https://hoedemakerpfeiffer.com/work/bluff"
+        },
+        {
+          "slug": "gensler-seattle",
+          "evidence": "Dental Care Seattle, a completed interior project.",
+          "projectName": "Dental Care Seattle",
+          "projectUrl": "https://www.gensler.com/projects/dental-care-seattle"
+        },
+        {
+          "slug": "hok-seattle",
+          "evidence": "HOK's Seattle Studio, a completed interior project.",
+          "projectName": "HOK's Seattle Studio",
+          "projectUrl": "https://www.hok.com/projects/view/hoks-seattle-studio/"
+        },
+        {
+          "slug": "graham-baba-architects",
+          "evidence": "Amazon Understory, a completed interior project.",
+          "projectName": "Amazon Understory",
+          "projectUrl": "https://grahambaba.com/amazon-understory"
+        }
+      ]
+    },
+    {
+      "id": "healthcare",
+      "crumb": "Healthcare",
+      "title": "Best healthcare architects in Seattle, Washington",
+      "card": "Clinics, hospitals, and healthcare buildings.",
+      "summary": "Clinics, hospitals, and healthcare buildings. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "zgf-architects-seattle",
+          "evidence": "Fred Hutch Cancer Center South Lake Union Clinic Building 2, a completed healthcare project.",
+          "projectName": "Fred Hutch Cancer Center South Lake Union Clinic Building 2",
+          "projectUrl": "https://www.zgf.com/work/5206-fred-hutch-cancer-center-south-lake-union-clinic-building-2"
+        },
+        {
+          "slug": "mahlum-architects",
+          "evidence": "Seattle Kidney Center at Yesler Terrace, a completed healthcare project.",
+          "projectName": "Seattle Kidney Center at Yesler Terrace",
+          "projectUrl": "https://www.mahlum.com/projects/seattle-kidney-center-at-yesler-terrace/"
+        },
+        {
+          "slug": "collinswoerman",
+          "evidence": "MultiCare Covington Medical Center, a completed healthcare project.",
+          "projectName": "MultiCare Covington Medical Center",
+          "projectUrl": "https://www.collinswoerman.com/multicare-covington"
+        },
+        {
+          "slug": "perkins-will-seattle",
+          "evidence": "Swedish First Hill Medical Center North Tower, a completed healthcare project.",
+          "projectName": "Swedish First Hill Medical Center North Tower",
+          "projectUrl": "https://perkinswill.com/project/swedish-first-hill-medical-center-north-tower/"
+        },
+        {
+          "slug": "gensler-seattle",
+          "evidence": "Dental Care Seattle, a completed healthcare project.",
+          "projectName": "Dental Care Seattle",
+          "projectUrl": "https://www.gensler.com/projects/dental-care-seattle"
+        },
+        {
+          "slug": "hok-seattle",
+          "evidence": "Western State Hospital, a completed healthcare project.",
+          "projectName": "Western State Hospital",
+          "projectUrl": "https://www.hok.com/design-annual/hok-2024-design-annual/western-state-hospital/"
+        },
+        {
+          "slug": "hdr-seattle",
+          "evidence": "Behavioral Health Outpatient Research and Treatment Facility, a completed healthcare project.",
+          "projectName": "Behavioral Health Outpatient Research and Treatment Facility",
+          "projectUrl": "https://www.hdrinc.com/portfolio/behavioral-health-outpatient-research-and-treatment-facility"
+        },
+        {
+          "slug": "cannondesign-seattle",
+          "evidence": "UW Medicine Center for Behavioral Health and Learning, a completed healthcare project.",
+          "projectName": "UW Medicine Center for Behavioral Health and Learning",
+          "projectUrl": "https://www.cannondesign.com/news/uw-medicines-center-behavioral-health-learning-opens"
+        },
+        {
+          "slug": "dlr-group-seattle",
+          "evidence": "EvergreenHealth PCU, a completed healthcare project.",
+          "projectName": "EvergreenHealth PCU",
+          "projectUrl": "https://www.dlrgroup.com/work/evergreenhealth-pcu/"
+        }
+      ]
+    },
+    {
+      "id": "education-civic",
+      "crumb": "Education and civic",
+      "title": "Best education and civic architects in Seattle, Washington",
+      "card": "Schools, universities, libraries, and public buildings.",
+      "summary": "Schools, universities, libraries, and public buildings. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "olson-kundig",
+          "evidence": "Estelita's Library, a completed education or civic project.",
+          "projectName": "Estelita's Library",
+          "projectUrl": "https://olsonkundig.com/projects/estelitas-library/"
+        },
+        {
+          "slug": "miller-hull-partnership",
+          "evidence": "Bothell City Hall Civic Center, a completed education or civic project.",
+          "projectName": "Bothell City Hall Civic Center",
+          "projectUrl": "https://millerhull.com/project/bothell-city-hall-civic-center"
+        },
+        {
+          "slug": "lmn-architects",
+          "evidence": "Seattle Aquarium Ocean Pavilion, a completed education or civic project.",
+          "projectName": "Seattle Aquarium Ocean Pavilion",
+          "projectUrl": "https://lmnarchitects.com/project/seattle-aquarium-ocean-pavilion"
+        },
+        {
+          "slug": "nbbj-seattle",
+          "evidence": "Colman Dock Seattle Ferry Terminal, a completed education or civic project.",
+          "projectName": "Colman Dock Seattle Ferry Terminal",
+          "projectUrl": "https://www.nbbj.com/work/colman-dock-seattle-ferry-terminal"
+        },
+        {
+          "slug": "mahlum-architects",
+          "evidence": "Alki Elementary School, a completed education or civic project.",
+          "projectName": "Alki Elementary School",
+          "projectUrl": "https://www.mahlum.com/projects/alki-elementary-school/"
+        },
+        {
+          "slug": "weinstein-au",
+          "evidence": "Fire Station 10, a completed education or civic project.",
+          "projectName": "Fire Station 10",
+          "projectUrl": "https://www.weinsteinau.com/projects/fire-station-10"
+        },
+        {
+          "slug": "hok-seattle",
+          "evidence": "Judge Patricia H. Clark Children and Family Justice Center, a completed education or civic project.",
+          "projectName": "Judge Patricia H. Clark Children and Family Justice Center",
+          "projectUrl": "https://www.hok.com/projects/view/judge-patricia-h-clark-children-and-family-justice-center/"
+        },
+        {
+          "slug": "dlr-group-seattle",
+          "evidence": "Montlake Elementary School, a completed education or civic project.",
+          "projectName": "Montlake Elementary School",
+          "projectUrl": "https://www.dlrgroup.com/work/montlake-elementary-school/"
+        },
+        {
+          "slug": "nac-architecture-seattle",
+          "evidence": "Wing Luke Elementary School, a completed education or civic project.",
+          "projectName": "Wing Luke Elementary School",
+          "projectUrl": "https://www.nacarchitecture.com/projects/winglukees"
+        },
+        {
+          "slug": "bohlin-cywinski-jackson-seattle",
+          "evidence": "Seattle Fire Station 32, a completed education or civic project.",
+          "projectName": "Seattle Fire Station 32",
+          "projectUrl": "https://www.bcj.com/projects/civic-cultural/seattle-fire-station-32/"
+        }
+      ]
+    }
+  ]
+}

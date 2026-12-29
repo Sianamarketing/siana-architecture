@@ -100,6 +100,19 @@ const CITY_ORDER = [
   "houston-texas",
   "tucson-arizona",
   "phoenix-arizona",
+  "los-angeles-california",
+  "san-diego-california",
+  "seattle-washington",
+  "portland-oregon",
+  "chicago-illinois",
+  "minneapolis-minnesota",
+  "pittsburgh-pennsylvania",
+  "philadelphia-pennsylvania",
+  "washington-dc",
+  "austin-texas",
+  "new-orleans-louisiana",
+  "charleston-south-carolina",
+  "savannah-georgia",
 ];
 
 export const CITY_GUIDES: CityGuide[] = Object.entries(CITY_MODULES)

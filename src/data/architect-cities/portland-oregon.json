@@ -1,0 +1,647 @@
+{
+  "slug": "portland-oregon",
+  "city": "Portland",
+  "region": "Oregon",
+  "regionCode": "OR",
+  "edition": "2026",
+  "checked": "29 December 2026",
+  "title": "Best architects in Portland, Oregon",
+  "summary": "22 practices with a recorded office for Portland, Oregon are on this guide. Category pages list firms with a named completed project in that kind of work.",
+  "placeLine": "Portland, Oregon, with houses, workplaces, clinics, schools, and interiors among the recorded work.",
+  "sourcesNote": "Firms were checked on 29 December 2026. A practice is listed only with a street or office address, a named principal or practice lead, and a named completed project on a project page. Registration is marked not verified unless a license record was checked. A category is listed only with a named completed project. License records can be searched at the Oregon State Board of Architect Examiners search. Project photographs are not shown.",
+  "licenseSearchUrl": "https://www.oregon.gov/osbae/pages/architect-search.aspx",
+  "licenseSearchLabel": "Oregon State Board of Architect Examiners search",
+  "listed": true,
+  "shortlist": [
+    "zgf-architects-portland",
+    "lever-architecture",
+    "bora-architecture-interiors",
+    "holst-architecture",
+    "works-progress-architecture",
+    "opsis-architecture",
+    "hennebery-eddy-architects",
+    "sera-architects",
+    "ankrom-moisan"
+  ],
+  "hashRedirects": {
+    "residential": "residential",
+    "commercial": "commercial",
+    "healthcare": "healthcare",
+    "interiors": "interior-design"
+  },
+  "firms": [
+    {
+      "slug": "zgf-architects-portland",
+      "name": "ZGF Architects",
+      "website": "https://www.zgf.com/",
+      "summary": "The Portland office is named on the practice pages. Office recorded at 1223 SW Washington Street, Suite 200, Portland, OR 97205.",
+      "office": "1223 SW Washington Street, Suite 200, Portland, OR 97205",
+      "officeSourceUrl": "https://www.zgf.com/contact",
+      "locality": "Portland",
+      "postalCode": "97205",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "lever-architecture",
+      "name": "LEVER Architecture",
+      "website": "https://leverarchitecture.com/",
+      "summary": "Thomas Robinson, FAIA (Founder and Principal) is named on the practice pages. Office recorded at 4713 N Albina Avenue, 4th Floor, Portland, OR 97217.",
+      "office": "4713 N Albina Avenue, 4th Floor, Portland, OR 97217",
+      "officeSourceUrl": "https://leverarchitecture.com/contact",
+      "locality": "Portland",
+      "postalCode": "97217",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "bora-architecture-interiors",
+      "name": "Bora Architecture & Interiors",
+      "website": "https://bora.co/",
+      "summary": "Amy Donohue, FAIA; John O'Toole, AIA; Christopher Linn, AIA (Principals) is named on the practice pages. Office recorded at 1705 SE 3rd Avenue, Portland, OR 97214.",
+      "office": "1705 SE 3rd Avenue, Portland, OR 97214",
+      "officeSourceUrl": "https://bora.co/contact/",
+      "locality": "Portland",
+      "postalCode": "97214",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "holst-architecture",
+      "name": "Holst Architecture",
+      "website": "https://www.holstarc.com/",
+      "summary": "Kevin Valk, AIA; Kim Wilson, AIA; Dave Otte, AIA (Principals) is named on the practice pages. Office recorded at 123 NE 3rd Ave, Suite 310, Portland, OR 97232.",
+      "office": "123 NE 3rd Ave, Suite 310, Portland, OR 97232",
+      "officeSourceUrl": "https://www.holstarc.com/contact/",
+      "locality": "Portland",
+      "postalCode": "97232",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "works-progress-architecture",
+      "name": "Works Progress Architecture",
+      "website": "https://www.worksarchitecture.net/",
+      "summary": "Carrie Strickland, AIA and William Neburka, AIA (Founding Principals) is named on the practice pages. Office recorded at 811 SE Stark Street, #210, Portland, OR 97214.",
+      "office": "811 SE Stark Street, #210, Portland, OR 97214",
+      "officeSourceUrl": "https://www.worksarchitecture.net/contact",
+      "locality": "Portland",
+      "postalCode": "97214",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "opsis-architecture",
+      "name": "Opsis Architecture",
+      "website": "https://www.opsisarch.com/",
+      "summary": "Alec Holser, AIA; James Kalvelage, AIA; Joe Baldwin, AIA (Partners) is named on the practice pages. Office recorded at 975 SE Main Street, Portland, OR 97214.",
+      "office": "975 SE Main Street, Portland, OR 97214",
+      "officeSourceUrl": "https://www.opsisarch.com/contact/",
+      "locality": "Portland",
+      "postalCode": "97214",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "hennebery-eddy-architects",
+      "name": "Hennebery Eddy Architects",
+      "website": "https://www.henneberyeddy.com/",
+      "summary": "Timothy Eddy, FAIA and Michelle Vo, AIA (Principals) is named on the practice pages. Office recorded at 921 SW Washington St., Ste 250, Portland, OR 97205.",
+      "office": "921 SW Washington St., Ste 250, Portland, OR 97205",
+      "officeSourceUrl": "https://www.henneberyeddy.com/contact/",
+      "locality": "Portland",
+      "postalCode": "97205",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "sera-architects",
+      "name": "SERA Architects",
+      "website": "https://www.seradesign.com/",
+      "summary": "The Portland office is named on the practice pages. Office recorded at 600 SW 10th Ave., Suite 500, Portland, OR 97205.",
+      "office": "600 SW 10th Ave., Suite 500, Portland, OR 97205",
+      "officeSourceUrl": "https://www.seradesign.com/contact/",
+      "locality": "Portland",
+      "postalCode": "97205",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "ankrom-moisan",
+      "name": "Ankrom Moisan",
+      "website": "https://ankrommoisan.com/",
+      "summary": "The Portland office is named on the practice pages. Office recorded at 38 NW Davis Street, Suite 300, Portland, OR 97209.",
+      "office": "38 NW Davis Street, Suite 300, Portland, OR 97209",
+      "officeSourceUrl": "https://ankrommoisan.com/contact/",
+      "locality": "Portland",
+      "postalCode": "97209",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "scott-edwards-architecture",
+      "name": "Scott | Edwards Architecture",
+      "website": "https://www.seallp.com/",
+      "summary": "Sid Scott, AIA and Kelly Edwards, AIA (Founding Principals) is named on the practice pages. Office recorded at 2525 E. Burnside St., Portland, OR 97214.",
+      "office": "2525 E. Burnside St., Portland, OR 97214",
+      "officeSourceUrl": "https://www.seallp.com/contact",
+      "locality": "Portland",
+      "postalCode": "97214",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "mahlum-architects-portland",
+      "name": "Mahlum Architects (Portland)",
+      "website": "https://www.mahlum.com/",
+      "summary": "The Portland office is named on the practice pages. Office recorded at 1380 SE 9th Avenue, Portland, OR 97214.",
+      "office": "1380 SE 9th Avenue, Portland, OR 97214",
+      "officeSourceUrl": "https://www.mahlum.com/contact",
+      "locality": "Portland",
+      "postalCode": "97214",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "jessica-helgerson-interior-design",
+      "name": "Jessica Helgerson Interior Design",
+      "website": "https://www.jhinteriordesign.com/",
+      "summary": "Jessica Helgerson (Founder and Principal) is named on the practice pages. Office recorded at 112 SW 1st Avenue, Portland, OR 97204.",
+      "office": "112 SW 1st Avenue, Portland, OR 97204",
+      "officeSourceUrl": "https://www.jhinteriordesign.com/contact",
+      "locality": "Portland",
+      "postalCode": "97204",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "cannondesign-portland",
+      "name": "CannonDesign (Portland)",
+      "website": "https://www.cannondesign.com/contact/portland",
+      "summary": "Hao Duong, AIA (Pacific Northwest Health Practice Leader) is named on the practice pages. Office recorded at 621 SW Columbia St., Portland, OR 97201.",
+      "office": "621 SW Columbia St., Portland, OR 97201",
+      "officeSourceUrl": "https://www.cannondesign.com/contact/portland",
+      "locality": "Portland",
+      "postalCode": "97201",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "dlr-group-portland",
+      "name": "DLR Group (Portland)",
+      "website": "https://www.dlrgroup.com/office-location/portland/",
+      "summary": "The Portland office is named on the practice pages. Office recorded at 110 SW Yamhill St., Ste. 105, Portland, OR 97204.",
+      "office": "110 SW Yamhill St., Ste. 105, Portland, OR 97204",
+      "officeSourceUrl": "https://www.dlrgroup.com/office-location/portland/",
+      "locality": "Portland",
+      "postalCode": "97204",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "casework-interior-design",
+      "name": "Casework Interior Design",
+      "website": "https://casework.it/",
+      "summary": "Casey Keasler (Founder and Principal) is named on the practice pages. Office recorded at 2636 NE Sandy Blvd, Suite B, Portland, OR 97232.",
+      "office": "2636 NE Sandy Blvd, Suite B, Portland, OR 97232",
+      "officeSourceUrl": "https://casework.it/contact",
+      "locality": "Portland",
+      "postalCode": "97232",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "pka-architects",
+      "name": "PKA Architects",
+      "website": "https://pkaarchitects.com/",
+      "summary": "The Portland office is named on the practice pages. Office recorded at 6969 SW Hampton Street, Portland, OR 97223.",
+      "office": "6969 SW Hampton Street, Portland, OR 97223",
+      "officeSourceUrl": "https://www.pkaarchitects.com/contact",
+      "locality": "Portland",
+      "postalCode": "97223",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "nbbj-portland",
+      "name": "NBBJ (Portland)",
+      "website": "https://www.nbbj.com/our-story/locations/portland",
+      "summary": "Jessica Radecki, AIA, Healthcare Director is named on the practice pages. Office recorded at 555 SE Martin Luther King Jr Blvd, Suite 601, Portland, OR 97214.",
+      "office": "555 SE Martin Luther King Jr Blvd, Suite 601, Portland, OR 97214",
+      "officeSourceUrl": "https://www.nbbj.com/our-story/locations/portland",
+      "locality": "Portland",
+      "postalCode": "97214",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "hacker-architects",
+      "name": "Hacker Architects",
+      "website": "https://www.hackerarchitects.com/",
+      "summary": "Corey Martin, FAIA and Jonah Gamblin, AIA is named on the practice pages. Office recorded at 555 SE Martin Luther King Jr Blvd, Suite 501, Portland, OR 97214.",
+      "office": "555 SE Martin Luther King Jr Blvd, Suite 501, Portland, OR 97214",
+      "officeSourceUrl": "https://www.hackerarchitects.com/about-us",
+      "locality": "Portland",
+      "postalCode": "97214",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "allied-works",
+      "name": "Allied Works",
+      "website": "https://alliedworks.com/",
+      "summary": "Brad Cloepfil, FAIA is named on the practice pages. Office recorded at 1532 SW Morrison Street, Portland, OR 97205.",
+      "office": "1532 SW Morrison Street, Portland, OR 97205",
+      "officeSourceUrl": "https://alliedworks.com/",
+      "locality": "Portland",
+      "postalCode": "97205",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "waechter-architecture",
+      "name": "Waechter Architecture",
+      "website": "https://waechterarchitecture.com/",
+      "summary": "Ben Waechter, AIA is named on the practice pages. Office recorded at 4224 N Mississippi Avenue, Suite 201, Portland, OR 97217.",
+      "office": "4224 N Mississippi Avenue, Suite 201, Portland, OR 97217",
+      "officeSourceUrl": "https://waechterarchitecture.com/Connect",
+      "locality": "Portland",
+      "postalCode": "97217",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "lrs-architects",
+      "name": "LRS Architects",
+      "website": "https://lrsarchitects.com/",
+      "summary": "Trish Nixon, AIA is named on the practice pages. Office recorded at 720 NW Davis Street, Suite 300, Portland, OR 97209.",
+      "office": "720 NW Davis Street, Suite 300, Portland, OR 97209",
+      "officeSourceUrl": "https://lrsarchitects.com/connect/",
+      "locality": "Portland",
+      "postalCode": "97209",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "waterleaf-architecture",
+      "name": "Waterleaf Architecture, Interiors & Planning",
+      "website": "https://waterleaf.com/",
+      "summary": "William Bailey, AIA, Managing Partner; Jon Styner, AIA; Stephen Lapp is named on the practice pages. Office recorded at 1101 SW Washington Street, Portland, OR 97205.",
+      "office": "1101 SW Washington Street, Portland, OR 97205",
+      "officeSourceUrl": "https://www.waterleaf.com/contact/",
+      "locality": "Portland",
+      "postalCode": "97205",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    }
+  ],
+  "categories": [
+    {
+      "id": "residential",
+      "crumb": "Residential",
+      "title": "Best residential architects in Portland, Oregon",
+      "card": "Houses, apartments, and residential buildings.",
+      "summary": "Houses, apartments, and residential buildings. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "holst-architecture",
+          "evidence": "Glisan Landing (Aldea), a completed residential project.",
+          "projectName": "Glisan Landing (Aldea)",
+          "projectUrl": "https://www.holstarc.com/project/glisan-landing-aldea/"
+        },
+        {
+          "slug": "works-progress-architecture",
+          "evidence": "Shortstack, a completed residential project.",
+          "projectName": "Shortstack",
+          "projectUrl": "https://www.worksarchitecture.net/work/shortstack"
+        },
+        {
+          "slug": "sera-architects",
+          "evidence": "Gossamer Apartments, a completed residential project.",
+          "projectName": "Gossamer Apartments",
+          "projectUrl": "https://www.seradesign.com/projects/gossamer-apartments/"
+        },
+        {
+          "slug": "ankrom-moisan",
+          "evidence": "Goat Blocks, a completed residential project.",
+          "projectName": "Goat Blocks",
+          "projectUrl": "https://ankrommoisan.com/projects/goat-blocks/"
+        },
+        {
+          "slug": "scott-edwards-architecture",
+          "evidence": "West Village, a completed residential project.",
+          "projectName": "West Village",
+          "projectUrl": "https://www.seallp.com/work/multi-family/west-village"
+        },
+        {
+          "slug": "mahlum-architects-portland",
+          "evidence": "Cathedral Park Cohousing, a completed residential project.",
+          "projectName": "Cathedral Park Cohousing",
+          "projectUrl": "https://www.mahlum.com/projects/cathedral-park-cohousing/"
+        },
+        {
+          "slug": "casework-interior-design",
+          "evidence": "Portland Waterfront Condo, a completed residential project.",
+          "projectName": "Portland Waterfront Condo",
+          "projectUrl": "https://casework.it/portland-waterfront-condo"
+        },
+        {
+          "slug": "hacker-architects",
+          "evidence": "The Brookland, a completed residential project.",
+          "projectName": "The Brookland",
+          "projectUrl": "https://www.hackerarchitects.com/multifamily/brookland"
+        },
+        {
+          "slug": "waechter-architecture",
+          "evidence": "Humboldt Cottage Cluster, a completed residential project.",
+          "projectName": "Humboldt Cottage Cluster",
+          "projectUrl": "https://waechterarchitecture.com/Humboldt-Cottage-Cluster"
+        },
+        {
+          "slug": "lrs-architects",
+          "evidence": "The Marilyn Apartments, a completed residential project.",
+          "projectName": "The Marilyn Apartments",
+          "projectUrl": "https://lrsarchitects.com/the-marilyn-apartments/"
+        }
+      ]
+    },
+    {
+      "id": "commercial",
+      "crumb": "Commercial",
+      "title": "Best commercial architects in Portland, Oregon",
+      "card": "Offices, hotels, shops, and workplace buildings.",
+      "summary": "Offices, hotels, shops, and workplace buildings. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "lever-architecture",
+          "evidence": "Albina Yard, a completed commercial project.",
+          "projectName": "Albina Yard",
+          "projectUrl": "https://leverarchitecture.com/projects/albina_yard"
+        },
+        {
+          "slug": "bora-architecture-interiors",
+          "evidence": "New Bora Studio at Volta, a completed commercial project.",
+          "projectName": "New Bora Studio at Volta",
+          "projectUrl": "https://bora.co/project/new-bora-studio-at-volta/"
+        },
+        {
+          "slug": "works-progress-architecture",
+          "evidence": "Slate, a completed commercial project.",
+          "projectName": "Slate",
+          "projectUrl": "https://www.worksarchitecture.net/work/slate"
+        },
+        {
+          "slug": "sera-architects",
+          "evidence": "Google Portland, a completed commercial project.",
+          "projectName": "Google Portland",
+          "projectUrl": "https://www.seradesign.com/projects/google-portland/"
+        },
+        {
+          "slug": "ankrom-moisan",
+          "evidence": "Goat Blocks, a completed commercial project.",
+          "projectName": "Goat Blocks",
+          "projectUrl": "https://ankrommoisan.com/projects/goat-blocks/"
+        },
+        {
+          "slug": "casework-interior-design",
+          "evidence": "Oddfellows Studio, a completed commercial project.",
+          "projectName": "Oddfellows Studio",
+          "projectUrl": "https://casework.it/oddfellows-studio"
+        },
+        {
+          "slug": "allied-works",
+          "evidence": "2281 NW Glisan, a completed commercial project.",
+          "projectName": "2281 NW Glisan",
+          "projectUrl": "https://alliedworks.com/projects/2281-nw-glisan"
+        },
+        {
+          "slug": "waechter-architecture",
+          "evidence": "Mississippi Workshop, a completed commercial project.",
+          "projectName": "Mississippi Workshop",
+          "projectUrl": "https://waechterarchitecture.com/Mississippi-Workshop"
+        },
+        {
+          "slug": "lrs-architects",
+          "evidence": "Slabtown Square, a completed commercial project.",
+          "projectName": "Slabtown Square",
+          "projectUrl": "https://lrsarchitects.com/slabtown-square/"
+        },
+        {
+          "slug": "waterleaf-architecture",
+          "evidence": "Providence Creative Office, a completed commercial project.",
+          "projectName": "Providence Creative Office",
+          "projectUrl": "https://waterleaf.com/portfolio/providence-creative-office"
+        }
+      ]
+    },
+    {
+      "id": "interior-design",
+      "crumb": "Interior design",
+      "title": "Best interior designers in Portland, Oregon",
+      "card": "Practices with a named completed interior project.",
+      "summary": "Practices with a named completed interior project. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "zgf-architects-portland",
+          "evidence": "Portland International Airport Main Terminal, a completed interior project.",
+          "projectName": "Portland International Airport Main Terminal",
+          "projectUrl": "https://www.zgf.com/ideas/9464-portland-international-airport-main-terminal-completes"
+        },
+        {
+          "slug": "bora-architecture-interiors",
+          "evidence": "New Bora Studio at Volta, a completed interior project.",
+          "projectName": "New Bora Studio at Volta",
+          "projectUrl": "https://bora.co/project/new-bora-studio-at-volta/"
+        },
+        {
+          "slug": "hennebery-eddy-architects",
+          "evidence": "Multnomah County Central Library, a completed interior project.",
+          "projectName": "Multnomah County Central Library",
+          "projectUrl": "https://www.henneberyeddy.com/project/multnomah-county-central-library/"
+        },
+        {
+          "slug": "sera-architects",
+          "evidence": "Google Portland, a completed interior project.",
+          "projectName": "Google Portland",
+          "projectUrl": "https://www.seradesign.com/projects/google-portland/"
+        },
+        {
+          "slug": "ankrom-moisan",
+          "evidence": "Goat Blocks, a completed interior project.",
+          "projectName": "Goat Blocks",
+          "projectUrl": "https://ankrommoisan.com/projects/goat-blocks/"
+        },
+        {
+          "slug": "jessica-helgerson-interior-design",
+          "evidence": "Portland Homeless Family Solutions, a completed interior project.",
+          "projectName": "Portland Homeless Family Solutions",
+          "projectUrl": "https://www.jhinteriordesign.com/portland-homeless-family-solutions"
+        },
+        {
+          "slug": "dlr-group-portland",
+          "evidence": "The Portland Building, a completed interior project.",
+          "projectName": "The Portland Building",
+          "projectUrl": "https://www.dlrgroup.com/work/the-portland-building/"
+        },
+        {
+          "slug": "casework-interior-design",
+          "evidence": "Portland Waterfront Condo, a completed interior project.",
+          "projectName": "Portland Waterfront Condo",
+          "projectUrl": "https://casework.it/portland-waterfront-condo"
+        }
+      ]
+    },
+    {
+      "id": "healthcare",
+      "crumb": "Healthcare",
+      "title": "Best healthcare architects in Portland, Oregon",
+      "card": "Clinics, hospitals, and healthcare buildings.",
+      "summary": "Clinics, hospitals, and healthcare buildings. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "zgf-architects-portland",
+          "evidence": "OHSU Center for Health & Healing Building 2, a completed healthcare project.",
+          "projectName": "OHSU Center for Health & Healing Building 2",
+          "projectUrl": "https://www.zgf.com/work/774-oregon-health-science-university-center-for-health-healing-building-2"
+        },
+        {
+          "slug": "ankrom-moisan",
+          "evidence": "CCC Meridian Gardens, a completed healthcare project.",
+          "projectName": "CCC Meridian Gardens",
+          "projectUrl": "https://ankrommoisan.com/projects/ccc-meridian-gardens/"
+        },
+        {
+          "slug": "mahlum-architects-portland",
+          "evidence": "Benton County Crisis Center, a completed healthcare project.",
+          "projectName": "Benton County Crisis Center",
+          "projectUrl": "https://www.mahlum.com/projects/benton-county-crisis-center/"
+        },
+        {
+          "slug": "cannondesign-portland",
+          "evidence": "OHSU Knight Cancer Research Building, a completed healthcare project.",
+          "projectName": "OHSU Knight Cancer Research Building",
+          "projectUrl": "https://www.cannondesign.com/work/oregon-health-science-university-knight-cancer-research-building"
+        },
+        {
+          "slug": "pka-architects",
+          "evidence": "Unity Center for Behavioral Health, a completed healthcare project.",
+          "projectName": "Unity Center for Behavioral Health",
+          "projectUrl": "https://www.pkaarchitects.com/portfolio/unity-center-for-behavioral-health"
+        },
+        {
+          "slug": "nbbj-portland",
+          "evidence": "OHSU Hospital Expansion Project, a completed healthcare project.",
+          "projectName": "OHSU Hospital Expansion Project",
+          "projectUrl": "https://www.nbbj.com/work/oregon-health-science-university-ohsu-hospital-expansion-project"
+        }
+      ]
+    },
+    {
+      "id": "education-civic",
+      "crumb": "Education and civic",
+      "title": "Best education and civic architects in Portland, Oregon",
+      "card": "Schools, universities, libraries, and public buildings.",
+      "summary": "Schools, universities, libraries, and public buildings. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "zgf-architects-portland",
+          "evidence": "Portland International Airport Main Terminal, a completed education or civic project.",
+          "projectName": "Portland International Airport Main Terminal",
+          "projectUrl": "https://www.zgf.com/ideas/9464-portland-international-airport-main-terminal-completes"
+        },
+        {
+          "slug": "bora-architecture-interiors",
+          "evidence": "Belmont Library, a completed education or civic project.",
+          "projectName": "Belmont Library",
+          "projectUrl": "https://bora.co/project/belmont-library/"
+        },
+        {
+          "slug": "opsis-architecture",
+          "evidence": "Oregon Zoo Cascade Terrace Wildlife Pavilion, a completed education or civic project.",
+          "projectName": "Oregon Zoo Cascade Terrace Wildlife Pavilion",
+          "projectUrl": "https://www.opsisarch.com/project/oregon-zoo-cascade-terrace-wildlife-pavilion/"
+        },
+        {
+          "slug": "hennebery-eddy-architects",
+          "evidence": "Multnomah County Central Library, a completed education or civic project.",
+          "projectName": "Multnomah County Central Library",
+          "projectUrl": "https://www.henneberyeddy.com/project/multnomah-county-central-library/"
+        },
+        {
+          "slug": "mahlum-architects-portland",
+          "evidence": "Grant High School Modernization, a completed education or civic project.",
+          "projectName": "Grant High School Modernization",
+          "projectUrl": "https://www.mahlum.com/projects/grant-high-school-modernization/"
+        },
+        {
+          "slug": "jessica-helgerson-interior-design",
+          "evidence": "Portland Homeless Family Solutions, a completed education or civic project.",
+          "projectName": "Portland Homeless Family Solutions",
+          "projectUrl": "https://www.jhinteriordesign.com/portland-homeless-family-solutions"
+        },
+        {
+          "slug": "cannondesign-portland",
+          "evidence": "OHSU Knight Cancer Research Building, a completed education or civic project.",
+          "projectName": "OHSU Knight Cancer Research Building",
+          "projectUrl": "https://www.cannondesign.com/work/oregon-health-science-university-knight-cancer-research-building"
+        },
+        {
+          "slug": "dlr-group-portland",
+          "evidence": "The Portland Building, a completed education or civic project.",
+          "projectName": "The Portland Building",
+          "projectUrl": "https://www.dlrgroup.com/work/the-portland-building/"
+        },
+        {
+          "slug": "waterleaf-architecture",
+          "evidence": "PCC Swan Island Trades Center, a completed education or civic project.",
+          "projectName": "PCC Swan Island Trades Center",
+          "projectUrl": "https://waterleaf.com/portfolio/pcc-swan-island"
+        }
+      ]
+    }
+  ]
+}

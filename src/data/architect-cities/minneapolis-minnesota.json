@@ -1,0 +1,879 @@
+{
+  "slug": "minneapolis-minnesota",
+  "city": "Minneapolis",
+  "region": "Minnesota",
+  "regionCode": "MN",
+  "edition": "2026",
+  "checked": "29 December 2026",
+  "title": "Best architects in Minneapolis, Minnesota",
+  "summary": "30 practices with a recorded office for Minneapolis, Minnesota are on this guide. Category pages list firms with a named completed project in that kind of work.",
+  "placeLine": "Minneapolis, Minnesota, with houses, workplaces, clinics, schools, and interiors among the recorded work.",
+  "sourcesNote": "Firms were checked on 29 December 2026. A practice is listed only with a street or office address, a named principal or practice lead, and a named completed project on a project page. Registration is marked not verified unless a license record was checked. A category is listed only with a named completed project. License records can be searched at the Minnesota license search. Project photographs are not shown.",
+  "licenseSearchUrl": "https://mn.gov/elicense/",
+  "licenseSearchLabel": "Minnesota license search",
+  "listed": true,
+  "shortlist": [
+    "hga-minneapolis",
+    "msr-design",
+    "snow-kreilich-architects",
+    "vjaa",
+    "rsp-architects",
+    "esg-architecture-and-design",
+    "bkv-group-minneapolis",
+    "cuningham-minneapolis",
+    "alliiance"
+  ],
+  "hashRedirects": {
+    "residential": "residential",
+    "commercial": "commercial",
+    "healthcare": "healthcare",
+    "interiors": "interior-design"
+  },
+  "firms": [
+    {
+      "slug": "hga-minneapolis",
+      "name": "HGA",
+      "website": "https://hga.com",
+      "summary": "Tim Carl is named on the practice pages. Office recorded at 420 North 5th Street, Suite 100, Minneapolis, MN 55401.",
+      "office": "420 North 5th Street, Suite 100, Minneapolis, MN 55401",
+      "officeSourceUrl": "https://hga.com/locations/minneapolis/",
+      "locality": "Minneapolis",
+      "postalCode": "55401",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "msr-design",
+      "name": "MSR Design",
+      "website": "https://msrdesign.com",
+      "summary": "Traci Lesneski is named on the practice pages. Office recorded at 510 Marquette Avenue S, Suite 200, Minneapolis, MN 55402.",
+      "office": "510 Marquette Avenue S, Suite 200, Minneapolis, MN 55402",
+      "officeSourceUrl": "https://msrdesign.com/contact/",
+      "locality": "Minneapolis",
+      "postalCode": "55402",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "snow-kreilich-architects",
+      "name": "Snow Kreilich Architects",
+      "website": "https://snowkreilich.com",
+      "summary": "Julie Snow and Matthew Kreilich is named on the practice pages. Office recorded at 219 North Second Street, Suite 300, Minneapolis, MN 55401.",
+      "office": "219 North Second Street, Suite 300, Minneapolis, MN 55401",
+      "officeSourceUrl": "https://snowkreilich.com/contact/",
+      "locality": "Minneapolis",
+      "postalCode": "55401",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "vjaa",
+      "name": "VJAA",
+      "website": "https://www.vjaa.com",
+      "summary": "Vincent James, Jennifer Yoos, and Nathan Knutson is named on the practice pages. Office recorded at 124 Third Avenue North, Suite 301, Minneapolis, MN 55401.",
+      "office": "124 Third Avenue North, Suite 301, Minneapolis, MN 55401",
+      "officeSourceUrl": "https://www.vjaa.com/contact",
+      "locality": "Minneapolis",
+      "postalCode": "55401",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "rsp-architects",
+      "name": "RSP Architects",
+      "website": "https://rsparch.com",
+      "summary": "Andrew W. Burnett and Amy L. Williams is named on the practice pages. Office recorded at 1220 Marshall Street Northeast, Minneapolis, MN 55413.",
+      "office": "1220 Marshall Street Northeast, Minneapolis, MN 55413",
+      "officeSourceUrl": "https://www.aia-mn.org/firm/rsp-architects/",
+      "locality": "Minneapolis",
+      "postalCode": "55413",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "esg-architecture-and-design",
+      "name": "ESG Architecture & Design",
+      "website": "https://www.esgarch.com",
+      "summary": "Gretchen Camp and Robert Loken is named on the practice pages. Office recorded at 350 North 5th Street, Suite 400, Minneapolis, MN 55401.",
+      "office": "350 North 5th Street, Suite 400, Minneapolis, MN 55401",
+      "officeSourceUrl": "https://www.aia-mn.org/firm/esg-architecture-design/",
+      "locality": "Minneapolis",
+      "postalCode": "55401",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "bkv-group-minneapolis",
+      "name": "BKV Group",
+      "website": "https://bkvgroup.com",
+      "summary": "Mike Krych and Paul Michell is named on the practice pages. Office recorded at 222 North Second Street, Minneapolis, MN 55401.",
+      "office": "222 North Second Street, Minneapolis, MN 55401",
+      "officeSourceUrl": "https://www.aia-mn.org/firm/bkv-group/",
+      "locality": "Minneapolis",
+      "postalCode": "55401",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "cuningham-minneapolis",
+      "name": "Cuningham",
+      "website": "https://cuningham.com",
+      "summary": "Jacqueline Dompe is named on the practice pages. Office recorded at 201 SE Main Street, Suite 325, Minneapolis, MN 55414.",
+      "office": "201 SE Main Street, Suite 325, Minneapolis, MN 55414",
+      "officeSourceUrl": "https://cuningham.com/locations/minneapolis",
+      "locality": "Minneapolis",
+      "postalCode": "55414",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "alliiance",
+      "name": "Alliiance",
+      "website": "https://alliiance.com",
+      "summary": "Thomas DeAngelo is named on the practice pages. Office recorded at 400 Clifton Avenue, Minneapolis, MN 55403.",
+      "office": "400 Clifton Avenue, Minneapolis, MN 55403",
+      "officeSourceUrl": "https://alliiance.com/contact/",
+      "locality": "Minneapolis",
+      "postalCode": "55403",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "bwbr",
+      "name": "BWBR",
+      "website": "https://www.bwbr.com",
+      "summary": "Terri Ulrick is named on the practice pages. Office recorded at 380 Saint Peter Street, Unit 600, Saint Paul, MN 55102.",
+      "office": "380 Saint Peter Street, Unit 600, Saint Paul, MN 55102",
+      "officeSourceUrl": "https://www.aia-mn.org/firm/bwbr/",
+      "locality": "Minneapolis",
+      "postalCode": "55102",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "dlr-group-minneapolis",
+      "name": "DLR Group",
+      "website": "https://www.dlrgroup.com",
+      "summary": "Matthew J. H. (Higher Education Leader, Minneapolis) is named on the practice pages. Office recorded at 520 Nicollet Mall, Suite 200, Minneapolis, MN 55402.",
+      "office": "520 Nicollet Mall, Suite 200, Minneapolis, MN 55402",
+      "officeSourceUrl": "https://opengovus.com/sam-entity/L4XNT7H2TLJ3",
+      "locality": "Minneapolis",
+      "postalCode": "55402",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "perkins-and-will-minneapolis",
+      "name": "Perkins&Will",
+      "website": "https://perkinswill.com",
+      "summary": "Lisa Pool is named on the practice pages. Office recorded at 80 South Eighth Street, Suite 300, Minneapolis, MN 55402.",
+      "office": "80 South Eighth Street, Suite 300, Minneapolis, MN 55402",
+      "officeSourceUrl": "https://perkinswill.com/studio/minneapolis/",
+      "locality": "Minneapolis",
+      "postalCode": "55402",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "wold-architects-and-engineers",
+      "name": "Wold Architects & Engineers",
+      "website": "https://www.woldae.com",
+      "summary": "Vaughn Dierks is named on the practice pages. Office recorded at 50 South 6th Street, Suite 2250, Minneapolis, MN 55402.",
+      "office": "50 South 6th Street, Suite 2250, Minneapolis, MN 55402",
+      "officeSourceUrl": "https://www.woldae.com/locations/minnesota-architecture-firms",
+      "locality": "Minneapolis",
+      "postalCode": "55402",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "pope-design-group",
+      "name": "Pope Design Group",
+      "website": "https://popedesign.com",
+      "summary": "Ward Isaacson is named on the practice pages. Office recorded at 767 N. Eustis Street, Suite 190, St. Paul, MN 55114.",
+      "office": "767 N. Eustis Street, Suite 190, St. Paul, MN 55114",
+      "officeSourceUrl": "https://popedesign.com/contact/",
+      "locality": "Minneapolis",
+      "postalCode": "55114",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "mohagen-hansen",
+      "name": "Mohagen Hansen Architecture | Interiors",
+      "website": "https://www.mohagenhansen.com",
+      "summary": "Todd Mohagen and Mark Hansen is named on the practice pages. Office recorded at 1000 Twelve Oaks Center Drive, Suite 200, Wayzata, MN 55391.",
+      "office": "1000 Twelve Oaks Center Drive, Suite 200, Wayzata, MN 55391",
+      "officeSourceUrl": "https://www.mohagenhansen.com/contact",
+      "locality": "Minneapolis",
+      "postalCode": "55391",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "hdr-minneapolis",
+      "name": "HDR",
+      "website": "https://www.hdrinc.com",
+      "summary": "Andrew Portis is named on the practice pages. Office recorded at 1601 Utica Avenue South, Suite 600, St. Louis Park, MN 55416.",
+      "office": "1601 Utica Avenue South, Suite 600, St. Louis Park, MN 55416",
+      "officeSourceUrl": "https://www.aia-mn.org/firm/hdr/",
+      "locality": "Minneapolis",
+      "postalCode": "55416",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "stantec-minneapolis",
+      "name": "Stantec",
+      "website": "https://www.stantec.com",
+      "summary": "Kate Nelson is named on the practice pages. Office recorded at 733 Marquette Avenue, Suite 1000, Minneapolis, MN 55402.",
+      "office": "733 Marquette Avenue, Suite 1000, Minneapolis, MN 55402",
+      "officeSourceUrl": "https://www.stantec.com/en/offices/united-states-locations/minnesota-offices-filtered/minneapolis-minnesota-office",
+      "locality": "Minneapolis",
+      "postalCode": "55402",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "leo-a-daly-minneapolis",
+      "name": "LEO A DALY",
+      "website": "https://leoadaly.com",
+      "summary": "Cindy McCleary and Dan Yudchitz is named on the practice pages. Office recorded at 730 Second Avenue South, Minneapolis, MN 55402.",
+      "office": "730 Second Avenue South, Minneapolis, MN 55402",
+      "officeSourceUrl": "https://www.aia-mn.org/firm/leo-a-daly/",
+      "locality": "Minneapolis",
+      "postalCode": "55402",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "gensler-minneapolis",
+      "name": "Gensler",
+      "website": "https://www.gensler.com",
+      "summary": "Deanne Erpelding, Managing Director is named on the practice pages. Office recorded at 706 2nd Avenue S, Suite 1200, Minneapolis, MN 55402.",
+      "office": "706 2nd Avenue S, Suite 1200, Minneapolis, MN 55402",
+      "officeSourceUrl": "https://www.gensler.com/offices/minneapolis",
+      "locality": "Minneapolis",
+      "postalCode": "55402",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "lhb-minneapolis",
+      "name": "LHB",
+      "website": "https://lhbcorp.com",
+      "summary": "Rick Carter is named on the practice pages. Office recorded at 701 Washington Avenue N, Suite 200, Minneapolis, MN 55401.",
+      "office": "701 Washington Avenue N, Suite 200, Minneapolis, MN 55401",
+      "officeSourceUrl": "https://lhbcorp.com/contact/",
+      "locality": "Minneapolis",
+      "postalCode": "55401",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "kodet-architectural-group",
+      "name": "Kodet Architectural Group",
+      "website": "https://kodet.com",
+      "summary": "Edward Kodet is named on the practice pages. Office recorded at 15 Groveland Terrace, Minneapolis, MN 55403.",
+      "office": "15 Groveland Terrace, Minneapolis, MN 55403",
+      "officeSourceUrl": "https://www.aia-mn.org/firm/kodet-architectural-group/",
+      "locality": "Minneapolis",
+      "postalCode": "55403",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "sala-architects",
+      "name": "SALA Architects",
+      "website": "https://salaarc.com",
+      "summary": "Jody McGuire and Dale Mulfinger is named on the practice pages. Office recorded at 326 E. Hennepin Avenue, Suite 200, Minneapolis, MN 55414.",
+      "office": "326 E. Hennepin Avenue, Suite 200, Minneapolis, MN 55414",
+      "officeSourceUrl": "https://salaarc.com/contact/",
+      "locality": "Minneapolis",
+      "postalCode": "55414",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "altus-architecture-and-design",
+      "name": "Altus Architecture + Design",
+      "website": "https://www.altusarch.com",
+      "summary": "Tim Alt is named on the practice pages. Office recorded at 420 Second Street, Excelsior, MN 55331.",
+      "office": "420 Second Street, Excelsior, MN 55331",
+      "officeSourceUrl": "https://www.altusarch.com/contact",
+      "locality": "Minneapolis",
+      "postalCode": "55331",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "rehkamp-larson-architects",
+      "name": "Rehkamp Larson Architects",
+      "website": "https://rehkamplarson.com",
+      "summary": "Jean Rehkamp Larson and Mark Larson is named on the practice pages. Office recorded at 2732 West 43rd Street, Minneapolis, MN 55410.",
+      "office": "2732 West 43rd Street, Minneapolis, MN 55410",
+      "officeSourceUrl": "https://rehkamplarson.com/studio/",
+      "locality": "Minneapolis",
+      "postalCode": "55410",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "albertsson-hansen-architecture",
+      "name": "Albertsson Hansen Architecture and Interior Design",
+      "website": "https://aharchitecture.com",
+      "summary": "Christine Albertsson and Todd Hansen is named on the practice pages. Office recorded at 2800 Lyndale Avenue South, Suite 220, Minneapolis, MN 55408.",
+      "office": "2800 Lyndale Avenue South, Suite 220, Minneapolis, MN 55408",
+      "officeSourceUrl": "https://aharchitecture.com/contact/",
+      "locality": "Minneapolis",
+      "postalCode": "55408",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "shea-design",
+      "name": "Shea Design",
+      "website": "https://sheadesign.com",
+      "summary": "David Shea is named on the practice pages. Office recorded at 10 South 8th Street, Minneapolis, MN 55402.",
+      "office": "10 South 8th Street, Minneapolis, MN 55402",
+      "officeSourceUrl": "https://sheadesign.com/contact/",
+      "locality": "Minneapolis",
+      "postalCode": "55402",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "ohara-interiors",
+      "name": "O'Hara Interiors",
+      "website": "https://oharainteriors.com",
+      "summary": "Kate O'Hara is named on the practice pages. Office recorded at 9950 Wayzata Boulevard, Minneapolis, MN 55426.",
+      "office": "9950 Wayzata Boulevard, Minneapolis, MN 55426",
+      "officeSourceUrl": "https://oharainteriors.com/contact/",
+      "locality": "Minneapolis",
+      "postalCode": "55426",
+      "registration": "Interior design credentials: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "lucy-interior-design",
+      "name": "Lucy Interior Design",
+      "website": "https://www.lucyinteriordesign.com",
+      "summary": "Lucy Penfield is named on the practice pages. Office recorded at 755 Lake Street East, Wayzata, MN 55391.",
+      "office": "755 Lake Street East, Wayzata, MN 55391",
+      "officeSourceUrl": "https://www.lucyinteriordesign.com/contact",
+      "locality": "Minneapolis",
+      "postalCode": "55391",
+      "registration": "Interior design credentials: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "bria-hammel-interiors",
+      "name": "Bria Hammel Interiors",
+      "website": "https://briahammelinteriors.com",
+      "summary": "Bria Hammel is named on the practice pages. Office recorded at 750 Main Street, Suite 214, Mendota Heights, MN 55118.",
+      "office": "750 Main Street, Suite 214, Mendota Heights, MN 55118",
+      "officeSourceUrl": "https://briahammelinteriors.com/contact/",
+      "locality": "Minneapolis",
+      "postalCode": "55118",
+      "registration": "Interior design credentials: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    },
+    {
+      "slug": "pka-architecture",
+      "name": "PKA Architecture",
+      "website": "https://pkarch.com/",
+      "summary": "Gabriel Keller and Kristine Anderson is named on the practice pages. Office recorded at 2919 James Avenue South, Minneapolis, MN 55408.",
+      "office": "2919 James Avenue South, Minneapolis, MN 55408",
+      "officeSourceUrl": "https://pkarch.com/contact",
+      "locality": "Minneapolis",
+      "postalCode": "55408",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026"
+    }
+  ],
+  "categories": [
+    {
+      "id": "residential",
+      "crumb": "Residential",
+      "title": "Best residential architects in Minneapolis, Minnesota",
+      "card": "Houses, apartments, and residential buildings.",
+      "summary": "Houses, apartments, and residential buildings. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "msr-design",
+          "evidence": "Aeon The Rose, a completed residential project.",
+          "projectName": "Aeon The Rose",
+          "projectUrl": "https://msrdesign.com/projects/aeon-the-rose/"
+        },
+        {
+          "slug": "snow-kreilich-architects",
+          "evidence": "Second + Second, a completed residential project.",
+          "projectName": "Second + Second",
+          "projectUrl": "https://snowkreilich.com/ourwork/second-second/"
+        },
+        {
+          "slug": "rsp-architects",
+          "evidence": "Groove Lofts at Northstar Center, a completed residential project.",
+          "projectName": "Groove Lofts at Northstar Center",
+          "projectUrl": "https://rsparch.com/project/groove-lofts-at-northstar-center/"
+        },
+        {
+          "slug": "esg-architecture-and-design",
+          "evidence": "Accolade Minneapolis, a completed residential project.",
+          "projectName": "Accolade Minneapolis",
+          "projectUrl": "https://www.esgarch.com/portfolio/accolade-minneapolis/"
+        },
+        {
+          "slug": "bkv-group-minneapolis",
+          "evidence": "Hall Lofts, a completed residential project.",
+          "projectName": "Hall Lofts",
+          "projectUrl": "https://bkvgroup.com/projects/hall-lofts/"
+        },
+        {
+          "slug": "cuningham-minneapolis",
+          "evidence": "Rafter Apartments, a completed residential project.",
+          "projectName": "Rafter Apartments",
+          "projectUrl": "https://cuningham.com/portfolio/rafter-apartments"
+        },
+        {
+          "slug": "gensler-minneapolis",
+          "evidence": "2407 University Avenue Mixed Use, a completed residential project.",
+          "projectName": "2407 University Avenue Mixed Use",
+          "projectUrl": "https://www.gensler.com/projects/2407-university-avenue-mixed-use"
+        },
+        {
+          "slug": "sala-architects",
+          "evidence": "Humlebi House, a completed residential project.",
+          "projectName": "Humlebi House",
+          "projectUrl": "https://salaarc.com/project-architects/jody_mcguire/humlebi-house/"
+        },
+        {
+          "slug": "altus-architecture-and-design",
+          "evidence": "Mill District Condominium, a completed residential project.",
+          "projectName": "Mill District Condominium",
+          "projectUrl": "https://www.altusarch.com/mill-district-condominium"
+        },
+        {
+          "slug": "rehkamp-larson-architects",
+          "evidence": "Northern Light, a completed residential project.",
+          "projectName": "Northern Light",
+          "projectUrl": "https://rehkamplarson.com/mpls-st-paul-home-design-northern-light/"
+        },
+        {
+          "slug": "albertsson-hansen-architecture",
+          "evidence": "Beard Avenue Urban, a completed residential project.",
+          "projectName": "Beard Avenue Urban",
+          "projectUrl": "https://aharchitecture.com/projects/beard-avenue-urban/"
+        },
+        {
+          "slug": "pka-architecture",
+          "evidence": "Kenwood Cottage, a completed residential project.",
+          "projectName": "Kenwood Cottage",
+          "projectUrl": "https://pkarch.com/portfolio/kenwood-cottage"
+        }
+      ]
+    },
+    {
+      "id": "commercial",
+      "crumb": "Commercial",
+      "title": "Best commercial architects in Minneapolis, Minnesota",
+      "card": "Offices, hotels, shops, and workplace buildings.",
+      "summary": "Offices, hotels, shops, and workplace buildings. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "hga-minneapolis",
+          "evidence": "Sleep Number Headquarters, a completed commercial project.",
+          "projectName": "Sleep Number Headquarters",
+          "projectUrl": "https://hga.com/projects/sleep-number-headquarters/"
+        },
+        {
+          "slug": "snow-kreilich-architects",
+          "evidence": "Atmosphere Commercial Interiors, a completed commercial project.",
+          "projectName": "Atmosphere Commercial Interiors",
+          "projectUrl": "https://snowkreilich.com/ourwork/atmosphere-commercial-interiors/"
+        },
+        {
+          "slug": "rsp-architects",
+          "evidence": "LaSalle Plaza Repositioning, a completed commercial project.",
+          "projectName": "LaSalle Plaza Repositioning",
+          "projectUrl": "https://rsparch.com/project/lasalle-plaza-repositioning/"
+        },
+        {
+          "slug": "esg-architecture-and-design",
+          "evidence": "North Loop Green, a completed commercial project.",
+          "projectName": "North Loop Green",
+          "projectUrl": "https://www.esgarch.com/portfolio/north-loop-green/"
+        },
+        {
+          "slug": "bkv-group-minneapolis",
+          "evidence": "240 Park Avenue, a completed commercial project.",
+          "projectName": "240 Park Avenue",
+          "projectUrl": "https://bkvgroup.com/projects/240-park-avenue/"
+        },
+        {
+          "slug": "cuningham-minneapolis",
+          "evidence": "Wedge Community Co-op, a completed commercial project.",
+          "projectName": "Wedge Community Co-op",
+          "projectUrl": "https://cuningham.com/portfolio/wedge-community-co-op"
+        },
+        {
+          "slug": "alliiance",
+          "evidence": "Abbott Technologies, a completed commercial project.",
+          "projectName": "Abbott Technologies",
+          "projectUrl": "https://alliiance.com/design/science-and-technology/abbott-technologies/"
+        },
+        {
+          "slug": "dlr-group-minneapolis",
+          "evidence": "Mall of America, a completed commercial project.",
+          "projectName": "Mall of America",
+          "projectUrl": "https://www.dlrgroup.com/work/mall-of-america/"
+        },
+        {
+          "slug": "perkins-and-will-minneapolis",
+          "evidence": "Confidential Investment Management Client, a completed commercial project.",
+          "projectName": "Confidential Investment Management Client",
+          "projectUrl": "https://perkinswill.com/project/confidential-investment-management-client/"
+        },
+        {
+          "slug": "wold-architects-and-engineers",
+          "evidence": "Metropolitan Council Office Building, a completed commercial project.",
+          "projectName": "Metropolitan Council Office Building",
+          "projectUrl": "https://www.woldae.com/portfolio/metropolitan-council-office-building"
+        },
+        {
+          "slug": "pope-design-group",
+          "evidence": "Kraus-Anderson Companies Headquarters, a completed commercial project.",
+          "projectName": "Kraus-Anderson Companies Headquarters",
+          "projectUrl": "https://popedesign.com/project/kraus-anderson-companies-headquarters/"
+        },
+        {
+          "slug": "gensler-minneapolis",
+          "evidence": "Minneapolis Regional Chamber of Commerce, a completed commercial project.",
+          "projectName": "Minneapolis Regional Chamber of Commerce",
+          "projectUrl": "https://www.gensler.com/projects/minneapolis-chamber-of-commerce"
+        },
+        {
+          "slug": "shea-design",
+          "evidence": "Fifth Street Towers, a completed commercial project.",
+          "projectName": "Fifth Street Towers",
+          "projectUrl": "https://sheadesign.com/projects/fifth-street-towers/"
+        }
+      ]
+    },
+    {
+      "id": "interior-design",
+      "crumb": "Interior design",
+      "title": "Best interior designers in Minneapolis, Minnesota",
+      "card": "Practices with a named completed interior project.",
+      "summary": "Practices with a named completed interior project. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "hga-minneapolis",
+          "evidence": "Sleep Number Headquarters, a completed interior project.",
+          "projectName": "Sleep Number Headquarters",
+          "projectUrl": "https://hga.com/projects/sleep-number-headquarters/"
+        },
+        {
+          "slug": "msr-design",
+          "evidence": "MSR Design 510 Marquette Studio, a completed interior project.",
+          "projectName": "MSR Design 510 Marquette Studio",
+          "projectUrl": "https://msrdesign.com/news/msr-design-s-510-marquette-studio-becomes-the-first-minnesota-project-to-achieve-living-building-challenge-petal-certification/"
+        },
+        {
+          "slug": "vjaa",
+          "evidence": "Minnesota Museum of American Art, a completed interior project.",
+          "projectName": "Minnesota Museum of American Art",
+          "projectUrl": "https://www.vjaa.com/minnesota-museum-of-american-art"
+        },
+        {
+          "slug": "rsp-architects",
+          "evidence": "LaSalle Plaza Repositioning, a completed interior project.",
+          "projectName": "LaSalle Plaza Repositioning",
+          "projectUrl": "https://rsparch.com/project/lasalle-plaza-repositioning/"
+        },
+        {
+          "slug": "esg-architecture-and-design",
+          "evidence": "ESG Architecture & Design Office, a completed interior project.",
+          "projectName": "ESG Architecture & Design Office",
+          "projectUrl": "https://www.esgarch.com/portfolio/esg-architecture-design-office/"
+        },
+        {
+          "slug": "cuningham-minneapolis",
+          "evidence": "University of Minnesota Sanford Hall Dining Facility Renovation, a completed interior project.",
+          "projectName": "University of Minnesota Sanford Hall Dining Facility Renovation",
+          "projectUrl": "https://cuningham.com/portfolio/university-of-minnesota-sanford-hall-dining-facility-renovation"
+        },
+        {
+          "slug": "perkins-and-will-minneapolis",
+          "evidence": "Confidential Investment Management Client, a completed interior project.",
+          "projectName": "Confidential Investment Management Client",
+          "projectUrl": "https://perkinswill.com/project/confidential-investment-management-client/"
+        },
+        {
+          "slug": "gensler-minneapolis",
+          "evidence": "Minneapolis Regional Chamber of Commerce, a completed interior project.",
+          "projectName": "Minneapolis Regional Chamber of Commerce",
+          "projectUrl": "https://www.gensler.com/projects/minneapolis-chamber-of-commerce"
+        },
+        {
+          "slug": "albertsson-hansen-architecture",
+          "evidence": "Edina Colonial, a completed interior project.",
+          "projectName": "Edina Colonial",
+          "projectUrl": "https://aharchitecture.com/projects/edina-modern-colonial-interiors/"
+        },
+        {
+          "slug": "shea-design",
+          "evidence": "Moxy Hotel, a completed interior project.",
+          "projectName": "Moxy Hotel",
+          "projectUrl": "https://sheadesign.com/projects/moxy-hotel/"
+        },
+        {
+          "slug": "ohara-interiors",
+          "evidence": "Lake of the Isles Remodel, a completed interior project.",
+          "projectName": "Lake of the Isles Remodel",
+          "projectUrl": "https://oharainteriors.com/portfolios/lake-of-the-isles-remodel/"
+        },
+        {
+          "slug": "lucy-interior-design",
+          "evidence": "Carl Graffunder Revival, a completed interior project.",
+          "projectName": "Carl Graffunder Revival",
+          "projectUrl": "https://www.lucyinteriordesign.com/work/carl-graffunder-revival"
+        },
+        {
+          "slug": "bria-hammel-interiors",
+          "evidence": "Lexington Ave. House, a completed interior project.",
+          "projectName": "Lexington Ave. House",
+          "projectUrl": "https://briahammelinteriors.com/2023/06/07/lexington-ave-project-reveal/"
+        }
+      ]
+    },
+    {
+      "id": "healthcare",
+      "crumb": "Healthcare",
+      "title": "Best healthcare architects in Minneapolis, Minnesota",
+      "card": "Clinics, hospitals, and healthcare buildings.",
+      "summary": "Clinics, hospitals, and healthcare buildings. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "hga-minneapolis",
+          "evidence": "Allina Health Abbott Northwestern Hospital Richard M. Schulze Surgical and Critical Care Center, a completed healthcare project.",
+          "projectName": "Allina Health Abbott Northwestern Hospital Richard M. Schulze Surgical and Critical Care Center",
+          "projectUrl": "https://hga.com/projects/allina-health-abbott-northwestern-hospital/"
+        },
+        {
+          "slug": "rsp-architects",
+          "evidence": "TRIA Clinic St. Paul, a completed healthcare project.",
+          "projectName": "TRIA Clinic St. Paul",
+          "projectUrl": "https://rsparch.com/project/tria-clinic-st-paul/"
+        },
+        {
+          "slug": "alliiance",
+          "evidence": "Abbott Technologies, a completed healthcare project.",
+          "projectName": "Abbott Technologies",
+          "projectUrl": "https://alliiance.com/design/science-and-technology/abbott-technologies/"
+        },
+        {
+          "slug": "bwbr",
+          "evidence": "Orthopedic Institute Expansion and Renovation, a completed healthcare project.",
+          "projectName": "Orthopedic Institute Expansion and Renovation",
+          "projectUrl": "https://www.bwbr.com/project/orthopedic-institute-expansion-and-renovation/"
+        },
+        {
+          "slug": "dlr-group-minneapolis",
+          "evidence": "University of Minnesota Masonic Children's Hospital, a completed healthcare project.",
+          "projectName": "University of Minnesota Masonic Children's Hospital",
+          "projectUrl": "https://www.dlrgroup.com/work/university-of-minnesota-masonic-childrens-hospital/"
+        },
+        {
+          "slug": "perkins-and-will-minneapolis",
+          "evidence": "Family Tree Clinic, a completed healthcare project.",
+          "projectName": "Family Tree Clinic",
+          "projectUrl": "https://perkinswill.com/project/family-tree-clinic/"
+        },
+        {
+          "slug": "wold-architects-and-engineers",
+          "evidence": "Allina Health United Cancer Institute, a completed healthcare project.",
+          "projectName": "Allina Health United Cancer Institute",
+          "projectUrl": "https://www.woldae.com/portfolio/allina-health-united-cancer-institute"
+        },
+        {
+          "slug": "pope-design-group",
+          "evidence": "Allina Health Bandana Square Clinic, a completed healthcare project.",
+          "projectName": "Allina Health Bandana Square Clinic",
+          "projectUrl": "https://popedesign.com/project/allina-health-bandana-square-clinic/"
+        },
+        {
+          "slug": "mohagen-hansen",
+          "evidence": "St. Paul Eye Clinic, a completed healthcare project.",
+          "projectName": "St. Paul Eye Clinic",
+          "projectUrl": "https://www.mohagenhansen.com/project/st-paul-eye-clinic"
+        },
+        {
+          "slug": "hdr-minneapolis",
+          "evidence": "Allina Health Mercy Hospital Expansion, a completed healthcare project.",
+          "projectName": "Allina Health Mercy Hospital Expansion",
+          "projectUrl": "https://www.hdrinc.com/portfolio/allina-health-mercy-hospital-expansion"
+        },
+        {
+          "slug": "stantec-minneapolis",
+          "evidence": "Mayo Clinic Proton Therapy Center Expansion, a completed healthcare project.",
+          "projectName": "Mayo Clinic Proton Therapy Center Expansion",
+          "projectUrl": "https://www.stantec.com/en/projects/united-states-projects/m/mayo-clinic-proton-therapy-center-expansion"
+        },
+        {
+          "slug": "leo-a-daly-minneapolis",
+          "evidence": "Hennepin County Medical Examiner Facility, a completed healthcare project.",
+          "projectName": "Hennepin County Medical Examiner Facility",
+          "projectUrl": "https://leoadaly.com/project/hennepin-county-medical-examiner-facility"
+        }
+      ]
+    },
+    {
+      "id": "education-civic",
+      "crumb": "Education and civic",
+      "title": "Best education and civic architects in Minneapolis, Minnesota",
+      "card": "Schools, universities, libraries, and public buildings.",
+      "summary": "Schools, universities, libraries, and public buildings. A firm is listed only with a named completed project in this category.",
+      "firms": [
+        {
+          "slug": "hga-minneapolis",
+          "evidence": "Macalester College DeWitt Wallace Library, a completed education or civic project.",
+          "projectName": "Macalester College DeWitt Wallace Library",
+          "projectUrl": "https://hga.com/projects/macalester-college-dewitt-wallace-library/"
+        },
+        {
+          "slug": "msr-design",
+          "evidence": "City of Minneapolis Public Service Building, a completed education or civic project.",
+          "projectName": "City of Minneapolis Public Service Building",
+          "projectUrl": "https://msrdesign.com/projects/city-of-minneapolis-public-service-building/"
+        },
+        {
+          "slug": "snow-kreilich-architects",
+          "evidence": "River Hub at Graco Park, a completed education or civic project.",
+          "projectName": "River Hub at Graco Park",
+          "projectUrl": "https://snowkreilich.com/ourwork/graco-park/"
+        },
+        {
+          "slug": "vjaa",
+          "evidence": "Gateway Center (McNamara Alumni Center), a completed education or civic project.",
+          "projectName": "Gateway Center (McNamara Alumni Center)",
+          "projectUrl": "https://www.vjaa.com/gateway-center"
+        },
+        {
+          "slug": "cuningham-minneapolis",
+          "evidence": "Bde Maka Ska Pavilion, a completed education or civic project.",
+          "projectName": "Bde Maka Ska Pavilion",
+          "projectUrl": "https://cuningham.com/portfolio/bde-maka-ska-pavilion"
+        },
+        {
+          "slug": "alliiance",
+          "evidence": "MSP Airport Terminal 1 Operational Improvements Program, a completed education or civic project.",
+          "projectName": "MSP Airport Terminal 1 Operational Improvements Program",
+          "projectUrl": "https://alliiance.com/minneapolis-st-paul-international-airport-terminal-1-operational-improvements-program-named-2025-finance-commerce-top-project/"
+        },
+        {
+          "slug": "bwbr",
+          "evidence": "Management Education Center, a completed education or civic project.",
+          "projectName": "Management Education Center",
+          "projectUrl": "https://www.bwbr.com/project/management-education-center/"
+        },
+        {
+          "slug": "perkins-and-will-minneapolis",
+          "evidence": "University of Minnesota Bell Museum, a completed education or civic project.",
+          "projectName": "University of Minnesota Bell Museum",
+          "projectUrl": "https://perkinswill.com/project/bell-museum/"
+        },
+        {
+          "slug": "wold-architects-and-engineers",
+          "evidence": "St. Paul Gordon Parks High School, a completed education or civic project.",
+          "projectName": "St. Paul Gordon Parks High School",
+          "projectUrl": "https://www.woldae.com/portfolio/st-paul-gordon-parks-high-school-alc"
+        },
+        {
+          "slug": "leo-a-daly-minneapolis",
+          "evidence": "Hennepin County Medical Examiner Facility, a completed education or civic project.",
+          "projectName": "Hennepin County Medical Examiner Facility",
+          "projectUrl": "https://leoadaly.com/project/hennepin-county-medical-examiner-facility"
+        },
+        {
+          "slug": "lhb-minneapolis",
+          "evidence": "North Loop Garage, a completed education or civic project.",
+          "projectName": "North Loop Garage",
+          "projectUrl": "https://lhbcorp.com/projects/north-loop-garage/"
+        },
+        {
+          "slug": "kodet-architectural-group",
+          "evidence": "Minneapolis Fire Station #6, a completed education or civic project.",
+          "projectName": "Minneapolis Fire Station #6",
+          "projectUrl": "https://kodet.com/projects/fire-station-6/"
+        },
+        {
+          "slug": "sala-architects",
+          "evidence": "North St. Paul Public Works, a completed education or civic project.",
+          "projectName": "North St. Paul Public Works",
+          "projectUrl": "https://salaarc.com/project-types/commercial/north-st-paul-public-works-2/"
+        }
+      ]
+    }
+  ]
+}

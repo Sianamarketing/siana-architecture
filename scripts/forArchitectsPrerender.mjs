@@ -56,7 +56,9 @@ export function forArchitectsPages(data) {
         `<h2>Skills</h2><ul>${guideItems}</ul><p><a href="/for-architects/skills">All guides</a></p>` +
         `<h2>Resources</h2><ul>${resources.slice(0, 3).map((resource) => `<li><a href="/for-architects/resources#${esc(resource.slug)}">${esc(resource.name)}</a></li>`).join("")}</ul>` +
         `<p><a href="/for-architects/resources">All resources</a></p>` +
-        `<h2>Get your work seen</h2><p>Siana's own service. Not an independent listing.</p><p><a href="/for-architects/get-your-work-seen">Read how it works</a></p>`,
+        `<h2>Get your work seen</h2><p>Siana's own service. Not an independent listing.</p><p><a href="/for-architects/get-your-work-seen">Read how it works</a></p>` +
+        `<h2>Contact</h2><p>Studios can write to us about a project, a correction, or a partnership.</p>` +
+        `<p><a href="/contact">Contact</a> <a href="/contact?reason=submit">Submit a project</a></p>`,
     },
     {
       path: "/for-architects/tools",
@@ -103,7 +105,9 @@ export function forArchitectsPages(data) {
         `<h1>Get your work seen</h1>` +
         `<p>Siana's own service. The directory used to list it as Marketing Agency. It is the studio's own offer, kept apart from the tools and the open calls.</p>` +
         `<p>Siana Marketing works with architecture, construction, and design practices on search.</p>` +
-        `<p><a href="${SERVICE_URL}">Visit Siana Marketing</a></p>`,
+        `<p><a href="${SERVICE_URL}">Visit Siana Marketing</a></p>` +
+        `<p>To write to Siana Architecture about a project, a correction, or this work, use the contact form.</p>` +
+        `<p><a href="/contact">Contact</a> <a href="/contact?reason=submit">Submit a project</a></p>`,
     },
   ];
   return pages;

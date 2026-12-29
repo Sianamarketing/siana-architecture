@@ -201,8 +201,19 @@ async function main() {
 
   if (!SUPABASE_URL || !SUPABASE_KEY) {
     for (const report of CODE_REPORTS) writePracticePage(template, report);
+    write("/contact", renderPage(template, {
+      path: "/contact",
+      title: "Contact - Siana Architecture",
+      description: "Write to Siana Architecture to submit a project, request a correction, or ask about press and partnerships.",
+      image: OG_DEFAULT,
+      content:
+        `<h1>Write to us</h1>` +
+        `<p>Write to us about a project, a correction, or a partnership. We read every message and reply by email.</p>` +
+        `<p>Studios can send a project name, the city, and a link to photographs or drawings.</p>` +
+        `<p><a href="/contact?reason=submit">Submit a project</a></p>`,
+    }));
     const shelf = await writeShelf(null);
-    console.warn(`[prerender] Missing Supabase env. Wrote ${CODE_REPORTS.length} reports and ${shelf} For Architects pages.`);
+    console.warn(`[prerender] Missing Supabase env. Wrote ${CODE_REPORTS.length} reports, the contact page, and ${shelf} For Architects pages.`);
     return;
   }
   const byNewest = (a, b) => (b.published_at ?? "").localeCompare(a.published_at ?? "");
@@ -450,6 +461,19 @@ async function main() {
       `<h1>Practice</h1><ul>` +
       posts.map((p) => `<li><a href="/practice/${esc(p.slug)}">${esc(p.title)}</a>${p.excerpt ? " - " + esc(p.excerpt) : ""}</li>`).join("") +
       `</ul>`,
+  })); n++;
+
+  // --- Contact ---
+  write("/contact", renderPage(template, {
+    path: "/contact",
+    title: "Contact - Siana Architecture",
+    description: "Write to Siana Architecture to submit a project, request a correction, or ask about press and partnerships.",
+    image: OG_DEFAULT,
+    content:
+      `<h1>Write to us</h1>` +
+      `<p>Write to us about a project, a correction, or a partnership. We read every message and reply by email.</p>` +
+      `<p>Studios can send a project name, the city, and a link to photographs or drawings.</p>` +
+      `<p><a href="/contact?reason=submit">Submit a project</a></p>`,
   })); n++;
 
   // --- About ---

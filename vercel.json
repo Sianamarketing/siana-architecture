@@ -22,7 +22,9 @@
     { "source": "/journal/:slug", "destination": "/practice/:slug", "permanent": true },
     { "source": "/resources", "destination": "/practice", "permanent": true },
     { "source": "/resources/", "destination": "/practice", "permanent": true },
-    { "source": "/resources/:slug", "destination": "/practice/:slug", "permanent": true }
+    { "source": "/resources/:slug", "destination": "/practice/:slug", "permanent": true },
+    { "source": "/submit", "destination": "/contact?reason=submit", "permanent": true },
+    { "source": "/submit/", "destination": "/contact?reason=submit", "permanent": true }
   ],
   "rewrites": [
     { "source": "/cities/:slug", "destination": "/api/not-found" },

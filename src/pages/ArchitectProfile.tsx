@@ -22,12 +22,13 @@ function navFor(profile: ArchitectProfile): [string, string][] {
 }
 
 export default function ArchitectProfile() {
-  const { profileSlug } = useParams();
-  const profile = profileBySlug(profileSlug);
+  const { profileSlug, city } = useParams();
+  const slug = profileSlug || city;
+  const profile = profileBySlug(slug);
   const items = profile ? navFor(profile) : [["overview", "Overview"] as [string, string]];
   const [active, setActive] = useState<string>(items[0][0]);
   useEffect(() => {
-    const current = profileBySlug(profileSlug);
+    const current = profileBySlug(slug);
     const ids = (current ? navFor(current) : [["overview", "Overview"]]).map(([id]) => id);
     const onScroll = () => {
       const line = 120;
@@ -41,7 +42,7 @@ export default function ArchitectProfile() {
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => window.removeEventListener("scroll", onScroll);
-  }, [profileSlug]);
+  }, [slug]);
   if (!profile) return <NotFound />;
   const rows = profile.projectPresentation === "rows";
 

@@ -1,11 +1,13 @@
 import { describe, expect, it, vi } from "vitest";
-import { fireEvent, render, screen, within } from "@testing-library/react";
+import { fireEvent, render, screen, waitFor, within } from "@testing-library/react";
 import { HelmetProvider } from "react-helmet-async";
 import { MemoryRouter, Navigate, Route, Routes, useSearchParams } from "react-router-dom";
 import Directory from "@/pages/Directory";
 import DirectoryCategory from "@/pages/DirectoryCategory";
 import ArchitectProfile from "@/pages/ArchitectProfile";
 import ArchitectPlace from "@/pages/ArchitectPlace";
+import SpringfieldCategory from "@/pages/SpringfieldCategory";
+import ArchitectSlug from "@/pages/ArchitectSlug";
 
 function DirectoryLegacyRedirect() {
   const [params] = useSearchParams();
@@ -58,8 +60,8 @@ function renderAt(path: string) {
         <Routes>
           <Route path="/d" element={<Directory />} />
           <Route path="/d/" element={<Directory />} />
-          <Route path="/d/architects/springfield-missouri" element={<ArchitectPlace />} />
-          <Route path="/d/architects/:profileSlug" element={<ArchitectProfile />} />
+          <Route path="/d/architects/:city/:category" element={<SpringfieldCategory />} />
+          <Route path="/d/architects/:city" element={<ArchitectSlug />} />
           <Route path="/d/:slug" element={<DirectoryCategory />} />
           <Route path="/directory" element={<DirectoryLegacyRedirect />} />
         </Routes>
@@ -145,31 +147,71 @@ describe("directory page", () => {
     expect(screen.queryByRole("link", { name: /Miami/ })).not.toBeInTheDocument();
     landing.unmount();
     renderAt("/d/architects/springfield-missouri");
-    expect(await screen.findByRole("heading", { name: "Best architecture firms in Springfield, Missouri" })).toBeInTheDocument();
-    const offices = screen.getAllByRole("table")[0];
-    const names = within(offices).getAllByRole("rowheader").map((cell) => cell.textContent?.replace(/\s+/g, " ").trim());
+    expect(await screen.findByRole("heading", { name: "Best architects in Springfield, Missouri" })).toBeInTheDocument();
+    const shortlist = screen.getByRole("heading", { name: "Shortlist" }).closest("section");
+    expect(shortlist).toBeTruthy();
+    const names = within(shortlist as HTMLElement).getAllByRole("link").map((link) => link.textContent?.replace(/\s+/g, " ").trim());
     expect(names[0]).toBe("Baron Design & Associates, LLC");
     expect(names).toContain("Arkifex Studios");
     expect(names).toHaveLength(9);
-    expect(within(offices).getByRole("columnheader", { name: "Project experience" })).toBeInTheDocument();
-    expect(within(offices).getByRole("columnheader", { name: "Architect registration" })).toBeInTheDocument();
-    expect(within(offices).getByText("Janet Rothberg White, no. 003658")).toBeInTheDocument();
-    expect(within(offices).getByText("Tyler D. Hellweg, no. 2015000181")).toBeInTheDocument();
-    expect(within(offices).queryByText("Firm certificate of authority: Not verified")).not.toBeInTheDocument();
+    expect(screen.queryByRole("columnheader", { name: "Project experience" })).not.toBeInTheDocument();
     expect(screen.queryByText(/page states/i)).not.toBeInTheDocument();
     expect(screen.queryByText(/custom-house/i)).not.toBeInTheDocument();
     expect(screen.queryByText(/unlicensed/i)).not.toBeInTheDocument();
-    expect(within(offices).getByRole("link", { name: "Baron Design & Associates, LLC" })).toHaveAttribute("href", "/d/architects/baron-design-associates");
-    expect(screen.getByRole("heading", { name: "Homes and residential buildings" })).toBeInTheDocument();
-    expect(screen.getByRole("heading", { name: "Commercial and public-facing projects" })).toBeInTheDocument();
-    expect(screen.getByRole("heading", { name: "Practice types and specialist briefs" })).toBeInTheDocument();
-    for (const id of ["healthcare", "hotels", "restaurants", "renovations", "houses", "boutique", "engineering", "luxury"]) {
-      expect(document.getElementById(id)).toBeTruthy();
-    }
+    expect(within(shortlist as HTMLElement).getByRole("link", { name: "Baron Design & Associates, LLC" })).toHaveAttribute("href", "/d/architects/baron-design-associates");
+    expect(screen.getByRole("heading", { name: "Categories" })).toBeInTheDocument();
+    expect(screen.getByRole("link", { name: /Residential/ })).toHaveAttribute("href", "/d/architects/springfield-missouri/residential");
+    expect(screen.getByRole("link", { name: /Commercial/ })).toHaveAttribute("href", "/d/architects/springfield-missouri/commercial");
+    expect(screen.getByRole("link", { name: /Interior design/ })).toHaveAttribute("href", "/d/architects/springfield-missouri/interior-design");
+    expect(screen.getByRole("link", { name: /Healthcare/ })).toHaveAttribute("href", "/d/architects/springfield-missouri/healthcare");
+    expect(screen.getByRole("link", { name: /Education and civic/ })).toHaveAttribute("href", "/d/architects/springfield-missouri/education-civic");
+    expect(screen.getAllByText("10 firms")).toHaveLength(5);
+    expect(screen.queryByRole("heading", { name: "Homes and residential buildings" })).not.toBeInTheDocument();
+    expect(screen.queryByRole("heading", { name: "Commercial and public-facing projects" })).not.toBeInTheDocument();
+    expect(screen.queryByRole("heading", { name: "Practice types and specialist briefs" })).not.toBeInTheDocument();
     expect(screen.queryByRole("columnheader", { name: "Score" })).not.toBeInTheDocument();
     expect(screen.queryByRole("heading", { name: "Largest firms" })).not.toBeInTheDocument();
-    expect(screen.getAllByText("3810 E. Sunshine St., Suite 101, Springfield, MO 65809").length).toBeGreaterThan(0);
     expect(screen.queryByText(/placed first/i)).not.toBeInTheDocument();
+    expect(document.body.textContent).not.toMatch(/\u2014/);
+  });
+
+  it("opens a Springfield category page with a breadcrumb and sibling links", async () => {
+    renderAt("/d/architects/springfield-missouri/residential");
+    expect(await screen.findByRole("heading", { name: "Best residential architects in Springfield, Missouri" })).toBeInTheDocument();
+    expect(screen.getByRole("link", { name: "Springfield, Missouri" })).toHaveAttribute("href", "/d/architects/springfield-missouri");
+    expect(screen.getByRole("link", { name: "Back to Springfield, Missouri" })).toHaveAttribute("href", "/d/architects/springfield-missouri");
+    const table = screen.getByRole("table");
+    const names = within(table).getAllByRole("rowheader").map((cell) => cell.textContent?.replace(/\s+/g, " ").trim());
+    expect(names.slice(0, 4)).toEqual([
+      "Baron Design & Associates, LLC",
+      "Arkifex Studios",
+      "hdesigngroup",
+      "N·FORM Architecture",
+    ]);
+    expect(names).toHaveLength(10);
+    expect(names).toContain("Burkholder Architecture");
+    expect(within(table).getByText("The Preston, senior independent living in Springfield.")).toBeInTheDocument();
+    expect(screen.getByRole("link", { name: /Commercial/ })).toHaveAttribute("href", "/d/architects/springfield-missouri/commercial");
+    expect(screen.queryByRole("link", { name: /^Residential/ })).not.toBeInTheDocument();
+    await waitFor(() => {
+      expect(document.title).toContain("Best residential architects in Springfield, Missouri");
+    });
+    expect(document.querySelector('meta[name="robots"][content="noindex, follow"]')).toBeNull();
+  });
+
+  it("indexes the Springfield interior design category once it has ten firms", async () => {
+    renderAt("/d/architects/springfield-missouri/interior-design");
+    expect(await screen.findByRole("heading", { name: "Best interior designers in Springfield, Missouri" })).toBeInTheDocument();
+    expect(screen.getAllByText("Interior design at Moxy Springfield Downtown.").length).toBeGreaterThan(0);
+    expect(screen.getAllByText("Andrea Nesbitt Designs").length).toBeGreaterThan(0);
+    await waitFor(() => {
+      expect(document.querySelector('meta[name="robots"][content="noindex, follow"]')).toBeNull();
+    });
+  });
+
+  it("sends an old Springfield section hash to the category page", async () => {
+    renderAt("/d/architects/springfield-missouri#healthcare");
+    expect(await screen.findByRole("heading", { name: "Best healthcare architects in Springfield, Missouri" })).toBeInTheDocument();
   });
 
   it("opens a Springfield profile with registration still not verified", async () => {

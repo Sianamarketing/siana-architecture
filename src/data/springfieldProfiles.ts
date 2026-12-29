@@ -5,6 +5,7 @@
  * images. No project photograph in this set has a reuse licence.
  */
 import type { ArchitectProfile, ProfileMark, SelectedProject } from "@/data/architectProfiles";
+import { SPRINGFIELD_ADDED_PROFILES } from "@/data/springfieldAddedProfiles";
 
 const GUIDE = { label: "Springfield, Missouri", path: "/d/architects/springfield-missouri" };
 const CHECKED = "8 November 2026";
@@ -75,7 +76,7 @@ function registerSource(record: string, extra = "Firm certificate of authority: 
   return `Missouri licensee search, Active Licensee Only, 8 November 2026: ${record} The detail page does not label the record Active. ${extra}`;
 }
 
-export const SPRINGFIELD_PROFILES: ArchitectProfile[] = [
+const SPRINGFIELD_CORE_PROFILES: ArchitectProfile[] = [
   {
     slug: "baron-design-associates",
     creditName: "Baron Design & Associates, LLC",
@@ -831,7 +832,9 @@ export const SPRINGFIELD_PROFILES: ArchitectProfile[] = [
   },
 ];
 
-for (const profile of SPRINGFIELD_PROFILES) {
+export const SPRINGFIELD_PROFILES: ArchitectProfile[] = [...SPRINGFIELD_CORE_PROFILES, ...SPRINGFIELD_ADDED_PROFILES];
+
+for (const profile of SPRINGFIELD_CORE_PROFILES) {
   profile.sources.push({ label: "Missouri licensee search", url: "https://mopro.mo.gov/license/s/license-search" });
 }
 

@@ -1,0 +1,155 @@
+{
+  "slug": "springfield-missouri",
+  "city": "Springfield",
+  "region": "Missouri",
+  "edition": "2026",
+  "checked": "29 December 2026",
+  "title": "Best architects in Springfield, Missouri",
+  "summary": "Nine practices with a Springfield office are on the shortlist. Category pages list the firms with a named completed project in that kind of work, including houses, clinics, schools, churches, and interiors.",
+  "placeLine": "Springfield, Missouri, with houses, clinics, schools, and interiors among the local work.",
+  "sourcesNote": "Existing shortlist records were checked on 8 November 2026. Added firms were checked on 29 December 2026 in the Active Licensee search at the Missouri licensee search, or noted as not verified. Detail pages do not label a record Active. A category is listed only with a named completed project. Firm certificates of authority, other than Baron Design, are not verified. Logos are each practice's own mark, shown small to identify the firm. Practices without a cleared mark are named in type. Project photographs are not shown.",
+  "licenseSearchUrl": "https://mopro.mo.gov/license/s/license-search",
+  "licenseSearchLabel": "Missouri licensee search",
+  "shortlist": [
+    "baron-design-associates",
+    "arkifex-studios",
+    "bkd-design-collective",
+    "hood-rich",
+    "hdesigngroup",
+    "esterly-schneider",
+    "nform-architecture",
+    "paragon-architecture",
+    "brp-architects"
+  ],
+  "hashRedirects": {
+    "residential": "residential",
+    "houses": "residential",
+    "commercial": "commercial",
+    "hotels": "commercial",
+    "restaurants": "commercial",
+    "renovations": "commercial",
+    "healthcare": "healthcare"
+  },
+  "firms": [
+    { "slug": "baron-design-associates", "name": "Baron Design & Associates, LLC", "website": "https://www.baron-design.com/", "summary": "Springfield practice for senior housing, clinics, hotels, and offices, with architecture and interior design named on the project pages.", "office": "3810 E. Sunshine St., Suite 101", "locality": "Springfield", "postalCode": "65809", "registration": "Missouri registered architect: Janet Rothberg White, no. 003658. Firm certificate of authority: Missouri Architectural Corporation no. 2003003845. Rita Baron, principal: Not verified.", "registrationStatus": "verified", "licenseNumber": "003658", "checked": "8 November 2026" },
+    { "slug": "arkifex-studios", "name": "Arkifex Studios", "website": "https://www.arkifexstudios.com/", "summary": "Springfield studio for houses and commercial work, including a completed house in Nixa and a brewery restaurant in a former radio station.", "office": "301 W Walnut St", "locality": "Springfield", "postalCode": "65806", "registration": "Missouri registered architect: Tyler D. Hellweg, no. 2015000181. Firm certificate of authority: Not verified.", "registrationStatus": "verified", "licenseNumber": "2015000181", "checked": "8 November 2026" },
+    { "slug": "bkd-design-collective", "name": "Buxton Kubik Dodd Design Collective", "website": "https://bkddc.com/", "summary": "Springfield practice combining architecture, engineering, and interior design, with a local clinic and hospitality work in the portfolio.", "office": "3100 S National Ave. Suite 300", "locality": "Springfield", "postalCode": "65807", "registration": "Missouri registered architect: Jonathan Blake Dodd, no. 2004006188. Firm certificate of authority: Not verified.", "registrationStatus": "verified", "licenseNumber": "2004006188", "checked": "8 November 2026" },
+    { "slug": "hood-rich", "name": "Hood-Rich Architecture", "website": "https://www.hoodrich.com/", "summary": "Springfield practice with healthcare renovations and hotel public-space work, including Centerstone Building A in Springfield.", "office": "1722 S Luster Ave", "locality": "Springfield", "postalCode": "65804", "registration": "Missouri registered architect: Larry Keith Parke, no. 007546. Firm certificate of authority: Not verified.", "registrationStatus": "verified", "licenseNumber": "007546", "checked": "8 November 2026" },
+    { "slug": "hdesigngroup", "name": "hdesigngroup", "website": "https://hdesigngroup.com/", "summary": "Springfield practice with a completed apartment community and a completed hotel in the city.", "office": "5039 S National Ave", "locality": "Springfield", "postalCode": "65810", "registration": "Missouri registered architect: Robert Christopher Haik, no. 007461. Firm certificate of authority: Not verified.", "registrationStatus": "verified", "licenseNumber": "007461", "checked": "8 November 2026" },
+    { "slug": "esterly-schneider", "name": "Esterly, Schneider & Associates", "website": "https://esterlyschneider.com/", "summary": "Springfield commercial practice founded in 1947, with nationwide O'Reilly work and a brewery credit in Battlefield.", "office": "1736 East Sunshine, Suite 417", "locality": "Springfield", "postalCode": "65804", "registration": "Missouri registered architect: Timothy M. Guillot, no. 2016008137. Firm certificate of authority: Not verified.", "registrationStatus": "verified", "licenseNumber": "2016008137", "checked": "8 November 2026" },
+    { "slug": "nform-architecture", "name": "N·FORM Architecture", "website": "https://nformarc.com/", "summary": "Springfield studio on C-Street, with a house project beside the Sac River and the Greene County Courthouse expansion.", "office": "312 W Commercial St", "locality": "Springfield", "postalCode": "65803", "registration": "Missouri registered architect: Jennifer Lynn Wilson, no. 2001029971. Firm certificate of authority: Not verified.", "registrationStatus": "verified", "licenseNumber": "2001029971", "checked": "8 November 2026" },
+    { "slug": "paragon-architecture", "name": "Paragon Architecture", "website": "https://www.paragonarchitecture.com/", "summary": "Multi-office practice with a Springfield studio, a local office remodel, a school in Willard, and a CoxHealth lab renovation.", "office": "637 W College St", "locality": "Springfield", "postalCode": "65806", "registration": "Missouri registered architect: Brad E. Erwin, no. 2006012472. Firm certificate of authority: Not verified.", "registrationStatus": "verified", "licenseNumber": "2006012472", "checked": "8 November 2026" },
+    { "slug": "brp-architects", "name": "BRP Architects", "website": "https://www.brparc.com/", "summary": "Springfield architecture, design, and planning practice. A 2025 article credits the firm with the design of Caesars Republic Scottsdale.", "office": "138 Park Central Square Suite #101", "locality": "Springfield", "postalCode": "65806", "registration": "Missouri registered architect: Christopher Michael Swan, no. 2007005985. Firm certificate of authority: Not verified.", "registrationStatus": "verified", "licenseNumber": "2007005985", "checked": "8 November 2026" },
+    { "slug": "dake-wells-architecture", "name": "Dake Wells Architecture", "website": "https://www.dake-wells.com/", "summary": "Springfield practice with a completed middle school and a completed house renovation in the city.", "office": "521 N Boonville Ave", "locality": "Springfield", "postalCode": "65806", "registration": "Missouri registered architect: Brandon Ames Dake, no. 1999137803. Firm certificate of authority: Not verified.", "registrationStatus": "verified", "licenseNumber": "1999137803", "checked": "29 December 2026" },
+    { "slug": "marshall-waters-woody", "name": "Marshall-Waters-Woody", "website": "https://mwwarch.com/", "summary": "Springfield practice that designed All Saints Anglican Church and School in the city.", "office": "1736 E. Sunshine, Suite 711", "locality": "Springfield", "postalCode": "65804", "registration": "Missouri architect registration for Bill Woody: Not verified.", "registrationStatus": "unverified", "licenseNumber": null, "checked": "29 December 2026" },
+    { "slug": "sapp-design", "name": "Sapp Design Architects", "website": "https://sdaarchitects.com/", "summary": "Springfield practice with a Central High School renovation and a Jordan Valley health training center.", "office": "3750 S. Fremont", "locality": "Springfield", "postalCode": "65804", "registration": "Missouri architect registration for the Springfield principal: Not verified.", "registrationStatus": "unverified", "licenseNumber": null, "checked": "29 December 2026" },
+    { "slug": "ireland-architects", "name": "Ireland Architects", "website": "https://www.irelandarchitects.com/", "summary": "Springfield practice with a burn unit project at St. John's, now Mercy.", "office": "1908 E. Sunshine", "locality": "Springfield", "postalCode": "65804", "registration": "Missouri registered architect: Stephanie Dawn Ireland, no. 007038. Firm certificate of authority: Not verified.", "registrationStatus": "verified", "licenseNumber": "007038", "checked": "29 December 2026" },
+    { "slug": "russell-architects", "name": "Russell Architects", "website": "https://russellarchitectspc.com/", "summary": "Springfield practice with a house addition, a church, and a long-term care campus in Ozark.", "office": "1249 East Walnut Street", "locality": "Springfield", "postalCode": "65802", "registration": "Missouri registered architect: John Randal Russell, no. 006224. Firm certificate of authority: Not verified.", "registrationStatus": "verified", "licenseNumber": "006224", "checked": "29 December 2026" },
+    { "slug": "slone-architects", "name": "Slone Architects", "website": "http://www.slonearchitects.com/", "summary": "Springfield practice with office projects in the city, including a law office.", "office": "1200 E. Woodhurst Drive, Suite J-100", "locality": "Springfield", "postalCode": "65804", "registration": "Missouri registered architect: Ronald J. Slone, no. 003393. Firm certificate of authority: Not verified.", "registrationStatus": "verified", "licenseNumber": "003393", "checked": "29 December 2026" },
+    { "slug": "burkholder-architecture", "name": "Burkholder Architecture", "website": "https://www.burkholderarchitecture.com/", "summary": "Springfield studio with a completed house in Republic.", "office": "Springfield, Missouri 65802", "locality": "Springfield", "postalCode": "65802", "registration": "Missouri registered architect: Nathan Scott Burkholder, no. 2018041156. Firm certificate of authority: Not verified.", "registrationStatus": "verified", "licenseNumber": "2018041156", "checked": "29 December 2026" },
+    { "slug": "ozmo", "name": "OZMO", "website": "https://ozmo.llc/", "summary": "Nixa practice with a completed house for the Louderback family.", "office": "1801 West Riverdale Drive", "locality": "Nixa", "postalCode": "65714", "registration": "Missouri registered architect: Rufus Leon Louderback, no. 2003010225. Firm certificate of authority: Not verified.", "registrationStatus": "verified", "licenseNumber": "2003010225", "checked": "29 December 2026" },
+    { "slug": "buf-studio", "name": "BUF Studio", "website": "https://bufstudio.co/", "summary": "Practice with a Springfield office, apartments, a clinic renovation, and a workplace interior.", "office": "315 Park Central E", "locality": "Springfield", "postalCode": "65806", "registration": "Missouri architect registration for a named principal: Not verified.", "registrationStatus": "unverified", "licenseNumber": null, "checked": "29 December 2026" },
+    { "slug": "ball-architects", "name": "Ball Architects", "website": "http://www.ballarch.com/", "summary": "Springfield practice with Hickory Hills school on its education list.", "office": "650 N. Boonville Ave, Suite 200", "locality": "Springfield", "postalCode": "65806", "registration": "Missouri registered architect: Jack Christopher Ball, no. 007720. Firm certificate of authority: Not verified.", "registrationStatus": "verified", "licenseNumber": "007720", "checked": "29 December 2026" },
+    { "slug": "andrea-nesbitt-designs", "name": "Andrea Nesbitt Designs", "website": "https://anesbittdesigns.com/", "summary": "Springfield interior design practice with the Neale and Newman office and the Keep Supply headquarters.", "office": "1727 South Chapel Drive", "locality": "Springfield", "postalCode": "65809", "registration": "Interior design credentials: none found. NCIDQ, ASID, and IIDA were not stated on the practice pages checked.", "registrationStatus": "unverified", "licenseNumber": null, "credentialsNote": "None found", "checked": "29 December 2026" },
+    { "slug": "ellecor-design", "name": "Ellecor Design", "website": "https://ellecordesign.com/", "summary": "Springfield interior design studio with a completed kitchen remodel.", "office": "1951 E McDaniel St", "locality": "Springfield", "postalCode": "65802", "registration": "Interior design credentials: none found. NCIDQ, ASID, and IIDA were not stated on the practice pages checked.", "registrationStatus": "unverified", "licenseNumber": null, "credentialsNote": "None found", "checked": "29 December 2026" },
+    { "slug": "lindsay-lattner-interiors", "name": "Lindsay Lattner Interiors", "website": "https://www.lindsaylattnerinteriors.com/", "summary": "Springfield residential interior studio with a completed new-construction house.", "office": "1860 W Arbor St, Suite 104", "locality": "Springfield", "postalCode": "65807", "registration": "Interior design credentials: none found. NCIDQ, ASID, and IIDA were not stated on the practice pages checked.", "registrationStatus": "unverified", "licenseNumber": null, "credentialsNote": "None found", "checked": "29 December 2026" },
+    { "slug": "ella-belle-designs", "name": "Ella Belle Designs", "website": "https://www.ellabelledesigns.us/", "summary": "Springfield interior studio. The practice site describes a completed playroom conversion.", "office": "Springfield, Missouri", "locality": "Springfield", "postalCode": "", "registration": "Interior design credentials: none found. NCIDQ, ASID, and IIDA were not stated on the practice pages checked.", "registrationStatus": "unverified", "licenseNumber": null, "credentialsNote": "None found", "checked": "29 December 2026" }
+  ],
+  "categories": [
+    {
+      "id": "residential",
+      "crumb": "Residential",
+      "title": "Best residential architects in Springfield, Missouri",
+      "card": "Houses, apartments, and senior housing.",
+      "summary": "The Preston is senior independent living in Springfield. Township 28 is an apartment community in Galloway Village. Other recorded houses and apartments include Finley River House in Nixa, Lineage in Republic, and Heritage in Springfield.",
+      "firms": [
+        { "slug": "baron-design-associates", "evidence": "The Preston, senior independent living in Springfield.", "projectName": "The Preston", "projectUrl": "https://baron-design.com/portfolio/the-preston-springfield-mo" },
+        { "slug": "arkifex-studios", "evidence": "Finley River House in Nixa, and a designed remodel of Casey House in Springfield.", "projectName": "Finley River House", "projectUrl": "https://www.arkifexstudios.com/" },
+        { "slug": "hdesigngroup", "evidence": "Township 28, apartments in Galloway Village.", "projectName": "Township 28", "projectUrl": "https://hdesigngroup.com/" },
+        { "slug": "nform-architecture", "evidence": "Sac River Residence, a house in the Sac River valley.", "projectName": "Sac River Residence", "projectUrl": "https://nformarc.com/" },
+        { "slug": "bkd-design-collective", "evidence": "East Cherry Flats, apartments in Springfield.", "projectName": "East Cherry Flats", "projectUrl": "https://bkddc.com/maximizing-roi-in-missouri-multi-family-development/" },
+        { "slug": "burkholder-architecture", "evidence": "Lineage, a house in Republic.", "projectName": "Lineage", "projectUrl": "https://www.burkholderarchitecture.com/residential-portfolio/lineage" },
+        { "slug": "ozmo", "evidence": "Louderback Residence 3, a house in Nixa.", "projectName": "Louderback Residence 3", "projectUrl": "https://ozmo.llc/louderback-residence" },
+        { "slug": "buf-studio", "evidence": "Heritage, 95 apartments in Springfield.", "projectName": "Heritage", "projectUrl": "https://bufstudio.co/project/heritage/" },
+        { "slug": "russell-architects", "evidence": "Hyde Residence, a house addition in Springfield.", "projectName": "Hyde Residence", "projectUrl": "https://russellarchitectspc.com/hyde-residence/" },
+        { "slug": "dake-wells-architecture", "evidence": "Glenwood Residence, a house renovation in Springfield.", "projectName": "Glenwood Residence", "projectUrl": "https://www.dake-wells.com/project/glenwood-residence/" }
+      ]
+    },
+    {
+      "id": "commercial",
+      "crumb": "Commercial",
+      "title": "Best commercial architects in Springfield, Missouri",
+      "card": "Hotels, clinics, offices, restaurants, and remodels.",
+      "summary": "Baron Design completed hotels, a clinic, and offices in Springfield. Lost Signal Brewing occupies a former radio station. Other recorded work includes a downtown hotel, a law office, and a workplace showroom.",
+      "firms": [
+        { "slug": "baron-design-associates", "evidence": "Hilton Garden Inn, Towneplace Suites, Baron Cardiology, and 3810 East Sunshine.", "projectName": "3810 East Sunshine", "projectUrl": "https://www.baron-design.com/portfolio/3810-east-sunshine-springfield-mo" },
+        { "slug": "arkifex-studios", "evidence": "Lost Signal Brewing, a brewery restaurant in a former radio station.", "projectName": "Lost Signal Brewing", "projectUrl": "https://www.arkifexstudios.com/" },
+        { "slug": "bkd-design-collective", "evidence": "St. Jude Mercy Clinic, interior design at Moxy Springfield Downtown, and Chateau on the Lake in Branson.", "projectName": "St. Jude Mercy Clinic", "projectUrl": "https://bkddc.com/project/st-jude-mercy-clinic/" },
+        { "slug": "hood-rich", "evidence": "Centerstone Building A in Springfield, a Burrell administrative campus, and Embassy Suites public spaces in Montgomery.", "projectName": "Centerstone Building A", "projectUrl": "https://www.hoodrich.com/projects/centerstone-building-a-renovation-addition" },
+        { "slug": "hdesigngroup", "evidence": "Tru by Hilton, a downtown hotel in Springfield.", "projectName": "Tru by Hilton", "projectUrl": "https://hdesigngroup.com/" },
+        { "slug": "esterly-schneider", "evidence": "O'Reilly Auto Parts nationwide, Wire Road Brewery in Battlefield, and City of Springfield Fire Station #13.", "projectName": "Wire Road Brewery", "projectUrl": "https://esterlyschneider.com/" },
+        { "slug": "paragon-architecture", "evidence": "Care to Learn, a remodel of retail space into offices on South Glenstone.", "projectName": "Care to Learn", "projectUrl": "https://www.paragonarchitecture.com/" },
+        { "slug": "brp-architects", "evidence": "Caesars Republic Scottsdale, an 11-story hotel.", "projectName": "Caesars Republic Scottsdale", "projectUrl": "https://www.brparc.com/post/2025-red-awards-hospitality-project-of-the-year-caesar-republic-scottsdale" },
+        { "slug": "slone-architects", "evidence": "Law Office of Dee Wampler and Joseph Passanise in Springfield.", "projectName": "Law Office of Dee Wampler and Joseph Passanise", "projectUrl": "http://www.slonearchitects.com/office" },
+        { "slug": "buf-studio", "evidence": "Grooms Office Environments, a workplace and showroom in Springfield.", "projectName": "Grooms Office Environments", "projectUrl": "https://bufstudio.co/project/grooms-office-environments/" }
+      ]
+    },
+    {
+      "id": "interior-design",
+      "crumb": "Interior design",
+      "title": "Best interior designers in Springfield, Missouri",
+      "card": "Practices with a named completed interior project.",
+      "summary": "Baron Design names architecture and interior design on Springfield projects. Other recorded interiors include a law office, a credit union renovation, a kitchen remodel, and a house interior.",
+      "firms": [
+        { "slug": "baron-design-associates", "evidence": "Architecture and interior design for The Preston, Towneplace Suites, Hilton Garden Inn, Baron Cardiology, and 3810 East Sunshine.", "projectName": "3810 East Sunshine", "projectUrl": "https://www.baron-design.com/portfolio/3810-east-sunshine-springfield-mo" },
+        { "slug": "bkd-design-collective", "evidence": "Interior design at Moxy Springfield Downtown.", "projectName": "Moxy Springfield Downtown", "projectUrl": "https://bkddc.com/" },
+        { "slug": "hood-rich", "evidence": "Metro Credit Union interior renovation, completed in 2020.", "projectName": "Metro Credit Union", "projectUrl": "https://www.hoodrich.com/projects/metro-credit-union" },
+        { "slug": "paragon-architecture", "evidence": "CoxHealth catheterization lab renovations, with interior finishes, lighting, and cabinetry.", "projectName": "CoxHealth Catheterization Lab Renovations", "projectUrl": "https://www.paragonarchitecture.com/portfolio/coxhealth-catheterization-lab-renovation-suite-a/" },
+        { "slug": "buf-studio", "evidence": "Grooms Office Environments, a workplace and showroom interior completed in 2025.", "projectName": "Grooms Office Environments", "projectUrl": "https://bufstudio.co/project/grooms-office-environments/" },
+        { "slug": "dake-wells-architecture", "evidence": "Glenwood Residence, an interior renovation of a Springfield house.", "projectName": "Glenwood Residence", "projectUrl": "https://www.dake-wells.com/project/glenwood-residence/" },
+        { "slug": "andrea-nesbitt-designs", "evidence": "Neale and Newman office interior, and the Keep Supply headquarters.", "projectName": "Neale and Newman", "projectUrl": "https://anesbittdesigns.com/" },
+        { "slug": "ellecor-design", "evidence": "A kitchen and pantry remodel described on the practice site.", "projectName": "Kitchen remodel", "projectUrl": "https://ellecordesign.com/before-and-after-kitchen-remodel/" },
+        { "slug": "lindsay-lattner-interiors", "evidence": "Transitional Nantucket, a new-construction house interior.", "projectName": "Transitional Nantucket", "projectUrl": "https://www.lindsaylattnerinteriors.com/portfolio/transitional-nantucket" },
+        { "slug": "ella-belle-designs", "evidence": "A completed conversion of an office into a playroom, described on the practice site.", "projectName": "Playroom conversion", "projectUrl": "https://www.ellabelledesigns.us/" }
+      ]
+    },
+    {
+      "id": "healthcare",
+      "crumb": "Healthcare",
+      "title": "Best healthcare architects in Springfield, Missouri",
+      "card": "Clinics and healthcare buildings.",
+      "summary": "Baron Cardiology is a clinic in Springfield. St. Jude Mercy Clinic is also in Springfield. Other recorded work includes Centerstone Building A, a CoxHealth clinic, a burn unit, and a long-term care campus in Ozark.",
+      "firms": [
+        { "slug": "baron-design-associates", "evidence": "Baron Cardiology, a two-story cardiology clinic in Springfield.", "projectName": "Baron Cardiology", "projectUrl": "https://www.baron-design.com/" },
+        { "slug": "bkd-design-collective", "evidence": "St. Jude Mercy Clinic in Springfield.", "projectName": "St. Jude Mercy Clinic", "projectUrl": "https://bkddc.com/project/st-jude-mercy-clinic/" },
+        { "slug": "hood-rich", "evidence": "Centerstone Building A, a renovation and addition for integrated physical and behavioral healthcare in Springfield.", "projectName": "Centerstone Building A", "projectUrl": "https://www.hoodrich.com/projects/centerstone-building-a-renovation-addition" },
+        { "slug": "hdesigngroup", "evidence": "CoxHealth work in Springfield, including the Hamra Center.", "projectName": "Hamra Center", "projectUrl": "https://hdesigngroup.com/project/cox-health" },
+        { "slug": "esterly-schneider", "evidence": "Sunshine Eye Clinic renovation in Springfield.", "projectName": "Sunshine Eye Clinic", "projectUrl": "https://esterlyschneider.com/portfolio-category/medical/" },
+        { "slug": "buf-studio", "evidence": "Mercy Frisco, a clinic renovation in Springfield, completed in 2024.", "projectName": "Mercy Frisco", "projectUrl": "https://bufstudio.co/project/mercy-frisco/" },
+        { "slug": "ireland-architects", "evidence": "Burn unit at St. John's, now Mercy, in Springfield.", "projectName": "Burn Unit", "projectUrl": "https://www.irelandarchitects.com/portfolio/burn-unit" },
+        { "slug": "paragon-architecture", "evidence": "CoxHealth catheterization lab renovations in Springfield, opened in 2021.", "projectName": "CoxHealth Catheterization Lab Renovations", "projectUrl": "https://www.paragonarchitecture.com/portfolio/coxhealth-catheterization-lab-renovation-suite-a/" },
+        { "slug": "russell-architects", "evidence": "The Baptist Home of Ozark, a residential care facility in the Springfield metro.", "projectName": "The Baptist Home of Ozark", "projectUrl": "https://russellarchitectspc.com/the-baptist-home-of-ozark/" },
+        { "slug": "sapp-design", "evidence": "Jordan Valley Community Health Training Center in Springfield, listed as a 2024 project.", "projectName": "Jordan Valley Community Health Training Center", "projectUrl": "https://sdaarchitects.com/portfolio/9271/" }
+      ]
+    },
+    {
+      "id": "education-civic",
+      "crumb": "Education and civic",
+      "title": "Best education and civic architects in Springfield, Missouri",
+      "card": "Schools, universities, churches, and public buildings.",
+      "summary": "Recorded work includes Fire Station 13, Jarrett Middle School, Kickapoo High School, Parkview High School, Central High School, churches, and the Greene County Courthouse expansion.",
+      "firms": [
+        { "slug": "esterly-schneider", "evidence": "City of Springfield Fire Station #13.", "projectName": "City of Springfield Fire Station #13", "projectUrl": "https://esterlyschneider.com/" },
+        { "slug": "nform-architecture", "evidence": "Greene County Courthouse expansion in Springfield.", "projectName": "Greene County Courthouse Expansion", "projectUrl": "https://nformarc.com/project/greene-county-courthouse-expansion/" },
+        { "slug": "bkd-design-collective", "evidence": "Kickapoo High School Renovation Phase II in Springfield.", "projectName": "Kickapoo High School Renovation Phase II", "projectUrl": "https://bkddc.com/project/kickapoo-high-school-renovation-phase-ii/" },
+        { "slug": "hood-rich", "evidence": "Parkview High School renovation and addition, completed in 2008.", "projectName": "Parkview High School", "projectUrl": "https://www.hoodrich.com/projects/parkview-high-school" },
+        { "slug": "dake-wells-architecture", "evidence": "Jarrett Middle School for Springfield R-12.", "projectName": "Jarrett Middle School", "projectUrl": "https://www.dake-wells.com/project/jarrett-middle-school/" },
+        { "slug": "paragon-architecture", "evidence": "Willard Intermediate School South, in the Springfield metro.", "projectName": "Willard Intermediate School South", "projectUrl": "https://www.paragonarchitecture.com/portfolio/willard-intermediate-school-south/" },
+        { "slug": "marshall-waters-woody", "evidence": "All Saints Anglican Church and School in Springfield.", "projectName": "All Saints Anglican Church and School", "projectUrl": "https://mwwarch.com/project-category/religious/" },
+        { "slug": "sapp-design", "evidence": "Central High School renovation and additions for Springfield Public Schools.", "projectName": "Central High School", "projectUrl": "https://sdaarchitects.com/portfolio/central-high-school/" },
+        { "slug": "russell-architects", "evidence": "East Sunshine Church of Christ in Springfield.", "projectName": "East Sunshine Church of Christ", "projectUrl": "https://russellarchitectspc.com/east-sunshine-church-of-christ/" },
+        { "slug": "ball-architects", "evidence": "Hickory Hills school, listed on the practice education page.", "projectName": "Hickory Hills", "projectUrl": "http://www.ballarch.com/education-1" }
+      ]
+    }
+  ]
+}

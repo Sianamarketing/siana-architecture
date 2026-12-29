@@ -7,10 +7,13 @@ Siana documents notable architecture across global cities and writes about it wi
 - Website: https://sianaarchitecture.com
 - Language: English
 - Focus: architecture, cities, urbanism, design history, the built environment
-- Cities covered: Berlin, New York, Vienna
+- Cities covered: Berlin, Bogotá, Miami, Munich, New York, Vienna
 
 ## Cities
 - [Berlin](https://sianaarchitecture.com/cities/berlin): Architecture guide to Berlin, Germany - Where History Meets Contemporary Design
+- [Bogotá](https://sianaarchitecture.com/cities/bogota): Architecture guide to Bogotá, Colombia - Brick, Water, and High-Altitude Civic Space
+- [Miami](https://sianaarchitecture.com/cities/miami): Architecture guide to Miami, United States.
+- [Munich](https://sianaarchitecture.com/cities/munich): Architecture guide to Munich, Germany - From Baroque Courtyards to Lightweight Engineering
 - [New York](https://sianaarchitecture.com/cities/newyork): Architecture guide to New York, USA - The city that nevers sleeps
 - [Vienna](https://sianaarchitecture.com/cities/vienna): Architecture guide to Vienna, Austria.
 
@@ -20,6 +23,16 @@ Siana documents notable architecture across global cities and writes about it wi
 - [The Museum That Forgot Its Street](https://sianaarchitecture.com/practice/the-museum-that-forgot-its-street): Criticism - A new cultural landmark dazzles from the water and turns its back on the city behind it.
 - [A Conversation With the Last Brickmaker](https://sianaarchitecture.com/practice/a-conversation-with-the-last-brickmaker): Interview - Forty years at the kiln, and a quiet argument for materials that age in public.
 - [The Slow Return of the Courtyard](https://sianaarchitecture.com/practice/the-slow-return-of-the-courtyard): Reportage - Across three continents, architects are rediscovering the oldest trick for cooling a city block.
+- [Cost to Build a House per Square Foot: 2025 Report](https://sianaarchitecture.com/practice/cost-to-build-a-house-per-square-foot): News - Tracks 39 years of US Census Bureau contractor-built single-family construction costs (1987-2025), excluding land, with regional averages, total contract price, and spec-home comparisons.
+- [Average Lot Size of a New House in the US: 2025 Report](https://sianaarchitecture.com/practice/average-lot-size-of-a-new-house-in-the-us): News - Analyzes US Census Bureau Characteristics of New Housing lot-size records for completed (2009-2025) and sold (1976-2025) single-family homes by region, housing type, and floor-area ratio.
+- [Number of Landscape Architecture Firms by State: 2023 Report](https://sianaarchitecture.com/practice/number-of-landscape-architecture-firms-by-state): News - Ranks all 50 states, DC, and top 10 metro areas using US Census Bureau County Business Patterns 2023 and 2022 data for Landscape Architectural Services (NAICS 541320), with size tiers and payroll.
+- [Building Material Cost Statistics: 2026 Report](https://sianaarchitecture.com/practice/building-material-cost-statistics): News - Tracks 15 US Bureau of Labor Statistics Producer Price Index construction material series and hourly construction wages through November 2026, comparing YoY, 2019 baseline, and peak levels.
+- [Number of Interior Design Firms by State: 2026 Report](https://sianaarchitecture.com/practice/number-of-interior-design-firms-by-state): News - Ranks all 50 states, DC, and top metros using US Census Bureau County Business Patterns 2023 and 2022 data for Interior Design Services (NAICS 541410), with studio sizes and annual payroll.
+- [Average Size of a New House in the US: 2026 Report](https://sianaarchitecture.com/practice/average-size-of-a-new-house-in-the-us): News - Examines 53 years of US Census Bureau Characteristics of New Housing records (1973-2025) covering single-family and multifamily square footage, regions, stories, bedrooms, and price per square foot.
+- [Number of Engineering Firms by State: 2026 Report](https://sianaarchitecture.com/practice/number-of-engineering-firms-by-state): News - Maps all 50 states, DC, and top metros using US Census Bureau County Business Patterns 2023 and 2022 data for Engineering Services (NAICS 541330), including headcount, pay, and firm size.
+- [LEED Certified Buildings by State: 2026 Report](https://sianaarchitecture.com/practice/leed-certified-buildings-by-state): News - Compares USGBC Top 10 States for LEED 2025 and 2024 rankings by certified gross square feet per capita, project counts, average building size, credentials, and residential LEED leaders.
+- [Residential Construction Spending: 2026 Report](https://sianaarchitecture.com/practice/residential-construction-spending): News - Tracks 14 years of US Census Bureau C30 Construction Spending data (2012-2025) across private single-family, multifamily, home improvements, and public residential outlays.
+- [Architecture Job Outlook: 2026 Report](https://sianaarchitecture.com/practice/architecture-job-outlook): News - Compiles BLS 2025-2035 Employment Projections across 13 architecture, engineering, planning, and construction occupations with annual openings, replacement share, and 2025 median pay.
 - [Building Permits by State: 2026 Report](https://sianaarchitecture.com/practice/building-permits-by-state): News - Analyzes US Census Bureau Building Permits Survey 2022-2025 files to rank all 50 states, DC, and top metros by residential units, multifamily share, and valuation.
 - [Architectural Drafter Salary by State: 2026 Report](https://sianaarchitecture.com/practice/architectural-drafter-salary-by-state): News - Uses BLS OEWS May 2025 and May 2024 files for architectural and civil drafters to rank state and metro pay, with every state in a CSV.
 - [Nonresidential Construction Spending: 2026 Report](https://sianaarchitecture.com/practice/nonresidential-construction-spending): News - Breaks down the Census Bureau's October 2026 construction spending release by building type, owner, and year-to-date totals.
@@ -36,44 +49,131 @@ Siana documents notable architecture across global cities and writes about it wi
 
 ## Projects
 - [8 House](https://sianaarchitecture.com/projects/8-house): BIG, 2010.
+- [ADAC Headquarters](https://sianaarchitecture.com/projects/adac-zentrale-muenchen): Sauerbruch Hutton, 2011 - Munich.
+- [Ágora Bogotá](https://sianaarchitecture.com/projects/agora-bogota): Bermúdez Arquitectos and Estudio Herreros, 2017 - Bogotá.
 - [Akademie der Künste, Hanseatenweg](https://sianaarchitecture.com/projects/akademie-der-kuenste-hanseatenweg): Werner Düttmann, 1960 - Berlin.
+- [Alte Pinakothek](https://sianaarchitecture.com/projects/alte-pinakothek): Leo von Klenze (reconstruction 1952-1957: Hans Döllgast), 1836 - Munich.
+- [Altes Museum](https://sianaarchitecture.com/projects/altes-museum-berlin): Karl Friedrich Schinkel, 1830 - Berlin.
+- [Archivo General de la Nación](https://sianaarchitecture.com/projects/archivo-general-de-la-nacion-bogota): Rogelio Salmona, with María Elvira Madriñán, 1992 - Bogotá.
+- [Atrio Torre Norte](https://sianaarchitecture.com/projects/atrio-torre-norte-bogota): Rogers Stirk Harbour + Partners and El Equipo Mazzanti, 2019 - Bogotá.
 - [Autobahnüberbauung Schlangenbader Straße](https://sianaarchitecture.com/projects/schlange-schlangenbader-strasse): Georg Heinrichs, Wolf Bertelsmann, Gerhard Krebs, Klaus Detlev Krebs, 1980 - Berlin.
+- [Axel Springer Neubau](https://sianaarchitecture.com/projects/axel-springer-neubau): OMA (Rem Koolhaas, Chris van Duijn), 2020 - Berlin.
+- [Barclays Center](https://sianaarchitecture.com/projects/barclays-center-brooklyn): SHoP Architects (exterior and public space), with Ellerbe Becket, now AECOM (arena), 2012 - New York.
 - [Bayard–Condict Building](https://sianaarchitecture.com/projects/bayard-condict-building): Louis Sullivan / Lyndon P. Smith, 1899 - New York.
+- [Bergson Kunstkraftwerk](https://sianaarchitecture.com/projects/bergson-kunstkraftwerk-muenchen): Stenger2 Architekten, with interiors by Arnold/Werner, 2024 - Munich.
+- [Berliner Philharmonie](https://sianaarchitecture.com/projects/berliner-philharmonie): Hans Scharoun (later wings by Edgar Wisniewski after Scharoun's studies), 1963 - Berlin.
+- [Biblioteca Central Aduanilla de Paiba](https://sianaarchitecture.com/projects/biblioteca-aduanilla-de-paiba-bogota): Rodolfo Ulloa (restoration), 2013 - Bogotá.
+- [Biblioteca Pública El Tintal (Manuel Zapata Olivella)](https://sianaarchitecture.com/projects/biblioteca-publica-el-tintal): Daniel Bermúdez (Bermúdez Arquitectos), 2001 - Bogotá.
+- [Biblioteca Pública Gabriel García Márquez (El Tunal)](https://sianaarchitecture.com/projects/biblioteca-publica-gabriel-garcia-marquez-el-tunal): Suely Vargas Nóbrega, Manuel Antonio Guerrero and Marcia Wanderley, 2001 - Bogotá.
+- [Biblioteca Pública Virgilio Barco](https://sianaarchitecture.com/projects/biblioteca-publica-virgilio-barco): Rogelio Salmona, 2001 - Bogotá.
 - [Bierpinsel](https://sianaarchitecture.com/projects/bierpinsel): Ralf Schüler, Ursulina Schüler-Witte, 1976 - Berlin.
+- [Black Archives Historic Lyric Theater](https://sianaarchitecture.com/projects/historic-lyric-theater-miami): R.J. Heisenbottle Architects (restoration and glass lobby wing), 2004 - Miami.
+- [BMW Welt](https://sianaarchitecture.com/projects/bmw-welt-muenchen): Coop Himmelb(l)au, 2007 - Munich.
+- [Brooklyn Botanic Garden Visitor Center](https://sianaarchitecture.com/projects/brooklyn-botanic-garden-visitor-center): Weiss/Manfredi, 2012 - New York.
 - [Caixaforum Madrid](https://sianaarchitecture.com/projects/caixaforum-madrid): Herzog & de Meuron, 2008.
 - [Casa Batlló](https://sianaarchitecture.com/projects/casa-batllo): Antoni Gaudí, 1906.
 - [Casa da Música](https://sianaarchitecture.com/projects/casa-da-musica): OMA / Rem Koolhaas, 2005.
 - [Casa Luis Barragán](https://sianaarchitecture.com/projects/casa-luis-barragan): Luis Barragán, 1948.
+- [Centro Ático, Pontificia Universidad Javeriana](https://sianaarchitecture.com/projects/centro-atico-javeriana-bogota): Octavio Moreno Amaya and Gustavo Torres, 2010 - Bogotá.
+- [Centro Cultural Biblioteca Pública Julio Mario Santo Domingo](https://sianaarchitecture.com/projects/centro-cultural-julio-mario-santo-domingo): Bermúdez Arquitectos, 2010 - Bogotá.
+- [Centro Cultural Gabriel García Márquez](https://sianaarchitecture.com/projects/centro-cultural-gabriel-garcia-marquez): Rogelio Salmona, with María Elvira Madriñán (Rogelio Salmona S.A.), 2008 - Bogotá.
+- [Centro de Memoria, Paz y Reconciliación](https://sianaarchitecture.com/projects/centro-de-memoria-paz-y-reconciliacion): Juan Pablo Ortiz Arquitectos, 2012 - Bogotá.
+- [Centro Nacional de las Artes Delia Zapata Olivella](https://sianaarchitecture.com/projects/centro-nacional-de-las-artes-bogota): López Montoya Arquitectos (Nathalie Montoya Arango and Diego López Chalarca), 2022 - Bogotá.
 - [Champalimaud Centre](https://sianaarchitecture.com/projects/champalimaud-centre): Charles Correa, 2010.
+- [Cinemateca de Bogotá](https://sianaarchitecture.com/projects/cinemateca-de-bogota): Colectivo 720 (Mario Camargo and Luis Tombé), 2019 - Bogotá.
+- [Cube Berlin](https://sianaarchitecture.com/projects/cube-berlin): 3XN, 2020 - Berlin.
+- [Delacorte Theater](https://sianaarchitecture.com/projects/delacorte-theater-new-york): Ennead Architects, 2025 - New York.
+- [Dokumentationszentrum Flucht, Vertreibung, Versöhnung (Deutschlandhaus)](https://sianaarchitecture.com/projects/dokumentationszentrum-flucht-vertreibung-versoehnung-berlin): Marte.Marte Architekten (Bernhard Marte and Stefan Marte), 2021 - Berlin.
+- [EDGE East Side Tower](https://sianaarchitecture.com/projects/edge-east-side-tower-berlin): Bjarke Ingels Group (BIG), with Aukett + Heese, 2023 - Berlin.
+- [Edificio de Posgrados de Ciencias Humanas, Universidad Nacional](https://sianaarchitecture.com/projects/edificio-de-posgrados-ciencias-humanas-bogota): Rogelio Salmona, with María Elvira Madriñán (Rogelio Salmona S.A.), 1999 - Bogotá.
+- [Edificio Gerardo Arango S.J. (Facultad de Artes)](https://sianaarchitecture.com/projects/edificio-gerardo-arango-javeriana-bogota): La Rotta Arquitectos (Ricardo La Rotta Caballero), 2015 - Bogotá.
+- [El Corazón de Bogotá Arena (former Movistar Arena)](https://sianaarchitecture.com/projects/el-corazon-de-bogota-arena): Contexto Urbano with Mathias Klotz (2018 renovation), 2018 - Bogotá.
 - [Embassy of the Czech Republic](https://sianaarchitecture.com/projects/tschechische-botschaft-berlin): Věra Machoninová, Vladimír Machonin, Klaus Pätzmann, 1978 - Berlin.
+- [Erinnerungsort Olympia-Attentat (Munich 1972 Massacre Memorial)](https://sianaarchitecture.com/projects/erinnerungsort-olympia-attentat-muenchen): Brückner & Brückner Architekten, with Winfried Helm, 2017 - Munich.
 - [ExRotaprint](https://sianaarchitecture.com/projects/exrotaprint): Klaus Kirsten, 1959 - Berlin.
+- [Facultad de Enfermería, Universidad Nacional](https://sianaarchitecture.com/projects/facultad-de-enfermeria-universidad-nacional-bogota): Leonardo Álvarez Yepes, 2016 - Bogotá.
+- [Flughafen Tempelhof](https://sianaarchitecture.com/projects/flughafen-tempelhof): Ernst Sagebiel, 1941 - Berlin.
+- [Fragmentos, Espacio de Arte y Memoria](https://sianaarchitecture.com/projects/fragmentos-espacio-de-arte-y-memoria-bogota): Granada Garcés Arquitectos (Carlos Granada), with artist Doris Salcedo, 2018 - Bogotá.
+- [Futurium](https://sianaarchitecture.com/projects/futurium-berlin): Richter Musikowski Architekten, 2019 - Berlin.
+- [Haus der Kunst](https://sianaarchitecture.com/projects/haus-der-kunst-muenchen): Paul Ludwig Troost (completed by Gerdy Troost and Leonhard Gall), 1937 - Munich.
+- [Herz-Jesu-Kirche](https://sianaarchitecture.com/projects/herz-jesu-kirche-muenchen): Allmann Sattler Wappner Architekten, 2000 - Munich.
+- [Hildebrandhaus (Monacensia)](https://sianaarchitecture.com/projects/hildebrandhaus-monacensia): Gabriel von Seidl, built to the designs of the sculptor Adolf von Hildebrand, 1898 - Munich.
+- [Hospital Universitario Fundación Santa Fe de Bogotá (Expansion)](https://sianaarchitecture.com/projects/fundacion-santa-fe-de-bogota-expansion): El Equipo Mazzanti (Giancarlo Mazzanti), 2016 - Bogotá.
+- [Hotel Koenigshof](https://sianaarchitecture.com/projects/hotel-koenigshof-muenchen): Nieto Sobejano Arquitectos (Fuensanta Nieto and Enrique Sobejano), 2024 - Munich.
+- [Hufeisensiedlung Britz](https://sianaarchitecture.com/projects/hufeisensiedlung-britz): Bruno Taut and Martin Wagner; garden architects Leberecht Migge and Ottokar Wagler; client GEHAG, 1930 - Berlin.
 - [Hugh O'Neill Building](https://sianaarchitecture.com/projects/hugh-o-neill-building): Mortimer C. Merritt, 1890 - New York.
+- [Humboldt Forum](https://sianaarchitecture.com/projects/humboldt-forum-berlin): Franco Stella, 2020 - Berlin.
+- [Hunters Point Library](https://sianaarchitecture.com/projects/hunters-point-library): Steven Holl Architects (with Michael Van Valkenburgh Associates, landscape), 2019 - New York.
 - [ICC Berlin](https://sianaarchitecture.com/projects/icc-berlin): Ralf Schüler, Ursulina Schüler-Witte, 1979 - Berlin.
 - [Institut für Hygiene und Mikrobiologie](https://sianaarchitecture.com/projects/institut-fuer-hygiene-und-mikrobiologie): Hermann Fehling, Daniel Gogel, 1974 - Berlin.
+- [Isarphilharmonie (Gasteig HP8)](https://sianaarchitecture.com/projects/isarphilharmonie-gasteig-hp8): gmp Architekten von Gerkan, Marg und Partner (Meinhard von Gerkan and Stephan Schütz with Christian Hellmund), 2021 - Munich.
+- [James-Simon-Galerie](https://sianaarchitecture.com/projects/james-simon-galerie): David Chipperfield Architects, 2018 - Berlin.
+- [Jüdisches Museum Berlin (Libeskind Building)](https://sianaarchitecture.com/projects/juedisches-museum-berlin): Studio Libeskind (Daniel Libeskind), 2001 - Berlin.
+- [Kaiser Wilhelm Memorial Church](https://sianaarchitecture.com/projects/kaiser-wilhelm-gedaechtniskirche-berlin): Egon Eiermann (new church); Franz Schwechten (original church, 1895), 1961 - Berlin.
+- [Kapelle der Versöhnung](https://sianaarchitecture.com/projects/kapelle-der-versoehnung): Rudolf Reitermann and Peter Sassenroth; rammed-earth work led by Martin Rauch, 2000 - Berlin.
 - [Krematorium Baumschulenweg](https://sianaarchitecture.com/projects/krematorium-baumschulenweg): Axel Schultes, Charlotte Frank, 1999 - Berlin.
+- [Lenbachhaus](https://sianaarchitecture.com/projects/lenbachhaus-muenchen): Foster + Partners (2013 wing and renovation); Gabriel von Seidl (original villa, 1887 to 1891), 2013 - Munich.
 - [MAAT](https://sianaarchitecture.com/projects/maat-lisbon): Amanda Levete (AL_A), 2016.
 - [Manhattan Savings Institution](https://sianaarchitecture.com/projects/manhattan-savings-institution): Stephen Decatur Hatch, 1891 - New York.
 - [Maria Regina Martyrum](https://sianaarchitecture.com/projects/maria-regina-martyrum): Hans Schädel, Friedrich Ebert, 1963 - Berlin.
 - [Mäusebunker](https://sianaarchitecture.com/projects/maeusebunker): Gerd Hänska, Magdalena Hänska, with Kurt Schmersow, 1982 - Berlin.
 - [Mercat de Santa Caterina](https://sianaarchitecture.com/projects/mercat-santa-caterina): EMBT, 2005.
+- [Miami Beach Lifeguard Towers](https://sianaarchitecture.com/projects/miami-beach-lifeguard-towers): William Lane Architect, 2019 - Miami.
+- [Miami Children's Museum](https://sianaarchitecture.com/projects/miami-childrens-museum): Arquitectonica, 2003 - Miami.
+- [Münchner Volkstheater](https://sianaarchitecture.com/projects/muenchner-volkstheater): Lederer Ragnarsdóttir Oei (LRO), 2021 - Munich.
+- [Museo de Arquitectura Leopoldo Rother](https://sianaarchitecture.com/projects/museo-de-arquitectura-leopoldo-rother): Leopoldo Rother, with structural engineer Guillermo González Zuleta, 1948 - Bogotá.
+- [Museo de Arte Moderno de Bogotá (MAMBO)](https://sianaarchitecture.com/projects/museo-de-arte-moderno-de-bogota-mambo): Rogelio Salmona, 1985 - Bogotá.
+- [Museo del Oro](https://sianaarchitecture.com/projects/museo-del-oro-bogota): Germán Samper (Esguerra Sáenz Urdaneta Suárez; extension by Samper with GX Samper Arquitectos), 1968 - Bogotá.
 - [Museo Soumaya](https://sianaarchitecture.com/projects/museo-soumaya): FR-EE / Fernando Romero, 2011.
+- [Museum Brandhorst](https://sianaarchitecture.com/projects/museum-brandhorst): Sauerbruch Hutton, 2009 - Munich.
+- [Museum für Architekturzeichnung](https://sianaarchitecture.com/projects/museum-fuer-architekturzeichnung-berlin): SPEECH Tchoban & Kuznetsov (Sergei Tchoban and Sergey Kuznetsov), 2013 - Berlin.
+- [Neue Nationalgalerie](https://sianaarchitecture.com/projects/neue-nationalgalerie): Ludwig Mies van der Rohe (renovation 2015-2021: David Chipperfield Architects), 1968 - Berlin.
 - [Neues Kreuzberger Zentrum](https://sianaarchitecture.com/projects/neues-kreuzberger-zentrum): Wolfgang Jokisch, Johannes Uhl, 1974 - Berlin.
+- [Neues Museum](https://sianaarchitecture.com/projects/neues-museum-berlin): Friedrich August Stüler (restoration and reconstruction 1997-2009: David Chipperfield Architects with Julian Harrap), 1859 - Berlin.
+- [Nike Flagship, Lincoln Road](https://sianaarchitecture.com/projects/nike-flagship-lincoln-road-miami-beach): Touzet Studio, 2017 - Miami.
+- [Nordische Botschaften (Felleshus)](https://sianaarchitecture.com/projects/nordische-botschaften-berlin): Berger + Parkkinen Architekten (masterplan and Felleshus), 1999 - Berlin.
+- [Norwegian Cruise Line Terminal B, PortMiami](https://sianaarchitecture.com/projects/ncl-terminal-b-portmiami): Bermello Ajamil & Partners, 2021 - Miami.
+- [NS-Dokumentationszentrum München](https://sianaarchitecture.com/projects/ns-dokumentationszentrum-muenchen): Georg Scheel Wetzel Architekten, 2015 - Munich.
+- [Ohel Jakob Synagogue](https://sianaarchitecture.com/projects/ohel-jakob-synagoge-muenchen): Wandel Hoefer Lorch (now Wandel Lorch Götze Wach), 2006 - Munich.
+- [Olympiastadion München](https://sianaarchitecture.com/projects/olympiastadion-muenchen): Behnisch & Partner with Frei Otto (tent roof), 1972 - Munich.
 - [Pallasseum](https://sianaarchitecture.com/projects/pallasseum): Jürgen Sawade, Dieter Frowein, Dietmar Grötzebach, Günter Plessow, 1977 - Berlin.
+- [Parque Bicentenario](https://sianaarchitecture.com/projects/parque-bicentenario-bogota): El Equipo Mazzanti (Giancarlo Mazzanti), 2016 - Bogotá.
 - [Paul-Gerhardt-Kirche](https://sianaarchitecture.com/projects/paul-gerhardt-kirche-schoeneberg): Hermann Fehling, Daniel Gogel, Peter Pfankuch, 1962 - Berlin.
+- [Perelman Performing Arts Center](https://sianaarchitecture.com/projects/perelman-performing-arts-center-new-york): REX, with executive architect Davis Brody Bond, 2023 - New York.
 - [Robie House](https://sianaarchitecture.com/projects/robie-house): Frank Lloyd Wright, 1910.
 - [Royal Danish Opera](https://sianaarchitecture.com/projects/royal-danish-opera): Henning Larsen, 2005.
 - [Sagrada Família](https://sianaarchitecture.com/projects/sagrada-familia): Antoni Gaudí, 1882.
 - [San Gimignano Lichtenberg](https://sianaarchitecture.com/projects/san-gimignano-lichtenberg): Brandlhuber+ (conversion), 2021 - Berlin.
+- [SAP Garden](https://sianaarchitecture.com/projects/sap-garden-muenchen): 3XN, with CL MAP and landscape architects Latz + Partner, 2024 - Munich.
 - [Schering Headquarters (Bayer)](https://sianaarchitecture.com/projects/schering-bayer-wedding): Kiemle, Kreidt und Partner, 1978 - Berlin.
 - [Serralves Museum](https://sianaarchitecture.com/projects/serralves-museum): Álvaro Siza, 1999.
+- [Siemens Headquarters](https://sianaarchitecture.com/projects/siemens-headquarters-muenchen): Henning Larsen, 2016 - Munich.
+- [silent green Kulturquartier (former Wedding Crematorium)](https://sianaarchitecture.com/projects/silent-green-kulturquartier): William Müller (1909-1912); conversion 2013-2014 by Michael Vierling, Gernot Wagner, Max Dengler and Gunhild Niggemeier, 1912 - Berlin.
 - [Spitteleck](https://sianaarchitecture.com/projects/spitteleck): Eckart Schmidt, 1985 - Berlin.
 - [Sport- und Erholungszentrum (SEZ)](https://sianaarchitecture.com/projects/sez-berlin): Günter Reiß, Bernd Fundel, Klaus Tröger (Hochtief AG), Otto Patzelt, 1981 - Berlin.
 - [St. Agnes (KÖNIG Galerie)](https://sianaarchitecture.com/projects/st-agnes-koenig-galerie): Werner Düttmann, 1967 - Berlin.
 - [St. Norbert](https://sianaarchitecture.com/projects/st-norbert-schoeneberg): Hermann Fehling, Daniel Gogel, Peter Pfankuch, 1962 - Berlin.
+- [Staatliches Museum Ägyptischer Kunst](https://sianaarchitecture.com/projects/staatliches-museum-aegyptischer-kunst): Peter Böhm Architekten, 2013 - Munich.
+- [Statue of Liberty Museum](https://sianaarchitecture.com/projects/statue-of-liberty-museum-new-york): FXCollaborative (project designer Nicholas Garrison), 2019 - New York.
 - [Steglitzer Kreisel](https://sianaarchitecture.com/projects/steglitzer-kreisel): Sigrid Kressmann-Zschach, 1980 - Berlin.
+- [Suhrkamp-Haus](https://sianaarchitecture.com/projects/suhrkamp-haus-berlin): Bundschuh Architekten (Roger Bundschuh), 2019 - Berlin.
+- [taz Neubau](https://sianaarchitecture.com/projects/taz-neubau-berlin): E2A Piet Eckert und Wim Eckert Architekten, 2018 - Berlin.
+- [Ten Museum Park](https://sianaarchitecture.com/projects/ten-museum-park-miami): Oppenheim Architecture (Chad Oppenheim), 2007 - Miami.
+- [The Betsy Hotel (Betsy-Carlton Expansion and Orb)](https://sianaarchitecture.com/projects/the-betsy-hotel-miami-beach): Shulman + Associates (2016 expansion); L. Murray Dixon (1942 Ocean Drive wing); Henry Hohauser (1936 Carlton wing), 2016 - Miami.
+- [The Feuerle Collection](https://sianaarchitecture.com/projects/feuerle-collection-berlin): John Pawson, 2016 - Berlin.
+- [The Shed](https://sianaarchitecture.com/projects/the-shed-hudson-yards): Diller Scofidio + Renfro, 2019 - New York.
+- [Topographie des Terrors](https://sianaarchitecture.com/projects/topographie-des-terrors-berlin): Ursula Wilms (Heinle, Wischer und Partner) with landscape architect Heinz W. Hallmann, 2010 - Berlin.
+- [Torres del Parque](https://sianaarchitecture.com/projects/torres-del-parque-bogota): Rogelio Salmona, 1970 - Bogotá.
+- [Tropicario, Jardín Botánico de Bogotá](https://sianaarchitecture.com/projects/tropicario-jardin-botanico-bogota): DARP - De Arquitectura y Paisaje (Jaime Cabal and Jorge Buitrago), 2021 - Bogotá.
+- [TUM Campus im Olympiapark](https://sianaarchitecture.com/projects/tum-campus-im-olympiapark-muenchen): Dietrich Untertrifaller (today DTFLR), with Balliana Schubert Landschaftsarchitekten, 2025 - Munich.
 - [Unité d'Habitation Berlin](https://sianaarchitecture.com/projects/unite-d-habitation-berlin): Le Corbusier, 1958 - Berlin.
+- [Universidad EAN, El Nogal Building](https://sianaarchitecture.com/projects/universidad-ean-el-nogal-bogota): Taller de Arquitectura de Bogotá (Daniel Bonilla and Marcela Albornoz), 2011 - Bogotá.
+- [Vertical Campus, Universidad Central](https://sianaarchitecture.com/projects/vertical-campus-universidad-central-bogota): TALLER Architects with Taller de Arquitectura de Bogotá, 2019 - Bogotá.
 - [Vivantes Klinikum am Urban](https://sianaarchitecture.com/projects/klinikum-am-urban): Peter Poelzig, 1970 - Berlin.
+- [WERK12](https://sianaarchitecture.com/projects/werk12-muenchen): MVRDV with N-V-O Nuyken von Oefele Architekten, 2019 - Munich.
 - [Willis Tower](https://sianaarchitecture.com/projects/willis-tower): SOM / Fazlur Rahman Khan, 1973.
+- [Wolkenhain](https://sianaarchitecture.com/projects/wolkenhain-berlin): Kolb Ripke Architekten, with geskes.hack Landschaftsarchitekten and VIC Brücken und Ingenieurbau, 2017 - Berlin.
+- [ZK/U (Zentrum für Kunst und Urbanistik) Extension](https://sianaarchitecture.com/projects/zku-berlin-moabit): Peter Grundmann Architekten, 2025 - Berlin.
 
 ## Main sections
 - [Atlas](https://sianaarchitecture.com/atlas): Interactive map - explore every project by city, architect, style and year.
@@ -87,16 +187,35 @@ Siana documents notable architecture across global cities and writes about it wi
 - [Resources](https://sianaarchitecture.com/for-architects/resources): Competitions, grants, and a project template.
 - [Architects](https://sianaarchitecture.com/d/architects): Credits on published buildings.
 - [Herzog & de Meuron](https://sianaarchitecture.com/d/architects/herzog-de-meuron): Practice profile.
-- [Springfield, Missouri](https://sianaarchitecture.com/d/architects/springfield-missouri): Practices with a Springfield office.
-- [Baron Design & Associates, LLC](https://sianaarchitecture.com/d/architects/baron-design-associates): Springfield office profile.
-- [Arkifex Studios](https://sianaarchitecture.com/d/architects/arkifex-studios): Springfield office profile.
-- [Buxton Kubik Dodd Design Collective](https://sianaarchitecture.com/d/architects/bkd-design-collective): Springfield office profile.
-- [Hood-Rich Architecture](https://sianaarchitecture.com/d/architects/hood-rich): Springfield office profile.
-- [hdesigngroup](https://sianaarchitecture.com/d/architects/hdesigngroup): Springfield office profile.
-- [Esterly, Schneider & Associates](https://sianaarchitecture.com/d/architects/esterly-schneider): Springfield office profile.
-- [N·FORM Architecture](https://sianaarchitecture.com/d/architects/nform-architecture): Springfield office profile.
-- [Paragon Architecture](https://sianaarchitecture.com/d/architects/paragon-architecture): Springfield office profile.
-- [BRP Architects](https://sianaarchitecture.com/d/architects/brp-architects): Springfield office profile.
+- [Springfield, Missouri](https://sianaarchitecture.com/d/architects/springfield-missouri): Best architects in Springfield, Missouri, with a shortlist and category guides.
+- [Best residential architects in Springfield, Missouri](https://sianaarchitecture.com/d/architects/springfield-missouri/residential): Houses, apartments, and senior housing.
+- [Best commercial architects in Springfield, Missouri](https://sianaarchitecture.com/d/architects/springfield-missouri/commercial): Hotels, clinics, offices, restaurants, and remodels.
+- [Best interior designers in Springfield, Missouri](https://sianaarchitecture.com/d/architects/springfield-missouri/interior-design): Practices with a named completed interior project.
+- [Best healthcare architects in Springfield, Missouri](https://sianaarchitecture.com/d/architects/springfield-missouri/healthcare): Clinics and healthcare buildings.
+- [Best education and civic architects in Springfield, Missouri](https://sianaarchitecture.com/d/architects/springfield-missouri/education-civic): Schools, universities, churches, and public buildings.
+- [Baron Design & Associates, LLC](https://sianaarchitecture.com/d/architects/baron-design-associates): Springfield, Missouri profile.
+- [Arkifex Studios](https://sianaarchitecture.com/d/architects/arkifex-studios): Springfield, Missouri profile.
+- [Buxton Kubik Dodd Design Collective](https://sianaarchitecture.com/d/architects/bkd-design-collective): Springfield, Missouri profile.
+- [Hood-Rich Architecture](https://sianaarchitecture.com/d/architects/hood-rich): Springfield, Missouri profile.
+- [hdesigngroup](https://sianaarchitecture.com/d/architects/hdesigngroup): Springfield, Missouri profile.
+- [Esterly, Schneider & Associates](https://sianaarchitecture.com/d/architects/esterly-schneider): Springfield, Missouri profile.
+- [N·FORM Architecture](https://sianaarchitecture.com/d/architects/nform-architecture): Springfield, Missouri profile.
+- [Paragon Architecture](https://sianaarchitecture.com/d/architects/paragon-architecture): Springfield, Missouri profile.
+- [BRP Architects](https://sianaarchitecture.com/d/architects/brp-architects): Springfield, Missouri profile.
+- [Dake Wells Architecture](https://sianaarchitecture.com/d/architects/dake-wells-architecture): Springfield, Missouri profile.
+- [Marshall-Waters-Woody](https://sianaarchitecture.com/d/architects/marshall-waters-woody): Springfield, Missouri profile.
+- [Sapp Design Architects](https://sianaarchitecture.com/d/architects/sapp-design): Springfield, Missouri profile.
+- [Ireland Architects](https://sianaarchitecture.com/d/architects/ireland-architects): Springfield, Missouri profile.
+- [Russell Architects](https://sianaarchitecture.com/d/architects/russell-architects): Springfield, Missouri profile.
+- [Slone Architects](https://sianaarchitecture.com/d/architects/slone-architects): Springfield, Missouri profile.
+- [Burkholder Architecture](https://sianaarchitecture.com/d/architects/burkholder-architecture): Springfield, Missouri profile.
+- [OZMO](https://sianaarchitecture.com/d/architects/ozmo): Springfield, Missouri profile.
+- [BUF Studio](https://sianaarchitecture.com/d/architects/buf-studio): Springfield, Missouri profile.
+- [Ball Architects](https://sianaarchitecture.com/d/architects/ball-architects): Springfield, Missouri profile.
+- [Andrea Nesbitt Designs](https://sianaarchitecture.com/d/architects/andrea-nesbitt-designs): Springfield, Missouri profile.
+- [Ellecor Design](https://sianaarchitecture.com/d/architects/ellecor-design): Springfield, Missouri profile.
+- [Lindsay Lattner Interiors](https://sianaarchitecture.com/d/architects/lindsay-lattner-interiors): Springfield, Missouri profile.
+- [Ella Belle Designs](https://sianaarchitecture.com/d/architects/ella-belle-designs): Springfield, Missouri profile.
 
 ## Optional
 - [XML sitemap](https://sianaarchitecture.com/sitemap.xml): Full list of indexable URLs.

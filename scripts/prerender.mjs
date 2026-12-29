@@ -26,6 +26,7 @@ import { CODE_REPORTS, jsonLdForPracticePost } from "../src/lib/codeReports.mjs"
 import { expandReportShortcodes } from "../src/lib/reportEmbed.mjs";
 import { prepareArticleHeadings } from "../src/lib/articleToc.mjs";
 import { forArchitectsPages, loadForArchitectsDefaults, mergeForArchitectsContent } from "./forArchitectsPrerender.mjs";
+import { cityFirm, loadCityGuides } from "./architectCities.mjs";
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const DIST = resolve(ROOT, "dist");
@@ -90,7 +91,7 @@ async function fetchRows(query) {
 }
 
 /** Inject SEO head tags + content into a copy of the built index.html. */
-function renderPage(template, { path, title, description, image, type = "website", jsonld, content, preloadImage }) {
+function renderPage(template, { path, title, description, image, type = "website", jsonld, content, preloadImage, robots }) {
   const canonical = SITE_URL + path;
   const desc = clamp(stripHtml(description || ""), 300);
   let html = template;
@@ -98,6 +99,7 @@ function renderPage(template, { path, title, description, image, type = "website
   const sub = (re, value) => { html = html.replace(re, () => value); };
 
   sub(/<title>[\s\S]*?<\/title>/, `<title>${esc(title)}</title>`);
+  if (robots) sub(/<meta name="robots"[^>]*>/, `<meta name="robots" content="${esc(robots)}" />`);
   sub(/<meta name="description"[^>]*>/, `<meta name="description" content="${esc(desc)}" />`);
   sub(/<meta property="og:title"[^>]*>/, `<meta property="og:title" content="${esc(title)}" />`);
   sub(/<meta property="og:description"[^>]*>/, `<meta property="og:description" content="${esc(desc)}" />`);
@@ -328,91 +330,129 @@ async function main() {
       path: `/d/${slug}`,
       title: `${label} - Directory - Siana Architecture`,
       description: architects
-        ? "Springfield, Missouri, with senior housing, hotels, clinics, and a brewery restaurant among the local work."
+        ? loadCityGuides().map((city) => city.placeLine).join(" ")
         : `${label} has no listings yet.`,
       image: OG_DEFAULT,
       content:
         `<nav>Directory / ${label}</nav>` +
         `<h1>${label}</h1>` +
         (architects
-          ? `<p>Springfield, Missouri, with senior housing, hotels, clinics, and a brewery restaurant among the local work.</p><p><a href="/d/architects/springfield-missouri">Best architecture firms in Springfield, Missouri</a></p><p><a href="/d/">Back to Directory</a></p>`
+          ? loadCityGuides().map((city) => `<p>${esc(city.placeLine)}</p><p><a href="${city.path}">${esc(city.title)}</a></p>`).join("") + `<p><a href="/d/">Back to Directory</a></p>`
           : `<p>No listings yet.</p><p><a href="/d/">Back to Directory</a></p>`),
     }));
     n++;
   }
-  write("/d/architects/springfield-missouri", renderPage(template, {
-    path: "/d/architects/springfield-missouri",
-    title: "Best architecture firms in Springfield, Missouri in 2026 - Siana Architecture",
-    description: "Springfield offices have completed senior housing, hotels, a cardiology clinic, and a brewery restaurant in the city.",
-    image: OG_DEFAULT,
-    jsonld: {
-      "@context": "https://schema.org",
-      "@type": "ItemList",
-      name: "Best architecture firms in Springfield, Missouri",
-      itemListOrder: "https://schema.org/ItemListUnordered",
-      numberOfItems: 9,
-    },
-    content:
-      `<nav><a href="/d/">Directory</a> / <a href="/d/architects">Architects</a> / Springfield, Missouri</nav>` +
-      `<h1>Best architecture firms in Springfield, Missouri</h1>` +
-      `<p>Springfield offices have completed senior housing, hotels, a cardiology clinic, and a brewery restaurant in the city. Baron Design &amp; Associates finished The Preston, a senior residence, along with the Hilton Garden Inn and Towneplace Suites.</p>` +
-      `<ul>` +
-      ["Baron Design & Associates, LLC", "Arkifex Studios", "Buxton Kubik Dodd Design Collective", "Hood-Rich Architecture", "hdesigngroup", "Esterly, Schneider & Associates", "N·FORM Architecture", "Paragon Architecture", "BRP Architects"]
-        .map((name, index) => `<li><a href="/d/architects/${["baron-design-associates","arkifex-studios","bkd-design-collective","hood-rich","hdesigngroup","esterly-schneider","nform-architecture","paragon-architecture","brp-architects"][index]}">${esc(name)}</a></li>`).join("") +
-      `</ul>`,
-  }));
-  n++;
-  const springfieldProfiles = [
-    ["baron-design-associates", "Baron Design & Associates, LLC", "Springfield practice for senior housing, clinics, hotels, and offices, with architecture and interior design named on the project pages.", "3810 E. Sunshine St., Suite 101", "65809", "Missouri registered architect: Janet Rothberg White, no. 003658. Firm certificate of authority: Missouri Architectural Corporation no. 2003003845. Rita Baron, principal: Not verified."],
-    ["arkifex-studios", "Arkifex Studios", "Springfield studio for houses and commercial work, including a completed house in Nixa and a brewery restaurant in a former radio station.", "301 W Walnut St", "65806", "Missouri registered architect: Tyler D. Hellweg, no. 2015000181. Firm certificate of authority: Not verified."],
-    ["bkd-design-collective", "Buxton Kubik Dodd Design Collective", "Springfield practice combining architecture, engineering, and interior design, with a local clinic and hospitality work in the portfolio.", "3100 S National Ave. Suite 300", "65807", "Missouri registered architect: Jonathan Blake Dodd, no. 2004006188. Firm certificate of authority: Not verified."],
-    ["hood-rich", "Hood-Rich Architecture", "Springfield practice with healthcare renovations and hotel public-space work, including Centerstone Building A in Springfield.", "1722 S Luster Ave", "65804", "Missouri registered architect: Larry Keith Parke, no. 007546. Firm certificate of authority: Not verified."],
-    ["hdesigngroup", "hdesigngroup", "Springfield practice with a completed apartment community and a completed hotel in the city.", "5039 S National Ave", "65810", "Missouri registered architect: Robert Christopher Haik, no. 007461. Firm certificate of authority: Not verified."],
-    ["esterly-schneider", "Esterly, Schneider & Associates", "Springfield commercial practice founded in 1947, with nationwide O'Reilly work and a brewery credit in Battlefield.", "1736 East Sunshine, Suite 417", "65804", "Missouri registered architect: Timothy M. Guillot, no. 2016008137. Firm certificate of authority: Not verified."],
-    ["nform-architecture", "N·FORM Architecture", "Springfield studio on C-Street, with a house project beside the Sac River whose municipality is not stated.", "312 W Commercial St", "65803", "Missouri registered architect: Jennifer Lynn Wilson, no. 2001029971. Firm certificate of authority: Not verified."],
-    ["paragon-architecture", "Paragon Architecture", "Multi-office practice with a Springfield studio, and a local remodel of retail space into the Care to Learn offices.", "637 W College St", "65806", "Missouri registered architect: Brad E. Erwin, no. 2006012472. Firm certificate of authority: Not verified."],
-    ["brp-architects", "BRP Architects", "Springfield architecture, design, and planning practice. A 2025 article credits the firm with the design of Caesars Republic Scottsdale.", "138 Park Central Square Suite #101", "65806", "Missouri registered architect: Christopher Michael Swan, no. 2007005985. Firm certificate of authority: Not verified."],
-  ];
-  for (const [slug, name, description, street, postal, registration] of springfieldProfiles) {
-    const url = `${SITE_URL}/d/architects/${slug}`;
-    write(`/d/architects/${slug}`, renderPage(template, {
-      path: `/d/architects/${slug}`,
-      title: `${name} - Directory - Siana Architecture`,
-      description,
+  for (const city of loadCityGuides()) {
+    const shortlist = city.shortlist.map((slug) => cityFirm(city, slug)).filter(Boolean);
+    write(city.path, renderPage(template, {
+      path: city.path,
+      title: `${city.title} in ${city.edition} - Siana Architecture`,
+      description: city.summary,
       image: OG_DEFAULT,
       jsonld: {
         "@context": "https://schema.org",
-        "@graph": [
-          {
-            "@type": "BreadcrumbList",
-            itemListElement: [
-              { "@type": "ListItem", position: 1, name: "Directory", item: `${SITE_URL}/d/` },
-              { "@type": "ListItem", position: 2, name: "Architects", item: `${SITE_URL}/d/architects` },
-              { "@type": "ListItem", position: 3, name: "Springfield, Missouri", item: `${SITE_URL}/d/architects/springfield-missouri` },
-              { "@type": "ListItem", position: 4, name, item: url },
-            ],
-          },
-          {
-            "@type": "ProfessionalService",
-            name,
-            url,
-            address: {
-              "@type": "PostalAddress",
-              streetAddress: street,
-              addressLocality: "Springfield",
-              addressRegion: "MO",
-              postalCode: postal,
-              addressCountry: "US",
-            },
-          },
-        ],
+        "@type": "ItemList",
+        name: city.title,
+        itemListOrder: "https://schema.org/ItemListOrderAscending",
+        numberOfItems: shortlist.length,
       },
       content:
-        `<nav><a href="/d/">Directory</a> / <a href="/d/architects">Architects</a> / <a href="/d/architects/springfield-missouri">Springfield, Missouri</a> / ${esc(name)}</nav>` +
-        `<h1>${esc(name)}</h1><p>${esc(description)}</p>` +
-        `<p>${esc(registration)}</p><p>Checked 8 November 2026 in the Active Licensee Only search. <a href="https://mopro.mo.gov/license/s/license-search">Missouri licensee search</a>.</p>`,
+        `<nav><a href="/d/">Directory</a> / <a href="/d/architects">Architects</a> / ${esc(city.label)}</nav>` +
+        `<h1>${esc(city.title)}</h1>` +
+        `<p>${esc(city.summary)}</p>` +
+        `<h2>Shortlist</h2><ol>` +
+        shortlist.map((firm) => `<li><a href="/d/architects/${firm.slug}">${esc(firm.name)}</a></li>`).join("") +
+        `</ol>` +
+        `<h2>Categories</h2><ul>` +
+        city.categories.map((category) => `<li><a href="${category.path}">${esc(category.crumb)}</a>: ${esc(category.card)} ${category.firms.length} firms.</li>`).join("") +
+        `</ul>`,
     }));
     n++;
+    for (const category of city.categories) {
+      write(category.path, renderPage(template, {
+        path: category.path,
+        title: `${category.title} in ${city.edition} - Siana Architecture`,
+        description: category.summary,
+        image: OG_DEFAULT,
+        robots: category.indexable ? undefined : "noindex, follow",
+        jsonld: {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "BreadcrumbList",
+              itemListElement: [
+                { "@type": "ListItem", position: 1, name: "Directory", item: `${SITE_URL}/d/` },
+                { "@type": "ListItem", position: 2, name: "Architects", item: `${SITE_URL}/d/architects` },
+                { "@type": "ListItem", position: 3, name: city.label, item: `${SITE_URL}${city.path}` },
+                { "@type": "ListItem", position: 4, name: category.crumb, item: `${SITE_URL}${category.path}` },
+              ],
+            },
+            {
+              "@type": "ItemList",
+              name: category.title,
+              itemListOrder: "https://schema.org/ItemListOrderAscending",
+              numberOfItems: category.firms.length,
+            },
+          ],
+        },
+        content:
+          `<nav><a href="/d/">Directory</a> / <a href="/d/architects">Architects</a> / <a href="${city.path}">${esc(city.label)}</a> / ${esc(category.crumb)}</nav>` +
+          `<h1>${esc(category.title)}</h1>` +
+          `<p>${esc(category.summary)}</p>` +
+          `<p><a href="${city.path}">Back to ${esc(city.label)}</a></p>` +
+          `<ol>` +
+          category.firms.map((row) => {
+            const firm = cityFirm(city, row.slug);
+            return `<li><a href="/d/architects/${row.slug}">${esc(firm ? firm.name : row.slug)}</a>. ${esc(row.evidence)}</li>`;
+          }).join("") +
+          `</ol>` +
+          `<h2>Other categories</h2><ul>` +
+          city.categories.filter((item) => item.id !== category.id).map((item) => `<li><a href="${item.path}">${esc(item.crumb)}</a></li>`).join("") +
+          `</ul>`,
+      }));
+      n++;
+    }
+    for (const firm of city.firms) {
+      const url = `${SITE_URL}/d/architects/${firm.slug}`;
+      write(`/d/architects/${firm.slug}`, renderPage(template, {
+        path: `/d/architects/${firm.slug}`,
+        title: `${firm.name} - Directory - Siana Architecture`,
+        description: firm.summary,
+        image: OG_DEFAULT,
+        jsonld: {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "BreadcrumbList",
+              itemListElement: [
+                { "@type": "ListItem", position: 1, name: "Directory", item: `${SITE_URL}/d/` },
+                { "@type": "ListItem", position: 2, name: "Architects", item: `${SITE_URL}/d/architects` },
+                { "@type": "ListItem", position: 3, name: city.label, item: `${SITE_URL}${city.path}` },
+                { "@type": "ListItem", position: 4, name: firm.name, item: url },
+              ],
+            },
+            {
+              "@type": "ProfessionalService",
+              name: firm.name,
+              url,
+              address: {
+                "@type": "PostalAddress",
+                streetAddress: firm.office,
+                addressLocality: firm.locality || city.city,
+                addressRegion: "MO",
+                postalCode: firm.postalCode || "",
+                addressCountry: "US",
+              },
+            },
+          ],
+        },
+        content:
+          `<nav><a href="/d/">Directory</a> / <a href="/d/architects">Architects</a> / <a href="${city.path}">${esc(city.label)}</a> / ${esc(firm.name)}</nav>` +
+          `<h1>${esc(firm.name)}</h1><p>${esc(firm.summary)}</p>` +
+          `<p>${esc(firm.registration)}</p><p>Checked ${esc(firm.checked)}. <a href="${city.licenseSearchUrl}">${esc(city.licenseSearchLabel)}</a>.</p>`,
+      }));
+      n++;
+    }
   }
   write("/d/architects/herzog-de-meuron", renderPage(template, {
     path: "/d/architects/herzog-de-meuron",

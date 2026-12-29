@@ -27,6 +27,8 @@ const Directory = lazy(() => import("./pages/Directory.tsx"));
 const DirectoryCategory = lazy(() => import("./pages/DirectoryCategory.tsx"));
 const ArchitectProfile = lazy(() => import("./pages/ArchitectProfile.tsx"));
 const ArchitectPlace = lazy(() => import("./pages/ArchitectPlace.tsx"));
+const SpringfieldCategory = lazy(() => import("./pages/SpringfieldCategory.tsx"));
+const ArchitectSlug = lazy(() => import("./pages/ArchitectSlug.tsx"));
 const Resources = lazy(() => import("./pages/Resources.tsx"));
 const ForArchitects = lazy(() => import("./pages/ForArchitects.tsx"));
 const ForArchitectsTools = lazy(() => import("./pages/ForArchitectsTools.tsx"));
@@ -110,8 +112,8 @@ const App = () => (
             <Route path="/cities" element={<Cities />} />
             <Route path="/d" element={<Directory />} />
             <Route path="/d/" element={<Directory />} />
-            <Route path="/d/architects/springfield-missouri" element={<ArchitectPlace />} />
-            <Route path="/d/architects/:profileSlug" element={<ArchitectProfile />} />
+            <Route path="/d/architects/:city/:category" element={<SpringfieldCategory />} />
+            <Route path="/d/architects/:city" element={<ArchitectSlug />} />
             <Route path="/d/tools" element={<Navigate to="/for-architects/tools" replace />} />
             <Route path="/d/marketing-agency" element={<Navigate to="/for-architects/get-your-work-seen" replace />} />
             <Route path="/d/:slug" element={<DirectoryCategory />} />

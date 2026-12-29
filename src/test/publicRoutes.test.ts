@@ -30,13 +30,20 @@ describe("published routes", () => {
     expect(sitemap).toContain("https://sianaarchitecture.com/cities/berlin");
     expect(sitemap).toContain("https://sianaarchitecture.com/d/architects/herzog-de-meuron");
     expect(sitemap).toContain("https://sianaarchitecture.com/d/architects/springfield-missouri");
-    expect(prerender).toContain("write(`/d/architects/${slug}`");
-    for (const slug of ["baron-design-associates", "arkifex-studios", "bkd-design-collective", "hood-rich", "hdesigngroup", "esterly-schneider", "nform-architecture", "paragon-architecture", "brp-architects"]) {
+    expect(sitemap).toContain("https://sianaarchitecture.com/d/architects/springfield-missouri/residential");
+    expect(sitemap).toContain("https://sianaarchitecture.com/d/architects/springfield-missouri/commercial");
+    expect(sitemap).toContain("https://sianaarchitecture.com/d/architects/springfield-missouri/healthcare");
+    expect(sitemap).toContain("https://sianaarchitecture.com/d/architects/springfield-missouri/interior-design");
+    expect(sitemap).toContain("https://sianaarchitecture.com/d/architects/springfield-missouri/education-civic");
+    expect(prerender).toContain("write(`/d/architects/${firm.slug}`");
+    expect(prerender).toContain("category.path");
+    expect(seo).toContain("loadCityGuides()");
+    for (const slug of ["baron-design-associates", "dake-wells-architecture", "andrea-nesbitt-designs"]) {
       expect(sitemap).toContain(`https://sianaarchitecture.com/d/architects/${slug}`);
-      expect(prerender).toContain(`"${slug}"`);
     }
-    expect(prerender).toContain('title: "Best architecture firms in Springfield, Missouri in 2026 - Siana Architecture"');
-    expect(prerender).toContain("<h1>Best architecture firms in Springfield, Missouri</h1>");
+    expect(prerender).toContain("city.title");
+    expect(prerender).toContain("category.title");
+    expect(prerender).toContain('robots: category.indexable ? undefined : "noindex, follow"');
     expect(prerender).toContain("ProfessionalService");
     expect(prerender).toContain("BreadcrumbList");
     expect(sitemap).not.toContain("https://sianaarchitecture.com/journal/");

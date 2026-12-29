@@ -19,6 +19,7 @@ import { writeFileSync, readFileSync, existsSync, mkdirSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { dirname, resolve } from "node:path";
 import { CODE_REPORTS } from "../src/lib/codeReports.mjs";
+import { loadCityGuides } from "./architectCities.mjs";
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const PUBLIC = resolve(ROOT, "public");
@@ -90,18 +91,11 @@ function buildSitemap({ cities, projects, journal, resources }) {
     urlEntry("/for-architects/resources", TODAY, "weekly", "0.6"),
     urlEntry("/for-architects/get-your-work-seen", TODAY, "monthly", "0.4"),
     urlEntry("/d/architects/herzog-de-meuron", TODAY, "monthly", "0.5"),
-    urlEntry("/d/architects/springfield-missouri", TODAY, "monthly", "0.5"),
-    ...[
-      "baron-design-associates",
-      "arkifex-studios",
-      "bkd-design-collective",
-      "hood-rich",
-      "hdesigngroup",
-      "esterly-schneider",
-      "nform-architecture",
-      "paragon-architecture",
-      "brp-architects",
-    ].map((slug) => urlEntry(`/d/architects/${slug}`, TODAY, "monthly", "0.5")),
+    ...loadCityGuides().flatMap((city) => [
+      urlEntry(city.path, TODAY, "monthly", "0.5"),
+      ...city.categories.filter((category) => category.indexable).map((category) => urlEntry(category.path, TODAY, "monthly", "0.5")),
+      ...city.firms.map((firm) => urlEntry(`/d/architects/${firm.slug}`, TODAY, "monthly", "0.5")),
+    ]),
     ...cities.map((c) => urlEntry(`/cities/${c.slug}`, dateOnly(c.updated_at), "monthly", "0.8")),
     ...projects.map((p) => urlEntry(`/projects/${p.slug}`, dateOnly(p.updated_at), "monthly", "0.7")),
     ...postsForSitemap(journal, resources).map((p) => urlEntry(`/practice/${p.slug}`, dateOnly(p.updated_at), "monthly", "0.7")),
@@ -166,16 +160,12 @@ function buildLlms({ cities, projects, journal, resources }) {
     `- [Resources](${SITE_URL}/for-architects/resources): Competitions, grants, and a project template.\n` +
     `- [Architects](${SITE_URL}/d/architects): Credits on published buildings.\n` +
     `- [Herzog & de Meuron](${SITE_URL}/d/architects/herzog-de-meuron): Practice profile.\n` +
-    `- [Springfield, Missouri](${SITE_URL}/d/architects/springfield-missouri): Practices with a Springfield office.\n` +
-    `- [Baron Design & Associates, LLC](${SITE_URL}/d/architects/baron-design-associates): Springfield office profile.\n` +
-    `- [Arkifex Studios](${SITE_URL}/d/architects/arkifex-studios): Springfield office profile.\n` +
-    `- [Buxton Kubik Dodd Design Collective](${SITE_URL}/d/architects/bkd-design-collective): Springfield office profile.\n` +
-    `- [Hood-Rich Architecture](${SITE_URL}/d/architects/hood-rich): Springfield office profile.\n` +
-    `- [hdesigngroup](${SITE_URL}/d/architects/hdesigngroup): Springfield office profile.\n` +
-    `- [Esterly, Schneider & Associates](${SITE_URL}/d/architects/esterly-schneider): Springfield office profile.\n` +
-    `- [N·FORM Architecture](${SITE_URL}/d/architects/nform-architecture): Springfield office profile.\n` +
-    `- [Paragon Architecture](${SITE_URL}/d/architects/paragon-architecture): Springfield office profile.\n` +
-    `- [BRP Architects](${SITE_URL}/d/architects/brp-architects): Springfield office profile.\n\n` +
+    loadCityGuides().flatMap((city) => [
+      `- [${city.label}](${SITE_URL}${city.path}): ${city.title}, with a shortlist and category guides.\n`,
+      ...city.categories.filter((category) => category.indexable).map((category) => `- [${category.title}](${SITE_URL}${category.path}): ${category.card}\n`),
+      ...city.firms.map((firm) => `- [${firm.name}](${SITE_URL}/d/architects/${firm.slug}): ${city.label} profile.\n`),
+    ]).join("") +
+    `\n` +
     `## Optional\n` +
     `- [XML sitemap](${SITE_URL}/sitemap.xml): Full list of indexable URLs.\n`
   );

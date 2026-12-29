@@ -122,6 +122,24 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://sianaarchitecture.com/d/architects/springfield-missouri/residential</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://sianaarchitecture.com/d/architects/springfield-missouri/commercial</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://sianaarchitecture.com/d/architects/springfield-missouri/healthcare</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://sianaarchitecture.com/d/architects/baron-design-associates</loc>
     <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>

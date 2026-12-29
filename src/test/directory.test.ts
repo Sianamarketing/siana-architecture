@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { SPRINGFIELD_PLACE } from "@/data/architectPlaces";
+import { SPRINGFIELD_CATEGORIES, SPRINGFIELD_PLACE, categoryIsIndexable } from "@/data/architectPlaces";
 import { profileBySlug, profileForCredit, profileStructuredData } from "@/data/architectProfiles";
 import { SPRINGFIELD_PROFILES } from "@/data/springfieldProfiles";
 import { architectEntries, filterDirectoryEntries, readMinutes, usableDirectoryImage } from "@/lib/directory";
@@ -77,11 +77,28 @@ describe("directory", () => {
   });
 
   it("keeps the Springfield heading and puts 2026 only in the document title", () => {
-    expect(SPRINGFIELD_PLACE.title).toBe("Best architecture firms in Springfield, Missouri");
+    expect(SPRINGFIELD_PLACE.title).toBe("Best architects in Springfield, Missouri");
     expect(SPRINGFIELD_PLACE.edition).toBe("2026");
     expect(`${SPRINGFIELD_PLACE.title} in ${SPRINGFIELD_PLACE.edition} - Siana Architecture`).toBe(
-      "Best architecture firms in Springfield, Missouri in 2026 - Siana Architecture",
+      "Best architects in Springfield, Missouri in 2026 - Siana Architecture",
     );
+  });
+
+  it("indexes a Springfield category only when three firms have evidence", () => {
+    const counts = Object.fromEntries(SPRINGFIELD_CATEGORIES.map((category) => [category.id, category.firms.length]));
+    expect(counts).toEqual({
+      residential: 4,
+      commercial: 8,
+      "interior-design": 2,
+      healthcare: 4,
+      "education-civic": 2,
+    });
+    expect(SPRINGFIELD_CATEGORIES.filter(categoryIsIndexable).map((category) => category.id)).toEqual([
+      "residential",
+      "commercial",
+      "healthcare",
+    ]);
+    expect(SPRINGFIELD_CATEGORIES.every((category) => !category.title.includes("\u2014") && !category.summary.includes("\u2014"))).toBe(true);
   });
 
   it("counts reading time only from real copy", () => {

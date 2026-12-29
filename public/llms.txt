@@ -87,7 +87,10 @@ Siana documents notable architecture across global cities and writes about it wi
 - [Resources](https://sianaarchitecture.com/for-architects/resources): Competitions, grants, and a project template.
 - [Architects](https://sianaarchitecture.com/d/architects): Credits on published buildings.
 - [Herzog & de Meuron](https://sianaarchitecture.com/d/architects/herzog-de-meuron): Practice profile.
-- [Springfield, Missouri](https://sianaarchitecture.com/d/architects/springfield-missouri): Practices with a Springfield office.
+- [Springfield, Missouri](https://sianaarchitecture.com/d/architects/springfield-missouri): Best architects in Springfield, Missouri, with a shortlist and category guides.
+- [Residential architects in Springfield](https://sianaarchitecture.com/d/architects/springfield-missouri/residential): Houses, apartments, and senior housing.
+- [Commercial architects in Springfield](https://sianaarchitecture.com/d/architects/springfield-missouri/commercial): Hotels, clinics, offices, restaurants, and remodels.
+- [Healthcare architects in Springfield](https://sianaarchitecture.com/d/architects/springfield-missouri/healthcare): Clinics and healthcare buildings.
 - [Baron Design & Associates, LLC](https://sianaarchitecture.com/d/architects/baron-design-associates): Springfield office profile.
 - [Arkifex Studios](https://sianaarchitecture.com/d/architects/arkifex-studios): Springfield office profile.
 - [Buxton Kubik Dodd Design Collective](https://sianaarchitecture.com/d/architects/bkd-design-collective): Springfield office profile.

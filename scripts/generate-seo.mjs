@@ -91,6 +91,9 @@ function buildSitemap({ cities, projects, journal, resources }) {
     urlEntry("/for-architects/get-your-work-seen", TODAY, "monthly", "0.4"),
     urlEntry("/d/architects/herzog-de-meuron", TODAY, "monthly", "0.5"),
     urlEntry("/d/architects/springfield-missouri", TODAY, "monthly", "0.5"),
+    urlEntry("/d/architects/springfield-missouri/residential", TODAY, "monthly", "0.5"),
+    urlEntry("/d/architects/springfield-missouri/commercial", TODAY, "monthly", "0.5"),
+    urlEntry("/d/architects/springfield-missouri/healthcare", TODAY, "monthly", "0.5"),
     ...[
       "baron-design-associates",
       "arkifex-studios",
@@ -166,7 +169,10 @@ function buildLlms({ cities, projects, journal, resources }) {
     `- [Resources](${SITE_URL}/for-architects/resources): Competitions, grants, and a project template.\n` +
     `- [Architects](${SITE_URL}/d/architects): Credits on published buildings.\n` +
     `- [Herzog & de Meuron](${SITE_URL}/d/architects/herzog-de-meuron): Practice profile.\n` +
-    `- [Springfield, Missouri](${SITE_URL}/d/architects/springfield-missouri): Practices with a Springfield office.\n` +
+    `- [Springfield, Missouri](${SITE_URL}/d/architects/springfield-missouri): Best architects in Springfield, Missouri, with a shortlist and category guides.\n` +
+    `- [Residential architects in Springfield](${SITE_URL}/d/architects/springfield-missouri/residential): Houses, apartments, and senior housing.\n` +
+    `- [Commercial architects in Springfield](${SITE_URL}/d/architects/springfield-missouri/commercial): Hotels, clinics, offices, restaurants, and remodels.\n` +
+    `- [Healthcare architects in Springfield](${SITE_URL}/d/architects/springfield-missouri/healthcare): Clinics and healthcare buildings.\n` +
     `- [Baron Design & Associates, LLC](${SITE_URL}/d/architects/baron-design-associates): Springfield office profile.\n` +
     `- [Arkifex Studios](${SITE_URL}/d/architects/arkifex-studios): Springfield office profile.\n` +
     `- [Buxton Kubik Dodd Design Collective](${SITE_URL}/d/architects/bkd-design-collective): Springfield office profile.\n` +

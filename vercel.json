@@ -17,6 +17,7 @@
     { "source": "/directory/", "destination": "/d/", "permanent": true },
     { "source": "/d", "destination": "/d/", "permanent": true },
     { "source": "/d/:slug/", "destination": "/d/:slug", "permanent": true },
+    { "source": "/d/architects/springfield-missouri/:category/", "destination": "/d/architects/springfield-missouri/:category", "permanent": true },
     { "source": "/journal", "destination": "/practice", "permanent": true },
     { "source": "/journal/", "destination": "/practice", "permanent": true },
     { "source": "/journal/:slug", "destination": "/practice/:slug", "permanent": true },
@@ -28,6 +29,7 @@
     { "source": "/cities/:slug", "destination": "/api/not-found" },
     { "source": "/practice/:slug", "destination": "/api/not-found" },
     { "source": "/projects/:slug", "destination": "/api/not-found" },
+    { "source": "/d/architects/springfield-missouri/:category", "destination": "/api/not-found" },
     { "source": "/d/architects/:profile", "destination": "/api/not-found" },
     { "source": "/d/:slug", "destination": "/api/not-found" },
     { "source": "/((?!api/).*)", "destination": "/index.html" }

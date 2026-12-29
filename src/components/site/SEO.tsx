@@ -6,13 +6,15 @@ interface SEOProps {
   image?: string | null;
   canonical?: string | null;
   type?: "website" | "article";
+  robots?: string | null;
 }
 
-export default function SEO({ title, description, image, canonical, type = "website" }: SEOProps) {
+export default function SEO({ title, description, image, canonical, type = "website", robots }: SEOProps) {
   const url = canonical || (typeof window !== "undefined" ? window.location.href : "");
   return (
     <Helmet>
       <title>{title}</title>
+      {robots && <meta name="robots" content={robots} />}
       {description && <meta name="description" content={description} />}
       <link rel="canonical" href={url} />
       <meta property="og:type" content={type} />

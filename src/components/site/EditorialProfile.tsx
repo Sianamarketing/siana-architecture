@@ -3,6 +3,7 @@ import { Helmet } from "react-helmet-async";
 import SiteLayout from "@/components/site/SiteLayout";
 import SEO from "@/components/site/SEO";
 import { EditorialProjectList } from "@/components/site/EditorialGuide";
+import { editorialProjects } from "@/data/architectCities";
 import { profileStructuredData, type ArchitectProfile } from "@/data/architectProfiles";
 
 export default function EditorialProfile({ profile }: { profile: ArchitectProfile }) {
@@ -67,15 +68,15 @@ export default function EditorialProfile({ profile }: { profile: ArchitectProfil
           <section className="mt-12" aria-labelledby="projects-heading">
             <h2 id="projects-heading" className="text-ink" style={{ fontWeight: 400, fontSize: "clamp(1.7rem, 3vw, 2.3rem)" }}>Projects</h2>
             <p className="mt-3 max-w-2xl font-body text-ink-soft text-[15px]">
-              Named completed healthcare projects. A photograph appears only when a free license for that project was checked.
+              Named completed projects. A photograph appears only when a free license for that project was checked.
             </p>
-            <EditorialProjectList projects={editorial.projects} />
+            <EditorialProjectList projects={editorialProjects(editorial)} />
           </section>
 
           <details className="mt-14 border border-ink/15 px-4 py-3">
             <summary className="cursor-pointer font-body text-ink text-[16px] min-h-11">Sources</summary>
             <p className="mt-3 font-body text-ink-soft text-[15px] leading-relaxed">
-              Checked {profile.checked}. Firm statements come from the practice site or an independent source linked below. Registration was not rechecked.
+              Checked {profile.checked}. Statements come from that homepage or an independent source linked below. Registration was not rechecked.
             </p>
             <ul className="mt-4 space-y-2">
               {profile.sources.map((source) => (
@@ -90,7 +91,7 @@ export default function EditorialProfile({ profile }: { profile: ArchitectProfil
 
           <p className="mt-10">
             <a href={profile.website} className="font-body text-ink text-[15px] underline underline-offset-4" target="_blank" rel="noopener noreferrer">
-              Practice website, external
+              Open homepage, external
             </a>
           </p>
         </div>

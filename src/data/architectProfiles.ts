@@ -117,6 +117,21 @@ export interface ArchitectProfile {
         sourceUrl: string;
       } | null;
     }[];
+    projectsByCategory?: Record<string, {
+      name: string;
+      location: string;
+      year: string;
+      summary: string;
+      sourceUrl: string;
+      image?: {
+        src: string;
+        alt: string;
+        author: string;
+        license: string;
+        licenseUrl: string;
+        sourceUrl: string;
+      } | null;
+    }[]>;
   };
 }
 

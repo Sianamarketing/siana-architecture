@@ -88,10 +88,10 @@ describe("directory", () => {
     const counts = Object.fromEntries(SPRINGFIELD_CATEGORIES.map((category) => [category.id, category.firms.length]));
     expect(counts).toEqual({
       residential: 10,
-      commercial: 10,
-      "interior-design": 10,
-      healthcare: 10,
-      "education-civic": 10,
+      commercial: 14,
+      "interior-design": 12,
+      healthcare: 13,
+      "education-civic": 11,
     });
     expect(SPRINGFIELD_CATEGORIES.filter(categoryIsIndexable).map((category) => category.id)).toEqual([
       "residential",

@@ -168,7 +168,11 @@ describe("directory page", () => {
     expect(screen.getByRole("link", { name: /Interior design/ })).toHaveAttribute("href", "/d/architects/springfield-missouri/interior-design");
     expect(screen.getByRole("link", { name: /Healthcare/ })).toHaveAttribute("href", "/d/architects/springfield-missouri/healthcare");
     expect(screen.getByRole("link", { name: /Education and civic/ })).toHaveAttribute("href", "/d/architects/springfield-missouri/education-civic");
-    expect(screen.getAllByText("10 firms")).toHaveLength(5);
+    expect(screen.getByText("10 firms")).toBeInTheDocument();
+    expect(screen.getByText("14 firms")).toBeInTheDocument();
+    expect(screen.getByText("12 firms")).toBeInTheDocument();
+    expect(screen.getByText("13 firms")).toBeInTheDocument();
+    expect(screen.getByText("11 firms")).toBeInTheDocument();
     expect(screen.queryByRole("heading", { name: "Homes and residential buildings" })).not.toBeInTheDocument();
     expect(screen.queryByRole("heading", { name: "Commercial and public-facing projects" })).not.toBeInTheDocument();
     expect(screen.queryByRole("heading", { name: "Practice types and specialist briefs" })).not.toBeInTheDocument();
@@ -183,17 +187,13 @@ describe("directory page", () => {
     expect(await screen.findByRole("heading", { name: "Best residential architects in Springfield, Missouri" })).toBeInTheDocument();
     expect(screen.getByRole("link", { name: "Springfield, Missouri" })).toHaveAttribute("href", "/d/architects/springfield-missouri");
     expect(screen.getByRole("link", { name: "Back to Springfield, Missouri" })).toHaveAttribute("href", "/d/architects/springfield-missouri");
-    const table = screen.getByRole("table");
-    const names = within(table).getAllByRole("rowheader").map((cell) => cell.textContent?.replace(/\s+/g, " ").trim());
-    expect(names.slice(0, 4)).toEqual([
-      "Baron Design & Associates, LLC",
-      "Arkifex Studios",
-      "hdesigngroup",
-      "N·FORM Architecture",
-    ]);
-    expect(names).toHaveLength(10);
-    expect(names).toContain("Burkholder Architecture");
-    expect(within(table).getByText("The Preston, senior independent living in Springfield.")).toBeInTheDocument();
+    expect(screen.queryByRole("table")).not.toBeInTheDocument();
+    expect(screen.getByText("How this list was checked")).toBeInTheDocument();
+    expect(screen.getAllByRole("link", { name: "View profile" }).length).toBeGreaterThanOrEqual(10);
+    expect(screen.getByRole("heading", { name: "Arkifex Studios" })).toBeInTheDocument();
+    expect(screen.getByRole("heading", { name: "Baron Design & Associates, LLC" })).toBeInTheDocument();
+    expect(screen.getByText(/Baron Design & Associates, LLC completed The Preston/)).toBeInTheDocument();
+    expect(screen.queryByText("Burkholder Architecture")).not.toBeInTheDocument();
     expect(screen.getByRole("link", { name: /Commercial/ })).toHaveAttribute("href", "/d/architects/springfield-missouri/commercial");
     expect(screen.queryByRole("link", { name: /^Residential/ })).not.toBeInTheDocument();
     await waitFor(() => {
@@ -205,8 +205,10 @@ describe("directory page", () => {
   it("indexes the Springfield interior design category once it has ten firms", async () => {
     renderAt("/d/architects/springfield-missouri/interior-design");
     expect(await screen.findByRole("heading", { name: "Best interior designers in Springfield, Missouri" })).toBeInTheDocument();
-    expect(screen.getAllByText("Interior design at Moxy Springfield Downtown.").length).toBeGreaterThan(0);
+    expect(screen.getAllByText(/Moxy Springfield Downtown/).length).toBeGreaterThan(0);
     expect(screen.getAllByText("Andrea Nesbitt Designs").length).toBeGreaterThan(0);
+    expect(screen.queryByRole("table")).not.toBeInTheDocument();
+    expect(screen.getAllByRole("link", { name: "View profile" }).length).toBeGreaterThanOrEqual(10);
     await waitFor(() => {
       expect(document.querySelector('meta[name="robots"][content="noindex, follow"]')).toBeNull();
     });
@@ -351,6 +353,24 @@ describe("directory page", () => {
       ["/d/architects/phoenix-arizona/residential", "Best residential architects in Phoenix, Arizona", 10],
       ["/d/architects/tucson-arizona/commercial", "Best commercial architects in Tucson, Arizona", 10],
       ["/d/architects/palm-beach-florida/education-civic", "Best education and civic architects in Palm Beach, Florida", 10],
+    ] as const) {
+      const view = renderAt(path);
+      expect(await screen.findByRole("heading", { name: heading })).toBeInTheDocument();
+      expect(screen.getByText("How this list was checked")).toBeInTheDocument();
+      expect(screen.getAllByRole("link", { name: "View profile" }).length).toBeGreaterThanOrEqual(minProfiles);
+      expect(screen.queryByRole("table")).not.toBeInTheDocument();
+      expect(document.body.textContent).not.toMatch(/\u2014/);
+      expect(document.body.textContent).not.toMatch(/\b(the practice|the firm|the studio)\b/i);
+      view.unmount();
+    }
+  });
+
+  it("opens New Orleans, Charleston, Savannah, and Springfield category pages as editorial cards", async () => {
+    for (const [path, heading, minProfiles] of [
+      ["/d/architects/new-orleans-louisiana/healthcare", "Best healthcare architects in New Orleans, Louisiana", 10],
+      ["/d/architects/charleston-south-carolina/residential", "Best residential architects in Charleston, South Carolina", 10],
+      ["/d/architects/savannah-georgia/healthcare", "Best healthcare architects in Savannah, Georgia", 6],
+      ["/d/architects/springfield-missouri/education-civic", "Best education and civic architects in Springfield, Missouri", 10],
     ] as const) {
       const view = renderAt(path);
       expect(await screen.findByRole("heading", { name: heading })).toBeInTheDocument();

@@ -324,8 +324,25 @@ Siana documents notable architecture across global cities and writes about it wi
 - [Bello Garris Architects](https://sianaarchitecture.com/d/architects/bello-garris-architects): Charleston, South Carolina profile.
 - [Caplea Coe Architects](https://sianaarchitecture.com/d/architects/caplea-coe-architects): Charleston, South Carolina profile.
 - [Goff D'Antonio Associates](https://sianaarchitecture.com/d/architects/goff-dantonio-associates): Charleston, South Carolina profile.
-- [GreenbergFarrow](https://sianaarchitecture.com/d/architects/greenbergfarrow-charleston): Charleston, South Carolina profile.
 - [Kevan Hoertdoerfer Architects](https://sianaarchitecture.com/d/architects/kevan-hoertdoerfer-architects): Charleston, South Carolina profile.
+- [b Studio Architecture](https://sianaarchitecture.com/d/architects/b-studio-architecture): Charleston, South Carolina profile.
+- [Anderson Studio of Architecture and Design](https://sianaarchitecture.com/d/architects/anderson-studio): Charleston, South Carolina profile.
+- [Glenn Keyes Architects](https://sianaarchitecture.com/d/architects/glenn-keyes-architects): Charleston, South Carolina profile.
+- [Simons Young + Associates](https://sianaarchitecture.com/d/architects/simons-young-associates): Charleston, South Carolina profile.
+- [GBA Architecture](https://sianaarchitecture.com/d/architects/gba-architecture): Charleston, South Carolina profile.
+- [Lauren Sanchez Design](https://sianaarchitecture.com/d/architects/lauren-sanchez-design): Charleston, South Carolina profile.
+- [Claudia Leonard Interiors](https://sianaarchitecture.com/d/architects/claudia-leonard-interiors): Charleston, South Carolina profile.
+- [Cortney Bishop Design](https://sianaarchitecture.com/d/architects/cortney-bishop-design): Charleston, South Carolina profile.
+- [Haute Design](https://sianaarchitecture.com/d/architects/haute-design): Charleston, South Carolina profile.
+- [Michael Mitchell](https://sianaarchitecture.com/d/architects/michael-mitchell): Charleston, South Carolina profile.
+- [Provenance Lee Interiors](https://sianaarchitecture.com/d/architects/provenance-lee-interiors): Charleston, South Carolina profile.
+- [PWD Studio](https://sianaarchitecture.com/d/architects/pwd-studio): Charleston, South Carolina profile.
+- [CHD Interiors](https://sianaarchitecture.com/d/architects/chd-interiors): Charleston, South Carolina profile.
+- [GreenbergFarrow](https://sianaarchitecture.com/d/architects/greenbergfarrow-charleston): Charleston, South Carolina profile.
+- [Coast Architects](https://sianaarchitecture.com/d/architects/coast-architects): Charleston, South Carolina profile.
+- [Novus Architects](https://sianaarchitecture.com/d/architects/novus-architects): Charleston, South Carolina profile.
+- [Little Diversified Architectural Consulting](https://sianaarchitecture.com/d/architects/little-charleston): Charleston, South Carolina profile.
+- [Moseley Architects](https://sianaarchitecture.com/d/architects/moseley-architects-charleston): Charleston, South Carolina profile.
 - [Chicago, Illinois](https://sianaarchitecture.com/d/architects/chicago-illinois): Best architects in Chicago, Illinois, with a shortlist and category guides.
 - [Best residential architects in Chicago, Illinois](https://sianaarchitecture.com/d/architects/chicago-illinois/residential): Houses, apartments, and residential buildings.
 - [Best commercial architects in Chicago, Illinois](https://sianaarchitecture.com/d/architects/chicago-illinois/commercial): Offices, hotels, shops, and workplace buildings.
@@ -573,16 +590,28 @@ Siana documents notable architecture across global cities and writes about it wi
 - [Best education and civic architects in New Orleans, Louisiana](https://sianaarchitecture.com/d/architects/new-orleans-louisiana/education-civic): Schools, universities, libraries, and public buildings.
 - [EskewDumezRipple](https://sianaarchitecture.com/d/architects/eskewdumezripple): New Orleans, Louisiana profile.
 - [Trapolin-Peer Architects](https://sianaarchitecture.com/d/architects/trapolin-peer-architects): New Orleans, Louisiana profile.
-- [Manning Architects](https://sianaarchitecture.com/d/architects/manning-architects): New Orleans, Louisiana profile.
-- [Mathes Brierre Architects](https://sianaarchitecture.com/d/architects/mathes-brierre-architects): New Orleans, Louisiana profile.
-- [Sizeler Thompson Brown Architects](https://sianaarchitecture.com/d/architects/sizeler-thompson-brown-architects): New Orleans, Louisiana profile.
-- [Concordia](https://sianaarchitecture.com/d/architects/concordia-new-orleans): New Orleans, Louisiana profile.
-- [Office of Jonathan Tate (OJT)](https://sianaarchitecture.com/d/architects/office-of-jonathan-tate): New Orleans, Louisiana profile.
+- [Office of Jonathan Tate](https://sianaarchitecture.com/d/architects/office-of-jonathan-tate): New Orleans, Louisiana profile.
 - [NANO LLC](https://sianaarchitecture.com/d/architects/nano-llc): New Orleans, Louisiana profile.
 - [Farouki Farouki](https://sianaarchitecture.com/d/architects/farouki-farouki): New Orleans, Louisiana profile.
-- [Studio West](https://sianaarchitecture.com/d/architects/studio-west-new-orleans): New Orleans, Louisiana profile.
-- [Campo Architecture & Interior Design](https://sianaarchitecture.com/d/architects/campo-architecture-new-orleans): New Orleans, Louisiana profile.
-- [Studio BKA Architecture & Interiors](https://sianaarchitecture.com/d/architects/studio-bka): New Orleans, Louisiana profile.
+- [Studio BKA Architecture and Interiors](https://sianaarchitecture.com/d/architects/studio-bka): New Orleans, Louisiana profile.
+- [practis](https://sianaarchitecture.com/d/architects/practis): New Orleans, Louisiana profile.
+- [Waggonner and Ball](https://sianaarchitecture.com/d/architects/waggonner-and-ball): New Orleans, Louisiana profile.
+- [M2 Studio](https://sianaarchitecture.com/d/architects/m2-studio): New Orleans, Louisiana profile.
+- [Studio West](https://sianaarchitecture.com/d/architects/studio-west): New Orleans, Louisiana profile.
+- [Williams Architects](https://sianaarchitecture.com/d/architects/williams-architects): New Orleans, Louisiana profile.
+- [VergesRome Architects](https://sianaarchitecture.com/d/architects/vergesrome-architects): New Orleans, Louisiana profile.
+- [Perez](https://sianaarchitecture.com/d/architects/perez-apc): New Orleans, Louisiana profile.
+- [AQ Studios](https://sianaarchitecture.com/d/architects/aq-studios): New Orleans, Louisiana profile.
+- [Mathes Brierre Architects](https://sianaarchitecture.com/d/architects/mathes-brierre-architects): New Orleans, Louisiana profile.
+- [Campo Architecture and Interior Design](https://sianaarchitecture.com/d/architects/campo-architecture): New Orleans, Louisiana profile.
+- [Manning Architects](https://sianaarchitecture.com/d/architects/manning-architects): New Orleans, Louisiana profile.
+- [Sizeler Thompson Brown Architects](https://sianaarchitecture.com/d/architects/sizeler-thompson-brown-architects): New Orleans, Louisiana profile.
+- [Concordia](https://sianaarchitecture.com/d/architects/concordia): New Orleans, Louisiana profile.
+- [Trahan Architects](https://sianaarchitecture.com/d/architects/trahan-architects): New Orleans, Louisiana profile.
+- [Kennedy Kraft Architects](https://sianaarchitecture.com/d/architects/kennedy-kraft-architects): New Orleans, Louisiana profile.
+- [Holly and Smith Architects](https://sianaarchitecture.com/d/architects/holly-and-smith-architects): New Orleans, Louisiana profile.
+- [Grace Design Studios](https://sianaarchitecture.com/d/architects/grace-design-studios): New Orleans, Louisiana profile.
+- [Cushing Terrell](https://sianaarchitecture.com/d/architects/cushing-terrell): New Orleans, Louisiana profile.
 - [New York, New York](https://sianaarchitecture.com/d/architects/new-york-new-york): Best architects in New York, New York, with a shortlist and category guides.
 - [Best residential architects in New York, New York](https://sianaarchitecture.com/d/architects/new-york-new-york/residential): Houses, apartments, and residential buildings.
 - [Best commercial architects in New York, New York](https://sianaarchitecture.com/d/architects/new-york-new-york/commercial): Offices, hotels, shops, and workplace buildings.
@@ -891,14 +920,27 @@ Siana documents notable architecture across global cities and writes about it wi
 - [Best residential architects in Savannah, Georgia](https://sianaarchitecture.com/d/architects/savannah-georgia/residential): Houses, apartments, and residential buildings.
 - [Best commercial architects in Savannah, Georgia](https://sianaarchitecture.com/d/architects/savannah-georgia/commercial): Offices, hotels, shops, and workplace buildings.
 - [Best interior designers in Savannah, Georgia](https://sianaarchitecture.com/d/architects/savannah-georgia/interior-design): Practices with a named completed interior project.
+- [Best healthcare architects in Savannah, Georgia](https://sianaarchitecture.com/d/architects/savannah-georgia/healthcare): Clinics, hospitals, and healthcare buildings.
 - [Best education and civic architects in Savannah, Georgia](https://sianaarchitecture.com/d/architects/savannah-georgia/education-civic): Schools, universities, libraries, and public buildings.
-- [LS3P](https://sianaarchitecture.com/d/architects/ls3p-savannah): Savannah, Georgia profile.
-- [Cogdell & Mendrala Architects](https://sianaarchitecture.com/d/architects/cogdell-mendrala-architects): Savannah, Georgia profile.
-- [Greenline Architecture](https://sianaarchitecture.com/d/architects/greenline-architecture): Savannah, Georgia profile.
-- [Gunn Meyerhoff Shay Architects (GMSHAY)](https://sianaarchitecture.com/d/architects/gunn-meyerhoff-shay-architects): Savannah, Georgia profile.
+- [Homeline Architecture](https://sianaarchitecture.com/d/architects/homeline-architecture): Savannah, Georgia profile.
 - [Felder & Associates](https://sianaarchitecture.com/d/architects/felder-and-associates): Savannah, Georgia profile.
 - [Hansen Architects](https://sianaarchitecture.com/d/architects/hansen-architects): Savannah, Georgia profile.
 - [Lynch Associates Architects](https://sianaarchitecture.com/d/architects/lynch-associates-architects): Savannah, Georgia profile.
+- [Gunn Meyerhoff Shay Architects](https://sianaarchitecture.com/d/architects/gunn-meyerhoff-shay-architects): Savannah, Georgia profile.
+- [SHAH Architecture & Interiors](https://sianaarchitecture.com/d/architects/shah-architecture-interiors): Savannah, Georgia profile.
+- [Rose Architects](https://sianaarchitecture.com/d/architects/rose-architects): Savannah, Georgia profile.
+- [Barnard Architects](https://sianaarchitecture.com/d/architects/barnard-architects): Savannah, Georgia profile.
+- [Greenline Architecture](https://sianaarchitecture.com/d/architects/greenline-architecture): Savannah, Georgia profile.
+- [Cogdell & Mendrala Architects](https://sianaarchitecture.com/d/architects/cogdell-mendrala-architects): Savannah, Georgia profile.
+- [Hussey Gay Bell](https://sianaarchitecture.com/d/architects/hussey-gay-bell): Savannah, Georgia profile.
+- [Lily Brown Interiors](https://sianaarchitecture.com/d/architects/lily-brown-interiors): Savannah, Georgia profile.
+- [Asher + Rye Studio](https://sianaarchitecture.com/d/architects/asher-and-rye-studio): Savannah, Georgia profile.
+- [Kaitlyn Koehn Interiors](https://sianaarchitecture.com/d/architects/kaitlyn-koehn-interiors): Savannah, Georgia profile.
+- [LS3P](https://sianaarchitecture.com/d/architects/ls3p-savannah): Savannah, Georgia profile.
+- [CDH Partners](https://sianaarchitecture.com/d/architects/cdh-partners-savannah): Savannah, Georgia profile.
+- [Goodwyn Mills Cawood](https://sianaarchitecture.com/d/architects/goodwyn-mills-cawood-savannah): Savannah, Georgia profile.
+- [CROFT & Associates](https://sianaarchitecture.com/d/architects/croft-savannah): Savannah, Georgia profile.
+- [Pond](https://sianaarchitecture.com/d/architects/pond-savannah): Savannah, Georgia profile.
 - [Seattle, Washington](https://sianaarchitecture.com/d/architects/seattle-washington): Best architects in Seattle, Washington, with a shortlist and category guides.
 - [Best residential architects in Seattle, Washington](https://sianaarchitecture.com/d/architects/seattle-washington/residential): Houses, apartments, and residential buildings.
 - [Best commercial architects in Seattle, Washington](https://sianaarchitecture.com/d/architects/seattle-washington/commercial): Offices, hotels, shops, and workplace buildings.
@@ -937,10 +979,10 @@ Siana documents notable architecture across global cities and writes about it wi
 - [Miller Hayashi Architects](https://sianaarchitecture.com/d/architects/miller-hayashi-architects): Seattle, Washington profile.
 - [Springfield, Missouri](https://sianaarchitecture.com/d/architects/springfield-missouri): Best architects in Springfield, Missouri, with a shortlist and category guides.
 - [Best residential architects in Springfield, Missouri](https://sianaarchitecture.com/d/architects/springfield-missouri/residential): Houses, apartments, and senior housing.
-- [Best commercial architects in Springfield, Missouri](https://sianaarchitecture.com/d/architects/springfield-missouri/commercial): Hotels, clinics, offices, restaurants, and remodels.
+- [Best commercial architects in Springfield, Missouri](https://sianaarchitecture.com/d/architects/springfield-missouri/commercial): Hotels, offices, restaurants, and remodels.
 - [Best interior designers in Springfield, Missouri](https://sianaarchitecture.com/d/architects/springfield-missouri/interior-design): Practices with a named completed interior project.
 - [Best healthcare architects in Springfield, Missouri](https://sianaarchitecture.com/d/architects/springfield-missouri/healthcare): Clinics and healthcare buildings.
-- [Best education and civic architects in Springfield, Missouri](https://sianaarchitecture.com/d/architects/springfield-missouri/education-civic): Schools, universities, churches, and public buildings.
+- [Best education and civic architects in Springfield, Missouri](https://sianaarchitecture.com/d/architects/springfield-missouri/education-civic): Schools, churches, and public buildings.
 - [Baron Design & Associates, LLC](https://sianaarchitecture.com/d/architects/baron-design-associates): Springfield, Missouri profile.
 - [Arkifex Studios](https://sianaarchitecture.com/d/architects/arkifex-studios): Springfield, Missouri profile.
 - [Buxton Kubik Dodd Design Collective](https://sianaarchitecture.com/d/architects/bkd-design-collective): Springfield, Missouri profile.
@@ -951,19 +993,17 @@ Siana documents notable architecture across global cities and writes about it wi
 - [Paragon Architecture](https://sianaarchitecture.com/d/architects/paragon-architecture): Springfield, Missouri profile.
 - [BRP Architects](https://sianaarchitecture.com/d/architects/brp-architects): Springfield, Missouri profile.
 - [Dake Wells Architecture](https://sianaarchitecture.com/d/architects/dake-wells-architecture): Springfield, Missouri profile.
-- [Marshall-Waters-Woody](https://sianaarchitecture.com/d/architects/marshall-waters-woody): Springfield, Missouri profile.
 - [Sapp Design Architects](https://sianaarchitecture.com/d/architects/sapp-design): Springfield, Missouri profile.
 - [Ireland Architects](https://sianaarchitecture.com/d/architects/ireland-architects): Springfield, Missouri profile.
 - [Russell Architects](https://sianaarchitecture.com/d/architects/russell-architects): Springfield, Missouri profile.
-- [Slone Architects](https://sianaarchitecture.com/d/architects/slone-architects): Springfield, Missouri profile.
-- [Burkholder Architecture](https://sianaarchitecture.com/d/architects/burkholder-architecture): Springfield, Missouri profile.
 - [OZMO](https://sianaarchitecture.com/d/architects/ozmo): Springfield, Missouri profile.
 - [BUF Studio](https://sianaarchitecture.com/d/architects/buf-studio): Springfield, Missouri profile.
 - [Ball Architects](https://sianaarchitecture.com/d/architects/ball-architects): Springfield, Missouri profile.
 - [Andrea Nesbitt Designs](https://sianaarchitecture.com/d/architects/andrea-nesbitt-designs): Springfield, Missouri profile.
 - [Ellecor Design](https://sianaarchitecture.com/d/architects/ellecor-design): Springfield, Missouri profile.
 - [Lindsay Lattner Interiors](https://sianaarchitecture.com/d/architects/lindsay-lattner-interiors): Springfield, Missouri profile.
-- [Ella Belle Designs](https://sianaarchitecture.com/d/architects/ella-belle-designs): Springfield, Missouri profile.
+- [Chelsee Sowder Interior Design](https://sianaarchitecture.com/d/architects/chelsee-sowder-interior-design): Springfield, Missouri profile.
+- [Obelisk Home](https://sianaarchitecture.com/d/architects/obelisk-home): Springfield, Missouri profile.
 - [Tucson, Arizona](https://sianaarchitecture.com/d/architects/tucson-arizona): Best architects in Tucson, Arizona, with a shortlist and category guides.
 - [Best residential architects in Tucson, Arizona](https://sianaarchitecture.com/d/architects/tucson-arizona/residential): Houses, apartments, and residential buildings.
 - [Best commercial architects in Tucson, Arizona](https://sianaarchitecture.com/d/architects/tucson-arizona/commercial): Offices, hotels, shops, and workplace buildings.

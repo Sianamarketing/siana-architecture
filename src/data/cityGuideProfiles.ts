@@ -30,6 +30,12 @@ interface FirmEditorialJson {
   style: string;
   services: string[];
   sourceUrl: string;
+  homepageScreenshot?: {
+    src: string;
+    width: number;
+    height: number;
+    captured: string;
+  } | null;
   projects: EditorialProjectJson[];
 }
 

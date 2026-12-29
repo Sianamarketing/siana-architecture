@@ -257,10 +257,13 @@ describe("directory page", () => {
     expect(screen.getAllByRole("link", { name: "Fong & Chan Architects" })[0]).toHaveAttribute("href", "/d/architects/fong-chan-architects");
     expect(screen.getAllByRole("link", { name: "Studio BANAA" })[0]).toHaveAttribute("href", "/d/architects/studio-banaa");
     expect(screen.getAllByRole("link", { name: "View profile" }).length).toBeGreaterThanOrEqual(10);
-    expect(screen.getByRole("img", { name: /Zuckerberg San Francisco General Hospital/ })).toBeInTheDocument();
-    expect(screen.getAllByText("Photograph not shown").length).toBeGreaterThan(0);
+    expect(screen.getByRole("img", { name: "Homepage of Fong & Chan Architects" })).toBeInTheDocument();
+    expect(screen.getByText(/Homepage of Fong & Chan Architects, screenshot Dec 2026/)).toBeInTheDocument();
+    expect(screen.getAllByText("Homepage screenshot not shown").length).toBeGreaterThan(0);
+    expect(screen.queryByRole("img", { name: /Zuckerberg San Francisco General Hospital/ })).not.toBeInTheDocument();
     expect(screen.queryByRole("table")).not.toBeInTheDocument();
     expect(document.body.textContent).not.toMatch(/\u2014/);
+    expect(document.body.textContent).not.toMatch(/\b(the practice|the firm|the studio)\b/i);
     await waitFor(() => {
       expect(document.title).toContain("Best healthcare architects in San Francisco, California");
     });

@@ -36,6 +36,13 @@ export interface EditorialProject {
   image?: EditorialImage | null;
 }
 
+export interface HomepageScreenshot {
+  src: string;
+  width: number;
+  height: number;
+  captured: string;
+}
+
 export interface FirmEditorial {
   practiceTag: PracticeTag;
   hook: string;
@@ -43,6 +50,7 @@ export interface FirmEditorial {
   style: string;
   services: string[];
   sourceUrl: string;
+  homepageScreenshot?: HomepageScreenshot | null;
   projects: EditorialProject[];
 }
 

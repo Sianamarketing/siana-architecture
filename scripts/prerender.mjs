@@ -416,7 +416,10 @@ async function main() {
                 : " Photograph not shown.";
               return `<li>${esc(project.name)}, ${esc(project.location)}, ${esc(project.year)}. ${esc(project.summary)}${credit}</li>`;
             }).join("");
-            return `<li><a href="/d/architects/${row.slug}">${esc(firm.name)}</a>. ${esc(editorial.practiceTag)}. ${esc(editorial.hook)}<ul>${projects}</ul></li>`;
+            const homepage = editorial.homepageScreenshot
+              ? ` Homepage of ${esc(firm.name)}, screenshot ${esc(editorial.homepageScreenshot.captured)}.`
+              : " Homepage screenshot not shown.";
+            return `<li><a href="/d/architects/${row.slug}">${esc(firm.name)}</a>. ${esc(editorial.practiceTag)}. ${esc(editorial.hook)}${homepage}<ul>${projects}</ul></li>`;
           }).join("") +
           `</ol>` +
           `<h2>Other categories</h2><ul>` +

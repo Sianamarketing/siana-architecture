@@ -1,11 +1,9 @@
 import { Link } from "react-router-dom";
 import {
-  editorialHero,
   type CityCategory,
   type CityGuide,
   type EditorialImage,
   type EditorialProject,
-  type FirmEditorial,
 } from "@/data/architectCities";
 
 const profileUrl = (slug: string) => `/d/architects/${slug}`;
@@ -26,16 +24,16 @@ export function ImageCredit({ image }: { image: EditorialImage }) {
   );
 }
 
-function ProjectFallback({ name, place }: { name: string; place: string }) {
+function HomepageFallback({ name, office }: { name: string; office: string }) {
   return (
     <div className="flex h-full min-h-[220px] flex-col justify-center bg-paper-warm px-6 py-8">
       <p className="font-mono uppercase text-warm-gray" style={{ fontSize: 11, letterSpacing: "0.14em" }}>
-        Photograph not shown
+        Homepage screenshot not shown
       </p>
       <p className="mt-3 text-ink" style={{ fontSize: "clamp(1.4rem, 2.4vw, 1.9rem)", lineHeight: 1.15 }}>
         {name}
       </p>
-      <p className="mt-2 font-body text-ink-soft text-[15px]">{place}</p>
+      <p className="mt-2 font-body text-ink-soft text-[15px]">{office}</p>
     </div>
   );
 }
@@ -47,17 +45,25 @@ export function EditorialFirmCards({ city, category }: { city: CityGuide; catego
         const firm = city.firms.find((item) => item.slug === row.slug);
         const editorial = firm?.editorial;
         if (!firm || !editorial) return null;
-        const hero = editorialHero(editorial);
-        const image = hero?.image ?? null;
+        const shot = editorial.homepageScreenshot ?? null;
         return (
           <li key={firm.slug}>
             <article className="border border-ink/15">
               <div className="grid grid-cols-1 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)]">
                 <div className="min-h-[240px] bg-paper-mid">
-                  {image ? (
-                    <img src={image.src} alt={image.alt} className="h-full max-h-[420px] w-full object-cover lg:max-h-none lg:min-h-[320px]" />
+                  {shot ? (
+                    <a href={firm.website} target="_blank" rel="noopener noreferrer" className="block h-full">
+                      <img
+                        src={shot.src}
+                        alt={`Homepage of ${firm.name}`}
+                        width={shot.width}
+                        height={shot.height}
+                        loading="lazy"
+                        className="h-full max-h-[420px] w-full object-cover object-top lg:max-h-none lg:min-h-[320px]"
+                      />
+                    </a>
                   ) : (
-                    <ProjectFallback name={hero?.name ?? firm.name} place={hero?.location ?? firm.office} />
+                    <HomepageFallback name={firm.name} office={firm.office} />
                   )}
                 </div>
                 <div className="flex flex-col px-5 py-6 lg:px-7">
@@ -81,12 +87,6 @@ export function EditorialFirmCards({ city, category }: { city: CityGuide; catego
                     ))}
                   </ul>
                   <p className="mt-4 font-body text-ink text-[16px] leading-relaxed">{editorial.hook}</p>
-                  {hero && (
-                    <p className="mt-3 font-body text-ink-soft text-[14px]">
-                      {hero.name}, {hero.location}
-                      {hero.year ? `, ${hero.year}` : ""}
-                    </p>
-                  )}
                   <p className="mt-6">
                     <Link
                       to={profileUrl(firm.slug)}
@@ -98,9 +98,15 @@ export function EditorialFirmCards({ city, category }: { city: CityGuide; catego
                   </p>
                 </div>
               </div>
-              {image && (
+              {shot && (
                 <div className="border-t border-ink/10 px-5 py-3">
-                  <ImageCredit image={image} />
+                  <p className="font-body text-ink-soft text-[13px] leading-relaxed">
+                    Homepage of {firm.name}, screenshot {shot.captured}.{" "}
+                    <a href={firm.website} className="underline underline-offset-4" target="_blank" rel="noopener noreferrer">
+                      Open homepage, external
+                    </a>
+                    .
+                  </p>
                 </div>
               )}
             </article>
@@ -133,7 +139,12 @@ export function EditorialProjectList({ projects }: { projects: EditorialProject[
         <article key={project.name} className="border-t border-ink/15 pt-6">
           {project.image ? (
             <figure>
-              <img src={project.image.src} alt={project.image.alt} className="w-full max-h-[520px] object-cover bg-paper-mid" />
+              <img
+                src={project.image.src}
+                alt={project.image.alt}
+                loading="lazy"
+                className="w-full max-h-[520px] object-cover bg-paper-mid"
+              />
               <figcaption className="mt-3">
                 <ImageCredit image={project.image} />
               </figcaption>

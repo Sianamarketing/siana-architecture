@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://sianaarchitecture.com/schemas/city-guide.json",
   "title": "Architect city guide",
-  "description": "One file per city. Research JSON under directory-research can be mapped into this shape. A category is indexed only when it lists at least 3 firms.",
+  "description": "One file per city. Research JSON under directory-research can be mapped into this shape. A category is indexed only when it lists at least 3 firms. Editorial copy names each firm as the subject in active voice. Do not call a firm the practice, the firm, the studio, or a similar stand-in. Pronouns such as they are fine after the name has been used.",
   "type": "object",
   "additionalProperties": false,
   "required": ["slug", "city", "region", "edition", "checked", "title", "summary", "shortlist", "firms", "categories"],
@@ -89,17 +89,29 @@
         "image": { "anyOf": [{ "$ref": "#/$defs/editorialImage" }, { "type": "null" }] }
       }
     },
+    "homepageScreenshot": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["src", "width", "height", "captured"],
+      "properties": {
+        "src": { "type": "string" },
+        "width": { "type": "integer" },
+        "height": { "type": "integer" },
+        "captured": { "type": "string" }
+      }
+    },
     "editorial": {
       "type": "object",
       "additionalProperties": false,
       "required": ["practiceTag", "hook", "about", "style", "services", "sourceUrl", "projects"],
       "properties": {
         "practiceTag": { "enum": ["Boutique", "Local", "National"] },
-        "hook": { "type": "string" },
-        "about": { "type": "string" },
-        "style": { "type": "string" },
+        "hook": { "type": "string", "description": "One sentence that names the firm as the subject." },
+        "about": { "type": "string", "description": "Name the firm as the subject. Do not write the practice, the firm, or the studio." },
+        "style": { "type": "string", "description": "Name the firm as the subject. Do not write the practice, the firm, or the studio." },
         "services": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
         "sourceUrl": { "type": "string" },
+        "homepageScreenshot": { "anyOf": [{ "$ref": "#/$defs/homepageScreenshot" }, { "type": "null" }] },
         "projects": {
           "type": "array",
           "minItems": 2,

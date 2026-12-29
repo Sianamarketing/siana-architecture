@@ -46,6 +46,10 @@ export function EditorialFirmCards({ city, category }: { city: CityGuide; catego
         const editorial = firm?.editorial;
         if (!firm || !editorial) return null;
         const shot = editorial.homepageScreenshot ?? null;
+        const categoryProjects = editorial.projectsByCategory?.[category.id] ?? editorial.projects;
+        const hook = categoryProjects.length >= 2
+          ? `${firm.name} completed ${categoryProjects[0].name} and ${categoryProjects[1].name}.`
+          : editorial.hook;
         return (
           <li key={firm.slug}>
             <article className="border border-ink/15">
@@ -86,7 +90,7 @@ export function EditorialFirmCards({ city, category }: { city: CityGuide; catego
                       </li>
                     ))}
                   </ul>
-                  <p className="mt-4 font-body text-ink text-[16px] leading-relaxed">{editorial.hook}</p>
+                  <p className="mt-4 font-body text-ink text-[16px] leading-relaxed">{hook}</p>
                   <p className="mt-6">
                     <Link
                       to={profileUrl(firm.slug)}

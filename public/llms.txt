@@ -80,6 +80,7 @@ Siana documents notable architecture across global cities and writes about it wi
 - [Cities index](https://sianaarchitecture.com/cities): Browse all cities in the atlas.
 - [Practice](https://sianaarchitecture.com/practice): Essays, criticism, interviews and practical notes.
 - [About](https://sianaarchitecture.com/about): What Siana is and why it exists.
+- [Contact](https://sianaarchitecture.com/contact): Write to Siana Architecture, or submit a project.
 - [Directory](https://sianaarchitecture.com/d/): Architects credited on published buildings.
 - [For Architects](https://sianaarchitecture.com/for-architects): Tools, guides, and resources for architects.
 - [Tools](https://sianaarchitecture.com/for-architects/tools): Software and plugins, with a price from the publisher.

@@ -76,6 +76,7 @@ function buildSitemap({ cities, projects, journal, resources }) {
     urlEntry("/cities", TODAY, "weekly", "0.9"),
     urlEntry("/practice", TODAY, "weekly", "0.9"),
     urlEntry("/about", TODAY, "monthly", "0.5"),
+    urlEntry("/contact", TODAY, "monthly", "0.5"),
     urlEntry("/d/", TODAY, "weekly", "0.6"),
     urlEntry("/d/architects", TODAY, "weekly", "0.5"),
     urlEntry("/d/interior-designers", TODAY, "monthly", "0.4"),
@@ -159,6 +160,7 @@ function buildLlms({ cities, projects, journal, resources }) {
     `- [Cities index](${SITE_URL}/cities): Browse all cities in the atlas.\n` +
     `- [Practice](${SITE_URL}/practice): Essays, criticism, interviews and practical notes.\n` +
     `- [About](${SITE_URL}/about): What Siana is and why it exists.\n` +
+    `- [Contact](${SITE_URL}/contact): Write to Siana Architecture, or submit a project.\n` +
     `- [Directory](${SITE_URL}/d/): Architects credited on published buildings.\n` +
     `- [For Architects](${SITE_URL}/for-architects): Tools, guides, and resources for architects.\n` +
     `- [Tools](${SITE_URL}/for-architects/tools): Software and plugins, with a price from the publisher.\n` +

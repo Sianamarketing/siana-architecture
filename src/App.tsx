@@ -34,6 +34,7 @@ const ForArchitectsSkills = lazy(() => import("./pages/ForArchitectsSkills.tsx")
 const ForArchitectsGuide = lazy(() => import("./pages/ForArchitectsGuide.tsx"));
 const ForArchitectsResources = lazy(() => import("./pages/ForArchitectsResources.tsx"));
 const ForArchitectsService = lazy(() => import("./pages/ForArchitectsService.tsx"));
+const Contact = lazy(() => import("./pages/Contact.tsx"));
 const NotFound = lazy(() => import("./pages/NotFound.tsx"));
 
 // Atlas carries Mapbox (~1.7 MB). It is its own destination, so it loads
@@ -121,6 +122,8 @@ const App = () => (
             <Route path="/for-architects/skills/:slug" element={<ForArchitectsGuide />} />
             <Route path="/for-architects/resources" element={<ForArchitectsResources />} />
             <Route path="/for-architects/get-your-work-seen" element={<ForArchitectsService />} />
+            <Route path="/contact" element={<Contact />} />
+            <Route path="/submit" element={<Navigate to="/contact?reason=submit" replace />} />
             <Route path="/directory" element={<DirectoryLegacyRedirect />} />
             <Route path="/directory/" element={<DirectoryLegacyRedirect />} />
             <Route path="/cities/:slug" element={<CityDetail />} />

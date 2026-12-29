@@ -105,6 +105,23 @@ export default function ForArchitects() {
           </Link>
         </p>
       </aside>
+
+      <aside className="mt-10 max-w-2xl" aria-labelledby="for-architects-contact">
+        <h2 id="for-architects-contact" className="text-ink" style={{ fontWeight: 400, fontSize: "clamp(1.6rem, 2.4vw, 2rem)", lineHeight: 1.15 }}>
+          Contact
+        </h2>
+        <p className="mt-3 font-body text-ink-soft text-[15px] leading-relaxed">
+          Studios can write to us about a project, a correction, or a partnership. Use the form, or send a project with photographs and drawings.
+        </p>
+        <p className="mt-5 flex flex-wrap gap-6">
+          <Link to="/contact" className="font-mono uppercase text-ink border-b border-ink pb-0.5" style={{ fontSize: 12, letterSpacing: "0.14em" }}>
+            Contact
+          </Link>
+          <Link to="/contact?reason=submit" className="font-mono uppercase text-ink border-b border-ink pb-0.5" style={{ fontSize: 12, letterSpacing: "0.14em" }}>
+            Submit a project
+          </Link>
+        </p>
+      </aside>
     </ForArchitectsShell>
   );
 }

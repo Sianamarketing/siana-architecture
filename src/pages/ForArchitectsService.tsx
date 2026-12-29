@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import ForArchitectsShell, { ExternalLink } from "@/components/site/ForArchitectsShell";
 import { SIANA_SERVICE } from "@/lib/forArchitects";
 
@@ -23,6 +24,17 @@ export default function ForArchitectsService() {
         </div>
         <p className="mt-8">
           <ExternalLink href={SIANA_SERVICE.externalUrl} label="Visit Siana Marketing, external">Visit Siana Marketing</ExternalLink>
+        </p>
+        <p className="mt-6 font-body text-ink text-[17px] leading-[1.75]">
+          To write to Siana Architecture about a project, a correction, or this work, use the contact form.
+        </p>
+        <p className="mt-5 flex flex-wrap gap-6">
+          <Link to="/contact" className="font-mono uppercase text-ink border-b border-ink pb-0.5" style={{ fontSize: 12, letterSpacing: "0.14em" }}>
+            Contact
+          </Link>
+          <Link to="/contact?reason=submit" className="font-mono uppercase text-ink border-b border-ink pb-0.5" style={{ fontSize: 12, letterSpacing: "0.14em" }}>
+            Submit a project
+          </Link>
         </p>
       </article>
     </ForArchitectsShell>

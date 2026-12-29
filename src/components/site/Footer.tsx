@@ -55,9 +55,23 @@ export default function Footer() {
               </li>
             </ul>
           </div>
-          <Link to="/about" className="font-mono uppercase text-ink hover:text-accent-terra focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[hsl(var(--accent))]" style={{ fontSize: 13, letterSpacing: "0.14em" }}>
-            About
-          </Link>
+          <div>
+            <Link to="/about" className="font-mono uppercase text-ink hover:text-accent-terra focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[hsl(var(--accent))]" style={{ fontSize: 13, letterSpacing: "0.14em" }}>
+              About
+            </Link>
+            <ul className="mt-3 space-y-2">
+              <li>
+                <Link to="/contact" className="font-body text-ink-soft text-[14px] hover:text-ink">
+                  Contact
+                </Link>
+              </li>
+              <li>
+                <Link to="/contact?reason=submit" className="font-body text-ink-soft text-[14px] hover:text-ink">
+                  Submit a project
+                </Link>
+              </li>
+            </ul>
+          </div>
         </nav>
 
         <div className="mt-10 pt-6 border-t border-ink/10 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">

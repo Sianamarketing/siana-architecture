@@ -5,6 +5,7 @@
  * Usage:
  *   node scripts/capture-firm-homepages.mjs --city san-francisco-california --category healthcare
  *   node scripts/capture-firm-homepages.mjs --city san-francisco-california --category healthcare --write
+ *   node scripts/capture-firm-homepages.mjs --city new-york-new-york --all --write
  *
  * Reads each firm's website from the city JSON, opens it in headless Chrome at
  * 1440x900, dismisses common cookie banners, and writes an optimized .webp into
@@ -44,8 +45,8 @@ function chromePath() {
   return found;
 }
 
-function screenshotName(citySlug, categoryId, firmSlug) {
-  return `${citySlug}-${categoryId}-${firmSlug}.webp`;
+function screenshotName(citySlug, firmSlug, categoryId) {
+  return categoryId ? `${citySlug}-${categoryId}-${firmSlug}.webp` : `${citySlug}-${firmSlug}.webp`;
 }
 
 async function dismissOverlays(page) {
@@ -146,7 +147,7 @@ async function toWebp(pngPath, webpPath) {
 
 async function captureOne(browser, firm, outDir, citySlug, categoryId) {
   const page = await browser.newPage();
-  const fileName = screenshotName(citySlug, categoryId, firm.slug);
+  const fileName = screenshotName(citySlug, firm.slug, categoryId);
   const pngPath = path.join(outDir, `${firm.slug}.png`);
   const webpPath = path.join(outDir, fileName);
   try {
@@ -198,18 +199,22 @@ async function captureOne(browser, firm, outDir, citySlug, categoryId) {
 async function main() {
   const citySlug = arg("--city");
   const categoryId = arg("--category");
+  const all = process.argv.includes("--all");
   const write = process.argv.includes("--write");
-  if (!citySlug || !categoryId) {
-    console.error("Usage: node scripts/capture-firm-homepages.mjs --city <city-slug> --category <category-id> [--write]");
+  if (!citySlug || (!categoryId && !all)) {
+    console.error("Usage: node scripts/capture-firm-homepages.mjs --city <city-slug> [--category <category-id> | --all] [--write]");
     process.exit(1);
   }
 
   const cityPath = path.join(ROOT, "src/data/architect-cities", `${citySlug}.json`);
   const city = JSON.parse(await readFile(cityPath, "utf8"));
-  const category = city.categories.find((item) => item.id === categoryId);
-  if (!category) throw new Error(`Category ${categoryId} not found in ${citySlug}`);
+  const category = categoryId ? city.categories.find((item) => item.id === categoryId) : null;
+  if (categoryId && !category) throw new Error(`Category ${categoryId} not found in ${citySlug}`);
 
-  const firms = category.firms.map((row) => city.firms.find((firm) => firm.slug === row.slug)).filter(Boolean);
+  const listed = all
+    ? city.firms.filter((firm) => firm.editorial)
+    : category.firms.map((row) => city.firms.find((firm) => firm.slug === row.slug)).filter(Boolean);
+  const firms = listed;
   const outDir = path.join(ROOT, "public/directory");
   await mkdir(outDir, { recursive: true });
 
@@ -223,7 +228,7 @@ async function main() {
   try {
     for (const firm of firms) {
       process.stdout.write(`Capturing ${firm.slug} ${firm.website}\n`);
-      const result = await captureOne(browser, firm, outDir, citySlug, categoryId);
+      const result = await captureOne(browser, firm, outDir, citySlug, all ? null : categoryId);
       results.push(result);
       process.stdout.write(result.ok ? `  saved ${result.screenshot.src}\n` : `  failed: ${result.reason}\n`);
     }
@@ -241,7 +246,7 @@ async function main() {
     await writeFile(cityPath, `${JSON.stringify(city, null, 2)}\n`);
   }
 
-  const reportPath = path.join(ROOT, "scripts", `${citySlug}-${categoryId}-screenshots.json`);
+  const reportPath = path.join("/tmp", `${citySlug}-${all ? "all" : categoryId}-screenshots.json`);
   await writeFile(reportPath, `${JSON.stringify({ city: citySlug, category: categoryId, captured: CAPTURED, results }, null, 2)}\n`);
   const failed = results.filter((item) => !item.ok);
   console.log(`Saved ${results.length - failed.length} of ${results.length} screenshots.`);

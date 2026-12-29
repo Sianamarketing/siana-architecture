@@ -52,6 +52,19 @@ export interface FirmEditorial {
   sourceUrl: string;
   homepageScreenshot?: HomepageScreenshot | null;
   projects: EditorialProject[];
+  projectsByCategory?: Partial<Record<CityCategoryId, EditorialProject[]>>;
+}
+
+export function editorialProjects(editorial: FirmEditorial): EditorialProject[] {
+  const grouped = editorial.projectsByCategory ? Object.values(editorial.projectsByCategory).flat() : [];
+  const source = grouped.length ? grouped : editorial.projects;
+  const seen = new Set<string>();
+  return source.filter((project) => {
+    const key = `${project.name}|${project.sourceUrl}`;
+    if (seen.has(key)) return false;
+    seen.add(key);
+    return true;
+  });
 }
 
 export interface CityFirmRecord {

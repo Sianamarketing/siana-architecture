@@ -37,6 +37,7 @@ interface FirmEditorialJson {
     captured: string;
   } | null;
   projects: EditorialProjectJson[];
+  projectsByCategory?: Record<string, EditorialProjectJson[]>;
 }
 
 interface CityFirmJson {
@@ -103,13 +104,23 @@ function profileFromCity(city: CityJson, firm: CityFirmJson): ArchitectProfile {
   const path = `/d/architects/${city.slug}`;
   if (firm.editorial) {
     const editorial = firm.editorial;
-    const projects: SelectedProject[] = editorial.projects.map((project) => ({
+    const editorialProjects = editorial.projectsByCategory
+      ? Object.values(editorial.projectsByCategory).flat()
+      : editorial.projects;
+    const seenProjects = new Set<string>();
+    const uniqueEditorialProjects = editorialProjects.filter((project) => {
+      const key = `${project.name}|${project.sourceUrl}`;
+      if (seenProjects.has(key)) return false;
+      seenProjects.add(key);
+      return true;
+    });
+    const projects: SelectedProject[] = uniqueEditorialProjects.map((project) => ({
       name: project.name,
       city: project.location,
       country: "United States",
       year: project.year,
       status: "Completed",
-      use: "Healthcare",
+      use: "Completed project",
       client: null,
       collaborators: null,
       projectPath: null,
@@ -129,9 +140,9 @@ function profileFromCity(city: CityJson, firm: CityFirmJson): ArchitectProfile {
       summary: editorial.hook,
       overview: [editorial.about],
       approach: [editorial.style],
-      sectors: ["Healthcare"],
+      sectors: editorial.projectsByCategory ? Object.keys(editorial.projectsByCategory) : [],
       practiceModel: editorial.practiceTag,
-      peopleNote: "A staff count is stated only when the practice publishes one.",
+      peopleNote: "A staff count is stated only when a source publishes one.",
       services: editorial.services,
       seniorPartners: [],
       offices: [{ city: label, country: "United States", role: firm.office }],
@@ -153,8 +164,8 @@ function profileFromCity(city: CityJson, firm: CityFirmJson): ArchitectProfile {
         { label: `${firm.name}, source`, url: editorial.sourceUrl },
         ...(firm.officeSourceUrl ? [{ label: `${firm.name}, office`, url: firm.officeSourceUrl }] : []),
         { label: city.licenseSearchLabel, url: city.licenseSearchUrl },
-        ...editorial.projects.map((project) => ({ label: project.name, url: project.sourceUrl })),
-        ...editorial.projects.flatMap((project) =>
+        ...uniqueEditorialProjects.map((project) => ({ label: project.name, url: project.sourceUrl })),
+        ...uniqueEditorialProjects.flatMap((project) =>
           project.image ? [{ label: `${project.name}, photograph`, url: project.image.sourceUrl }] : [],
         ),
       ],

@@ -470,7 +470,7 @@ async function main() {
               `<h2>About</h2><p>${esc(firm.editorial.about)}</p>` +
               `<h2>Style</h2><p>${esc(firm.editorial.style)}</p>` +
               `<h2>Services</h2><ul>${firm.editorial.services.map((service) => `<li>${esc(service)}</li>`).join("")}</ul>` +
-              `<h2>Projects</h2><ul>${firm.editorial.projects.map((project) => `<li>${esc(project.name)}, ${esc(project.location)}, ${esc(project.year)}. ${esc(project.summary)}</li>`).join("")}</ul>`
+              `<h2>Projects</h2><ul>${(firm.editorial.projectsByCategory ? Object.values(firm.editorial.projectsByCategory).flat() : firm.editorial.projects).map((project) => `<li>${esc(project.name)}, ${esc(project.location)}, ${esc(project.year)}. ${esc(project.summary)}</li>`).join("")}</ul>`
             : `<p>${esc(firm.summary)}</p>`) +
           `<p>${esc(firm.registration)}</p><p>Checked ${esc(firm.checked)}. <a href="${city.licenseSearchUrl}">${esc(city.licenseSearchLabel)}</a>.</p>`,
       }));

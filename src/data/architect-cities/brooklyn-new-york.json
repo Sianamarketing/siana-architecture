@@ -6,22 +6,22 @@
   "edition": "2026",
   "checked": "29 December 2026",
   "title": "Best architects in Brooklyn, New York",
-  "summary": "22 practices with a recorded office for Brooklyn, New York are on this guide. Category pages list firms with a named completed project in that kind of work.",
+  "summary": "28 practices with a recorded office for Brooklyn, New York are on this guide. Category pages list firms with named completed projects in that kind of work.",
   "placeLine": "Brooklyn, New York, with houses, workplaces, clinics, schools, and interiors among the recorded work.",
-  "sourcesNote": "Firms were checked on 29 December 2026. A practice is listed only with a street or office address, a named principal or practice lead, and a named completed project on a project page. Registration is marked not verified unless a license record was checked. A category is listed only with a named completed project. License records can be searched at the New York license verification search. Project photographs are not shown.",
+  "sourcesNote": "Firms were checked on 29 December 2026. A firm is listed only with a street or office address and named completed projects on project pages. Registration is marked not verified unless a license record was checked. License records can be searched at the New York license verification search. Homepage screenshots are not shown. Project photographs are not shown.",
   "licenseSearchUrl": "https://www.op.nysed.gov/verification-search",
   "licenseSearchLabel": "New York license verification search",
   "listed": true,
   "shortlist": [
-    "bjarke-ingels-group-brooklyn",
-    "snohetta-brooklyn",
-    "narchitects",
-    "barker-associates-architecture-office",
     "the-brooklyn-studio",
     "garrison-architects",
-    "grt-architects",
     "bernheimer-architecture",
-    "elizabeth-roberts-architects"
+    "grt-architects",
+    "narchitects",
+    "barker-associates-architecture-office",
+    "sage-and-coombe-architects",
+    "fxcollaborative-brooklyn",
+    "snohetta-brooklyn"
   ],
   "hashRedirects": {
     "residential": "residential",
@@ -31,290 +31,444 @@
   },
   "firms": [
     {
-      "slug": "bjarke-ingels-group-brooklyn",
-      "name": "BIG (Bjarke Ingels Group)",
-      "website": "https://big.dk/",
-      "summary": "Bjarke Ingels is named on the practice pages. Office recorded at 45 Main Street, Brooklyn, NY 11201.",
-      "office": "45 Main Street, Brooklyn, NY 11201",
-      "officeSourceUrl": "https://commercialobserver.com/2025/12/bjarke-ingels-group-renews-50k-sf-lease-at-45-main-street/",
-      "locality": "Brooklyn",
-      "postalCode": "11201",
-      "registration": "Architect registration: Not verified.",
-      "registrationStatus": "unverified",
-      "licenseNumber": null,
-      "checked": "29 December 2026"
-    },
-    {
-      "slug": "snohetta-brooklyn",
-      "name": "Snohetta",
-      "website": "https://www.snohetta.com/",
-      "summary": "Snohetta New York Partners is named on the practice pages. Office recorded at 55 Washington Street, Brooklyn, NY 11201.",
-      "office": "55 Washington Street, Brooklyn, NY 11201",
-      "officeSourceUrl": "https://www.dezeen.com/2026/06/05/snohetta-converts-former-dumbo-factory-space-into-new-york-headquarters/",
-      "locality": "Brooklyn",
-      "postalCode": "11201",
-      "registration": "Architect registration: Not verified.",
-      "registrationStatus": "unverified",
-      "licenseNumber": null,
-      "checked": "29 December 2026"
-    },
-    {
-      "slug": "narchitects",
-      "name": "nARCHITECTS",
-      "website": "https://narchitects.com/",
-      "summary": "Eric Bunge and Mimi Hoang are named on the practice pages. Office recorded at 68 Jay Street, Suite 317, Brooklyn, NY 11201.",
-      "office": "68 Jay Street, Suite 317, Brooklyn, NY 11201",
-      "officeSourceUrl": "https://narchitects.com/contact/",
-      "locality": "Brooklyn",
-      "postalCode": "11201",
-      "registration": "Architect registration: Not verified.",
-      "registrationStatus": "unverified",
-      "licenseNumber": null,
-      "checked": "29 December 2026"
-    },
-    {
-      "slug": "barker-associates-architecture-office",
-      "name": "Barker Associates Architecture Office (BAAO)",
-      "website": "https://www.baaostudio.com/",
-      "summary": "Alexandra Barker is named on the practice pages. Office recorded at 61 9th St, Suite C8, Brooklyn, NY 11215.",
-      "office": "61 9th St, Suite C8, Brooklyn, NY 11215",
-      "officeSourceUrl": "https://www.arkitectureonweb.com/en/-/firms/barker-associates-architecture-office-profile",
-      "locality": "Brooklyn",
-      "postalCode": "11215",
-      "registration": "Architect registration: Not verified.",
-      "registrationStatus": "unverified",
-      "licenseNumber": null,
-      "checked": "29 December 2026"
-    },
-    {
       "slug": "the-brooklyn-studio",
-      "name": "The Brooklyn Studio (formerly CWB Architects)",
+      "name": "The Brooklyn Studio",
       "website": "https://brooklyn.studio/",
-      "summary": "Brendan Coburn, Kimberly Neuhaus, Jason Boutin, and Jesse Fearins are named on the practice pages. Office recorded at 45 Main St #824, Brooklyn, NY 11201.",
-      "office": "45 Main St #824, Brooklyn, NY 11201",
-      "officeSourceUrl": "https://www.allbiz.com/business/cwb-architects-718-624-1700",
+      "summary": "The Brooklyn Studio completed Brooklyn Heights Neo-Grec, Clinton Hill Italianate, and Fort Greene Italianate.",
+      "office": "45 Main Street, Studio 824, Brooklyn, NY 11201",
+      "officeSourceUrl": "https://brooklyn.studio/contact/",
       "locality": "Brooklyn",
       "postalCode": "11201",
       "registration": "Architect registration: Not verified.",
       "registrationStatus": "unverified",
       "licenseNumber": null,
-      "checked": "29 December 2026"
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "The Brooklyn Studio completed Brooklyn Heights Neo-Grec, Clinton Hill Italianate, and Fort Greene Italianate.",
+        "about": "The Brooklyn Studio keeps an office at 45 Main Street, Studio 824, Brooklyn, NY 11201. The Brooklyn Studio renovates historic rowhouses in Brooklyn.",
+        "style": "The Brooklyn Studio completed Brooklyn Heights Neo-Grec. The Brooklyn Studio restored the original room sequence of an 1879 Neo-Grec rowhouse.",
+        "services": [
+          "Residential architecture",
+          "Historic renovation",
+          "Interior design"
+        ],
+        "sourceUrl": "https://brooklyn.studio/contact/",
+        "homepageScreenshot": {
+          "src": "/directory/brooklyn-new-york-the-brooklyn-studio.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Brooklyn Heights Neo-Grec",
+            "location": "Brooklyn Heights, Brooklyn, NY",
+            "year": "2025",
+            "summary": "The Brooklyn Studio completed Brooklyn Heights Neo-Grec. The Brooklyn Studio restored an 1879 rowhouse to a single-family home and reopened the original room sequence.",
+            "sourceUrl": "https://brooklyn.studio/projects/brooklyn-heights-neo-grec/",
+            "image": null
+          },
+          {
+            "name": "Clinton Hill Italianate",
+            "location": "Clinton Hill, Brooklyn, NY",
+            "year": "2023",
+            "summary": "The Brooklyn Studio completed Clinton Hill Italianate. The Brooklyn Studio renovated an 1874 rowhouse and added a rear window wall with metal-clad fins.",
+            "sourceUrl": "https://brooklyn.studio/projects/clinton-hill-italianate",
+            "image": null
+          },
+          {
+            "name": "Fort Greene Italianate",
+            "location": "Fort Greene, Brooklyn, NY",
+            "year": "2023",
+            "summary": "The Brooklyn Studio completed Fort Greene Italianate. The Brooklyn Studio returned an 1865 rowhouse to a single-family house.",
+            "sourceUrl": "https://brooklyn.studio/projects/fort-greene-italianate/",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "residential": [
+            {
+              "name": "Brooklyn Heights Neo-Grec",
+              "location": "Brooklyn Heights, Brooklyn, NY",
+              "year": "2025",
+              "summary": "The Brooklyn Studio completed Brooklyn Heights Neo-Grec. The Brooklyn Studio restored an 1879 rowhouse to a single-family home and reopened the original room sequence.",
+              "sourceUrl": "https://brooklyn.studio/projects/brooklyn-heights-neo-grec/",
+              "image": null
+            },
+            {
+              "name": "Clinton Hill Italianate",
+              "location": "Clinton Hill, Brooklyn, NY",
+              "year": "2023",
+              "summary": "The Brooklyn Studio completed Clinton Hill Italianate. The Brooklyn Studio renovated an 1874 rowhouse and added a rear window wall with metal-clad fins.",
+              "sourceUrl": "https://brooklyn.studio/projects/clinton-hill-italianate",
+              "image": null
+            },
+            {
+              "name": "Fort Greene Italianate",
+              "location": "Fort Greene, Brooklyn, NY",
+              "year": "2023",
+              "summary": "The Brooklyn Studio completed Fort Greene Italianate. The Brooklyn Studio returned an 1865 rowhouse to a single-family house.",
+              "sourceUrl": "https://brooklyn.studio/projects/fort-greene-italianate/",
+              "image": null
+            }
+          ],
+          "interior-design": [
+            {
+              "name": "Brooklyn Heights Neo-Grec",
+              "location": "Brooklyn Heights, Brooklyn, NY",
+              "year": "2025",
+              "summary": "The Brooklyn Studio completed Brooklyn Heights Neo-Grec. The Brooklyn Studio restored an 1879 rowhouse to a single-family home and reopened the original room sequence.",
+              "sourceUrl": "https://brooklyn.studio/projects/brooklyn-heights-neo-grec/",
+              "image": null
+            },
+            {
+              "name": "Clinton Hill Italianate",
+              "location": "Clinton Hill, Brooklyn, NY",
+              "year": "2023",
+              "summary": "The Brooklyn Studio completed Clinton Hill Italianate. The Brooklyn Studio renovated an 1874 rowhouse and added a rear window wall with metal-clad fins.",
+              "sourceUrl": "https://brooklyn.studio/projects/clinton-hill-italianate",
+              "image": null
+            },
+            {
+              "name": "Fort Greene Italianate",
+              "location": "Fort Greene, Brooklyn, NY",
+              "year": "2023",
+              "summary": "The Brooklyn Studio completed Fort Greene Italianate. The Brooklyn Studio returned an 1865 rowhouse to a single-family house.",
+              "sourceUrl": "https://brooklyn.studio/projects/fort-greene-italianate/",
+              "image": null
+            }
+          ]
+        }
+      }
     },
     {
       "slug": "garrison-architects",
       "name": "Garrison Architects",
       "website": "https://www.garrisonarchitects.com/",
-      "summary": "James Garrison is named on the practice pages. Office recorded at 45 Main St, Suite 1026, Brooklyn, NY 11201.",
-      "office": "45 Main St, Suite 1026, Brooklyn, NY 11201",
-      "officeSourceUrl": "https://governmentbidders.com/government-bidders/contractor-5144720-GARRISON-ARCHITECTS.htm",
+      "summary": "Garrison Architects completed Koby Cottage, Restoration Plaza, and East Elmhurst Branch Library.",
+      "office": "45 Main Street, Suite 1026, Brooklyn, NY 11201",
+      "officeSourceUrl": "https://www.garrisonarchitects.com/restorationplaza",
       "locality": "Brooklyn",
       "postalCode": "11201",
       "registration": "Architect registration: Not verified.",
       "registrationStatus": "unverified",
       "licenseNumber": null,
-      "checked": "29 December 2026"
-    },
-    {
-      "slug": "grt-architects",
-      "name": "GRT Architects",
-      "website": "https://www.grtarchitects.com/",
-      "summary": "GRT Architects Partners is named on the practice pages. Office recorded at 61 Greenpoint Ave, Suite 509, Brooklyn, NY 11222.",
-      "office": "61 Greenpoint Ave, Suite 509, Brooklyn, NY 11222",
-      "officeSourceUrl": "https://www.grtarchitects.com/about",
-      "locality": "Brooklyn",
-      "postalCode": "11222",
-      "registration": "Architect registration: Not verified.",
-      "registrationStatus": "unverified",
-      "licenseNumber": null,
-      "checked": "29 December 2026"
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "Garrison Architects completed Koby Cottage, Restoration Plaza, and East Elmhurst Branch Library.",
+        "about": "Garrison Architects keeps an office at 45 Main Street, Suite 1026, Brooklyn, NY 11201. Garrison Architects designs houses, modular buildings, and civic buildings.",
+        "style": "Garrison Architects completed Koby Cottage. Garrison Architects built a compact modular residence for visiting families.",
+        "services": [
+          "Residential architecture",
+          "Modular construction",
+          "Civic architecture"
+        ],
+        "sourceUrl": "https://www.garrisonarchitects.com/restorationplaza",
+        "homepageScreenshot": {
+          "src": "/directory/brooklyn-new-york-garrison-architects.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Koby Cottage",
+            "location": "Albion, MI",
+            "year": "2010",
+            "summary": "Garrison Architects completed Koby Cottage. Garrison Architects built a 1,100 square foot modular residence for families visiting a boarding school.",
+            "sourceUrl": "https://www.garrisonarchitects.com/residential/kobycottage",
+            "image": null
+          },
+          {
+            "name": "Iverson Kaplan Residence",
+            "location": "Princeton, NJ",
+            "year": "2004",
+            "summary": "Garrison Architects completed Iverson Kaplan Residence. Garrison Architects added to a late modern house on a wooded site in Princeton Township.",
+            "sourceUrl": "https://www.garrisonarchitects.com/residential/iverson-kaplan-residence",
+            "image": null
+          },
+          {
+            "name": "Principal Officer's Residence",
+            "location": "Apia, Samoa",
+            "year": "2011",
+            "summary": "Garrison Architects completed Principal Officer's Residence. Garrison Architects built the American ambassador's residence in Apia with a curved steel roof.",
+            "sourceUrl": "https://www.garrisonarchitects.com/residential/principal-officers-residence",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "residential": [
+            {
+              "name": "Koby Cottage",
+              "location": "Albion, MI",
+              "year": "2010",
+              "summary": "Garrison Architects completed Koby Cottage. Garrison Architects built a 1,100 square foot modular residence for families visiting a boarding school.",
+              "sourceUrl": "https://www.garrisonarchitects.com/residential/kobycottage",
+              "image": null
+            },
+            {
+              "name": "Iverson Kaplan Residence",
+              "location": "Princeton, NJ",
+              "year": "2004",
+              "summary": "Garrison Architects completed Iverson Kaplan Residence. Garrison Architects added to a late modern house on a wooded site in Princeton Township.",
+              "sourceUrl": "https://www.garrisonarchitects.com/residential/iverson-kaplan-residence",
+              "image": null
+            },
+            {
+              "name": "Principal Officer's Residence",
+              "location": "Apia, Samoa",
+              "year": "2011",
+              "summary": "Garrison Architects completed Principal Officer's Residence. Garrison Architects built the American ambassador's residence in Apia with a curved steel roof.",
+              "sourceUrl": "https://www.garrisonarchitects.com/residential/principal-officers-residence",
+              "image": null
+            }
+          ],
+          "commercial": [
+            {
+              "name": "Restoration Plaza",
+              "location": "Brooklyn, NY",
+              "year": "2013",
+              "summary": "Garrison Architects completed Restoration Plaza. Garrison Architects opened the Bedford Stuyvesant plaza to Fulton Street and added a glass Wall of Fame.",
+              "sourceUrl": "https://www.garrisonarchitects.com/restorationplaza",
+              "image": null
+            },
+            {
+              "name": "Pod Hotel Brooklyn",
+              "location": "Brooklyn, NY",
+              "year": "2018",
+              "summary": "Garrison Architects completed Pod Hotel Brooklyn. Garrison Architects designed a modular hotel with rooms of about one hundred square feet.",
+              "sourceUrl": "https://www.garrisonarchitects.com/podhotelbrooklyn",
+              "image": null
+            }
+          ],
+          "education-civic": [
+            {
+              "name": "Lehman Child Care Center",
+              "location": "Bronx, NY",
+              "year": "2013",
+              "summary": "Garrison Architects completed Lehman Child Care Center. Garrison Architects fabricated the child care center off site and set it on the Lehman College campus in one week.",
+              "sourceUrl": "https://www.garrisonarchitects.com/lehmanchildcarecenter",
+              "image": null
+            },
+            {
+              "name": "East Elmhurst Branch Library",
+              "location": "Queens, NY",
+              "year": "2019",
+              "summary": "Garrison Architects completed East Elmhurst Branch Library. Garrison Architects wrapped the 1968 library in a glass addition and added a skylit garden.",
+              "sourceUrl": "https://www.garrisonarchitects.com/eastelmhurstbranchlibrary",
+              "image": null
+            },
+            {
+              "name": "Staten Island Animal Care Center",
+              "location": "Staten Island, NY",
+              "year": "2022",
+              "summary": "Garrison Architects completed Staten Island Animal Care Center. Garrison Architects placed animal rooms on the perimeter and staff rooms in the interior.",
+              "sourceUrl": "https://www.garrisonarchitects.com/statenislandanimalcarecenter",
+              "image": null
+            }
+          ]
+        }
+      }
     },
     {
       "slug": "bernheimer-architecture",
       "name": "Bernheimer Architecture",
       "website": "https://www.bernheimerarchitecture.com/",
-      "summary": "Andrew Bernheimer is named on the practice pages. Office recorded at 32 Court St, Brooklyn, NY 11201.",
-      "office": "32 Court St, Brooklyn, NY 11201",
-      "officeSourceUrl": "https://www.mapquest.com/us/new-york/bernheimer-architecture-378102003",
+      "summary": "Bernheimer Architecture completed Caesura Brooklyn, Marcus Garvey Village Affordable Housing, and Utica Crescent.",
+      "office": "34 35th Street, B513, Brooklyn, NY 11232",
+      "officeSourceUrl": "https://www.bernheimerarchitecture.com/projects-archive/caesura",
       "locality": "Brooklyn",
-      "postalCode": "11201",
+      "postalCode": "11232",
       "registration": "Architect registration: Not verified.",
       "registrationStatus": "unverified",
       "licenseNumber": null,
-      "checked": "29 December 2026"
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "Bernheimer Architecture completed Caesura Brooklyn, Marcus Garvey Village Affordable Housing, and Utica Crescent.",
+        "about": "Bernheimer Architecture keeps an office at 34 35th Street, B513, Brooklyn, NY 11232. Bernheimer Architecture designs multifamily housing in Brooklyn.",
+        "style": "Bernheimer Architecture completed Caesura Brooklyn. Bernheimer Architecture designed a mixed-income building with cultural space at street level.",
+        "services": [
+          "Multifamily housing",
+          "Affordable housing",
+          "Mixed-use buildings"
+        ],
+        "sourceUrl": "https://www.bernheimerarchitecture.com/projects-archive/caesura",
+        "homepageScreenshot": {
+          "src": "/directory/brooklyn-new-york-bernheimer-architecture.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Caesura Brooklyn",
+            "location": "Brooklyn, NY",
+            "year": "2017",
+            "summary": "Bernheimer Architecture completed Caesura Brooklyn. Bernheimer Architecture designed a 12 story mixed-income building with 123 apartments and cultural space for the Mark Morris Dance Group and the Center for Fiction.",
+            "sourceUrl": "https://www.bernheimerarchitecture.com/projects-archive/caesura",
+            "image": null
+          },
+          {
+            "name": "Marcus Garvey Village Affordable Housing",
+            "location": "Brownsville, Brooklyn, NY",
+            "year": "2021",
+            "summary": "Bernheimer Architecture completed Marcus Garvey Village Affordable Housing. Bernheimer Architecture designed an eight-story building with 130 affordable residences and 44 supportive residences.",
+            "sourceUrl": "https://www.bernheimerarchitecture.com/projects-archive/2019/mgv461",
+            "image": null
+          },
+          {
+            "name": "Utica Crescent",
+            "location": "East Flatbush, Brooklyn, NY",
+            "year": "2026",
+            "summary": "Bernheimer Architecture completed Utica Crescent. Bernheimer Architecture designed 322 affordable apartments, including 89 designated for seniors.",
+            "sourceUrl": "https://www.bernheimerarchitecture.com/projects-archive/2026/7/20/utica-crescent",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "residential": [
+            {
+              "name": "Caesura Brooklyn",
+              "location": "Brooklyn, NY",
+              "year": "2017",
+              "summary": "Bernheimer Architecture completed Caesura Brooklyn. Bernheimer Architecture designed a 12 story mixed-income building with 123 apartments and cultural space for the Mark Morris Dance Group and the Center for Fiction.",
+              "sourceUrl": "https://www.bernheimerarchitecture.com/projects-archive/caesura",
+              "image": null
+            },
+            {
+              "name": "Marcus Garvey Village Affordable Housing",
+              "location": "Brownsville, Brooklyn, NY",
+              "year": "2021",
+              "summary": "Bernheimer Architecture completed Marcus Garvey Village Affordable Housing. Bernheimer Architecture designed an eight-story building with 130 affordable residences and 44 supportive residences.",
+              "sourceUrl": "https://www.bernheimerarchitecture.com/projects-archive/2019/mgv461",
+              "image": null
+            },
+            {
+              "name": "Utica Crescent",
+              "location": "East Flatbush, Brooklyn, NY",
+              "year": "2026",
+              "summary": "Bernheimer Architecture completed Utica Crescent. Bernheimer Architecture designed 322 affordable apartments, including 89 designated for seniors.",
+              "sourceUrl": "https://www.bernheimerarchitecture.com/projects-archive/2026/7/20/utica-crescent",
+              "image": null
+            }
+          ]
+        }
+      }
     },
     {
       "slug": "elizabeth-roberts-architects",
       "name": "Elizabeth Roberts Architects",
-      "website": "https://www.elizabethroberts.com/",
-      "summary": "Elizabeth Roberts is named on the practice pages. Office recorded at Brooklyn, NY.",
-      "office": "Brooklyn, NY",
-      "officeSourceUrl": "https://www.dezeen.com/2026/03/29/elizabeth-roberts-architects-degraw-street-office-brooklyn-arts-sciences/",
+      "website": "https://elizabethroberts.com/",
+      "summary": "Elizabeth Roberts Architects completed Cobble Hill Townhouse, Strong Place Townhouse, and Degraw Street Office.",
+      "office": "168 7th Street, 3C, Brooklyn, NY 11215",
+      "officeSourceUrl": "https://elizabethroberts.com/contact",
       "locality": "Brooklyn",
-      "postalCode": "",
+      "postalCode": "11215",
       "registration": "Architect registration: Not verified.",
       "registrationStatus": "unverified",
       "licenseNumber": null,
-      "checked": "29 December 2026"
-    },
-    {
-      "slug": "so-il",
-      "name": "SO-IL",
-      "website": "https://so-il.org/",
-      "summary": "Jing Liu and Florian Idenburg are named on the practice pages. Office recorded at Brooklyn, NY.",
-      "office": "Brooklyn, NY",
-      "officeSourceUrl": "https://www.ribaj.com/intelligence/so-il-interview-new-york-housing-culture/",
-      "locality": "Brooklyn",
-      "postalCode": "",
-      "registration": "Architect registration: Not verified.",
-      "registrationStatus": "unverified",
-      "licenseNumber": null,
-      "checked": "29 December 2026"
-    },
-    {
-      "slug": "alloy-brooklyn",
-      "name": "Alloy",
-      "website": "https://www.alloyllc.com/",
-      "summary": "Alloy Leadership is named on the practice pages. Office recorded at DUMBO, Brooklyn, NY.",
-      "office": "DUMBO, Brooklyn, NY",
-      "officeSourceUrl": "https://www.world-architects.com/en/architecture-news/insight/studio-visit-alloy",
-      "locality": "Brooklyn",
-      "postalCode": "",
-      "registration": "Architect registration: Not verified.",
-      "registrationStatus": "unverified",
-      "licenseNumber": null,
-      "checked": "29 December 2026"
-    },
-    {
-      "slug": "situ-brooklyn",
-      "name": "SITU",
-      "website": "https://situ.nyc/",
-      "summary": "Brad Samuels is named on the practice pages. Office recorded at Brooklyn Navy Yard, Brooklyn, NY.",
-      "office": "Brooklyn Navy Yard, Brooklyn, NY",
-      "officeSourceUrl": "https://situ.nyc/research/contact",
-      "locality": "Brooklyn",
-      "postalCode": "",
-      "registration": "Architect registration: Not verified.",
-      "registrationStatus": "unverified",
-      "licenseNumber": null,
-      "checked": "29 December 2026"
-    },
-    {
-      "slug": "home-studios-brooklyn",
-      "name": "Home Studios",
-      "website": "https://www.homestudios.nyc/",
-      "summary": "Oliver Haslegrave is named on the practice pages. Office recorded at 61 Greenpoint Ave, Suite 225, Brooklyn, NY 11222.",
-      "office": "61 Greenpoint Ave, Suite 225, Brooklyn, NY 11222",
-      "officeSourceUrl": "https://www.zoominfo.com/c/home-studios/441245467",
-      "locality": "Brooklyn",
-      "postalCode": "11222",
-      "registration": "Architect registration: Not verified.",
-      "registrationStatus": "unverified",
-      "licenseNumber": null,
-      "checked": "29 December 2026"
-    },
-    {
-      "slug": "white-arrow-brooklyn",
-      "name": "White Arrow",
-      "website": "https://www.whitearrow.com/",
-      "summary": "Keren Richter and Thomas Richter are named on the practice pages. Office recorded at Brooklyn, NY.",
-      "office": "Brooklyn, NY",
-      "officeSourceUrl": "https://www.houzz.com/professionals/interior-designers-and-decorators/white-arrow-llc-pfvwus-pf~1511133234",
-      "locality": "Brooklyn",
-      "postalCode": "",
-      "registration": "Architect registration: Not verified.",
-      "registrationStatus": "unverified",
-      "licenseNumber": null,
-      "checked": "29 December 2026"
-    },
-    {
-      "slug": "the-brooklyn-home-company",
-      "name": "The Brooklyn Home Company",
-      "website": "https://www.thebrooklynhomecompany.com/",
-      "summary": "Bill Caleo and Lyndsay Caleo Karol are named on the practice pages. Office recorded at Brooklyn, NY.",
-      "office": "Brooklyn, NY",
-      "officeSourceUrl": "https://www.architecturaldigest.com/story/best-brooklyn-interior-designers-on-the-ad-pro-directory",
-      "locality": "Brooklyn",
-      "postalCode": "",
-      "registration": "Architect registration: Not verified.",
-      "registrationStatus": "unverified",
-      "licenseNumber": null,
-      "checked": "29 December 2026"
-    },
-    {
-      "slug": "fxcollaborative-brooklyn",
-      "name": "FXCollaborative",
-      "website": "https://www.fxcollaborative.com/",
-      "summary": "FXCollaborative Partners is named on the practice pages. Office recorded at 1 Willoughby Square, Floor 8, Brooklyn, NY 11201.",
-      "office": "1 Willoughby Square, Floor 8, Brooklyn, NY 11201",
-      "officeSourceUrl": "https://opengovus.com/sam-entity/PW9GAEJ83ZD7",
-      "locality": "Brooklyn",
-      "postalCode": "11201",
-      "registration": "Architect registration: Not verified.",
-      "registrationStatus": "unverified",
-      "licenseNumber": null,
-      "checked": "29 December 2026"
-    },
-    {
-      "slug": "architecture-research-office-brooklyn",
-      "name": "Architecture Research Office (ARO)",
-      "website": "https://www.aro.net/",
-      "summary": "Stephen Cassell, Kim Yao, and Adam Yarinsky are named on the practice pages. Office recorded at 1 Willoughby Square, Suite 1200, 235 Duffield Street, Brooklyn, NY 11201.",
-      "office": "1 Willoughby Square, Suite 1200, 235 Duffield Street, Brooklyn, NY 11201",
-      "officeSourceUrl": "https://www.aro.net/contact-aro/",
-      "locality": "Brooklyn",
-      "postalCode": "11201",
-      "registration": "Architect registration: Not verified.",
-      "registrationStatus": "unverified",
-      "licenseNumber": null,
-      "checked": "29 December 2026"
-    },
-    {
-      "slug": "think-architecture-design",
-      "name": "Think! Architecture + Design",
-      "website": "https://www.think-arc.com/",
-      "summary": "Think! Architecture + Design partners is named on the practice pages. Office recorded at 45 Main Street, Suite 542, Brooklyn, NY 11201.",
-      "office": "45 Main Street, Suite 542, Brooklyn, NY 11201",
-      "officeSourceUrl": "https://www.think-arc.com/contact",
-      "locality": "Brooklyn",
-      "postalCode": "11201",
-      "registration": "Architect registration: Not verified.",
-      "registrationStatus": "unverified",
-      "licenseNumber": null,
-      "checked": "29 December 2026"
-    },
-    {
-      "slug": "studio-ocra",
-      "name": "Studio OCRA",
-      "website": "https://www.studioocra.com/",
-      "summary": "Valeria Fervorari and Andrea Guatta Caldini is named on the practice pages. Office recorded at 68 Jay Street, Suite 720, Brooklyn, NY 11201.",
-      "office": "68 Jay Street, Suite 720, Brooklyn, NY 11201",
-      "officeSourceUrl": "https://www.studioocra.com/contact",
-      "locality": "Brooklyn",
-      "postalCode": "11201",
-      "registration": "Architect registration: Not verified.",
-      "registrationStatus": "unverified",
-      "licenseNumber": null,
-      "checked": "29 December 2026"
-    },
-    {
-      "slug": "sherman-architects",
-      "name": "Sherman Architects",
-      "website": "https://shermanarchitects.com/",
-      "summary": "Sherman Architects is named on the practice pages. Office recorded at 20 Jay Street, Suite 1002, Brooklyn, NY 11201.",
-      "office": "20 Jay Street, Suite 1002, Brooklyn, NY 11201",
-      "officeSourceUrl": "https://shermanarchitects.com/portfolio/prospect-park-west-house/",
-      "locality": "Brooklyn",
-      "postalCode": "11201",
-      "registration": "Architect registration: Not verified.",
-      "registrationStatus": "unverified",
-      "licenseNumber": null,
-      "checked": "29 December 2026"
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "Elizabeth Roberts Architects completed Cobble Hill Townhouse, Strong Place Townhouse, and Degraw Street Office.",
+        "about": "Elizabeth Roberts Architects keeps an office at 168 7th Street, 3C, Brooklyn, NY 11215. Elizabeth Roberts Architects renovates townhouses and small commercial buildings.",
+        "style": "Elizabeth Roberts Architects completed Cobble Hill Townhouse. Elizabeth Roberts Architects added a garden-level kitchen behind a steel window wall.",
+        "services": [
+          "Residential architecture",
+          "Interior design",
+          "Commercial renovation"
+        ],
+        "sourceUrl": "https://elizabethroberts.com/contact",
+        "projects": [
+          {
+            "name": "Cobble Hill Townhouse",
+            "location": "Cobble Hill, Brooklyn, NY",
+            "year": "Year not stated",
+            "summary": "Elizabeth Roberts Architects completed Cobble Hill Townhouse. Elizabeth Roberts Architects renovated an 1850s townhouse and added a three-story rear addition.",
+            "sourceUrl": "https://elizabethroberts.com/project/cobble-hill-townhouse",
+            "image": null
+          },
+          {
+            "name": "Strong Place Townhouse",
+            "location": "Cobble Hill, Brooklyn, NY",
+            "year": "Year not stated",
+            "summary": "Elizabeth Roberts Architects completed Strong Place Townhouse. Elizabeth Roberts Architects kept Neo-Grec details and added a two-story garden addition.",
+            "sourceUrl": "https://elizabethroberts.com/project/strong-place-townhouse",
+            "image": null
+          },
+          {
+            "name": "West Eleventh Street Townhouse",
+            "location": "Greenwich Village, New York, NY",
+            "year": "Year not stated",
+            "summary": "Elizabeth Roberts Architects completed West Eleventh Street Townhouse. Elizabeth Roberts Architects restored an 1842 townhouse for a family of four.",
+            "sourceUrl": "https://elizabethroberts.com/project/w-11th-street-townhouse",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "residential": [
+            {
+              "name": "Cobble Hill Townhouse",
+              "location": "Cobble Hill, Brooklyn, NY",
+              "year": "Year not stated",
+              "summary": "Elizabeth Roberts Architects completed Cobble Hill Townhouse. Elizabeth Roberts Architects renovated an 1850s townhouse and added a three-story rear addition.",
+              "sourceUrl": "https://elizabethroberts.com/project/cobble-hill-townhouse",
+              "image": null
+            },
+            {
+              "name": "Strong Place Townhouse",
+              "location": "Cobble Hill, Brooklyn, NY",
+              "year": "Year not stated",
+              "summary": "Elizabeth Roberts Architects completed Strong Place Townhouse. Elizabeth Roberts Architects kept Neo-Grec details and added a two-story garden addition.",
+              "sourceUrl": "https://elizabethroberts.com/project/strong-place-townhouse",
+              "image": null
+            },
+            {
+              "name": "West Eleventh Street Townhouse",
+              "location": "Greenwich Village, New York, NY",
+              "year": "Year not stated",
+              "summary": "Elizabeth Roberts Architects completed West Eleventh Street Townhouse. Elizabeth Roberts Architects restored an 1842 townhouse for a family of four.",
+              "sourceUrl": "https://elizabethroberts.com/project/w-11th-street-townhouse",
+              "image": null
+            }
+          ],
+          "interior-design": [
+            {
+              "name": "Cobble Hill Townhouse",
+              "location": "Cobble Hill, Brooklyn, NY",
+              "year": "Year not stated",
+              "summary": "Elizabeth Roberts Architects completed Cobble Hill Townhouse. Elizabeth Roberts Architects renovated an 1850s townhouse and added a three-story rear addition.",
+              "sourceUrl": "https://elizabethroberts.com/project/cobble-hill-townhouse",
+              "image": null
+            },
+            {
+              "name": "Strong Place Townhouse",
+              "location": "Cobble Hill, Brooklyn, NY",
+              "year": "Year not stated",
+              "summary": "Elizabeth Roberts Architects completed Strong Place Townhouse. Elizabeth Roberts Architects kept Neo-Grec details and added a two-story garden addition.",
+              "sourceUrl": "https://elizabethroberts.com/project/strong-place-townhouse",
+              "image": null
+            },
+            {
+              "name": "Degraw Street Office",
+              "location": "Cobble Hill, Brooklyn, NY",
+              "year": "Year not stated",
+              "summary": "Elizabeth Roberts Architects completed Degraw Street Office. Elizabeth Roberts Architects renovated a small mixed-use building that began as a barbershop.",
+              "sourceUrl": "https://elizabethroberts.com/objects/degraw-street-office",
+              "image": null
+            }
+          ]
+        }
+      }
     },
     {
       "slug": "kimberly-peck-architect",
       "name": "Kimberly Peck Architect",
       "website": "https://kimberlypeck.com/",
-      "summary": "Kimberly Peck is named on the practice pages. Office recorded at 266 New York Avenue, Brooklyn, NY 11216.",
+      "summary": "Kimberly Peck Architect completed Park Slope Brownstone, Windsor Terrace Brownstone, and Prospect Park West Brownstone.",
       "office": "266 New York Avenue, Brooklyn, NY 11216",
       "officeSourceUrl": "https://kimberlypeck.com/contact/",
       "locality": "Brooklyn",
@@ -322,21 +476,2498 @@
       "registration": "Architect registration: Not verified.",
       "registrationStatus": "unverified",
       "licenseNumber": null,
-      "checked": "29 December 2026"
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "Kimberly Peck Architect completed Park Slope Brownstone, Windsor Terrace Brownstone, and Prospect Park West Brownstone.",
+        "about": "Kimberly Peck Architect keeps a Brooklyn studio at 266 New York Avenue, Brooklyn, NY 11216. Kimberly Peck Architect renovates brownstones and townhouses.",
+        "style": "Kimberly Peck Architect completed Park Slope Brownstone. Kimberly Peck Architect kept the parlor sequence and opened the kitchen to the garden.",
+        "services": [
+          "Residential architecture",
+          "Brownstone renovation",
+          "Interior design"
+        ],
+        "sourceUrl": "https://kimberlypeck.com/contact/",
+        "homepageScreenshot": {
+          "src": "/directory/brooklyn-new-york-kimberly-peck-architect.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Park Slope Brownstone",
+            "location": "Park Slope, Brooklyn, NY",
+            "year": "2025",
+            "summary": "Kimberly Peck Architect completed Park Slope Brownstone. Kimberly Peck Architect renovated a landmarked four-story brownstone and opened the kitchen to a rebuilt deck.",
+            "sourceUrl": "https://kimberlypeck.com/project/park-slope-brownstone/",
+            "image": null
+          },
+          {
+            "name": "Windsor Terrace Brownstone",
+            "location": "Windsor Terrace, Brooklyn, NY",
+            "year": "2024",
+            "summary": "Kimberly Peck Architect completed Windsor Terrace Brownstone. Kimberly Peck Architect converted a two-family brownstone into a single-family house.",
+            "sourceUrl": "https://kimberlypeck.com/project/windsor-terrace-brownstone/",
+            "image": null
+          },
+          {
+            "name": "Prospect Park West Brownstone",
+            "location": "Prospect Park West, Brooklyn, NY",
+            "year": "2025",
+            "summary": "Kimberly Peck Architect completed Prospect Park West Brownstone. Kimberly Peck Architect opened a landmarked garden level around a reading nook and a slate-blue kitchen.",
+            "sourceUrl": "https://kimberlypeck.com/project/prospect-park-west-brownstone/",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "residential": [
+            {
+              "name": "Park Slope Brownstone",
+              "location": "Park Slope, Brooklyn, NY",
+              "year": "2025",
+              "summary": "Kimberly Peck Architect completed Park Slope Brownstone. Kimberly Peck Architect renovated a landmarked four-story brownstone and opened the kitchen to a rebuilt deck.",
+              "sourceUrl": "https://kimberlypeck.com/project/park-slope-brownstone/",
+              "image": null
+            },
+            {
+              "name": "Windsor Terrace Brownstone",
+              "location": "Windsor Terrace, Brooklyn, NY",
+              "year": "2024",
+              "summary": "Kimberly Peck Architect completed Windsor Terrace Brownstone. Kimberly Peck Architect converted a two-family brownstone into a single-family house.",
+              "sourceUrl": "https://kimberlypeck.com/project/windsor-terrace-brownstone/",
+              "image": null
+            },
+            {
+              "name": "Prospect Park West Brownstone",
+              "location": "Prospect Park West, Brooklyn, NY",
+              "year": "2025",
+              "summary": "Kimberly Peck Architect completed Prospect Park West Brownstone. Kimberly Peck Architect opened a landmarked garden level around a reading nook and a slate-blue kitchen.",
+              "sourceUrl": "https://kimberlypeck.com/project/prospect-park-west-brownstone/",
+              "image": null
+            }
+          ],
+          "interior-design": [
+            {
+              "name": "Park Slope Brownstone",
+              "location": "Park Slope, Brooklyn, NY",
+              "year": "2025",
+              "summary": "Kimberly Peck Architect completed Park Slope Brownstone. Kimberly Peck Architect renovated a landmarked four-story brownstone and opened the kitchen to a rebuilt deck.",
+              "sourceUrl": "https://kimberlypeck.com/project/park-slope-brownstone/",
+              "image": null
+            },
+            {
+              "name": "Windsor Terrace Brownstone",
+              "location": "Windsor Terrace, Brooklyn, NY",
+              "year": "2024",
+              "summary": "Kimberly Peck Architect completed Windsor Terrace Brownstone. Kimberly Peck Architect converted a two-family brownstone into a single-family house.",
+              "sourceUrl": "https://kimberlypeck.com/project/windsor-terrace-brownstone/",
+              "image": null
+            },
+            {
+              "name": "Prospect Park West Brownstone",
+              "location": "Prospect Park West, Brooklyn, NY",
+              "year": "2025",
+              "summary": "Kimberly Peck Architect completed Prospect Park West Brownstone. Kimberly Peck Architect opened a landmarked garden level around a reading nook and a slate-blue kitchen.",
+              "sourceUrl": "https://kimberlypeck.com/project/prospect-park-west-brownstone/",
+              "image": null
+            }
+          ]
+        }
+      }
     },
     {
       "slug": "ben-herzog-architect",
       "name": "Ben Herzog Architect",
       "website": "https://herzogarch.com/",
-      "summary": "Ben Herzog is named on the practice pages. Office recorded at 247 Prospect Avenue, Brooklyn, NY 11215.",
-      "office": "247 Prospect Avenue, Brooklyn, NY 11215",
-      "officeSourceUrl": "https://herzogarch.com/project/prospect-lefferts-brick-townhouse/",
+      "summary": "Ben Herzog Architect completed Brooklyn Townhouse, Cobble Hill Townhouse, and Park Slope Brick Townhouse.",
+      "office": "247 Prospect Avenue, #2, Brooklyn, NY 11215",
+      "officeSourceUrl": "https://herzogarch.com/project/brooklyn-townhouse/",
       "locality": "Brooklyn",
       "postalCode": "11215",
       "registration": "Architect registration: Not verified.",
       "registrationStatus": "unverified",
       "licenseNumber": null,
-      "checked": "29 December 2026"
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "Ben Herzog Architect completed Brooklyn Townhouse, Cobble Hill Townhouse, and Park Slope Brick Townhouse.",
+        "about": "Ben Herzog Architect keeps an office at 247 Prospect Avenue, #2, Brooklyn, NY 11215. Ben Herzog Architect renovates Brooklyn townhouses.",
+        "style": "Ben Herzog Architect completed Park Slope Brick Townhouse. Ben Herzog Architect opened the parlor floor and added a rear glass wall and steel deck.",
+        "services": [
+          "Residential architecture",
+          "Townhouse renovation",
+          "Interior design"
+        ],
+        "sourceUrl": "https://herzogarch.com/project/brooklyn-townhouse/",
+        "homepageScreenshot": {
+          "src": "/directory/brooklyn-new-york-ben-herzog-architect.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Brooklyn Townhouse",
+            "location": "Brooklyn, NY",
+            "year": "Year not stated",
+            "summary": "Ben Herzog Architect completed Brooklyn Townhouse. Ben Herzog Architect replaced part of the rear wall with glass and added a roof deck.",
+            "sourceUrl": "https://herzogarch.com/project/brooklyn-townhouse/",
+            "image": null
+          },
+          {
+            "name": "Cobble Hill Townhouse",
+            "location": "Cobble Hill, Brooklyn, NY",
+            "year": "Year not stated",
+            "summary": "Ben Herzog Architect completed Cobble Hill Townhouse. Ben Herzog Architect opened the main living area of a 25 foot wide townhouse with a steel beam.",
+            "sourceUrl": "https://herzogarch.com/project/cobble-hill-townhouse/",
+            "image": null
+          },
+          {
+            "name": "Park Slope Brick Townhouse",
+            "location": "Park Slope, Brooklyn, NY",
+            "year": "Year not stated",
+            "summary": "Ben Herzog Architect completed Park Slope Brick Townhouse. Ben Herzog Architect converted a 20 foot wide townhouse from apartments to a single-family house.",
+            "sourceUrl": "https://herzogarch.com/project/park-slope-brick-townhouse/",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "residential": [
+            {
+              "name": "Brooklyn Townhouse",
+              "location": "Brooklyn, NY",
+              "year": "Year not stated",
+              "summary": "Ben Herzog Architect completed Brooklyn Townhouse. Ben Herzog Architect replaced part of the rear wall with glass and added a roof deck.",
+              "sourceUrl": "https://herzogarch.com/project/brooklyn-townhouse/",
+              "image": null
+            },
+            {
+              "name": "Cobble Hill Townhouse",
+              "location": "Cobble Hill, Brooklyn, NY",
+              "year": "Year not stated",
+              "summary": "Ben Herzog Architect completed Cobble Hill Townhouse. Ben Herzog Architect opened the main living area of a 25 foot wide townhouse with a steel beam.",
+              "sourceUrl": "https://herzogarch.com/project/cobble-hill-townhouse/",
+              "image": null
+            },
+            {
+              "name": "Park Slope Brick Townhouse",
+              "location": "Park Slope, Brooklyn, NY",
+              "year": "Year not stated",
+              "summary": "Ben Herzog Architect completed Park Slope Brick Townhouse. Ben Herzog Architect converted a 20 foot wide townhouse from apartments to a single-family house.",
+              "sourceUrl": "https://herzogarch.com/project/park-slope-brick-townhouse/",
+              "image": null
+            }
+          ],
+          "interior-design": [
+            {
+              "name": "Brooklyn Townhouse",
+              "location": "Brooklyn, NY",
+              "year": "Year not stated",
+              "summary": "Ben Herzog Architect completed Brooklyn Townhouse. Ben Herzog Architect replaced part of the rear wall with glass and added a roof deck.",
+              "sourceUrl": "https://herzogarch.com/project/brooklyn-townhouse/",
+              "image": null
+            },
+            {
+              "name": "Cobble Hill Townhouse",
+              "location": "Cobble Hill, Brooklyn, NY",
+              "year": "Year not stated",
+              "summary": "Ben Herzog Architect completed Cobble Hill Townhouse. Ben Herzog Architect opened the main living area of a 25 foot wide townhouse with a steel beam.",
+              "sourceUrl": "https://herzogarch.com/project/cobble-hill-townhouse/",
+              "image": null
+            },
+            {
+              "name": "Park Slope Brick Townhouse",
+              "location": "Park Slope, Brooklyn, NY",
+              "year": "Year not stated",
+              "summary": "Ben Herzog Architect completed Park Slope Brick Townhouse. Ben Herzog Architect converted a 20 foot wide townhouse from apartments to a single-family house.",
+              "sourceUrl": "https://herzogarch.com/project/park-slope-brick-townhouse/",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "sherman-architects",
+      "name": "Sherman Architects",
+      "website": "https://shermanarchitects.com/",
+      "summary": "Sherman Architects completed Prospect Park West House, Carroll Gardens Townhouse, and Carroll Gardens Brownstone.",
+      "office": "20 Jay Street, Suite 1002, Brooklyn, NY 11201",
+      "officeSourceUrl": "https://shermanarchitects.com/portfolio/prospect-park-west-house/",
+      "locality": "Brooklyn",
+      "postalCode": "11201",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "Sherman Architects completed Prospect Park West House, Carroll Gardens Townhouse, and Carroll Gardens Brownstone.",
+        "about": "Sherman Architects keeps an office at 20 Jay Street, Suite 1002, Brooklyn, NY 11201. Sherman Architects renovates Brooklyn houses.",
+        "style": "Sherman Architects completed Prospect Park West House. Sherman Architects restored period details and added a roof stair between two decks.",
+        "services": [
+          "Residential architecture",
+          "Historic renovation"
+        ],
+        "sourceUrl": "https://shermanarchitects.com/portfolio/prospect-park-west-house/",
+        "homepageScreenshot": {
+          "src": "/directory/brooklyn-new-york-sherman-architects.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Prospect Park West House",
+            "location": "Park Slope, Brooklyn, NY",
+            "year": "2017",
+            "summary": "Sherman Architects completed Prospect Park West House. Sherman Architects restored period woodwork, stone, and stained glass in a 5,000 square foot house.",
+            "sourceUrl": "https://shermanarchitects.com/portfolio/prospect-park-west-house/",
+            "image": null
+          },
+          {
+            "name": "Carroll Gardens Townhouse",
+            "location": "Carroll Gardens, Brooklyn, NY",
+            "year": "2011",
+            "summary": "Sherman Architects completed Carroll Gardens Townhouse. Sherman Architects restored a curved mahogany stair and added two ipe decks.",
+            "sourceUrl": "https://shermanarchitects.com/portfolio/carroll-gardens-townhouse/",
+            "image": null
+          },
+          {
+            "name": "Carroll Gardens Brownstone",
+            "location": "Carroll Gardens, Brooklyn, NY",
+            "year": "2009",
+            "summary": "Sherman Architects completed Carroll Gardens Brownstone. Sherman Architects renovated a 4,000 square foot brownstone with radiant heat and a solar hot water heater.",
+            "sourceUrl": "https://shermanarchitects.com/portfolio/carroll-gardens-brownstone/",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "residential": [
+            {
+              "name": "Prospect Park West House",
+              "location": "Park Slope, Brooklyn, NY",
+              "year": "2017",
+              "summary": "Sherman Architects completed Prospect Park West House. Sherman Architects restored period woodwork, stone, and stained glass in a 5,000 square foot house.",
+              "sourceUrl": "https://shermanarchitects.com/portfolio/prospect-park-west-house/",
+              "image": null
+            },
+            {
+              "name": "Carroll Gardens Townhouse",
+              "location": "Carroll Gardens, Brooklyn, NY",
+              "year": "2011",
+              "summary": "Sherman Architects completed Carroll Gardens Townhouse. Sherman Architects restored a curved mahogany stair and added two ipe decks.",
+              "sourceUrl": "https://shermanarchitects.com/portfolio/carroll-gardens-townhouse/",
+              "image": null
+            },
+            {
+              "name": "Carroll Gardens Brownstone",
+              "location": "Carroll Gardens, Brooklyn, NY",
+              "year": "2009",
+              "summary": "Sherman Architects completed Carroll Gardens Brownstone. Sherman Architects renovated a 4,000 square foot brownstone with radiant heat and a solar hot water heater.",
+              "sourceUrl": "https://shermanarchitects.com/portfolio/carroll-gardens-brownstone/",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "grt-architects",
+      "name": "GRT Architects",
+      "website": "https://www.grtarchitects.com/",
+      "summary": "GRT Architects completed Carroll Gardens Townhouse, Cucina Alba, and Don Angie.",
+      "office": "61 Greenpoint Avenue, Suite 509, Brooklyn, NY 11222",
+      "officeSourceUrl": "https://www.grtarchitects.com/about",
+      "locality": "Brooklyn",
+      "postalCode": "11222",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "GRT Architects completed Carroll Gardens Townhouse, Cucina Alba, and Don Angie.",
+        "about": "GRT Architects keeps an office at 61 Greenpoint Avenue, Suite 509, Brooklyn, NY 11222. GRT Architects designs houses, restaurants, and renovations of older buildings.",
+        "style": "GRT Architects completed Clinton Hill Townhouse I. GRT Architects restored the exterior and rebuilt the interior to Passivhaus standards.",
+        "services": [
+          "Residential architecture",
+          "Restaurant design",
+          "Historic renovation"
+        ],
+        "sourceUrl": "https://www.grtarchitects.com/about",
+        "homepageScreenshot": {
+          "src": "/directory/brooklyn-new-york-grt-architects.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Carroll Gardens Townhouse",
+            "location": "Carroll Gardens, Brooklyn, NY",
+            "year": "2026",
+            "summary": "GRT Architects completed Carroll Gardens Townhouse. GRT Architects renovated a townhouse for a family of contemporary artists.",
+            "sourceUrl": "https://www.grtarchitects.com/projects/carroll-gardens-townhouse",
+            "image": null
+          },
+          {
+            "name": "Clinton Hill Townhouse I",
+            "location": "Clinton Hill, Brooklyn, NY",
+            "year": "2024",
+            "summary": "GRT Architects completed Clinton Hill Townhouse I. GRT Architects renovated one of two Greek Revival townhouses to Passivhaus standards.",
+            "sourceUrl": "https://www.grtarchitects.com/projects/passive-house-greek-revivals",
+            "image": null
+          },
+          {
+            "name": "Clinton Hill Townhouse II",
+            "location": "Clinton Hill, Brooklyn, NY",
+            "year": "2023",
+            "summary": "GRT Architects completed Clinton Hill Townhouse II. GRT Architects renovated the companion Greek Revival townhouse with a cantilevered spiral stair.",
+            "sourceUrl": "https://www.grtarchitects.com/projects/greek-revival-revival-ii",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "residential": [
+            {
+              "name": "Carroll Gardens Townhouse",
+              "location": "Carroll Gardens, Brooklyn, NY",
+              "year": "2026",
+              "summary": "GRT Architects completed Carroll Gardens Townhouse. GRT Architects renovated a townhouse for a family of contemporary artists.",
+              "sourceUrl": "https://www.grtarchitects.com/projects/carroll-gardens-townhouse",
+              "image": null
+            },
+            {
+              "name": "Clinton Hill Townhouse I",
+              "location": "Clinton Hill, Brooklyn, NY",
+              "year": "2024",
+              "summary": "GRT Architects completed Clinton Hill Townhouse I. GRT Architects renovated one of two Greek Revival townhouses to Passivhaus standards.",
+              "sourceUrl": "https://www.grtarchitects.com/projects/passive-house-greek-revivals",
+              "image": null
+            },
+            {
+              "name": "Clinton Hill Townhouse II",
+              "location": "Clinton Hill, Brooklyn, NY",
+              "year": "2023",
+              "summary": "GRT Architects completed Clinton Hill Townhouse II. GRT Architects renovated the companion Greek Revival townhouse with a cantilevered spiral stair.",
+              "sourceUrl": "https://www.grtarchitects.com/projects/greek-revival-revival-ii",
+              "image": null
+            }
+          ],
+          "commercial": [
+            {
+              "name": "Cucina Alba",
+              "location": "New York, NY",
+              "year": "2022",
+              "summary": "GRT Architects completed Cucina Alba. GRT Architects designed a restaurant in the Lantern House with white oak millwork and a planted window edge.",
+              "sourceUrl": "https://www.grtarchitects.com/projects/cucina-alba",
+              "image": null
+            },
+            {
+              "name": "Bad Roman",
+              "location": "New York, NY",
+              "year": "2023",
+              "summary": "GRT Architects completed Bad Roman. GRT Architects designed a 6,500 square foot restaurant at Columbus Circle.",
+              "sourceUrl": "https://www.grtarchitects.com/projects/bad-roman",
+              "image": null
+            },
+            {
+              "name": "Don Angie",
+              "location": "New York, NY",
+              "year": "2017",
+              "summary": "GRT Architects completed Don Angie. GRT Architects designed a West Village restaurant with marble tile and mahogany millwork.",
+              "sourceUrl": "https://www.grtarchitects.com/projects/don-angie",
+              "image": null
+            }
+          ],
+          "interior-design": [
+            {
+              "name": "Cucina Alba",
+              "location": "New York, NY",
+              "year": "2022",
+              "summary": "GRT Architects completed Cucina Alba. GRT Architects designed a restaurant in the Lantern House with white oak millwork and a planted window edge.",
+              "sourceUrl": "https://www.grtarchitects.com/projects/cucina-alba",
+              "image": null
+            },
+            {
+              "name": "Bad Roman",
+              "location": "New York, NY",
+              "year": "2023",
+              "summary": "GRT Architects completed Bad Roman. GRT Architects designed a 6,500 square foot restaurant at Columbus Circle.",
+              "sourceUrl": "https://www.grtarchitects.com/projects/bad-roman",
+              "image": null
+            },
+            {
+              "name": "Carroll Gardens Townhouse",
+              "location": "Carroll Gardens, Brooklyn, NY",
+              "year": "2026",
+              "summary": "GRT Architects completed Carroll Gardens Townhouse. GRT Architects renovated a townhouse for a family of contemporary artists.",
+              "sourceUrl": "https://www.grtarchitects.com/projects/carroll-gardens-townhouse",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "so-il",
+      "name": "SO-IL",
+      "website": "https://solidobjectives.com/",
+      "summary": "SO-IL completed 9 Chapel, 144 Vanderbilt, and 450 Warren.",
+      "office": "46 Adelphi Street, Brooklyn, NY 11205",
+      "officeSourceUrl": "https://solidobjectives.com/contact/",
+      "locality": "Brooklyn",
+      "postalCode": "11205",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "SO-IL completed 9 Chapel, 144 Vanderbilt, and 450 Warren.",
+        "about": "SO-IL keeps an office at 46 Adelphi Street, Brooklyn, NY 11205. SO-IL designs housing and cultural buildings.",
+        "style": "SO-IL completed 9 Chapel. SO-IL wrapped a Downtown Brooklyn housing building in screens and outdoor rooms.",
+        "services": [
+          "Housing",
+          "Cultural architecture"
+        ],
+        "sourceUrl": "https://solidobjectives.com/contact/",
+        "homepageScreenshot": {
+          "src": "/directory/brooklyn-new-york-so-il.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "9 Chapel",
+            "location": "Brooklyn, NY",
+            "year": "Year not stated",
+            "summary": "SO-IL completed 9 Chapel. SO-IL designed a residential building in Downtown Brooklyn with outdoor space for every residence.",
+            "sourceUrl": "https://solidobjectives.com/work/9-chapel/",
+            "image": null
+          },
+          {
+            "name": "144 Vanderbilt",
+            "location": "Brooklyn, NY",
+            "year": "Year not stated",
+            "summary": "SO-IL completed 144 Vanderbilt. SO-IL designed a housing building with shared outdoor rooms on a corner site.",
+            "sourceUrl": "https://solidobjectives.com/work/144-vanderbilt/",
+            "image": null
+          },
+          {
+            "name": "450 Warren",
+            "location": "Brooklyn, NY",
+            "year": "Year not stated",
+            "summary": "SO-IL completed 450 Warren. SO-IL designed housing in Gowanus organized around three courtyards.",
+            "sourceUrl": "https://solidobjectives.com/work/450-warren/",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "residential": [
+            {
+              "name": "9 Chapel",
+              "location": "Brooklyn, NY",
+              "year": "Year not stated",
+              "summary": "SO-IL completed 9 Chapel. SO-IL designed a residential building in Downtown Brooklyn with outdoor space for every residence.",
+              "sourceUrl": "https://solidobjectives.com/work/9-chapel/",
+              "image": null
+            },
+            {
+              "name": "144 Vanderbilt",
+              "location": "Brooklyn, NY",
+              "year": "Year not stated",
+              "summary": "SO-IL completed 144 Vanderbilt. SO-IL designed a housing building with shared outdoor rooms on a corner site.",
+              "sourceUrl": "https://solidobjectives.com/work/144-vanderbilt/",
+              "image": null
+            },
+            {
+              "name": "450 Warren",
+              "location": "Brooklyn, NY",
+              "year": "Year not stated",
+              "summary": "SO-IL completed 450 Warren. SO-IL designed housing in Gowanus organized around three courtyards.",
+              "sourceUrl": "https://solidobjectives.com/work/450-warren/",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "alloy-brooklyn",
+      "name": "Alloy",
+      "website": "https://www.alloyllc.com/",
+      "summary": "Alloy completed 505 State Street, 185 Plymouth Street, and One John Street.",
+      "office": "20 Jay Street, Suite 1003, Brooklyn, NY 11201",
+      "officeSourceUrl": "https://www.alloyllc.com/uploads/bios/AJPiresBio-2023.06.pdf",
+      "locality": "Brooklyn",
+      "postalCode": "11201",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "Alloy completed 505 State Street, 185 Plymouth Street, and One John Street.",
+        "about": "Alloy keeps an office at 20 Jay Street, Suite 1003, Brooklyn, NY 11201. The address is printed on a biography PDF hosted on the Alloy website. Alloy develops housing in Brooklyn.",
+        "style": "Alloy completed 505 State Street. Alloy developed an all-electric residential tower in Downtown Brooklyn.",
+        "services": [
+          "Housing development",
+          "Adaptive reuse"
+        ],
+        "sourceUrl": "https://www.alloyllc.com/uploads/bios/AJPiresBio-2023.06.pdf",
+        "homepageScreenshot": {
+          "src": "/directory/brooklyn-new-york-alloy-brooklyn.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "505 State Street",
+            "location": "Downtown Brooklyn, NY",
+            "year": "2024",
+            "summary": "Alloy completed 505 State Street. Alloy developed an all-electric residential tower with 441 apartments, completed in spring 2024.",
+            "sourceUrl": "https://www.alloyllc.com/work/505-state-street",
+            "image": null
+          },
+          {
+            "name": "185 Plymouth Street",
+            "location": "Dumbo, Brooklyn, NY",
+            "year": "2014",
+            "summary": "Alloy completed 185 Plymouth Street. Alloy converted a former warehouse into eight lofts and two penthouses, completed in spring 2014.",
+            "sourceUrl": "https://www.alloyllc.com/work/185-plymouth-street",
+            "image": null
+          },
+          {
+            "name": "One John Street",
+            "location": "Dumbo, Brooklyn, NY",
+            "year": "2016",
+            "summary": "Alloy completed One John Street. Alloy developed 42 apartments in Brooklyn Bridge Park, completed in summer 2016.",
+            "sourceUrl": "https://alloyllc.com/work/one-john-street",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "residential": [
+            {
+              "name": "505 State Street",
+              "location": "Downtown Brooklyn, NY",
+              "year": "2024",
+              "summary": "Alloy completed 505 State Street. Alloy developed an all-electric residential tower with 441 apartments, completed in spring 2024.",
+              "sourceUrl": "https://www.alloyllc.com/work/505-state-street",
+              "image": null
+            },
+            {
+              "name": "185 Plymouth Street",
+              "location": "Dumbo, Brooklyn, NY",
+              "year": "2014",
+              "summary": "Alloy completed 185 Plymouth Street. Alloy converted a former warehouse into eight lofts and two penthouses, completed in spring 2014.",
+              "sourceUrl": "https://www.alloyllc.com/work/185-plymouth-street",
+              "image": null
+            },
+            {
+              "name": "One John Street",
+              "location": "Dumbo, Brooklyn, NY",
+              "year": "2016",
+              "summary": "Alloy completed One John Street. Alloy developed 42 apartments in Brooklyn Bridge Park, completed in summer 2016.",
+              "sourceUrl": "https://alloyllc.com/work/one-john-street",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "narchitects",
+      "name": "nARCHITECTS",
+      "website": "https://narchitects.com/",
+      "summary": "nARCHITECTS completed Carmel Place, MADE Campus at Bush Terminal, and Jones Beach Energy and Nature Center.",
+      "office": "68 Jay Street, Suite 317, Brooklyn, NY 11201",
+      "officeSourceUrl": "https://narchitects.com/contact/",
+      "locality": "Brooklyn",
+      "postalCode": "11201",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "nARCHITECTS completed Carmel Place, MADE Campus at Bush Terminal, and Jones Beach Energy and Nature Center.",
+        "about": "nARCHITECTS keeps an office at 68 Jay Street, Suite 317, Brooklyn, NY 11201. nARCHITECTS designs housing, workplaces, and civic buildings.",
+        "style": "nARCHITECTS completed Carmel Place. nARCHITECTS designed Manhattan's first micro-unit apartment building.",
+        "services": [
+          "Housing",
+          "Adaptive reuse",
+          "Civic architecture"
+        ],
+        "sourceUrl": "https://narchitects.com/contact/",
+        "homepageScreenshot": {
+          "src": "/directory/brooklyn-new-york-narchitects.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Carmel Place",
+            "location": "Kips Bay, Manhattan, NY",
+            "year": "2016",
+            "summary": "nARCHITECTS completed Carmel Place. nARCHITECTS designed 55 micro-unit apartments with shared amenities, completed from 2013 to 2016.",
+            "sourceUrl": "https://narchitects.com/work/carmel-place/",
+            "image": null
+          },
+          {
+            "name": "Artisan House",
+            "location": "Sai Ying Pun, Hong Kong",
+            "year": "2018",
+            "summary": "nARCHITECTS completed Artisan House. nARCHITECTS designed a mixed-use tower with 250 apartments, completed from 2015 to 2018.",
+            "sourceUrl": "https://narchitects.com/work/hong-kong-mixed-use-tower/",
+            "image": null
+          },
+          {
+            "name": "M2 Mixed-Use Building",
+            "location": "Calgary, Alberta, Canada",
+            "year": "2019",
+            "summary": "nARCHITECTS completed M2 Mixed-Use Building. nARCHITECTS designed a building with restaurants, offices, and a residential penthouse, completed from 2013 to 2019.",
+            "sourceUrl": "https://narchitects.com/work/m2-mixed-use-building-2/",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "residential": [
+            {
+              "name": "Carmel Place",
+              "location": "Kips Bay, Manhattan, NY",
+              "year": "2016",
+              "summary": "nARCHITECTS completed Carmel Place. nARCHITECTS designed 55 micro-unit apartments with shared amenities, completed from 2013 to 2016.",
+              "sourceUrl": "https://narchitects.com/work/carmel-place/",
+              "image": null
+            },
+            {
+              "name": "Artisan House",
+              "location": "Sai Ying Pun, Hong Kong",
+              "year": "2018",
+              "summary": "nARCHITECTS completed Artisan House. nARCHITECTS designed a mixed-use tower with 250 apartments, completed from 2015 to 2018.",
+              "sourceUrl": "https://narchitects.com/work/hong-kong-mixed-use-tower/",
+              "image": null
+            },
+            {
+              "name": "M2 Mixed-Use Building",
+              "location": "Calgary, Alberta, Canada",
+              "year": "2019",
+              "summary": "nARCHITECTS completed M2 Mixed-Use Building. nARCHITECTS designed a building with restaurants, offices, and a residential penthouse, completed from 2013 to 2019.",
+              "sourceUrl": "https://narchitects.com/work/m2-mixed-use-building-2/",
+              "image": null
+            }
+          ],
+          "commercial": [
+            {
+              "name": "MADE Campus at Bush Terminal",
+              "location": "Sunset Park, Brooklyn, NY",
+              "year": "2025",
+              "summary": "nARCHITECTS completed MADE Campus at Bush Terminal. nARCHITECTS renovated Building A as a manufacturing hub, with the base building complete from 2018 to 2025.",
+              "sourceUrl": "https://narchitects.com/work/made-in-ny-campus-bush-terminal/",
+              "image": null
+            },
+            {
+              "name": "A/D/O Design Center",
+              "location": "Greenpoint, Brooklyn, NY",
+              "year": "2016",
+              "summary": "nARCHITECTS completed A/D/O Design Center. nARCHITECTS renovated a warehouse as a design center with work space, a restaurant, and retail.",
+              "sourceUrl": "https://narchitects.com/work/ado/",
+              "image": null
+            },
+            {
+              "name": "M2 Mixed-Use Building",
+              "location": "Calgary, Alberta, Canada",
+              "year": "2019",
+              "summary": "nARCHITECTS completed M2 Mixed-Use Building. nARCHITECTS designed a building with restaurants, offices, and a residential penthouse, completed from 2013 to 2019.",
+              "sourceUrl": "https://narchitects.com/work/m2-mixed-use-building-2/",
+              "image": null
+            }
+          ],
+          "education-civic": [
+            {
+              "name": "Jones Beach Energy and Nature Center",
+              "location": "Jones Beach State Park, NY",
+              "year": "2020",
+              "summary": "nARCHITECTS completed Jones Beach Energy and Nature Center. nARCHITECTS opened the exhibition and classroom building on September 25, 2020.",
+              "sourceUrl": "https://narchitects.com/work/jones-beach/",
+              "image": null
+            },
+            {
+              "name": "Orchard Beach Maintenance and Operations Headquarters",
+              "location": "Bronx, NY",
+              "year": "2026",
+              "summary": "nARCHITECTS completed Orchard Beach Maintenance and Operations Headquarters. nARCHITECTS designed a 12,000 square foot parks operations building, completed from 2021 to 2026.",
+              "sourceUrl": "https://narchitects.com/work/orchard-beach-maintenance-operations-building/",
+              "image": null
+            },
+            {
+              "name": "NYS Equal Rights Heritage Center",
+              "location": "Auburn, NY",
+              "year": "2018",
+              "summary": "nARCHITECTS completed NYS Equal Rights Heritage Center. nARCHITECTS designed a 7,500 square foot heritage center and public plaza, completed from 2017 to 2018.",
+              "sourceUrl": "https://narchitects.com/work/heritage-center/",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "imc-architecture",
+      "name": "IMC Architecture",
+      "website": "https://www.imcarchitecture.com/",
+      "summary": "IMC Architecture completed Center 15, Caremax, and Hadran Academy.",
+      "office": "34 35th Street, A616, Brooklyn, NY 11232",
+      "officeSourceUrl": "https://www.imcarchitecture.com/",
+      "locality": "Brooklyn",
+      "postalCode": "11232",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "IMC Architecture completed Center 15, Caremax, and Hadran Academy.",
+        "about": "IMC Architecture keeps an office at 34 35th Street, A616, Brooklyn, NY 11232. IMC Architecture designs housing, schools, offices, and healthcare buildings.",
+        "style": "IMC Architecture completed Center 15. IMC Architecture designed a healthcare headquarters with the core placed to one side of the floor.",
+        "services": [
+          "Healthcare architecture",
+          "Education",
+          "Commercial architecture"
+        ],
+        "sourceUrl": "https://www.imcarchitecture.com/",
+        "homepageScreenshot": {
+          "src": "/directory/brooklyn-new-york-imc-architecture.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Center 15",
+            "location": "Brooklyn, NY",
+            "year": "Year not stated",
+            "summary": "IMC Architecture completed Center 15. IMC Architecture designed a healthcare headquarters at 5115 15th Avenue.",
+            "sourceUrl": "https://www.imcarchitecture.com/commercial/center-15",
+            "image": null
+          },
+          {
+            "name": "Caremax",
+            "location": "Brooklyn, NY",
+            "year": "Year not stated",
+            "summary": "IMC Architecture completed Caremax. IMC Architecture planned a Brooklyn medical office for seniors with several specialties under one roof.",
+            "sourceUrl": "https://www.imcarchitecture.com/commercial/caremax",
+            "image": null
+          },
+          {
+            "name": "15 Parkville Avenue",
+            "location": "Brooklyn, NY",
+            "year": "Year not stated",
+            "summary": "IMC Architecture completed 15 Parkville Avenue. IMC Architecture designed a 90,000 square foot medical and commercial building on a corner lot beside an elevated train.",
+            "sourceUrl": "https://www.imcarchitecture.com/commercial/15-parkville-avenue",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "healthcare": [
+            {
+              "name": "Center 15",
+              "location": "Brooklyn, NY",
+              "year": "Year not stated",
+              "summary": "IMC Architecture completed Center 15. IMC Architecture designed a healthcare headquarters at 5115 15th Avenue.",
+              "sourceUrl": "https://www.imcarchitecture.com/commercial/center-15",
+              "image": null
+            },
+            {
+              "name": "Caremax",
+              "location": "Brooklyn, NY",
+              "year": "Year not stated",
+              "summary": "IMC Architecture completed Caremax. IMC Architecture planned a Brooklyn medical office for seniors with several specialties under one roof.",
+              "sourceUrl": "https://www.imcarchitecture.com/commercial/caremax",
+              "image": null
+            },
+            {
+              "name": "15 Parkville Avenue",
+              "location": "Brooklyn, NY",
+              "year": "Year not stated",
+              "summary": "IMC Architecture completed 15 Parkville Avenue. IMC Architecture designed a 90,000 square foot medical and commercial building on a corner lot beside an elevated train.",
+              "sourceUrl": "https://www.imcarchitecture.com/commercial/15-parkville-avenue",
+              "image": null
+            }
+          ],
+          "commercial": [
+            {
+              "name": "1390 Penn Ave",
+              "location": "Brooklyn, NY",
+              "year": "Year not stated",
+              "summary": "IMC Architecture completed 1390 Penn Ave. IMC Architecture fitted out a 20,000 square foot office for the Spring Creek Towers management team.",
+              "sourceUrl": "https://www.imcarchitecture.com/commercial/1390-penn-ave",
+              "image": null
+            },
+            {
+              "name": "Renewal",
+              "location": "Borough Park, Brooklyn, NY",
+              "year": "Year not stated",
+              "summary": "IMC Architecture completed Renewal. IMC Architecture converted a warehouse into community facility offices for a kidney transplant nonprofit.",
+              "sourceUrl": "https://www.imcarchitecture.com/commercial/renewal",
+              "image": null
+            },
+            {
+              "name": "Brooksville Office Fitout",
+              "location": "New York, NY",
+              "year": "Year not stated",
+              "summary": "IMC Architecture completed Brooksville Office Fitout. IMC Architecture fitted out a 4,000 square foot office at 1201 Broadway.",
+              "sourceUrl": "https://www.imcarchitecture.com/commercial/brooksville-office-fitout",
+              "image": null
+            }
+          ],
+          "education-civic": [
+            {
+              "name": "Ascend Charter School",
+              "location": "New York, NY",
+              "year": "2023",
+              "summary": "IMC Architecture completed Ascend Charter School. IMC Architecture finished the interiors and exterior in time for the start of the 2023 school year.",
+              "sourceUrl": "https://www.imcarchitecture.com/educational/ascend-charter-school",
+              "image": null
+            },
+            {
+              "name": "Hadran Academy",
+              "location": "Brooklyn, NY",
+              "year": "Year not stated",
+              "summary": "IMC Architecture completed Hadran Academy. IMC Architecture designed a 58,000 square foot school at 50 Lawrence Avenue for 300 students.",
+              "sourceUrl": "https://www.imcarchitecture.com/educational/hadran-academy",
+              "image": null
+            },
+            {
+              "name": "Earl Monroe Charter School",
+              "location": "Bronx, NY",
+              "year": "Year not stated",
+              "summary": "IMC Architecture completed Earl Monroe Charter School. IMC Architecture designed a 51,000 square foot charter school at 647 Elton Avenue.",
+              "sourceUrl": "https://www.imcarchitecture.com/educational/earlmonroe",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "shenker-architects",
+      "name": "Shenker Architects",
+      "website": "https://sharch.com/",
+      "summary": "Shenker Architects completed Bay Ridge Medical Center, West End Avenue Medical Clinic, and CIA Medical Plaza.",
+      "office": "1539 Bath Avenue, Brooklyn, NY 11228",
+      "officeSourceUrl": "https://sharch.com/",
+      "locality": "Brooklyn",
+      "postalCode": "11228",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "Shenker Architects completed Bay Ridge Medical Center, West End Avenue Medical Clinic, and CIA Medical Plaza.",
+        "about": "Shenker Architects keeps an office at 1539 Bath Avenue, Brooklyn, NY 11228. Shenker Architects designs houses, medical buildings, and commercial interiors.",
+        "style": "Shenker Architects completed Bay Ridge Medical Center. Shenker Architects enlarged and renovated an existing medical building.",
+        "services": [
+          "Healthcare architecture",
+          "Residential architecture",
+          "Interior design"
+        ],
+        "sourceUrl": "https://sharch.com/",
+        "projects": [
+          {
+            "name": "Bay Ridge Medical Center",
+            "location": "Bay Ridge, Brooklyn, NY",
+            "year": "Year not stated",
+            "summary": "Shenker Architects completed Bay Ridge Medical Center. Shenker Architects enlarged and renovated an existing medical building.",
+            "sourceUrl": "https://sharch.com/portfolio-item/bay-ridge-medical-center/",
+            "image": null
+          },
+          {
+            "name": "West End Avenue Medical Clinic",
+            "location": "Manhattan Beach, NY",
+            "year": "Year not stated",
+            "summary": "Shenker Architects completed West End Avenue Medical Clinic. Shenker Architects published a dedicated page for the medical clinic.",
+            "sourceUrl": "https://sharch.com/portfolio-item/west-end-avenue-medical-clinic/",
+            "image": null
+          },
+          {
+            "name": "CIA Medical Plaza",
+            "location": "Coney Island Avenue, Brooklyn, NY",
+            "year": "Year not stated",
+            "summary": "Shenker Architects completed CIA Medical Plaza. Shenker Architects altered a 25,000 square foot retail space into a medical plaza.",
+            "sourceUrl": "https://sharch.com/portfolio-item/orfili-medical-plaza/",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "healthcare": [
+            {
+              "name": "Bay Ridge Medical Center",
+              "location": "Bay Ridge, Brooklyn, NY",
+              "year": "Year not stated",
+              "summary": "Shenker Architects completed Bay Ridge Medical Center. Shenker Architects enlarged and renovated an existing medical building.",
+              "sourceUrl": "https://sharch.com/portfolio-item/bay-ridge-medical-center/",
+              "image": null
+            },
+            {
+              "name": "West End Avenue Medical Clinic",
+              "location": "Manhattan Beach, NY",
+              "year": "Year not stated",
+              "summary": "Shenker Architects completed West End Avenue Medical Clinic. Shenker Architects published a dedicated page for the medical clinic.",
+              "sourceUrl": "https://sharch.com/portfolio-item/west-end-avenue-medical-clinic/",
+              "image": null
+            },
+            {
+              "name": "CIA Medical Plaza",
+              "location": "Coney Island Avenue, Brooklyn, NY",
+              "year": "Year not stated",
+              "summary": "Shenker Architects completed CIA Medical Plaza. Shenker Architects altered a 25,000 square foot retail space into a medical plaza.",
+              "sourceUrl": "https://sharch.com/portfolio-item/orfili-medical-plaza/",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "gvz-architects",
+      "name": "G.V.Z. Architects",
+      "website": "https://gvzarchitects.com/",
+      "summary": "G.V.Z. Architects completed Housing Works Medical Clinic, Harlem United New Medical Building, and PSI Adult Day Health Care.",
+      "office": "96 Bergen Street, Brooklyn, NY 11201",
+      "officeSourceUrl": "https://gvzarchitects.com/contact/",
+      "locality": "Brooklyn",
+      "postalCode": "11201",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "G.V.Z. Architects completed Housing Works Medical Clinic, Harlem United New Medical Building, and PSI Adult Day Health Care.",
+        "about": "G.V.Z. Architects keeps an office at 96 Bergen Street, Brooklyn, NY 11201. G.V.Z. Architects designs healthcare, education, and office buildings.",
+        "style": "G.V.Z. Architects completed Housing Works Medical Clinic. G.V.Z. Architects enlarged the clinic and added a street entrance for the East New York neighborhood.",
+        "services": [
+          "Healthcare architecture",
+          "Architecture",
+          "Interior design"
+        ],
+        "sourceUrl": "https://gvzarchitects.com/contact/",
+        "homepageScreenshot": {
+          "src": "/directory/brooklyn-new-york-gvz-architects.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Housing Works Medical Clinic",
+            "location": "East New York, Brooklyn, NY",
+            "year": "Year not stated",
+            "summary": "G.V.Z. Architects completed Housing Works Medical Clinic. G.V.Z. Architects renovated and enlarged medical offices at 2640 Pitkin Avenue.",
+            "sourceUrl": "https://gvzarchitects.com/housing-works/",
+            "image": null
+          },
+          {
+            "name": "Harlem United New Medical Building",
+            "location": "Harlem, New York, NY",
+            "year": "Year not stated",
+            "summary": "G.V.Z. Architects completed Harlem United New Medical Building. G.V.Z. Architects designed a 13,125 square foot building for primary medical, dental, and mental health services.",
+            "sourceUrl": "https://gvzarchitects.com/harlem-unites-133rd-street/",
+            "image": null
+          },
+          {
+            "name": "PSI Adult Day Health Care",
+            "location": "Bronx, NY",
+            "year": "Year not stated",
+            "summary": "G.V.Z. Architects completed PSI Adult Day Health Care. G.V.Z. Architects upgraded an outpatient medical program in a 15,000 square foot warehouse at 1545 Inwood Avenue.",
+            "sourceUrl": "https://gvzarchitects.com/psi-inwood/",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "healthcare": [
+            {
+              "name": "Housing Works Medical Clinic",
+              "location": "East New York, Brooklyn, NY",
+              "year": "Year not stated",
+              "summary": "G.V.Z. Architects completed Housing Works Medical Clinic. G.V.Z. Architects renovated and enlarged medical offices at 2640 Pitkin Avenue.",
+              "sourceUrl": "https://gvzarchitects.com/housing-works/",
+              "image": null
+            },
+            {
+              "name": "Harlem United New Medical Building",
+              "location": "Harlem, New York, NY",
+              "year": "Year not stated",
+              "summary": "G.V.Z. Architects completed Harlem United New Medical Building. G.V.Z. Architects designed a 13,125 square foot building for primary medical, dental, and mental health services.",
+              "sourceUrl": "https://gvzarchitects.com/harlem-unites-133rd-street/",
+              "image": null
+            },
+            {
+              "name": "PSI Adult Day Health Care",
+              "location": "Bronx, NY",
+              "year": "Year not stated",
+              "summary": "G.V.Z. Architects completed PSI Adult Day Health Care. G.V.Z. Architects upgraded an outpatient medical program in a 15,000 square foot warehouse at 1545 Inwood Avenue.",
+              "sourceUrl": "https://gvzarchitects.com/psi-inwood/",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "rad-design-architecture",
+      "name": "Rad Design and Architecture",
+      "website": "https://www.raddes.com/",
+      "summary": "Rad Design and Architecture completed SurgiCare Sunset Park and CitiMed Yonkers.",
+      "office": "231 Norman Avenue, Suite 411, Greenpoint, Brooklyn, NY",
+      "officeSourceUrl": "https://www.raddes.com/contact",
+      "locality": "Brooklyn",
+      "postalCode": "",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "Rad Design and Architecture completed SurgiCare Sunset Park and CitiMed Yonkers.",
+        "about": "Rad Design and Architecture keeps an office at 231 Norman Avenue, Suite 411. Rad Design and Architecture says it opened in Greenpoint. Rad Design and Architecture designs medical, commercial, and residential projects.",
+        "style": "Rad Design and Architecture completed CitiMed Yonkers. Rad Design and Architecture renovated two buildings into medical offices and imaging rooms.",
+        "services": [
+          "Healthcare architecture",
+          "Commercial renovation",
+          "Residential architecture"
+        ],
+        "sourceUrl": "https://www.raddes.com/studio",
+        "homepageScreenshot": {
+          "src": "/directory/brooklyn-new-york-rad-design-architecture.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "SurgiCare Sunset Park",
+            "location": "Sunset Park, Brooklyn, NY",
+            "year": "Year not stated",
+            "summary": "Rad Design and Architecture completed SurgiCare Sunset Park. Rad Design and Architecture renovated and expanded a medical space and installed an MRI unit.",
+            "sourceUrl": "https://www.raddes.com/projects/citimed-sunset-park",
+            "image": null
+          },
+          {
+            "name": "CitiMed Yonkers",
+            "location": "Yonkers, NY",
+            "year": "Year not stated",
+            "summary": "Rad Design and Architecture completed CitiMed Yonkers. Rad Design and Architecture renovated two buildings into medical offices and diagnostic facilities.",
+            "sourceUrl": "https://www.raddes.com/projects/citimed-yonkers",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "healthcare": [
+            {
+              "name": "SurgiCare Sunset Park",
+              "location": "Sunset Park, Brooklyn, NY",
+              "year": "Year not stated",
+              "summary": "Rad Design and Architecture completed SurgiCare Sunset Park. Rad Design and Architecture renovated and expanded a medical space and installed an MRI unit.",
+              "sourceUrl": "https://www.raddes.com/projects/citimed-sunset-park",
+              "image": null
+            },
+            {
+              "name": "CitiMed Yonkers",
+              "location": "Yonkers, NY",
+              "year": "Year not stated",
+              "summary": "Rad Design and Architecture completed CitiMed Yonkers. Rad Design and Architecture renovated two buildings into medical offices and diagnostic facilities.",
+              "sourceUrl": "https://www.raddes.com/projects/citimed-yonkers",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "gran-kriegel-associates",
+      "name": "Gran Kriegel Associates",
+      "website": "https://www.grankriegel.com/",
+      "summary": "Gran Kriegel Associates completed AIM Healthcare Facility Renovation and Seton Hall Health Center.",
+      "office": "237 36th Street, Brooklyn, NY 11232",
+      "officeSourceUrl": "https://www.grankriegel.com/firm-profile/",
+      "locality": "Brooklyn",
+      "postalCode": "11232",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "Gran Kriegel Associates completed AIM Healthcare Facility Renovation and Seton Hall Health Center.",
+        "about": "Gran Kriegel Associates keeps an office at 237 36th Street, Brooklyn, NY 11232. Gran Kriegel Associates designs healthcare, housing, schools, and public buildings.",
+        "style": "Gran Kriegel Associates completed AIM Healthcare Facility Renovation. Gran Kriegel Associates organized a nine-exam-room clinic around a nurse station core.",
+        "services": [
+          "Healthcare architecture",
+          "Education",
+          "Affordable housing"
+        ],
+        "sourceUrl": "https://www.grankriegel.com/firm-profile/",
+        "homepageScreenshot": {
+          "src": "/directory/brooklyn-new-york-gran-kriegel-associates.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "AIM Healthcare Facility Renovation",
+            "location": "New York, NY",
+            "year": "Year not stated",
+            "summary": "Gran Kriegel Associates completed AIM Healthcare Facility Renovation. Gran Kriegel Associates designed a primary care clinic with 9 exam rooms near Columbia Presbyterian.",
+            "sourceUrl": "https://www.grankriegel.com/portfolio/aim-healthcare-facility/",
+            "image": null
+          },
+          {
+            "name": "Seton Hall Health Center",
+            "location": "Passaic, NJ",
+            "year": "Year not stated",
+            "summary": "Gran Kriegel Associates completed Seton Hall Health Center. Gran Kriegel Associates adapted a former car showroom into a community health center for St. Mary's Hospital.",
+            "sourceUrl": "https://www.grankriegel.com/portfolio/seton-hall/",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "healthcare": [
+            {
+              "name": "AIM Healthcare Facility Renovation",
+              "location": "New York, NY",
+              "year": "Year not stated",
+              "summary": "Gran Kriegel Associates completed AIM Healthcare Facility Renovation. Gran Kriegel Associates designed a primary care clinic with 9 exam rooms near Columbia Presbyterian.",
+              "sourceUrl": "https://www.grankriegel.com/portfolio/aim-healthcare-facility/",
+              "image": null
+            },
+            {
+              "name": "Seton Hall Health Center",
+              "location": "Passaic, NJ",
+              "year": "Year not stated",
+              "summary": "Gran Kriegel Associates completed Seton Hall Health Center. Gran Kriegel Associates adapted a former car showroom into a community health center for St. Mary's Hospital.",
+              "sourceUrl": "https://www.grankriegel.com/portfolio/seton-hall/",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "opera-studio",
+      "name": "OPerA Studio",
+      "website": "https://opera-studio.com/",
+      "summary": "OPerA Studio completed CPW Dentistry, Tribeca Pediatrics East New York, and Idriss Dermatology.",
+      "office": "68 Jay Street, Suite 908, Brooklyn, NY 11201",
+      "officeSourceUrl": "https://opera-studio.com/our-process/",
+      "locality": "Brooklyn",
+      "postalCode": "11201",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "OPerA Studio completed CPW Dentistry, Tribeca Pediatrics East New York, and Idriss Dermatology.",
+        "about": "OPerA Studio keeps an office at 68 Jay Street, Suite 908, Brooklyn, NY 11201. OPerA Studio designs clinics, houses, and cultural spaces.",
+        "style": "OPerA Studio completed CPW Dentistry. OPerA Studio organized treatment rooms off a central millwork armature.",
+        "services": [
+          "Healthcare interiors",
+          "Architecture",
+          "Interior design"
+        ],
+        "sourceUrl": "https://opera-studio.com/our-process/",
+        "homepageScreenshot": {
+          "src": "/directory/brooklyn-new-york-opera-studio.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "CPW Dentistry",
+            "location": "Upper West Side, New York, NY",
+            "year": "2025",
+            "summary": "OPerA Studio completed CPW Dentistry. OPerA Studio designed a 4,549 square foot dental office at 1881 Broadway, with construction completed in mid 2025.",
+            "sourceUrl": "https://opera-studio.com/projects/cpw-dentistry/",
+            "image": null
+          },
+          {
+            "name": "Tribeca Pediatrics East New York",
+            "location": "East New York, Brooklyn, NY",
+            "year": "Year not stated",
+            "summary": "OPerA Studio completed Tribeca Pediatrics East New York. OPerA Studio expanded a townhouse to add a waiting area, treatment rooms, and a mezzanine.",
+            "sourceUrl": "https://opera-studio.com/projects/tribeca-pediatrics-east-new-york/",
+            "image": null
+          },
+          {
+            "name": "Idriss Dermatology",
+            "location": "Manhattan, NY",
+            "year": "Year not stated",
+            "summary": "OPerA Studio completed Idriss Dermatology. OPerA Studio designed a 3,000 square foot dermatology office overlooking Bryant Park.",
+            "sourceUrl": "https://opera-studio.com/projects/idriss-dermatology/",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "healthcare": [
+            {
+              "name": "CPW Dentistry",
+              "location": "Upper West Side, New York, NY",
+              "year": "2025",
+              "summary": "OPerA Studio completed CPW Dentistry. OPerA Studio designed a 4,549 square foot dental office at 1881 Broadway, with construction completed in mid 2025.",
+              "sourceUrl": "https://opera-studio.com/projects/cpw-dentistry/",
+              "image": null
+            },
+            {
+              "name": "Tribeca Pediatrics East New York",
+              "location": "East New York, Brooklyn, NY",
+              "year": "Year not stated",
+              "summary": "OPerA Studio completed Tribeca Pediatrics East New York. OPerA Studio expanded a townhouse to add a waiting area, treatment rooms, and a mezzanine.",
+              "sourceUrl": "https://opera-studio.com/projects/tribeca-pediatrics-east-new-york/",
+              "image": null
+            },
+            {
+              "name": "Idriss Dermatology",
+              "location": "Manhattan, NY",
+              "year": "Year not stated",
+              "summary": "OPerA Studio completed Idriss Dermatology. OPerA Studio designed a 3,000 square foot dermatology office overlooking Bryant Park.",
+              "sourceUrl": "https://opera-studio.com/projects/idriss-dermatology/",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "the-designers-group",
+      "name": "The Designers Group",
+      "website": "https://www.thedesignersgroup.com/",
+      "summary": "The Designers Group completed Blanche Kahn Family Health Center, King David Center Rehab, and Level Up Urgent Care.",
+      "office": "170 53rd Street, Suite 327, Brooklyn, NY 11232",
+      "officeSourceUrl": "https://www.thedesignersgroup.com/contact",
+      "locality": "Brooklyn",
+      "postalCode": "11232",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "The Designers Group completed Blanche Kahn Family Health Center, King David Center Rehab, and Level Up Urgent Care.",
+        "about": "The Designers Group keeps a New York office at 170 53rd Street, Suite 327, Brooklyn, NY 11232. The Designers Group also lists offices in Los Angeles, Toronto, and Miami. The Designers Group designs healthcare interiors.",
+        "style": "The Designers Group completed Blanche Kahn Family Health Center. The Designers Group planned a calm family health center with a dental clinic.",
+        "services": [
+          "Healthcare interior design",
+          "Interior design",
+          "FF&E"
+        ],
+        "sourceUrl": "https://www.thedesignersgroup.com/contact",
+        "homepageScreenshot": {
+          "src": "/directory/brooklyn-new-york-the-designers-group.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Blanche Kahn Family Health Center",
+            "location": "Brooklyn, NY",
+            "year": "2023",
+            "summary": "The Designers Group completed Blanche Kahn Family Health Center. The Designers Group designed a 12,000 square foot family health center with a dental clinic.",
+            "sourceUrl": "https://www.thedesignersgroup.com/portfolio/blanche-kahn-family-center",
+            "image": null
+          },
+          {
+            "name": "King David Center Rehab",
+            "location": "Brooklyn, NY",
+            "year": "2020",
+            "summary": "The Designers Group completed King David Center Rehab. The Designers Group designed a rehabilitation center with 271 beds.",
+            "sourceUrl": "https://www.thedesignersgroup.com/portfolio/king-david",
+            "image": null
+          },
+          {
+            "name": "Level Up Urgent Care",
+            "location": "New York and New Jersey",
+            "year": "2021",
+            "summary": "The Designers Group completed Level Up Urgent Care. The Designers Group designed a 17,350 square foot urgent care interior.",
+            "sourceUrl": "https://www.thedesignersgroup.com/portfolio/level-up-urgent-care",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "healthcare": [
+            {
+              "name": "Blanche Kahn Family Health Center",
+              "location": "Brooklyn, NY",
+              "year": "2023",
+              "summary": "The Designers Group completed Blanche Kahn Family Health Center. The Designers Group designed a 12,000 square foot family health center with a dental clinic.",
+              "sourceUrl": "https://www.thedesignersgroup.com/portfolio/blanche-kahn-family-center",
+              "image": null
+            },
+            {
+              "name": "King David Center Rehab",
+              "location": "Brooklyn, NY",
+              "year": "2020",
+              "summary": "The Designers Group completed King David Center Rehab. The Designers Group designed a rehabilitation center with 271 beds.",
+              "sourceUrl": "https://www.thedesignersgroup.com/portfolio/king-david",
+              "image": null
+            },
+            {
+              "name": "Level Up Urgent Care",
+              "location": "New York and New Jersey",
+              "year": "2021",
+              "summary": "The Designers Group completed Level Up Urgent Care. The Designers Group designed a 17,350 square foot urgent care interior.",
+              "sourceUrl": "https://www.thedesignersgroup.com/portfolio/level-up-urgent-care",
+              "image": null
+            }
+          ],
+          "interior-design": [
+            {
+              "name": "Blanche Kahn Family Health Center",
+              "location": "Brooklyn, NY",
+              "year": "2023",
+              "summary": "The Designers Group completed Blanche Kahn Family Health Center. The Designers Group designed a 12,000 square foot family health center with a dental clinic.",
+              "sourceUrl": "https://www.thedesignersgroup.com/portfolio/blanche-kahn-family-center",
+              "image": null
+            },
+            {
+              "name": "King David Center Rehab",
+              "location": "Brooklyn, NY",
+              "year": "2020",
+              "summary": "The Designers Group completed King David Center Rehab. The Designers Group designed a rehabilitation center with 271 beds.",
+              "sourceUrl": "https://www.thedesignersgroup.com/portfolio/king-david",
+              "image": null
+            },
+            {
+              "name": "Level Up Urgent Care",
+              "location": "New York and New Jersey",
+              "year": "2021",
+              "summary": "The Designers Group completed Level Up Urgent Care. The Designers Group designed a 17,350 square foot urgent care interior.",
+              "sourceUrl": "https://www.thedesignersgroup.com/portfolio/level-up-urgent-care",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "sage-and-coombe-architects",
+      "name": "Sage and Coombe Architects",
+      "website": "https://www.sageandcoombe.com/",
+      "summary": "Sage and Coombe Architects completed Poly Prep Country Day School Performing Arts Center, The Noguchi Museum, and The Buckley School.",
+      "office": "45 Main Street, Suite 230, Brooklyn, NY 11201",
+      "officeSourceUrl": "https://www.sageandcoombe.com/projects/buckley-school/",
+      "locality": "Brooklyn",
+      "postalCode": "11201",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "Sage and Coombe Architects completed Poly Prep Country Day School Performing Arts Center, The Noguchi Museum, and The Buckley School.",
+        "about": "Sage and Coombe Architects keeps an office at 45 Main Street, Suite 230, Brooklyn, NY 11201. Sage and Coombe Architects designs schools, museums, and civic buildings.",
+        "style": "Sage and Coombe Architects completed The Noguchi Museum. Sage and Coombe Architects rebuilt the museum and added an entry pavilion.",
+        "services": [
+          "Education",
+          "Museum architecture",
+          "Civic architecture"
+        ],
+        "sourceUrl": "https://www.sageandcoombe.com/projects/buckley-school/",
+        "homepageScreenshot": {
+          "src": "/directory/brooklyn-new-york-sage-and-coombe-architects.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Poly Prep Country Day School Performing Arts Center",
+            "location": "Brooklyn, NY",
+            "year": "2024",
+            "summary": "Sage and Coombe Architects completed Poly Prep Country Day School Performing Arts Center. Sage and Coombe Architects finished the first phase, with dance studios and practice rooms, at the beginning of 2024.",
+            "sourceUrl": "https://www.sageandcoombe.com/projects/poly-prep-performing-arts-center/",
+            "image": null
+          },
+          {
+            "name": "The Noguchi Museum",
+            "location": "Long Island City, NY",
+            "year": "2015",
+            "summary": "Sage and Coombe Architects completed The Noguchi Museum. Sage and Coombe Architects renovated the museum buildings and designed a new entry pavilion.",
+            "sourceUrl": "https://www.sageandcoombe.com/projects/noguchi-museum/",
+            "image": null
+          },
+          {
+            "name": "The Buckley School",
+            "location": "New York, NY",
+            "year": "2016",
+            "summary": "Sage and Coombe Architects completed The Buckley School. Sage and Coombe Architects redesigned the classroom building and created a science, music, and art facility in two townhouses.",
+            "sourceUrl": "https://www.sageandcoombe.com/projects/buckley-school/",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "education-civic": [
+            {
+              "name": "Poly Prep Country Day School Performing Arts Center",
+              "location": "Brooklyn, NY",
+              "year": "2024",
+              "summary": "Sage and Coombe Architects completed Poly Prep Country Day School Performing Arts Center. Sage and Coombe Architects finished the first phase, with dance studios and practice rooms, at the beginning of 2024.",
+              "sourceUrl": "https://www.sageandcoombe.com/projects/poly-prep-performing-arts-center/",
+              "image": null
+            },
+            {
+              "name": "The Noguchi Museum",
+              "location": "Long Island City, NY",
+              "year": "2015",
+              "summary": "Sage and Coombe Architects completed The Noguchi Museum. Sage and Coombe Architects renovated the museum buildings and designed a new entry pavilion.",
+              "sourceUrl": "https://www.sageandcoombe.com/projects/noguchi-museum/",
+              "image": null
+            },
+            {
+              "name": "The Buckley School",
+              "location": "New York, NY",
+              "year": "2016",
+              "summary": "Sage and Coombe Architects completed The Buckley School. Sage and Coombe Architects redesigned the classroom building and created a science, music, and art facility in two townhouses.",
+              "sourceUrl": "https://www.sageandcoombe.com/projects/buckley-school/",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "barker-associates-architecture-office",
+      "name": "BAAO",
+      "website": "https://www.baaostudio.com/",
+      "summary": "BAAO completed Mi Casita Preschool and Cultural Center, City Kids Education Center, and Boerum Hill Townhouse.",
+      "office": "61 Ninth Street, Suite 310, Brooklyn, NY 11215",
+      "officeSourceUrl": "https://www.baaostudio.com/contact",
+      "locality": "Brooklyn",
+      "postalCode": "11215",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "BAAO completed Mi Casita Preschool and Cultural Center, City Kids Education Center, and Boerum Hill Townhouse.",
+        "about": "BAAO keeps an office at 61 Ninth Street, Suite 310, Brooklyn, NY 11215. BAAO designs schools, houses, and interiors.",
+        "style": "BAAO completed City Kids Education Center. BAAO organized six preschool classrooms around a double-height courtyard.",
+        "services": [
+          "Education",
+          "Interior design",
+          "Residential architecture"
+        ],
+        "sourceUrl": "https://www.baaostudio.com/contact",
+        "homepageScreenshot": {
+          "src": "/directory/brooklyn-new-york-barker-associates-architecture-office.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Mi Casita Preschool and Cultural Center",
+            "location": "Brooklyn, NY",
+            "year": "Year not stated",
+            "summary": "BAAO completed Mi Casita Preschool and Cultural Center. BAAO designed the preschool with 4Mativ Design Studio on the ground floor of a mixed-use building.",
+            "sourceUrl": "https://www.baaostudio.com/architecture-interiors/mi-casita-preschool-and-cultural-center",
+            "image": null
+          },
+          {
+            "name": "City Kids Education Center",
+            "location": "Williamsburg, Brooklyn, NY",
+            "year": "Year not stated",
+            "summary": "BAAO completed City Kids Education Center. BAAO converted a former lumber warehouse into an early childhood center with six classrooms.",
+            "sourceUrl": "https://www.baaostudio.com/architecture-interiors/city-kids-education-center",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "education-civic": [
+            {
+              "name": "Mi Casita Preschool and Cultural Center",
+              "location": "Brooklyn, NY",
+              "year": "Year not stated",
+              "summary": "BAAO completed Mi Casita Preschool and Cultural Center. BAAO designed the preschool with 4Mativ Design Studio on the ground floor of a mixed-use building.",
+              "sourceUrl": "https://www.baaostudio.com/architecture-interiors/mi-casita-preschool-and-cultural-center",
+              "image": null
+            },
+            {
+              "name": "City Kids Education Center",
+              "location": "Williamsburg, Brooklyn, NY",
+              "year": "Year not stated",
+              "summary": "BAAO completed City Kids Education Center. BAAO converted a former lumber warehouse into an early childhood center with six classrooms.",
+              "sourceUrl": "https://www.baaostudio.com/architecture-interiors/city-kids-education-center",
+              "image": null
+            }
+          ],
+          "interior-design": [
+            {
+              "name": "Boerum Hill Townhouse",
+              "location": "Boerum Hill, Brooklyn, NY",
+              "year": "Year not stated",
+              "summary": "BAAO completed Boerum Hill Townhouse. BAAO designed layered interiors for a family of three.",
+              "sourceUrl": "https://www.baaostudio.com/architecture-interiors/boerum-hill-townhouse",
+              "image": null
+            },
+            {
+              "name": "Prospect Park South Townhouse",
+              "location": "Brooklyn, NY",
+              "year": "Year not stated",
+              "summary": "BAAO completed Prospect Park South Townhouse. BAAO renovated the parlor floor and finished the basement of a limestone townhouse.",
+              "sourceUrl": "https://www.baaostudio.com/architecture-interiors/prospect-park-south-townhouse",
+              "image": null
+            },
+            {
+              "name": "City Kids Education Center",
+              "location": "Williamsburg, Brooklyn, NY",
+              "year": "Year not stated",
+              "summary": "BAAO completed City Kids Education Center. BAAO converted a former lumber warehouse into an early childhood center with six classrooms.",
+              "sourceUrl": "https://www.baaostudio.com/architecture-interiors/city-kids-education-center",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "architecture-research-office-brooklyn",
+      "name": "Architecture Research Office",
+      "website": "https://www.aro.net/",
+      "summary": "Architecture Research Office completed ARO Office, Casper Headquarters, and Ethical Culture Fieldston School Tate Library.",
+      "office": "1 Willoughby Square, Suite 1200, Brooklyn, NY 11201",
+      "officeSourceUrl": "https://www.aro.net/aro-office/",
+      "locality": "Brooklyn",
+      "postalCode": "11201",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "Architecture Research Office completed ARO Office, Casper Headquarters, and Ethical Culture Fieldston School Tate Library.",
+        "about": "Architecture Research Office keeps an office at 1 Willoughby Square, Suite 1200, Brooklyn, NY 11201. Architecture Research Office designs workplaces, libraries, and schools.",
+        "style": "Architecture Research Office completed ARO Office. Architecture Research Office designed a loft-like office with a chalk wall and a model shop.",
+        "services": [
+          "Workplace design",
+          "Library design",
+          "Education"
+        ],
+        "sourceUrl": "https://www.aro.net/aro-office/",
+        "homepageScreenshot": {
+          "src": "/directory/brooklyn-new-york-architecture-research-office-brooklyn.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "ARO Office",
+            "location": "Downtown Brooklyn, NY",
+            "year": "Year not stated",
+            "summary": "Architecture Research Office completed ARO Office. Architecture Research Office designed its Downtown Brooklyn office with a chalk wall, conference rooms, and a model shop.",
+            "sourceUrl": "https://www.aro.net/aro-office/",
+            "image": null
+          },
+          {
+            "name": "Casper Headquarters",
+            "location": "New York, NY",
+            "year": "Year not stated",
+            "summary": "Architecture Research Office completed Casper Headquarters. Architecture Research Office designed the Casper office at Three World Trade Center.",
+            "sourceUrl": "https://www.aro.net/casper-headquarters/",
+            "image": null
+          },
+          {
+            "name": "Harry's Headquarters",
+            "location": "New York, NY",
+            "year": "Year not stated",
+            "summary": "Architecture Research Office completed Harry's Headquarters. Architecture Research Office designed a 62,000 square foot headquarters for Harry's.",
+            "sourceUrl": "https://www.aro.net/harrys-headquarters/",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "commercial": [
+            {
+              "name": "ARO Office",
+              "location": "Downtown Brooklyn, NY",
+              "year": "Year not stated",
+              "summary": "Architecture Research Office completed ARO Office. Architecture Research Office designed its Downtown Brooklyn office with a chalk wall, conference rooms, and a model shop.",
+              "sourceUrl": "https://www.aro.net/aro-office/",
+              "image": null
+            },
+            {
+              "name": "Casper Headquarters",
+              "location": "New York, NY",
+              "year": "Year not stated",
+              "summary": "Architecture Research Office completed Casper Headquarters. Architecture Research Office designed the Casper office at Three World Trade Center.",
+              "sourceUrl": "https://www.aro.net/casper-headquarters/",
+              "image": null
+            },
+            {
+              "name": "Harry's Headquarters",
+              "location": "New York, NY",
+              "year": "Year not stated",
+              "summary": "Architecture Research Office completed Harry's Headquarters. Architecture Research Office designed a 62,000 square foot headquarters for Harry's.",
+              "sourceUrl": "https://www.aro.net/harrys-headquarters/",
+              "image": null
+            }
+          ],
+          "interior-design": [
+            {
+              "name": "ARO Office",
+              "location": "Downtown Brooklyn, NY",
+              "year": "Year not stated",
+              "summary": "Architecture Research Office completed ARO Office. Architecture Research Office designed its Downtown Brooklyn office with a chalk wall, conference rooms, and a model shop.",
+              "sourceUrl": "https://www.aro.net/aro-office/",
+              "image": null
+            },
+            {
+              "name": "Casper Headquarters",
+              "location": "New York, NY",
+              "year": "Year not stated",
+              "summary": "Architecture Research Office completed Casper Headquarters. Architecture Research Office designed the Casper office at Three World Trade Center.",
+              "sourceUrl": "https://www.aro.net/casper-headquarters/",
+              "image": null
+            },
+            {
+              "name": "Ethical Culture Fieldston School Tate Library",
+              "location": "Bronx, NY",
+              "year": "Year not stated",
+              "summary": "Architecture Research Office completed Ethical Culture Fieldston School Tate Library. Architecture Research Office turned the 1970 library into a learning commons.",
+              "sourceUrl": "https://www.aro.net/tate-library/",
+              "image": null
+            }
+          ],
+          "education-civic": [
+            {
+              "name": "Ethical Culture Fieldston School Tate Library",
+              "location": "Bronx, NY",
+              "year": "Year not stated",
+              "summary": "Architecture Research Office completed Ethical Culture Fieldston School Tate Library. Architecture Research Office turned the 1970 library into a learning commons.",
+              "sourceUrl": "https://www.aro.net/tate-library/",
+              "image": null
+            },
+            {
+              "name": "Brown University Sciences Library",
+              "location": "Providence, RI",
+              "year": "Year not stated",
+              "summary": "Architecture Research Office completed Brown University Sciences Library. Architecture Research Office renovated six floors of the Sciences Library.",
+              "sourceUrl": "https://www.aro.net/brown-university-sciences-library/",
+              "image": null
+            },
+            {
+              "name": "New York University Institute of Fine Arts",
+              "location": "New York, NY",
+              "year": "Year not stated",
+              "summary": "Architecture Research Office completed New York University Institute of Fine Arts. Architecture Research Office designed the Solow Library and renovated faculty offices in Duke House.",
+              "sourceUrl": "https://www.aro.net/nyu-institute-of-fine-arts/",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "situ-brooklyn",
+      "name": "SITU",
+      "website": "https://situ.nyc/",
+      "summary": "SITU completed Yard Work, Google Humboldt Campus, and Graycliff Visitor Center.",
+      "office": "63 Flushing Avenue, Building 144, Brooklyn Navy Yard, Brooklyn, NY 11205",
+      "officeSourceUrl": "https://situ.nyc/studio/projects/yard-work",
+      "locality": "Brooklyn",
+      "postalCode": "11205",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "SITU completed Yard Work, Google Humboldt Campus, and Graycliff Visitor Center.",
+        "about": "SITU keeps an office at 63 Flushing Avenue, Building 144, Brooklyn Navy Yard, Brooklyn, NY 11205. SITU designs workplaces, museums, and civic spaces.",
+        "style": "SITU completed Yard Work. SITU designed a reconfigurable gallery at the Brooklyn Navy Yard.",
+        "services": [
+          "Workplace design",
+          "Museum design",
+          "Civic architecture"
+        ],
+        "sourceUrl": "https://situ.nyc/studio/projects/yard-work",
+        "homepageScreenshot": {
+          "src": "/directory/brooklyn-new-york-situ-brooklyn.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Yard Work",
+            "location": "Brooklyn Navy Yard, Brooklyn, NY",
+            "year": "2017",
+            "summary": "SITU completed Yard Work. SITU designed a gallery and cafe exhibition system at Building 92, and the first exhibit opened in February 2017.",
+            "sourceUrl": "https://situ.nyc/studio/projects/yard-work",
+            "image": null
+          },
+          {
+            "name": "Google Humboldt Campus",
+            "location": "Sunnyvale, CA",
+            "year": "2022",
+            "summary": "SITU completed Google Humboldt Campus. SITU designed interiors for a four-building campus, completed in summer 2022.",
+            "sourceUrl": "https://situ.nyc/studio/projects/google-humboldt-campus",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "commercial": [
+            {
+              "name": "Yard Work",
+              "location": "Brooklyn Navy Yard, Brooklyn, NY",
+              "year": "2017",
+              "summary": "SITU completed Yard Work. SITU designed a gallery and cafe exhibition system at Building 92, and the first exhibit opened in February 2017.",
+              "sourceUrl": "https://situ.nyc/studio/projects/yard-work",
+              "image": null
+            },
+            {
+              "name": "Google Humboldt Campus",
+              "location": "Sunnyvale, CA",
+              "year": "2022",
+              "summary": "SITU completed Google Humboldt Campus. SITU designed interiors for a four-building campus, completed in summer 2022.",
+              "sourceUrl": "https://situ.nyc/studio/projects/google-humboldt-campus",
+              "image": null
+            }
+          ],
+          "interior-design": [
+            {
+              "name": "Yard Work",
+              "location": "Brooklyn Navy Yard, Brooklyn, NY",
+              "year": "2017",
+              "summary": "SITU completed Yard Work. SITU designed a gallery and cafe exhibition system at Building 92, and the first exhibit opened in February 2017.",
+              "sourceUrl": "https://situ.nyc/studio/projects/yard-work",
+              "image": null
+            },
+            {
+              "name": "Google Humboldt Campus",
+              "location": "Sunnyvale, CA",
+              "year": "2022",
+              "summary": "SITU completed Google Humboldt Campus. SITU designed interiors for a four-building campus, completed in summer 2022.",
+              "sourceUrl": "https://situ.nyc/studio/projects/google-humboldt-campus",
+              "image": null
+            },
+            {
+              "name": "Brooklyn Museum Visitor Experience",
+              "location": "Brooklyn, NY",
+              "year": "2015",
+              "summary": "SITU completed Brooklyn Museum Visitor Experience. SITU redesigned the museum lobby with movable desks, ticket bars, and benches.",
+              "sourceUrl": "https://situ.nyc/studio/projects/brooklyn-museum-visitor-experience",
+              "image": null
+            }
+          ],
+          "education-civic": [
+            {
+              "name": "Graycliff Visitor Center",
+              "location": "Buffalo, NY",
+              "year": "2026",
+              "summary": "SITU completed Graycliff Visitor Center. SITU adapted a concrete block shed into a visitor center that opened in February 2026.",
+              "sourceUrl": "https://situ.nyc/studio/projects/graycliff-visitor-center",
+              "image": null
+            },
+            {
+              "name": "Brooklyn Museum Visitor Experience",
+              "location": "Brooklyn, NY",
+              "year": "2015",
+              "summary": "SITU completed Brooklyn Museum Visitor Experience. SITU redesigned the museum lobby with movable desks, ticket bars, and benches.",
+              "sourceUrl": "https://situ.nyc/studio/projects/brooklyn-museum-visitor-experience",
+              "image": null
+            },
+            {
+              "name": "reOrder",
+              "location": "Brooklyn, NY",
+              "year": "2011",
+              "summary": "SITU completed reOrder. SITU installed fabric canopies and benches in the Brooklyn Museum Great Hall.",
+              "sourceUrl": "https://situ.nyc/studio/projects/reorder",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "home-studios-brooklyn",
+      "name": "Home Studios",
+      "website": "https://www.homestudios.nyc/",
+      "summary": "Home Studios completed Theodora, The Pearl, and Fort Greene Townhouse.",
+      "office": "61 Greenpoint Avenue, Suite 225, Brooklyn, NY 11222",
+      "officeSourceUrl": "https://www.gooood.cn/en/company/home-studios",
+      "locality": "Brooklyn",
+      "postalCode": "11222",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "Home Studios completed Theodora, The Pearl, and Fort Greene Townhouse.",
+        "about": "Home Studios is based in Brooklyn. A gooood company page lists the office at 61 Greenpoint Avenue, Suite 225, Brooklyn, NY 11222. The Home Studios contact page lists email addresses and does not print the street address. Home Studios designs restaurants, hotels, and houses.",
+        "style": "Home Studios completed Fort Greene Townhouse. Home Studios designed the interior architecture of the townhouse.",
+        "services": [
+          "Interior design",
+          "Hospitality design",
+          "Residential interiors"
+        ],
+        "sourceUrl": "https://www.gooood.cn/en/company/home-studios",
+        "homepageScreenshot": {
+          "src": "/directory/brooklyn-new-york-home-studios-brooklyn.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Theodora",
+            "location": "Brooklyn, NY",
+            "year": "2023",
+            "summary": "Home Studios completed Theodora. Home Studios designed the interior architecture of Theodora in Brooklyn.",
+            "sourceUrl": "https://www.homestudios.nyc/theodora",
+            "image": null
+          },
+          {
+            "name": "The Pearl",
+            "location": "Nantucket, MA",
+            "year": "2023",
+            "summary": "Home Studios completed The Pearl. Home Studios designed the interior architecture of The Pearl in Nantucket.",
+            "sourceUrl": "https://www.homestudios.nyc/the-pearl",
+            "image": null
+          },
+          {
+            "name": "Giulietta",
+            "location": "Manhattan, NY",
+            "year": "2026",
+            "summary": "Home Studios completed Giulietta. Home Studios designed the interior architecture of Giulietta in Manhattan.",
+            "sourceUrl": "https://www.homestudios.nyc/giulietta",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "commercial": [
+            {
+              "name": "Theodora",
+              "location": "Brooklyn, NY",
+              "year": "2023",
+              "summary": "Home Studios completed Theodora. Home Studios designed the interior architecture of Theodora in Brooklyn.",
+              "sourceUrl": "https://www.homestudios.nyc/theodora",
+              "image": null
+            },
+            {
+              "name": "The Pearl",
+              "location": "Nantucket, MA",
+              "year": "2023",
+              "summary": "Home Studios completed The Pearl. Home Studios designed the interior architecture of The Pearl in Nantucket.",
+              "sourceUrl": "https://www.homestudios.nyc/the-pearl",
+              "image": null
+            },
+            {
+              "name": "Giulietta",
+              "location": "Manhattan, NY",
+              "year": "2026",
+              "summary": "Home Studios completed Giulietta. Home Studios designed the interior architecture of Giulietta in Manhattan.",
+              "sourceUrl": "https://www.homestudios.nyc/giulietta",
+              "image": null
+            }
+          ],
+          "interior-design": [
+            {
+              "name": "Theodora",
+              "location": "Brooklyn, NY",
+              "year": "2023",
+              "summary": "Home Studios completed Theodora. Home Studios designed the interior architecture of Theodora in Brooklyn.",
+              "sourceUrl": "https://www.homestudios.nyc/theodora",
+              "image": null
+            },
+            {
+              "name": "Fort Greene Townhouse",
+              "location": "Fort Greene, Brooklyn, NY",
+              "year": "2021",
+              "summary": "Home Studios completed Fort Greene Townhouse. Home Studios designed the interior architecture of a Fort Greene townhouse.",
+              "sourceUrl": "https://www.homestudios.nyc/fort-greene-townhouse",
+              "image": null
+            },
+            {
+              "name": "Giulietta",
+              "location": "Manhattan, NY",
+              "year": "2026",
+              "summary": "Home Studios completed Giulietta. Home Studios designed the interior architecture of Giulietta in Manhattan.",
+              "sourceUrl": "https://www.homestudios.nyc/giulietta",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "studio-ocra",
+      "name": "Studio OCRA",
+      "website": "https://www.studioocra.com/",
+      "summary": "Studio OCRA completed Pacific Penthouse, Bergen Townhouse, and Clifton Townhouse.",
+      "office": "68 Jay Street, Suite 720, Brooklyn, NY 11201",
+      "officeSourceUrl": "https://www.studioocra.com/pacificpenthouse",
+      "locality": "Brooklyn",
+      "postalCode": "11201",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Boutique",
+        "hook": "Studio OCRA completed Pacific Penthouse, Bergen Townhouse, and Clifton Townhouse.",
+        "about": "Studio OCRA keeps an office at 68 Jay Street, Suite 720, Brooklyn, NY 11201. Studio OCRA designs residential interiors.",
+        "style": "Studio OCRA completed Bergen Townhouse. Studio OCRA kept original mouldings and added oak, limestone, and marble.",
+        "services": [
+          "Interior design",
+          "Residential renovation"
+        ],
+        "sourceUrl": "https://www.studioocra.com/pacificpenthouse",
+        "homepageScreenshot": {
+          "src": "/directory/brooklyn-new-york-studio-ocra.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Pacific Penthouse",
+            "location": "Brooklyn, NY",
+            "year": "2023",
+            "summary": "Studio OCRA completed Pacific Penthouse. Studio OCRA designed millwork and furnishings for a Brooklyn penthouse.",
+            "sourceUrl": "https://www.studioocra.com/pacificpenthouse",
+            "image": null
+          },
+          {
+            "name": "Bergen Townhouse",
+            "location": "Brooklyn, NY",
+            "year": "2021",
+            "summary": "Studio OCRA completed Bergen Townhouse. Studio OCRA renovated a Brooklyn brownstone and kept plaster mouldings and the curved stair. The project page states completion in 2021 and also in 2022.",
+            "sourceUrl": "https://www.studioocra.com/bergentownhouse",
+            "image": null
+          },
+          {
+            "name": "Clifton Townhouse",
+            "location": "Brooklyn, NY",
+            "year": "2026",
+            "summary": "Studio OCRA completed Clifton Townhouse. Studio OCRA renovated a Brooklyn townhouse and added a top floor.",
+            "sourceUrl": "https://www.studioocra.com/uppereastsideapartment-3-1",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "interior-design": [
+            {
+              "name": "Pacific Penthouse",
+              "location": "Brooklyn, NY",
+              "year": "2023",
+              "summary": "Studio OCRA completed Pacific Penthouse. Studio OCRA designed millwork and furnishings for a Brooklyn penthouse.",
+              "sourceUrl": "https://www.studioocra.com/pacificpenthouse",
+              "image": null
+            },
+            {
+              "name": "Bergen Townhouse",
+              "location": "Brooklyn, NY",
+              "year": "2021",
+              "summary": "Studio OCRA completed Bergen Townhouse. Studio OCRA renovated a Brooklyn brownstone and kept plaster mouldings and the curved stair. The project page states completion in 2021 and also in 2022.",
+              "sourceUrl": "https://www.studioocra.com/bergentownhouse",
+              "image": null
+            },
+            {
+              "name": "Clifton Townhouse",
+              "location": "Brooklyn, NY",
+              "year": "2026",
+              "summary": "Studio OCRA completed Clifton Townhouse. Studio OCRA renovated a Brooklyn townhouse and added a top floor.",
+              "sourceUrl": "https://www.studioocra.com/uppereastsideapartment-3-1",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "workstead",
+      "name": "Workstead",
+      "website": "https://workstead.com/",
+      "summary": "Workstead completed The Wythe Hotel, Le Rock, and Olympia Dumbo.",
+      "office": "232 Third Street, C201, Brooklyn, NY 11215",
+      "officeSourceUrl": "https://workstead.com/about/",
+      "locality": "Brooklyn",
+      "postalCode": "11215",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "Local",
+        "hook": "Workstead completed The Wythe Hotel, Le Rock, and Olympia Dumbo.",
+        "about": "Workstead keeps an office at 232 Third Street, C201, Brooklyn, NY 11215. Workstead designs buildings, interiors, and lighting.",
+        "style": "Workstead completed The Wythe Hotel. Workstead reorganized the public rooms of a 19th century building.",
+        "services": [
+          "Interior design",
+          "Hospitality design",
+          "Residential interiors"
+        ],
+        "sourceUrl": "https://workstead.com/about/",
+        "homepageScreenshot": {
+          "src": "/directory/brooklyn-new-york-workstead.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "The Wythe Hotel",
+            "location": "Williamsburg, Brooklyn, NY",
+            "year": "2012",
+            "summary": "Workstead completed The Wythe Hotel. Workstead designed the public interiors of the hotel in a 19th century Brooklyn building.",
+            "sourceUrl": "https://workstead.com/brooklyn-design-studio/projects/the-wythe-hotel/",
+            "image": null
+          },
+          {
+            "name": "Le Rock",
+            "location": "New York, NY",
+            "year": "2022",
+            "summary": "Workstead completed Le Rock. Workstead designed a 4,000 square foot restaurant in Rockefeller Center.",
+            "sourceUrl": "https://workstead.com/brooklyn-design-studio/projects/le-rock/",
+            "image": null
+          },
+          {
+            "name": "Olympia Dumbo",
+            "location": "Dumbo, Brooklyn, NY",
+            "year": "2022",
+            "summary": "Workstead completed Olympia Dumbo. Workstead designed interiors for 76 residences and 14,000 square feet of amenity space, dated 2018 to 2022.",
+            "sourceUrl": "https://workstead.com/brooklyn-design-studio/projects/olympia-dumbo/",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "commercial": [
+            {
+              "name": "The Wythe Hotel",
+              "location": "Williamsburg, Brooklyn, NY",
+              "year": "2012",
+              "summary": "Workstead completed The Wythe Hotel. Workstead designed the public interiors of the hotel in a 19th century Brooklyn building.",
+              "sourceUrl": "https://workstead.com/brooklyn-design-studio/projects/the-wythe-hotel/",
+              "image": null
+            },
+            {
+              "name": "Le Rock",
+              "location": "New York, NY",
+              "year": "2022",
+              "summary": "Workstead completed Le Rock. Workstead designed a 4,000 square foot restaurant in Rockefeller Center.",
+              "sourceUrl": "https://workstead.com/brooklyn-design-studio/projects/le-rock/",
+              "image": null
+            },
+            {
+              "name": "Olympia Dumbo",
+              "location": "Dumbo, Brooklyn, NY",
+              "year": "2022",
+              "summary": "Workstead completed Olympia Dumbo. Workstead designed interiors for 76 residences and 14,000 square feet of amenity space, dated 2018 to 2022.",
+              "sourceUrl": "https://workstead.com/brooklyn-design-studio/projects/olympia-dumbo/",
+              "image": null
+            }
+          ],
+          "interior-design": [
+            {
+              "name": "The Wythe Hotel",
+              "location": "Williamsburg, Brooklyn, NY",
+              "year": "2012",
+              "summary": "Workstead completed The Wythe Hotel. Workstead designed the public interiors of the hotel in a 19th century Brooklyn building.",
+              "sourceUrl": "https://workstead.com/brooklyn-design-studio/projects/the-wythe-hotel/",
+              "image": null
+            },
+            {
+              "name": "Le Rock",
+              "location": "New York, NY",
+              "year": "2022",
+              "summary": "Workstead completed Le Rock. Workstead designed a 4,000 square foot restaurant in Rockefeller Center.",
+              "sourceUrl": "https://workstead.com/brooklyn-design-studio/projects/le-rock/",
+              "image": null
+            },
+            {
+              "name": "Olympia Dumbo",
+              "location": "Dumbo, Brooklyn, NY",
+              "year": "2022",
+              "summary": "Workstead completed Olympia Dumbo. Workstead designed interiors for 76 residences and 14,000 square feet of amenity space, dated 2018 to 2022.",
+              "sourceUrl": "https://workstead.com/brooklyn-design-studio/projects/olympia-dumbo/",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "fxcollaborative-brooklyn",
+      "name": "FXCollaborative",
+      "website": "https://www.fxcollaborative.com/",
+      "summary": "FXCollaborative completed Navy Green, 1 Willoughby Square, and Scott Bieler Clinical Sciences Center.",
+      "office": "1 Willoughby Square, 7th Floor, Brooklyn, NY 11201",
+      "officeSourceUrl": "https://www.fxcollaborative.com/projects/190/1-willoughby-square/",
+      "locality": "Brooklyn",
+      "postalCode": "11201",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "National",
+        "hook": "FXCollaborative completed Navy Green, 1 Willoughby Square, and Scott Bieler Clinical Sciences Center.",
+        "about": "FXCollaborative keeps an office at 1 Willoughby Square, 7th Floor, Brooklyn, NY 11201. FXCollaborative designs housing, offices, schools, and healthcare buildings.",
+        "style": "FXCollaborative completed 1 Willoughby Square. FXCollaborative designed a Downtown Brooklyn office tower with a public school at the base.",
+        "services": [
+          "Architecture",
+          "Interior design",
+          "Healthcare architecture",
+          "Education"
+        ],
+        "sourceUrl": "https://www.fxcollaborative.com/projects/190/1-willoughby-square/",
+        "homepageScreenshot": {
+          "src": "/directory/brooklyn-new-york-fxcollaborative-brooklyn.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Navy Green",
+            "location": "Brooklyn, NY",
+            "year": "2016",
+            "summary": "FXCollaborative completed Navy Green. FXCollaborative designed two residential buildings and retail on the former Navy Brig site.",
+            "sourceUrl": "https://www.fxcollaborative.com/projects/83/navy-green/",
+            "image": null
+          },
+          {
+            "name": "420 Carroll Street",
+            "location": "Gowanus, Brooklyn, NY",
+            "year": "2025",
+            "summary": "FXCollaborative completed 420 Carroll Street. FXCollaborative designed two residential towers with retail and a waterfront promenade.",
+            "sourceUrl": "https://www.fxcollaborative.com/projects/264/420%20Carroll%20Street/",
+            "image": null
+          },
+          {
+            "name": "The Ashland",
+            "location": "Fort Greene, Brooklyn, NY",
+            "year": "2016",
+            "summary": "FXCollaborative completed The Ashland. FXCollaborative designed a 53-story residential tower with 586 units.",
+            "sourceUrl": "https://www.fxcollaborative.com/projects/132/the-ashland/",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "residential": [
+            {
+              "name": "Navy Green",
+              "location": "Brooklyn, NY",
+              "year": "2016",
+              "summary": "FXCollaborative completed Navy Green. FXCollaborative designed two residential buildings and retail on the former Navy Brig site.",
+              "sourceUrl": "https://www.fxcollaborative.com/projects/83/navy-green/",
+              "image": null
+            },
+            {
+              "name": "420 Carroll Street",
+              "location": "Gowanus, Brooklyn, NY",
+              "year": "2025",
+              "summary": "FXCollaborative completed 420 Carroll Street. FXCollaborative designed two residential towers with retail and a waterfront promenade.",
+              "sourceUrl": "https://www.fxcollaborative.com/projects/264/420%20Carroll%20Street/",
+              "image": null
+            },
+            {
+              "name": "The Ashland",
+              "location": "Fort Greene, Brooklyn, NY",
+              "year": "2016",
+              "summary": "FXCollaborative completed The Ashland. FXCollaborative designed a 53-story residential tower with 586 units.",
+              "sourceUrl": "https://www.fxcollaborative.com/projects/132/the-ashland/",
+              "image": null
+            }
+          ],
+          "commercial": [
+            {
+              "name": "1 Willoughby Square",
+              "location": "Downtown Brooklyn, NY",
+              "year": "2021",
+              "summary": "FXCollaborative completed 1 Willoughby Square. FXCollaborative designed a 34-story office tower with a public school at the base.",
+              "sourceUrl": "https://www.fxcollaborative.com/projects/190/1-willoughby-square/",
+              "image": null
+            },
+            {
+              "name": "Greenpoint Brooklyn Hotel",
+              "location": "Greenpoint, Brooklyn, NY",
+              "year": "2018",
+              "summary": "FXCollaborative completed Greenpoint Brooklyn Hotel. FXCollaborative converted an industrial building into a hotel with a roof restaurant.",
+              "sourceUrl": "https://www.fxcollaborative.com/projects/167/greenpoint-brooklyn-hotel/",
+              "image": null
+            }
+          ],
+          "interior-design": [
+            {
+              "name": "FXCollaborative at 1 Willoughby Square",
+              "location": "Downtown Brooklyn, NY",
+              "year": "2021",
+              "summary": "FXCollaborative completed FXCollaborative at 1 Willoughby Square. FXCollaborative designed its three-floor office fit-out in the tower it designed.",
+              "sourceUrl": "https://www.fxcollaborative.com/projects/filter/233/fxcollaborative-at-br1-willoughby-square/",
+              "image": null
+            },
+            {
+              "name": "Greenpoint Brooklyn Hotel",
+              "location": "Greenpoint, Brooklyn, NY",
+              "year": "2018",
+              "summary": "FXCollaborative completed Greenpoint Brooklyn Hotel. FXCollaborative converted an industrial building into a hotel with a roof restaurant.",
+              "sourceUrl": "https://www.fxcollaborative.com/projects/167/greenpoint-brooklyn-hotel/",
+              "image": null
+            }
+          ],
+          "healthcare": [
+            {
+              "name": "Scott Bieler Clinical Sciences Center",
+              "location": "Buffalo, NY",
+              "year": "2016",
+              "summary": "FXCollaborative completed Scott Bieler Clinical Sciences Center. FXCollaborative designed a clinical sciences center for Roswell Park.",
+              "sourceUrl": "https://www.fxcollaborative.com/projects/33/scott-bieler-clinical-sciences-center/",
+              "image": null
+            },
+            {
+              "name": "HealthCare Chaplaincy Palliative Care Campus",
+              "location": "New York, NY",
+              "year": "2013",
+              "summary": "FXCollaborative completed HealthCare Chaplaincy Palliative Care Campus. FXCollaborative designed a 180,000 square foot palliative care campus on the East River.",
+              "sourceUrl": "https://www.fxcollaborative.com/projects/103/healthcare-chaplaincy-palliative-care-campus/",
+              "image": null
+            }
+          ],
+          "education-civic": [
+            {
+              "name": "PS 384 Hunter's Point South",
+              "location": "Queens, NY",
+              "year": "2021",
+              "summary": "FXCollaborative completed PS 384 Hunter's Point South. FXCollaborative designed an 80,000 square foot primary school for 612 students.",
+              "sourceUrl": "https://www.fxcollaborative.com/projects/248/ps-384-hunters-point-south/",
+              "image": null
+            },
+            {
+              "name": "Pace University Student Landscape",
+              "location": "New York, NY",
+              "year": "2018",
+              "summary": "FXCollaborative completed Pace University Student Landscape. FXCollaborative renovated student spaces in One Pace Plaza and 41 Park Row.",
+              "sourceUrl": "https://www.fxcollaborative.com/projects/210/pace-university-student-landscape/",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "bjarke-ingels-group-brooklyn",
+      "name": "BIG",
+      "website": "https://big.dk/",
+      "summary": "BIG completed The Spiral, NYPD 40th Precinct, and Solar One Environmental Education Center.",
+      "office": "45 Main Street, 9th Floor, Brooklyn, NY 11201",
+      "officeSourceUrl": "https://big.dk/projects/nypd-40th-precinct-3162",
+      "locality": "Brooklyn",
+      "postalCode": "11201",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "National",
+        "hook": "BIG completed The Spiral, NYPD 40th Precinct, and Solar One Environmental Education Center.",
+        "about": "BIG keeps a New York office at 45 Main Street, 9th Floor, Brooklyn, NY 11201. BIG designs workplaces, housing, and civic buildings.",
+        "style": "BIG completed NYPD 40th Precinct. BIG stacked precinct programs around a central atrium.",
+        "services": [
+          "Architecture",
+          "Civic architecture",
+          "Education"
+        ],
+        "sourceUrl": "https://big.dk/projects/nypd-40th-precinct-3162",
+        "homepageScreenshot": {
+          "src": "/directory/brooklyn-new-york-bjarke-ingels-group-brooklyn.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "The Spiral",
+            "location": "New York, NY",
+            "year": "2023",
+            "summary": "BIG completed The Spiral. BIG designed an office tower at the north end of the High Line.",
+            "sourceUrl": "https://big.dk/projects/the-spiral-4456",
+            "image": null
+          },
+          {
+            "name": "Wildflower Film Studios Astoria",
+            "location": "Queens, NY",
+            "year": "2024",
+            "summary": "BIG completed Wildflower Film Studios Astoria. BIG designed stacked sound stages on the Queens waterfront.",
+            "sourceUrl": "https://big.dk/projects/wildflower-film-studios-astoria-4006",
+            "image": null
+          },
+          {
+            "name": "BIG NYC Office",
+            "location": "Dumbo, Brooklyn, NY",
+            "year": "Year not stated",
+            "summary": "BIG completed BIG NYC Office. BIG designed its New York office in Dumbo.",
+            "sourceUrl": "https://big.dk/projects/big-nyc-office-14833",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "commercial": [
+            {
+              "name": "The Spiral",
+              "location": "New York, NY",
+              "year": "2023",
+              "summary": "BIG completed The Spiral. BIG designed an office tower at the north end of the High Line.",
+              "sourceUrl": "https://big.dk/projects/the-spiral-4456",
+              "image": null
+            },
+            {
+              "name": "Wildflower Film Studios Astoria",
+              "location": "Queens, NY",
+              "year": "2024",
+              "summary": "BIG completed Wildflower Film Studios Astoria. BIG designed stacked sound stages on the Queens waterfront.",
+              "sourceUrl": "https://big.dk/projects/wildflower-film-studios-astoria-4006",
+              "image": null
+            },
+            {
+              "name": "BIG NYC Office",
+              "location": "Dumbo, Brooklyn, NY",
+              "year": "Year not stated",
+              "summary": "BIG completed BIG NYC Office. BIG designed its New York office in Dumbo.",
+              "sourceUrl": "https://big.dk/projects/big-nyc-office-14833",
+              "image": null
+            }
+          ],
+          "education-civic": [
+            {
+              "name": "NYPD 40th Precinct",
+              "location": "Bronx, NY",
+              "year": "2024",
+              "summary": "BIG completed NYPD 40th Precinct. BIG designed a precinct station with a community room and green roofs.",
+              "sourceUrl": "https://big.dk/projects/nypd-40th-precinct-3162",
+              "image": null
+            },
+            {
+              "name": "WeGrow NYC",
+              "location": "New York, NY",
+              "year": "2018",
+              "summary": "BIG completed WeGrow NYC. BIG designed a learning space for WeWork.",
+              "sourceUrl": "https://big.dk/projects/wegrow-nyc-6255",
+              "image": null
+            },
+            {
+              "name": "Solar One Environmental Education Center",
+              "location": "New York, NY",
+              "year": "2025",
+              "summary": "BIG completed Solar One Environmental Education Center. BIG designed a timber-clad education building in Stuyvesant Cove Park.",
+              "sourceUrl": "https://big.dk/projects/solar-one-environmental-education-center-21999",
+              "image": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "snohetta-brooklyn",
+      "name": "Snohetta",
+      "website": "https://www.snohetta.com/",
+      "summary": "Snohetta completed Far Rockaway Library, Cornell Tech Hotel and Education Center, and James B. Hunt Jr. Library.",
+      "office": "55 Washington Street, Suite 900, Brooklyn, NY 11201",
+      "officeSourceUrl": "https://www.snohetta.com/studios",
+      "locality": "Brooklyn",
+      "postalCode": "11201",
+      "registration": "Architect registration: Not verified.",
+      "registrationStatus": "unverified",
+      "licenseNumber": null,
+      "checked": "29 December 2026",
+      "editorial": {
+        "practiceTag": "National",
+        "hook": "Snohetta completed Far Rockaway Library, Cornell Tech Hotel and Education Center, and James B. Hunt Jr. Library.",
+        "about": "Snohetta keeps a New York studio at 55 Washington Street, Suite 900, Brooklyn, NY 11201. Snohetta designs libraries, schools, and cultural buildings.",
+        "style": "Snohetta completed Far Rockaway Library. Snohetta designed a public library organized around an inverted pyramidal atrium.",
+        "services": [
+          "Library architecture",
+          "Education",
+          "Cultural architecture"
+        ],
+        "sourceUrl": "https://www.snohetta.com/studios",
+        "homepageScreenshot": {
+          "src": "/directory/brooklyn-new-york-snohetta-brooklyn.webp",
+          "width": 1440,
+          "height": 900,
+          "captured": "Dec 2026"
+        },
+        "projects": [
+          {
+            "name": "Far Rockaway Library",
+            "location": "Queens, NY",
+            "year": "2024",
+            "summary": "Snohetta completed Far Rockaway Library. Snohetta designed a public library with Queens Public Library, dated 2012 to 2024.",
+            "sourceUrl": "https://www.snohetta.com/projects/far-rockaway-writers-library",
+            "image": null
+          },
+          {
+            "name": "Cornell Tech Hotel and Education Center",
+            "location": "Roosevelt Island, NY",
+            "year": "2021",
+            "summary": "Snohetta completed Cornell Tech Hotel and Education Center. Snohetta designed the Verizon Executive Education Center and the hotel facade, with construction concluded in fall 2021.",
+            "sourceUrl": "https://www.snohetta.com/projects/cornell-tech-hotel-and-education-center",
+            "image": null
+          },
+          {
+            "name": "James B. Hunt Jr. Library",
+            "location": "Raleigh, NC",
+            "year": "2013",
+            "summary": "Snohetta completed James B. Hunt Jr. Library. Snohetta designed a research library at North Carolina State University, dated 2008 to 2013.",
+            "sourceUrl": "https://www.snohetta.com/projects/james-b-hunt-jr-library",
+            "image": null
+          }
+        ],
+        "projectsByCategory": {
+          "education-civic": [
+            {
+              "name": "Far Rockaway Library",
+              "location": "Queens, NY",
+              "year": "2024",
+              "summary": "Snohetta completed Far Rockaway Library. Snohetta designed a public library with Queens Public Library, dated 2012 to 2024.",
+              "sourceUrl": "https://www.snohetta.com/projects/far-rockaway-writers-library",
+              "image": null
+            },
+            {
+              "name": "Cornell Tech Hotel and Education Center",
+              "location": "Roosevelt Island, NY",
+              "year": "2021",
+              "summary": "Snohetta completed Cornell Tech Hotel and Education Center. Snohetta designed the Verizon Executive Education Center and the hotel facade, with construction concluded in fall 2021.",
+              "sourceUrl": "https://www.snohetta.com/projects/cornell-tech-hotel-and-education-center",
+              "image": null
+            },
+            {
+              "name": "James B. Hunt Jr. Library",
+              "location": "Raleigh, NC",
+              "year": "2013",
+              "summary": "Snohetta completed James B. Hunt Jr. Library. Snohetta designed a research library at North Carolina State University, dated 2008 to 2013.",
+              "sourceUrl": "https://www.snohetta.com/projects/james-b-hunt-jr-library",
+              "image": null
+            }
+          ]
+        }
+      }
     }
   ],
   "categories": [
@@ -344,74 +2975,82 @@
       "id": "residential",
       "crumb": "Residential",
       "title": "Best residential architects in Brooklyn, New York",
-      "card": "Houses, apartments, and residential buildings.",
-      "summary": "Recorded work includes Park Edge, Brooklyn Heights Townhouses, The Seventy-Six, Utica Crescent. A firm is listed only with a named completed project in this category.",
+      "card": "Practices with a named completed residential project.",
+      "summary": "Recorded work includes Brooklyn Heights Neo-Grec, Koby Cottage, Caesura Brooklyn, Cobble Hill Townhouse, and 9 Chapel. A firm is listed only with a named completed project in this category.",
+      "intro": "This page lists firms with a recorded office and a named completed residential project. The work includes houses, apartments, and residential buildings. Local and boutique firms are listed first, then national firms with a Brooklyn office.",
+      "methodology": "A firm is listed only with a street address on that homepage or another checked office record, and with two or three named completed residential projects on project pages. National firms stay on the list only when they publish a Brooklyn office. Boutique means a small Brooklyn metro office. Local means headquarters in the Brooklyn metro. The order is editorial, not a score. Registration is marked not verified. Homepage screenshots are not shown. A project photograph appears only when a free license for that named project was checked. If no free photograph was found, the project uses the project name in type.",
       "firms": [
         {
-          "slug": "narchitects",
-          "evidence": "Park Edge, a completed residential project.",
-          "projectName": "Park Edge",
-          "projectUrl": "https://narchitects.com/work/dean-street-park-edge/"
-        },
-        {
           "slug": "the-brooklyn-studio",
-          "evidence": "Brooklyn Heights Townhouses, a completed residential project.",
-          "projectName": "Brooklyn Heights Townhouses",
-          "projectUrl": "https://brooklyn.studio/projects/brooklyn-heights-townhouses/"
+          "evidence": "Brooklyn Heights Neo-Grec, a completed project by The Brooklyn Studio.",
+          "projectName": "Brooklyn Heights Neo-Grec",
+          "projectUrl": "https://brooklyn.studio/projects/brooklyn-heights-neo-grec/"
         },
         {
           "slug": "garrison-architects",
-          "evidence": "The Seventy-Six, a completed residential project.",
-          "projectName": "The Seventy-Six",
-          "projectUrl": "https://www.garrisonarchitects.com/theseventysix"
+          "evidence": "Koby Cottage, a completed project by Garrison Architects.",
+          "projectName": "Koby Cottage",
+          "projectUrl": "https://www.garrisonarchitects.com/residential/kobycottage"
         },
         {
           "slug": "bernheimer-architecture",
-          "evidence": "Utica Crescent, a completed residential project.",
-          "projectName": "Utica Crescent",
-          "projectUrl": "https://www.bernheimerarchitecture.com/projects-multi-family"
+          "evidence": "Caesura Brooklyn, a completed project by Bernheimer Architecture.",
+          "projectName": "Caesura Brooklyn",
+          "projectUrl": "https://www.bernheimerarchitecture.com/projects-archive/caesura"
         },
         {
-          "slug": "so-il",
-          "evidence": "450 Union Street (Anagram Gowanus), a completed residential project.",
-          "projectName": "450 Union Street (Anagram Gowanus)",
-          "projectUrl": "https://www.fieldcondition.com/blog/tag/Architect%3A+SO-IL"
-        },
-        {
-          "slug": "alloy-brooklyn",
-          "evidence": "505 State Street, a completed residential project.",
-          "projectName": "505 State Street",
-          "projectUrl": "https://www.alloyllc.com/work/505-state-street"
-        },
-        {
-          "slug": "the-brooklyn-home-company",
-          "evidence": "1845 Greek Revival Townhouse, a completed residential project.",
-          "projectName": "1845 Greek Revival Townhouse",
-          "projectUrl": "https://www.architecturaldigest.com/story/best-brooklyn-interior-designers-on-the-ad-pro-directory"
-        },
-        {
-          "slug": "fxcollaborative-brooklyn",
-          "evidence": "Court Square Development, a completed residential project.",
-          "projectName": "Court Square Development",
-          "projectUrl": "https://www.fxcollaborative.com/projects/277/"
-        },
-        {
-          "slug": "sherman-architects",
-          "evidence": "Prospect Park West House, a completed house renovation in Brooklyn.",
-          "projectName": "Prospect Park West House",
-          "projectUrl": "https://shermanarchitects.com/portfolio/prospect-park-west-house/"
+          "slug": "elizabeth-roberts-architects",
+          "evidence": "Cobble Hill Townhouse, a completed project by Elizabeth Roberts Architects.",
+          "projectName": "Cobble Hill Townhouse",
+          "projectUrl": "https://elizabethroberts.com/project/cobble-hill-townhouse"
         },
         {
           "slug": "kimberly-peck-architect",
-          "evidence": "Park Slope Brownstone Renovation, a completed house renovation in Brooklyn.",
-          "projectName": "Park Slope Brownstone Renovation",
+          "evidence": "Park Slope Brownstone, a completed project by Kimberly Peck Architect.",
+          "projectName": "Park Slope Brownstone",
           "projectUrl": "https://kimberlypeck.com/project/park-slope-brownstone/"
         },
         {
           "slug": "ben-herzog-architect",
-          "evidence": "Prospect Lefferts Brick Townhouse, a completed house renovation in Brooklyn.",
-          "projectName": "Prospect Lefferts Brick Townhouse",
-          "projectUrl": "https://herzogarch.com/project/prospect-lefferts-brick-townhouse/"
+          "evidence": "Brooklyn Townhouse, a completed project by Ben Herzog Architect.",
+          "projectName": "Brooklyn Townhouse",
+          "projectUrl": "https://herzogarch.com/project/brooklyn-townhouse/"
+        },
+        {
+          "slug": "sherman-architects",
+          "evidence": "Prospect Park West House, a completed project by Sherman Architects.",
+          "projectName": "Prospect Park West House",
+          "projectUrl": "https://shermanarchitects.com/portfolio/prospect-park-west-house/"
+        },
+        {
+          "slug": "grt-architects",
+          "evidence": "Carroll Gardens Townhouse, a completed project by GRT Architects.",
+          "projectName": "Carroll Gardens Townhouse",
+          "projectUrl": "https://www.grtarchitects.com/projects/carroll-gardens-townhouse"
+        },
+        {
+          "slug": "so-il",
+          "evidence": "9 Chapel, a completed project by SO-IL.",
+          "projectName": "9 Chapel",
+          "projectUrl": "https://solidobjectives.com/work/9-chapel/"
+        },
+        {
+          "slug": "alloy-brooklyn",
+          "evidence": "505 State Street, a completed project by Alloy.",
+          "projectName": "505 State Street",
+          "projectUrl": "https://www.alloyllc.com/work/505-state-street"
+        },
+        {
+          "slug": "narchitects",
+          "evidence": "Carmel Place, a completed project by nARCHITECTS.",
+          "projectName": "Carmel Place",
+          "projectUrl": "https://narchitects.com/work/carmel-place/"
+        },
+        {
+          "slug": "fxcollaborative-brooklyn",
+          "evidence": "Navy Green, a completed project by FXCollaborative.",
+          "projectName": "Navy Green",
+          "projectUrl": "https://www.fxcollaborative.com/projects/83/navy-green/"
         }
       ]
     },
@@ -419,56 +3058,70 @@
       "id": "commercial",
       "crumb": "Commercial",
       "title": "Best commercial architects in Brooklyn, New York",
-      "card": "Offices, hotels, shops, and workplace buildings.",
-      "summary": "Recorded work includes MADE Bush Terminal, Restoration Plaza, Alba LA / Cucina Alba, Degraw Street Office. A firm is listed only with a named completed project in this category.",
+      "card": "Practices with a named completed commercial project.",
+      "summary": "Recorded work includes MADE Campus at Bush Terminal, Restoration Plaza, Cucina Alba, 1390 Penn Ave, and The Spiral. A firm is listed only with a named completed project in this category.",
+      "intro": "This page lists firms with a recorded office and a named completed commercial project. The work includes offices, hotels, restaurants, and workplace buildings. Local and boutique firms are listed first, then national firms with a Brooklyn office.",
+      "methodology": "A firm is listed only with a street address on that homepage or another checked office record, and with two or three named completed commercial projects on project pages. National firms stay on the list only when they publish a Brooklyn office. Boutique means a small Brooklyn metro office. Local means headquarters in the Brooklyn metro. The order is editorial, not a score. Registration is marked not verified. Homepage screenshots are not shown. A project photograph appears only when a free license for that named project was checked. If no free photograph was found, the project uses the project name in type.",
       "firms": [
         {
           "slug": "narchitects",
-          "evidence": "MADE Bush Terminal, a completed commercial project.",
-          "projectName": "MADE Bush Terminal",
-          "projectUrl": "https://narchitects.com/office/"
+          "evidence": "MADE Campus at Bush Terminal, a completed project by nARCHITECTS.",
+          "projectName": "MADE Campus at Bush Terminal",
+          "projectUrl": "https://narchitects.com/work/made-in-ny-campus-bush-terminal/"
         },
         {
           "slug": "garrison-architects",
-          "evidence": "Restoration Plaza, a completed commercial project.",
+          "evidence": "Restoration Plaza, a completed project by Garrison Architects.",
           "projectName": "Restoration Plaza",
           "projectUrl": "https://www.garrisonarchitects.com/restorationplaza"
         },
         {
           "slug": "grt-architects",
-          "evidence": "Alba LA / Cucina Alba, a completed commercial project.",
-          "projectName": "Alba LA / Cucina Alba",
-          "projectUrl": "https://www.grtarchitects.com/projects/alba-la"
+          "evidence": "Cucina Alba, a completed project by GRT Architects.",
+          "projectName": "Cucina Alba",
+          "projectUrl": "https://www.grtarchitects.com/projects/cucina-alba"
         },
         {
-          "slug": "elizabeth-roberts-architects",
-          "evidence": "Degraw Street Office, a completed commercial project.",
-          "projectName": "Degraw Street Office",
-          "projectUrl": "https://www.dezeen.com/2026/03/29/elizabeth-roberts-architects-degraw-street-office-brooklyn-arts-sciences/"
+          "slug": "imc-architecture",
+          "evidence": "1390 Penn Ave, a completed project by IMC Architecture.",
+          "projectName": "1390 Penn Ave",
+          "projectUrl": "https://www.imcarchitecture.com/commercial/1390-penn-ave"
         },
         {
-          "slug": "alloy-brooklyn",
-          "evidence": "505 State Street (The Alloy Block), a completed commercial project.",
-          "projectName": "505 State Street (The Alloy Block)",
-          "projectUrl": "https://www.alloyllc.com/work/505-state-street"
+          "slug": "architecture-research-office-brooklyn",
+          "evidence": "ARO Office, a completed project by Architecture Research Office.",
+          "projectName": "ARO Office",
+          "projectUrl": "https://www.aro.net/aro-office/"
         },
         {
           "slug": "situ-brooklyn",
-          "evidence": "Yard Work, a completed commercial project.",
+          "evidence": "Yard Work, a completed project by SITU.",
           "projectName": "Yard Work",
           "projectUrl": "https://situ.nyc/studio/projects/yard-work"
         },
         {
           "slug": "home-studios-brooklyn",
-          "evidence": "Theodora, a completed commercial project.",
+          "evidence": "Theodora, a completed project by Home Studios.",
           "projectName": "Theodora",
           "projectUrl": "https://www.homestudios.nyc/theodora"
         },
         {
+          "slug": "workstead",
+          "evidence": "The Wythe Hotel, a completed project by Workstead.",
+          "projectName": "The Wythe Hotel",
+          "projectUrl": "https://workstead.com/brooklyn-design-studio/projects/the-wythe-hotel/"
+        },
+        {
           "slug": "fxcollaborative-brooklyn",
-          "evidence": "495 Eleventh, a completed commercial project.",
-          "projectName": "495 Eleventh",
-          "projectUrl": "https://www.fxcollaborative.com/projects/271/495-eleventh"
+          "evidence": "1 Willoughby Square, a completed project by FXCollaborative.",
+          "projectName": "1 Willoughby Square",
+          "projectUrl": "https://www.fxcollaborative.com/projects/190/1-willoughby-square/"
+        },
+        {
+          "slug": "bjarke-ingels-group-brooklyn",
+          "evidence": "The Spiral, a completed project by BIG.",
+          "projectName": "The Spiral",
+          "projectUrl": "https://big.dk/projects/the-spiral-4456"
         }
       ]
     },
@@ -477,61 +3130,87 @@
       "crumb": "Interior design",
       "title": "Best interior designers in Brooklyn, New York",
       "card": "Practices with a named completed interior project.",
-      "summary": "Recorded work includes Snohetta New York Headquarters (55 Washington St), Mi Casita Preschool and Cultural Center, Clinton Hill Italianate, Degraw Street Office. A firm is listed only with a named completed project in this category.",
+      "summary": "Recorded work includes Brooklyn Heights Neo-Grec, Degraw Street Office, Cucina Alba, Theodora, and Pacific Penthouse. A firm is listed only with a named completed project in this category.",
+      "intro": "This page lists firms with a recorded office and a named completed interior design project. The work includes houses, restaurants, offices, and clinics. Local and boutique firms are listed first, then national firms with a Brooklyn office.",
+      "methodology": "A firm is listed only with a street address on that homepage or another checked office record, and with two or three named completed interior design projects on project pages. National firms stay on the list only when they publish a Brooklyn office. Boutique means a small Brooklyn metro office. Local means headquarters in the Brooklyn metro. The order is editorial, not a score. Registration is marked not verified. Homepage screenshots are not shown. A project photograph appears only when a free license for that named project was checked. If no free photograph was found, the project uses the project name in type.",
       "firms": [
         {
-          "slug": "snohetta-brooklyn",
-          "evidence": "Snohetta New York Headquarters (55 Washington St), a completed interior project.",
-          "projectName": "Snohetta New York Headquarters (55 Washington St)",
-          "projectUrl": "https://www.dezeen.com/2026/06/05/snohetta-converts-former-dumbo-factory-space-into-new-york-headquarters/"
-        },
-        {
-          "slug": "barker-associates-architecture-office",
-          "evidence": "Mi Casita Preschool and Cultural Center, a completed interior project.",
-          "projectName": "Mi Casita Preschool and Cultural Center",
-          "projectUrl": "https://www.baaostudio.com/architecture-interiors/mi-casita-preschool-and-cultural-center"
-        },
-        {
           "slug": "the-brooklyn-studio",
-          "evidence": "Clinton Hill Italianate, a completed interior project.",
-          "projectName": "Clinton Hill Italianate",
-          "projectUrl": "https://brooklyn.studio/projects/clinton-hill-italianate/"
+          "evidence": "Brooklyn Heights Neo-Grec, a completed project by The Brooklyn Studio.",
+          "projectName": "Brooklyn Heights Neo-Grec",
+          "projectUrl": "https://brooklyn.studio/projects/brooklyn-heights-neo-grec/"
         },
         {
           "slug": "elizabeth-roberts-architects",
-          "evidence": "Degraw Street Office, a completed interior project.",
-          "projectName": "Degraw Street Office",
-          "projectUrl": "https://www.architonic.com/en/pr/degraw-street-office/20359576"
+          "evidence": "Cobble Hill Townhouse, a completed project by Elizabeth Roberts Architects.",
+          "projectName": "Cobble Hill Townhouse",
+          "projectUrl": "https://elizabethroberts.com/project/cobble-hill-townhouse"
         },
         {
-          "slug": "home-studios-brooklyn",
-          "evidence": "Theodora, a completed interior project.",
-          "projectName": "Theodora",
-          "projectUrl": "https://www.homestudios.nyc/theodora"
+          "slug": "kimberly-peck-architect",
+          "evidence": "Park Slope Brownstone, a completed project by Kimberly Peck Architect.",
+          "projectName": "Park Slope Brownstone",
+          "projectUrl": "https://kimberlypeck.com/project/park-slope-brownstone/"
         },
         {
-          "slug": "white-arrow-brooklyn",
-          "evidence": "Brooklyn Heights Townhouse, a completed interior project.",
-          "projectName": "Brooklyn Heights Townhouse",
-          "projectUrl": "https://www.brownstoner.com/interiors-renovation/brooklyn-heights-interior-decoration-white-arrow/"
+          "slug": "ben-herzog-architect",
+          "evidence": "Brooklyn Townhouse, a completed project by Ben Herzog Architect.",
+          "projectName": "Brooklyn Townhouse",
+          "projectUrl": "https://herzogarch.com/project/brooklyn-townhouse/"
         },
         {
-          "slug": "the-brooklyn-home-company",
-          "evidence": "1845 Greek Revival Townhouse, a completed interior project.",
-          "projectName": "1845 Greek Revival Townhouse",
-          "projectUrl": "https://www.architecturaldigest.com/story/best-brooklyn-interior-designers-on-the-ad-pro-directory"
+          "slug": "grt-architects",
+          "evidence": "Cucina Alba, a completed project by GRT Architects.",
+          "projectName": "Cucina Alba",
+          "projectUrl": "https://www.grtarchitects.com/projects/cucina-alba"
+        },
+        {
+          "slug": "barker-associates-architecture-office",
+          "evidence": "Boerum Hill Townhouse, a completed project by BAAO.",
+          "projectName": "Boerum Hill Townhouse",
+          "projectUrl": "https://www.baaostudio.com/architecture-interiors/boerum-hill-townhouse"
         },
         {
           "slug": "architecture-research-office-brooklyn",
-          "evidence": "ARO Office, a completed interior project.",
+          "evidence": "ARO Office, a completed project by Architecture Research Office.",
           "projectName": "ARO Office",
           "projectUrl": "https://www.aro.net/aro-office/"
         },
         {
+          "slug": "situ-brooklyn",
+          "evidence": "Yard Work, a completed project by SITU.",
+          "projectName": "Yard Work",
+          "projectUrl": "https://situ.nyc/studio/projects/yard-work"
+        },
+        {
+          "slug": "home-studios-brooklyn",
+          "evidence": "Theodora, a completed project by Home Studios.",
+          "projectName": "Theodora",
+          "projectUrl": "https://www.homestudios.nyc/theodora"
+        },
+        {
           "slug": "studio-ocra",
-          "evidence": "Upper East Side Penthouse, a completed residence interior in Manhattan.",
-          "projectName": "Upper East Side Penthouse",
-          "projectUrl": "https://www.studioocra.com/uppereastsidepenthouse"
+          "evidence": "Pacific Penthouse, a completed project by Studio OCRA.",
+          "projectName": "Pacific Penthouse",
+          "projectUrl": "https://www.studioocra.com/pacificpenthouse"
+        },
+        {
+          "slug": "workstead",
+          "evidence": "The Wythe Hotel, a completed project by Workstead.",
+          "projectName": "The Wythe Hotel",
+          "projectUrl": "https://workstead.com/brooklyn-design-studio/projects/the-wythe-hotel/"
+        },
+        {
+          "slug": "the-designers-group",
+          "evidence": "Blanche Kahn Family Health Center, a completed project by The Designers Group.",
+          "projectName": "Blanche Kahn Family Health Center",
+          "projectUrl": "https://www.thedesignersgroup.com/portfolio/blanche-kahn-family-center"
+        },
+        {
+          "slug": "fxcollaborative-brooklyn",
+          "evidence": "FXCollaborative at 1 Willoughby Square, a completed project by FXCollaborative.",
+          "projectName": "FXCollaborative at 1 Willoughby Square",
+          "projectUrl": "https://www.fxcollaborative.com/projects/filter/233/fxcollaborative-at-br1-willoughby-square/"
         }
       ]
     },
@@ -539,14 +3218,58 @@
       "id": "healthcare",
       "crumb": "Healthcare",
       "title": "Best healthcare architects in Brooklyn, New York",
-      "card": "Clinics, hospitals, and healthcare buildings.",
-      "summary": "Recorded work includes Mount Sinai Doctors, Williamsburg. A firm is listed only with a named completed project in this category.",
+      "card": "Practices with a named completed healthcare project.",
+      "summary": "Recorded work includes Center 15, Bay Ridge Medical Center, Housing Works Medical Clinic, SurgiCare Sunset Park, and Blanche Kahn Family Health Center. A firm is listed only with a named completed project in this category.",
+      "intro": "This page lists firms with a recorded office and a named completed healthcare project. The work includes clinics, medical offices, dental offices, and rehabilitation centers. Local and boutique firms are listed first, then national firms with a Brooklyn office.",
+      "methodology": "A firm is listed only with a street address on that homepage or another checked office record, and with two or three named completed healthcare projects on project pages. National firms stay on the list only when they publish a Brooklyn office. Boutique means a small Brooklyn metro office. Local means headquarters in the Brooklyn metro. The order is editorial, not a score. Registration is marked not verified. Homepage screenshots are not shown. A project photograph appears only when a free license for that named project was checked. If no free photograph was found, the project uses the project name in type.",
       "firms": [
         {
-          "slug": "think-architecture-design",
-          "evidence": "Mount Sinai Doctors, Williamsburg, a completed clinic in Brooklyn.",
-          "projectName": "Mount Sinai Doctors, Williamsburg",
-          "projectUrl": "https://www.think-arc.com/healthcare-community"
+          "slug": "imc-architecture",
+          "evidence": "Center 15, a completed project by IMC Architecture.",
+          "projectName": "Center 15",
+          "projectUrl": "https://www.imcarchitecture.com/commercial/center-15"
+        },
+        {
+          "slug": "shenker-architects",
+          "evidence": "Bay Ridge Medical Center, a completed project by Shenker Architects.",
+          "projectName": "Bay Ridge Medical Center",
+          "projectUrl": "https://sharch.com/portfolio-item/bay-ridge-medical-center/"
+        },
+        {
+          "slug": "gvz-architects",
+          "evidence": "Housing Works Medical Clinic, a completed project by G.V.Z. Architects.",
+          "projectName": "Housing Works Medical Clinic",
+          "projectUrl": "https://gvzarchitects.com/housing-works/"
+        },
+        {
+          "slug": "rad-design-architecture",
+          "evidence": "SurgiCare Sunset Park, a completed project by Rad Design and Architecture.",
+          "projectName": "SurgiCare Sunset Park",
+          "projectUrl": "https://www.raddes.com/projects/citimed-sunset-park"
+        },
+        {
+          "slug": "gran-kriegel-associates",
+          "evidence": "AIM Healthcare Facility Renovation, a completed project by Gran Kriegel Associates.",
+          "projectName": "AIM Healthcare Facility Renovation",
+          "projectUrl": "https://www.grankriegel.com/portfolio/aim-healthcare-facility/"
+        },
+        {
+          "slug": "opera-studio",
+          "evidence": "CPW Dentistry, a completed project by OPerA Studio.",
+          "projectName": "CPW Dentistry",
+          "projectUrl": "https://opera-studio.com/projects/cpw-dentistry/"
+        },
+        {
+          "slug": "the-designers-group",
+          "evidence": "Blanche Kahn Family Health Center, a completed project by The Designers Group.",
+          "projectName": "Blanche Kahn Family Health Center",
+          "projectUrl": "https://www.thedesignersgroup.com/portfolio/blanche-kahn-family-center"
+        },
+        {
+          "slug": "fxcollaborative-brooklyn",
+          "evidence": "Scott Bieler Clinical Sciences Center, a completed project by FXCollaborative.",
+          "projectName": "Scott Bieler Clinical Sciences Center",
+          "projectUrl": "https://www.fxcollaborative.com/projects/33/scott-bieler-clinical-sciences-center/"
         }
       ]
     },
@@ -554,50 +3277,70 @@
       "id": "education-civic",
       "crumb": "Education and civic",
       "title": "Best education and civic architects in Brooklyn, New York",
-      "card": "Schools, universities, libraries, and public buildings.",
-      "summary": "Recorded work includes NYPD 40th Precinct, Far Rockaway Library, Orchard Beach Maintenance & Operations Headquarters, Mi Casita Preschool and Cultural Center. A firm is listed only with a named completed project in this category.",
+      "card": "Practices with a named completed education or civic project.",
+      "summary": "Recorded work includes Poly Prep Country Day School Performing Arts Center, East Elmhurst Branch Library, Hadran Academy, Jones Beach Energy and Nature Center, and Far Rockaway Library. A firm is listed only with a named completed project in this category.",
+      "intro": "This page lists firms with a recorded office and a named completed education and civic project. The work includes schools, libraries, museums, and civic buildings. Local and boutique firms are listed first, then national firms with a Brooklyn office.",
+      "methodology": "A firm is listed only with a street address on that homepage or another checked office record, and with two or three named completed education and civic projects on project pages. National firms stay on the list only when they publish a Brooklyn office. Boutique means a small Brooklyn metro office. Local means headquarters in the Brooklyn metro. The order is editorial, not a score. Registration is marked not verified. Homepage screenshots are not shown. A project photograph appears only when a free license for that named project was checked. If no free photograph was found, the project uses the project name in type.",
       "firms": [
         {
+          "slug": "sage-and-coombe-architects",
+          "evidence": "Poly Prep Country Day School Performing Arts Center, a completed project by Sage and Coombe Architects.",
+          "projectName": "Poly Prep Country Day School Performing Arts Center",
+          "projectUrl": "https://www.sageandcoombe.com/projects/poly-prep-performing-arts-center/"
+        },
+        {
+          "slug": "garrison-architects",
+          "evidence": "Lehman Child Care Center, a completed project by Garrison Architects.",
+          "projectName": "Lehman Child Care Center",
+          "projectUrl": "https://www.garrisonarchitects.com/lehmanchildcarecenter"
+        },
+        {
+          "slug": "imc-architecture",
+          "evidence": "Ascend Charter School, a completed project by IMC Architecture.",
+          "projectName": "Ascend Charter School",
+          "projectUrl": "https://www.imcarchitecture.com/educational/ascend-charter-school"
+        },
+        {
+          "slug": "barker-associates-architecture-office",
+          "evidence": "Mi Casita Preschool and Cultural Center, a completed project by BAAO.",
+          "projectName": "Mi Casita Preschool and Cultural Center",
+          "projectUrl": "https://www.baaostudio.com/architecture-interiors/mi-casita-preschool-and-cultural-center"
+        },
+        {
+          "slug": "narchitects",
+          "evidence": "Jones Beach Energy and Nature Center, a completed project by nARCHITECTS.",
+          "projectName": "Jones Beach Energy and Nature Center",
+          "projectUrl": "https://narchitects.com/work/jones-beach/"
+        },
+        {
+          "slug": "architecture-research-office-brooklyn",
+          "evidence": "Ethical Culture Fieldston School Tate Library, a completed project by Architecture Research Office.",
+          "projectName": "Ethical Culture Fieldston School Tate Library",
+          "projectUrl": "https://www.aro.net/tate-library/"
+        },
+        {
+          "slug": "situ-brooklyn",
+          "evidence": "Graycliff Visitor Center, a completed project by SITU.",
+          "projectName": "Graycliff Visitor Center",
+          "projectUrl": "https://situ.nyc/studio/projects/graycliff-visitor-center"
+        },
+        {
+          "slug": "fxcollaborative-brooklyn",
+          "evidence": "PS 384 Hunter's Point South, a completed project by FXCollaborative.",
+          "projectName": "PS 384 Hunter's Point South",
+          "projectUrl": "https://www.fxcollaborative.com/projects/248/ps-384-hunters-point-south/"
+        },
+        {
           "slug": "bjarke-ingels-group-brooklyn",
-          "evidence": "NYPD 40th Precinct, a completed education or civic project.",
+          "evidence": "NYPD 40th Precinct, a completed project by BIG.",
           "projectName": "NYPD 40th Precinct",
           "projectUrl": "https://big.dk/projects/nypd-40th-precinct-3162"
         },
         {
           "slug": "snohetta-brooklyn",
-          "evidence": "Far Rockaway Library, a completed education or civic project.",
+          "evidence": "Far Rockaway Library, a completed project by Snohetta.",
           "projectName": "Far Rockaway Library",
           "projectUrl": "https://www.snohetta.com/projects/far-rockaway-writers-library"
-        },
-        {
-          "slug": "narchitects",
-          "evidence": "Orchard Beach Maintenance & Operations Headquarters, a completed education or civic project.",
-          "projectName": "Orchard Beach Maintenance & Operations Headquarters",
-          "projectUrl": "https://narchitects.com/work/orchard-beach-maintenance-operations-building/"
-        },
-        {
-          "slug": "barker-associates-architecture-office",
-          "evidence": "Mi Casita Preschool and Cultural Center, a completed education or civic project.",
-          "projectName": "Mi Casita Preschool and Cultural Center",
-          "projectUrl": "https://www.baaostudio.com/architecture-interiors/mi-casita-preschool-and-cultural-center"
-        },
-        {
-          "slug": "garrison-architects",
-          "evidence": "NYC Parks Beach Restoration Modules, a completed education or civic project.",
-          "projectName": "NYC Parks Beach Restoration Modules",
-          "projectUrl": "https://www.garrisonarchitects.com/nycparksbeachrestorationmodules"
-        },
-        {
-          "slug": "situ-brooklyn",
-          "evidence": "Brooklyn STEAM Center, a completed education or civic project.",
-          "projectName": "Brooklyn STEAM Center",
-          "projectUrl": "https://situ.nyc/news/steam-center-summer-program"
-        },
-        {
-          "slug": "fxcollaborative-brooklyn",
-          "evidence": "Pace University Sands College of Performing Arts, a completed education or civic project.",
-          "projectName": "Pace University Sands College of Performing Arts",
-          "projectUrl": "https://www.fxcollaborative.com/projects/272/pace-university-performing-arts-center"
         }
       ]
     }

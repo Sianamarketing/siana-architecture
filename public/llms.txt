@@ -141,6 +141,7 @@ Siana documents notable architecture across global cities and writes about it wi
 - [Nordische Botschaften (Felleshus)](https://sianaarchitecture.com/projects/nordische-botschaften-berlin): Berger + Parkkinen Architekten (masterplan and Felleshus), 1999 - Berlin.
 - [Norwegian Cruise Line Terminal B, PortMiami](https://sianaarchitecture.com/projects/ncl-terminal-b-portmiami): Bermello Ajamil & Partners, 2021 - Miami.
 - [NS-Dokumentationszentrum München](https://sianaarchitecture.com/projects/ns-dokumentationszentrum-muenchen): Georg Scheel Wetzel Architekten, 2015 - Munich.
+- [Nuevos Espacios para las Artes (NEA), Universidad Nacional](https://sianaarchitecture.com/projects/nuevos-espacios-para-las-artes-unal-bogota): Juan Manuel Peláez Arquitectos with Arquitectos e Ingenieros Asociados (AIA); design directors Juan Manuel Peláez and Sergio Gallón Villegas, 2022 - Bogotá.
 - [Ohel Jakob Synagogue](https://sianaarchitecture.com/projects/ohel-jakob-synagoge-muenchen): Wandel Hoefer Lorch (now Wandel Lorch Götze Wach), 2006 - Munich.
 - [Olympiastadion München](https://sianaarchitecture.com/projects/olympiastadion-muenchen): Behnisch & Partner with Frei Otto (tent roof), 1972 - Munich.
 - [Pallasseum](https://sianaarchitecture.com/projects/pallasseum): Jürgen Sawade, Dieter Frowein, Dietmar Grötzebach, Günter Plessow, 1977 - Berlin.
@@ -233,60 +234,79 @@ Siana documents notable architecture across global cities and writes about it wi
 - [Best education and civic architects in Boston, Massachusetts](https://sianaarchitecture.com/d/architects/boston-massachusetts/education-civic): Schools, universities, libraries, and public buildings.
 - [BUTZ + KLUG Architecture](https://sianaarchitecture.com/d/architects/butz-klug-architecture): Boston, Massachusetts profile.
 - [Foley Fiore Architecture](https://sianaarchitecture.com/d/architects/foley-fiore-architecture): Boston, Massachusetts profile.
+- [Moskow Linn Architects](https://sianaarchitecture.com/d/architects/moskow-linn-architects): Boston, Massachusetts profile.
+- [EMBARC](https://sianaarchitecture.com/d/architects/embarc-design): Boston, Massachusetts profile.
+- [Balance Architects](https://sianaarchitecture.com/d/architects/balance-architects): Boston, Massachusetts profile.
+- [Catalano Architects](https://sianaarchitecture.com/d/architects/catalano-architects): Boston, Massachusetts profile.
 - [LDa Architecture & Interiors](https://sianaarchitecture.com/d/architects/lda-architecture-interiors): Boston, Massachusetts profile.
+- [Hacin](https://sianaarchitecture.com/d/architects/hacin): Boston, Massachusetts profile.
 - [CBT Architects](https://sianaarchitecture.com/d/architects/cbt-architects): Boston, Massachusetts profile.
 - [Elkus Manfredi Architects](https://sianaarchitecture.com/d/architects/elkus-manfredi-architects): Boston, Massachusetts profile.
-- [Finegold Alexander Architects](https://sianaarchitecture.com/d/architects/finegold-alexander-architects): Boston, Massachusetts profile.
-- [Gensler (Boston)](https://sianaarchitecture.com/d/architects/gensler-boston): Boston, Massachusetts profile.
-- [Payette](https://sianaarchitecture.com/d/architects/payette): Boston, Massachusetts profile.
 - [Sasaki](https://sianaarchitecture.com/d/architects/sasaki): Boston, Massachusetts profile.
-- [SMMA (Symmes Maini & McKee Associates)](https://sianaarchitecture.com/d/architects/smma): Boston, Massachusetts profile.
 - [Margulies Perruzzi](https://sianaarchitecture.com/d/architects/margulies-perruzzi): Boston, Massachusetts profile.
+- [Arrowstreet](https://sianaarchitecture.com/d/architects/arrowstreet): Boston, Massachusetts profile.
+- [Utile](https://sianaarchitecture.com/d/architects/utile): Boston, Massachusetts profile.
+- [Merge Architects](https://sianaarchitecture.com/d/architects/merge-architects): Boston, Massachusetts profile.
+- [Bergmeyer](https://sianaarchitecture.com/d/architects/bergmeyer): Boston, Massachusetts profile.
+- [Payette](https://sianaarchitecture.com/d/architects/payette): Boston, Massachusetts profile.
+- [Shepley Bulfinch](https://sianaarchitecture.com/d/architects/shepley-bulfinch): Boston, Massachusetts profile.
+- [Ellenzweig](https://sianaarchitecture.com/d/architects/ellenzweig): Boston, Massachusetts profile.
+- [DiMella Shaffer](https://sianaarchitecture.com/d/architects/dimella-shaffer): Boston, Massachusetts profile.
+- [Isgenuity](https://sianaarchitecture.com/d/architects/isgenuity): Boston, Massachusetts profile.
+- [Linea 5](https://sianaarchitecture.com/d/architects/linea-5): Boston, Massachusetts profile.
+- [Finegold Alexander Architects](https://sianaarchitecture.com/d/architects/finegold-alexander-architects): Boston, Massachusetts profile.
 - [William Rawn Associates](https://sianaarchitecture.com/d/architects/william-rawn-associates): Boston, Massachusetts profile.
 - [Goody Clancy](https://sianaarchitecture.com/d/architects/goody-clancy): Boston, Massachusetts profile.
 - [Bruner/Cott Architects](https://sianaarchitecture.com/d/architects/bruner-cott): Boston, Massachusetts profile.
-- [Isgenuity](https://sianaarchitecture.com/d/architects/isgenuity): Boston, Massachusetts profile.
-- [Ellenzweig](https://sianaarchitecture.com/d/architects/ellenzweig): Boston, Massachusetts profile.
-- [CannonDesign (Boston)](https://sianaarchitecture.com/d/architects/cannondesign-boston): Boston, Massachusetts profile.
-- [Perkins&Will (Boston)](https://sianaarchitecture.com/d/architects/perkins-will-boston): Boston, Massachusetts profile.
-- [NBBJ (Boston)](https://sianaarchitecture.com/d/architects/nbbj-boston): Boston, Massachusetts profile.
-- [Stantec (Boston)](https://sianaarchitecture.com/d/architects/stantec-boston): Boston, Massachusetts profile.
+- [Leers Weinzapfel Associates](https://sianaarchitecture.com/d/architects/leers-weinzapfel-associates): Boston, Massachusetts profile.
+- [SMMA (Symmes Maini & McKee Associates)](https://sianaarchitecture.com/d/architects/smma): Boston, Massachusetts profile.
+- [Annum Architects](https://sianaarchitecture.com/d/architects/annum-architects): Boston, Massachusetts profile.
+- [Schwartz/Silver Architects](https://sianaarchitecture.com/d/architects/schwartz-silver-architects): Boston, Massachusetts profile.
+- [Flansburgh Architects](https://sianaarchitecture.com/d/architects/flansburgh-architects): Boston, Massachusetts profile.
+- [Tappe Architects](https://sianaarchitecture.com/d/architects/tappe-architects): Boston, Massachusetts profile.
 - [Duffy Design Group](https://sianaarchitecture.com/d/architects/duffy-design-group): Boston, Massachusetts profile.
 - [Eric Roseff Designs](https://sianaarchitecture.com/d/architects/eric-roseff-designs): Boston, Massachusetts profile.
-- [Leers Weinzapfel Associates](https://sianaarchitecture.com/d/architects/leers-weinzapfel-associates): Boston, Massachusetts profile.
-- [Shepley Bulfinch](https://sianaarchitecture.com/d/architects/shepley-bulfinch): Boston, Massachusetts profile.
-- [DiMella Shaffer](https://sianaarchitecture.com/d/architects/dimella-shaffer): Boston, Massachusetts profile.
-- [Arrowstreet](https://sianaarchitecture.com/d/architects/arrowstreet): Boston, Massachusetts profile.
-- [EMBARC](https://sianaarchitecture.com/d/architects/embarc-design): Boston, Massachusetts profile.
-- [Balance Architects](https://sianaarchitecture.com/d/architects/balance-architects): Boston, Massachusetts profile.
 - [Elms Interior Design](https://sianaarchitecture.com/d/architects/elms-interior-design): Boston, Massachusetts profile.
+- [Gensler (Boston)](https://sianaarchitecture.com/d/architects/gensler-boston): Boston, Massachusetts profile.
+- [Perkins&Will (Boston)](https://sianaarchitecture.com/d/architects/perkins-will-boston): Boston, Massachusetts profile.
+- [CannonDesign (Boston)](https://sianaarchitecture.com/d/architects/cannondesign-boston): Boston, Massachusetts profile.
+- [NBBJ (Boston)](https://sianaarchitecture.com/d/architects/nbbj-boston): Boston, Massachusetts profile.
+- [Stantec (Boston)](https://sianaarchitecture.com/d/architects/stantec-boston): Boston, Massachusetts profile.
+- [HDR](https://sianaarchitecture.com/d/architects/hdr-boston): Boston, Massachusetts profile.
 - [Brooklyn, New York](https://sianaarchitecture.com/d/architects/brooklyn-new-york): Best architects in Brooklyn, New York, with a shortlist and category guides.
-- [Best residential architects in Brooklyn, New York](https://sianaarchitecture.com/d/architects/brooklyn-new-york/residential): Houses, apartments, and residential buildings.
-- [Best commercial architects in Brooklyn, New York](https://sianaarchitecture.com/d/architects/brooklyn-new-york/commercial): Offices, hotels, shops, and workplace buildings.
+- [Best residential architects in Brooklyn, New York](https://sianaarchitecture.com/d/architects/brooklyn-new-york/residential): Practices with a named completed residential project.
+- [Best commercial architects in Brooklyn, New York](https://sianaarchitecture.com/d/architects/brooklyn-new-york/commercial): Practices with a named completed commercial project.
 - [Best interior designers in Brooklyn, New York](https://sianaarchitecture.com/d/architects/brooklyn-new-york/interior-design): Practices with a named completed interior project.
-- [Best education and civic architects in Brooklyn, New York](https://sianaarchitecture.com/d/architects/brooklyn-new-york/education-civic): Schools, universities, libraries, and public buildings.
-- [BIG (Bjarke Ingels Group)](https://sianaarchitecture.com/d/architects/bjarke-ingels-group-brooklyn): Brooklyn, New York profile.
-- [Snohetta](https://sianaarchitecture.com/d/architects/snohetta-brooklyn): Brooklyn, New York profile.
-- [nARCHITECTS](https://sianaarchitecture.com/d/architects/narchitects): Brooklyn, New York profile.
-- [Barker Associates Architecture Office (BAAO)](https://sianaarchitecture.com/d/architects/barker-associates-architecture-office): Brooklyn, New York profile.
-- [The Brooklyn Studio (formerly CWB Architects)](https://sianaarchitecture.com/d/architects/the-brooklyn-studio): Brooklyn, New York profile.
+- [Best healthcare architects in Brooklyn, New York](https://sianaarchitecture.com/d/architects/brooklyn-new-york/healthcare): Practices with a named completed healthcare project.
+- [Best education and civic architects in Brooklyn, New York](https://sianaarchitecture.com/d/architects/brooklyn-new-york/education-civic): Practices with a named completed education or civic project.
+- [The Brooklyn Studio](https://sianaarchitecture.com/d/architects/the-brooklyn-studio): Brooklyn, New York profile.
 - [Garrison Architects](https://sianaarchitecture.com/d/architects/garrison-architects): Brooklyn, New York profile.
-- [GRT Architects](https://sianaarchitecture.com/d/architects/grt-architects): Brooklyn, New York profile.
 - [Bernheimer Architecture](https://sianaarchitecture.com/d/architects/bernheimer-architecture): Brooklyn, New York profile.
 - [Elizabeth Roberts Architects](https://sianaarchitecture.com/d/architects/elizabeth-roberts-architects): Brooklyn, New York profile.
-- [SO-IL](https://sianaarchitecture.com/d/architects/so-il): Brooklyn, New York profile.
-- [Alloy](https://sianaarchitecture.com/d/architects/alloy-brooklyn): Brooklyn, New York profile.
-- [SITU](https://sianaarchitecture.com/d/architects/situ-brooklyn): Brooklyn, New York profile.
-- [Home Studios](https://sianaarchitecture.com/d/architects/home-studios-brooklyn): Brooklyn, New York profile.
-- [White Arrow](https://sianaarchitecture.com/d/architects/white-arrow-brooklyn): Brooklyn, New York profile.
-- [The Brooklyn Home Company](https://sianaarchitecture.com/d/architects/the-brooklyn-home-company): Brooklyn, New York profile.
-- [FXCollaborative](https://sianaarchitecture.com/d/architects/fxcollaborative-brooklyn): Brooklyn, New York profile.
-- [Architecture Research Office (ARO)](https://sianaarchitecture.com/d/architects/architecture-research-office-brooklyn): Brooklyn, New York profile.
-- [Think! Architecture + Design](https://sianaarchitecture.com/d/architects/think-architecture-design): Brooklyn, New York profile.
-- [Studio OCRA](https://sianaarchitecture.com/d/architects/studio-ocra): Brooklyn, New York profile.
-- [Sherman Architects](https://sianaarchitecture.com/d/architects/sherman-architects): Brooklyn, New York profile.
 - [Kimberly Peck Architect](https://sianaarchitecture.com/d/architects/kimberly-peck-architect): Brooklyn, New York profile.
 - [Ben Herzog Architect](https://sianaarchitecture.com/d/architects/ben-herzog-architect): Brooklyn, New York profile.
+- [Sherman Architects](https://sianaarchitecture.com/d/architects/sherman-architects): Brooklyn, New York profile.
+- [GRT Architects](https://sianaarchitecture.com/d/architects/grt-architects): Brooklyn, New York profile.
+- [SO-IL](https://sianaarchitecture.com/d/architects/so-il): Brooklyn, New York profile.
+- [Alloy](https://sianaarchitecture.com/d/architects/alloy-brooklyn): Brooklyn, New York profile.
+- [nARCHITECTS](https://sianaarchitecture.com/d/architects/narchitects): Brooklyn, New York profile.
+- [IMC Architecture](https://sianaarchitecture.com/d/architects/imc-architecture): Brooklyn, New York profile.
+- [Shenker Architects](https://sianaarchitecture.com/d/architects/shenker-architects): Brooklyn, New York profile.
+- [G.V.Z. Architects](https://sianaarchitecture.com/d/architects/gvz-architects): Brooklyn, New York profile.
+- [Rad Design and Architecture](https://sianaarchitecture.com/d/architects/rad-design-architecture): Brooklyn, New York profile.
+- [Gran Kriegel Associates](https://sianaarchitecture.com/d/architects/gran-kriegel-associates): Brooklyn, New York profile.
+- [OPerA Studio](https://sianaarchitecture.com/d/architects/opera-studio): Brooklyn, New York profile.
+- [The Designers Group](https://sianaarchitecture.com/d/architects/the-designers-group): Brooklyn, New York profile.
+- [Sage and Coombe Architects](https://sianaarchitecture.com/d/architects/sage-and-coombe-architects): Brooklyn, New York profile.
+- [BAAO](https://sianaarchitecture.com/d/architects/barker-associates-architecture-office): Brooklyn, New York profile.
+- [Architecture Research Office](https://sianaarchitecture.com/d/architects/architecture-research-office-brooklyn): Brooklyn, New York profile.
+- [SITU](https://sianaarchitecture.com/d/architects/situ-brooklyn): Brooklyn, New York profile.
+- [Home Studios](https://sianaarchitecture.com/d/architects/home-studios-brooklyn): Brooklyn, New York profile.
+- [Studio OCRA](https://sianaarchitecture.com/d/architects/studio-ocra): Brooklyn, New York profile.
+- [Workstead](https://sianaarchitecture.com/d/architects/workstead): Brooklyn, New York profile.
+- [FXCollaborative](https://sianaarchitecture.com/d/architects/fxcollaborative-brooklyn): Brooklyn, New York profile.
+- [BIG](https://sianaarchitecture.com/d/architects/bjarke-ingels-group-brooklyn): Brooklyn, New York profile.
+- [Snohetta](https://sianaarchitecture.com/d/architects/snohetta-brooklyn): Brooklyn, New York profile.
 - [Charleston, South Carolina](https://sianaarchitecture.com/d/architects/charleston-south-carolina): Best architects in Charleston, South Carolina, with a shortlist and category guides.
 - [Best residential architects in Charleston, South Carolina](https://sianaarchitecture.com/d/architects/charleston-south-carolina/residential): Houses, apartments, and residential buildings.
 - [Best commercial architects in Charleston, South Carolina](https://sianaarchitecture.com/d/architects/charleston-south-carolina/commercial): Offices, hotels, shops, and workplace buildings.
@@ -308,43 +328,43 @@ Siana documents notable architecture across global cities and writes about it wi
 - [Best interior designers in Chicago, Illinois](https://sianaarchitecture.com/d/architects/chicago-illinois/interior-design): Practices with a named completed interior project.
 - [Best healthcare architects in Chicago, Illinois](https://sianaarchitecture.com/d/architects/chicago-illinois/healthcare): Clinics, hospitals, and healthcare buildings.
 - [Best education and civic architects in Chicago, Illinois](https://sianaarchitecture.com/d/architects/chicago-illinois/education-civic): Schools, universities, libraries, and public buildings.
-- [Studio Gang](https://sianaarchitecture.com/d/architects/studio-gang): Chicago, Illinois profile.
-- [Goettsch Partners](https://sianaarchitecture.com/d/architects/goettsch-partners): Chicago, Illinois profile.
-- [Solomon Cordwell Buenz (SCB)](https://sianaarchitecture.com/d/architects/solomon-cordwell-buenz): Chicago, Illinois profile.
-- [Perkins&Will](https://sianaarchitecture.com/d/architects/perkins-and-will): Chicago, Illinois profile.
-- [Gensler](https://sianaarchitecture.com/d/architects/gensler-chicago-illinois): Chicago, Illinois profile.
-- [Skidmore, Owings & Merrill (SOM)](https://sianaarchitecture.com/d/architects/skidmore-owings-merrill): Chicago, Illinois profile.
-- [CannonDesign](https://sianaarchitecture.com/d/architects/cannondesign): Chicago, Illinois profile.
-- [SmithGroup](https://sianaarchitecture.com/d/architects/smithgroup-chicago-illinois): Chicago, Illinois profile.
-- [HKS](https://sianaarchitecture.com/d/architects/hks-chicago): Chicago, Illinois profile.
-- [Stantec](https://sianaarchitecture.com/d/architects/stantec-chicago): Chicago, Illinois profile.
-- [Lamar Johnson Collaborative (LJC)](https://sianaarchitecture.com/d/architects/lamar-johnson-collaborative): Chicago, Illinois profile.
-- [Moody Nolan](https://sianaarchitecture.com/d/architects/moody-nolan-chicago): Chicago, Illinois profile.
-- [HOK](https://sianaarchitecture.com/d/architects/hok-chicago): Chicago, Illinois profile.
-- [Eckenhoff Saunders](https://sianaarchitecture.com/d/architects/eckenhoff-saunders): Chicago, Illinois profile.
-- [Legat Architects](https://sianaarchitecture.com/d/architects/legat-architects): Chicago, Illinois profile.
-- [Wight & Company](https://sianaarchitecture.com/d/architects/wight-and-company): Chicago, Illinois profile.
-- [JGMA (Juan Gabriel Moreno Architects)](https://sianaarchitecture.com/d/architects/jgma): Chicago, Illinois profile.
-- [Wheeler Kearns Architects](https://sianaarchitecture.com/d/architects/wheeler-kearns-architects): Chicago, Illinois profile.
+- [bKL Architecture](https://sianaarchitecture.com/d/architects/bkl-architecture): Chicago, Illinois profile.
 - [Booth Hansen](https://sianaarchitecture.com/d/architects/booth-hansen): Chicago, Illinois profile.
-- [LBBA Architects (Landon Bone Baker Architects)](https://sianaarchitecture.com/d/architects/lbba-architects): Chicago, Illinois profile.
-- [Ross Barney Architects](https://sianaarchitecture.com/d/architects/ross-barney-architects): Chicago, Illinois profile.
+- [CannonDesign](https://sianaarchitecture.com/d/architects/cannondesign): Chicago, Illinois profile.
+- [dSPACE Studio](https://sianaarchitecture.com/d/architects/dspace-studio): Chicago, Illinois profile.
+- [Eckenhoff Saunders](https://sianaarchitecture.com/d/architects/eckenhoff-saunders): Chicago, Illinois profile.
+- [Epstein](https://sianaarchitecture.com/d/architects/epstein-chicago): Chicago, Illinois profile.
+- [Gensler](https://sianaarchitecture.com/d/architects/gensler-chicago-illinois): Chicago, Illinois profile.
+- [Goettsch Partners](https://sianaarchitecture.com/d/architects/goettsch-partners): Chicago, Illinois profile.
+- [HDR](https://sianaarchitecture.com/d/architects/hdr-chicago): Chicago, Illinois profile.
+- [HKS](https://sianaarchitecture.com/d/architects/hks-chicago): Chicago, Illinois profile.
+- [HOK](https://sianaarchitecture.com/d/architects/hok-chicago): Chicago, Illinois profile.
+- [IA Interior Architects](https://sianaarchitecture.com/d/architects/ia-interior-architects-chicago): Chicago, Illinois profile.
+- [JGMA (Juan Gabriel Moreno Architects)](https://sianaarchitecture.com/d/architects/jgma): Chicago, Illinois profile.
 - [John Ronan Architects](https://sianaarchitecture.com/d/architects/john-ronan-architects): Chicago, Illinois profile.
 - [Krueck Sexton Partners](https://sianaarchitecture.com/d/architects/krueck-sexton-partners): Chicago, Illinois profile.
-- [Vinci | Hamp Architects](https://sianaarchitecture.com/d/architects/vinci-hamp-architects): Chicago, Illinois profile.
-- [Valerio Dewalt Train](https://sianaarchitecture.com/d/architects/valerio-dewalt-train): Chicago, Illinois profile.
-- [bKL Architecture](https://sianaarchitecture.com/d/architects/bkl-architecture): Chicago, Illinois profile.
-- [Pappageorge Haymes Partners](https://sianaarchitecture.com/d/architects/pappageorge-haymes-partners): Chicago, Illinois profile.
-- [Epstein](https://sianaarchitecture.com/d/architects/epstein-chicago): Chicago, Illinois profile.
-- [dSPACE Studio](https://sianaarchitecture.com/d/architects/dspace-studio): Chicago, Illinois profile.
-- [moss Design](https://sianaarchitecture.com/d/architects/moss-design): Chicago, Illinois profile.
-- [Kwong Von Glinow](https://sianaarchitecture.com/d/architects/kwong-von-glinow): Chicago, Illinois profile.
-- [IA Interior Architects](https://sianaarchitecture.com/d/architects/ia-interior-architects-chicago): Chicago, Illinois profile.
-- [Partners by Design](https://sianaarchitecture.com/d/architects/partners-by-design): Chicago, Illinois profile.
 - [Kuchar](https://sianaarchitecture.com/d/architects/kuchar): Chicago, Illinois profile.
-- [Summer Thornton Design](https://sianaarchitecture.com/d/architects/summer-thornton-design): Chicago, Illinois profile.
+- [Kwong Von Glinow](https://sianaarchitecture.com/d/architects/kwong-von-glinow): Chicago, Illinois profile.
+- [Lamar Johnson Collaborative (LJC)](https://sianaarchitecture.com/d/architects/lamar-johnson-collaborative): Chicago, Illinois profile.
+- [LBBA Architects (Landon Bone Baker Architects)](https://sianaarchitecture.com/d/architects/lbba-architects): Chicago, Illinois profile.
+- [Legat Architects](https://sianaarchitecture.com/d/architects/legat-architects): Chicago, Illinois profile.
+- [Moody Nolan](https://sianaarchitecture.com/d/architects/moody-nolan-chicago): Chicago, Illinois profile.
+- [moss Design](https://sianaarchitecture.com/d/architects/moss-design): Chicago, Illinois profile.
+- [Pappageorge Haymes Partners](https://sianaarchitecture.com/d/architects/pappageorge-haymes-partners): Chicago, Illinois profile.
+- [Partners by Design](https://sianaarchitecture.com/d/architects/partners-by-design): Chicago, Illinois profile.
+- [Perkins&Will](https://sianaarchitecture.com/d/architects/perkins-and-will): Chicago, Illinois profile.
+- [Ross Barney Architects](https://sianaarchitecture.com/d/architects/ross-barney-architects): Chicago, Illinois profile.
+- [Skidmore, Owings & Merrill (SOM)](https://sianaarchitecture.com/d/architects/skidmore-owings-merrill): Chicago, Illinois profile.
+- [SmithGroup](https://sianaarchitecture.com/d/architects/smithgroup-chicago-illinois): Chicago, Illinois profile.
+- [Solomon Cordwell Buenz (SCB)](https://sianaarchitecture.com/d/architects/solomon-cordwell-buenz): Chicago, Illinois profile.
 - [Soucie Horner Design Collective](https://sianaarchitecture.com/d/architects/soucie-horner-design-collective): Chicago, Illinois profile.
-- [HDR](https://sianaarchitecture.com/d/architects/hdr-chicago): Chicago, Illinois profile.
+- [Stantec](https://sianaarchitecture.com/d/architects/stantec-chicago): Chicago, Illinois profile.
+- [Studio Gang](https://sianaarchitecture.com/d/architects/studio-gang): Chicago, Illinois profile.
+- [Summer Thornton Design](https://sianaarchitecture.com/d/architects/summer-thornton-design): Chicago, Illinois profile.
+- [Valerio Dewalt Train](https://sianaarchitecture.com/d/architects/valerio-dewalt-train): Chicago, Illinois profile.
+- [Vinci | Hamp Architects](https://sianaarchitecture.com/d/architects/vinci-hamp-architects): Chicago, Illinois profile.
+- [Wheeler Kearns Architects](https://sianaarchitecture.com/d/architects/wheeler-kearns-architects): Chicago, Illinois profile.
+- [Wight & Company](https://sianaarchitecture.com/d/architects/wight-and-company): Chicago, Illinois profile.
 - [Dallas, Texas](https://sianaarchitecture.com/d/architects/dallas-texas): Best architects in Dallas, Texas, with a shortlist and category guides.
 - [Best residential architects in Dallas, Texas](https://sianaarchitecture.com/d/architects/dallas-texas/residential): Houses, apartments, and residential buildings.
 - [Best commercial architects in Dallas, Texas](https://sianaarchitecture.com/d/architects/dallas-texas/commercial): Offices, hotels, shops, and workplace buildings.
@@ -434,6 +454,8 @@ Siana documents notable architecture across global cities and writes about it wi
 - [Gruen Associates](https://sianaarchitecture.com/d/architects/gruen-associates): Los Angeles, California profile.
 - [Moore Ruble Yudell](https://sianaarchitecture.com/d/architects/moore-ruble-yudell): Los Angeles, California profile.
 - [HMC Architects](https://sianaarchitecture.com/d/architects/hmc-architects): Los Angeles, California profile.
+- [Studio Shamshiri](https://sianaarchitecture.com/d/architects/studio-shamshiri): Los Angeles, California profile.
+- [Commune Design](https://sianaarchitecture.com/d/architects/commune-design): Los Angeles, California profile.
 - [Gensler (Los Angeles)](https://sianaarchitecture.com/d/architects/gensler-los-angeles): Los Angeles, California profile.
 - [HOK (Los Angeles)](https://sianaarchitecture.com/d/architects/hok-los-angeles): Los Angeles, California profile.
 - [Perkins&Will (Los Angeles)](https://sianaarchitecture.com/d/architects/perkins-will-los-angeles): Los Angeles, California profile.
@@ -443,47 +465,53 @@ Siana documents notable architecture across global cities and writes about it wi
 - [CannonDesign (Los Angeles)](https://sianaarchitecture.com/d/architects/cannondesign-los-angeles): Los Angeles, California profile.
 - [HDR (Los Angeles)](https://sianaarchitecture.com/d/architects/hdr-los-angeles): Los Angeles, California profile.
 - [HKS (Los Angeles)](https://sianaarchitecture.com/d/architects/hks-los-angeles): Los Angeles, California profile.
-- [Studio Shamshiri](https://sianaarchitecture.com/d/architects/studio-shamshiri): Los Angeles, California profile.
-- [Commune Design](https://sianaarchitecture.com/d/architects/commune-design): Los Angeles, California profile.
+- [HGA (Los Angeles)](https://sianaarchitecture.com/d/architects/hga-los-angeles): Los Angeles, California profile.
 - [Studio UNLTD](https://sianaarchitecture.com/d/architects/studio-unltd): Los Angeles, California profile.
 - [Woods + Dangaran](https://sianaarchitecture.com/d/architects/woods-dangaran): Los Angeles, California profile.
 - [KAA Design Group](https://sianaarchitecture.com/d/architects/kaa-design-group): Los Angeles, California profile.
 - [Walker Workshop](https://sianaarchitecture.com/d/architects/walker-workshop): Los Angeles, California profile.
-- [HGA (Los Angeles)](https://sianaarchitecture.com/d/architects/hga-los-angeles): Los Angeles, California profile.
+- [RBB Architects](https://sianaarchitecture.com/d/architects/rbb-architects): Los Angeles, California profile.
+- [Tagliaferri Architects](https://sianaarchitecture.com/d/architects/tagliaferri-architects): Los Angeles, California profile.
+- [Zakian Woo Architects](https://sianaarchitecture.com/d/architects/zakian-woo-architects): Los Angeles, California profile.
+- [MYNG architects](https://sianaarchitecture.com/d/architects/myng-architects): Los Angeles, California profile.
+- [Ramer Architecture](https://sianaarchitecture.com/d/architects/ramer-architecture): Los Angeles, California profile.
 - [Miami, Florida](https://sianaarchitecture.com/d/architects/miami-florida): Best architects in Miami, Florida, with a shortlist and category guides.
 - [Best residential architects in Miami, Florida](https://sianaarchitecture.com/d/architects/miami-florida/residential): Houses, apartments, and residential buildings.
 - [Best commercial architects in Miami, Florida](https://sianaarchitecture.com/d/architects/miami-florida/commercial): Offices, hotels, shops, and workplace buildings.
 - [Best interior designers in Miami, Florida](https://sianaarchitecture.com/d/architects/miami-florida/interior-design): Practices with a named completed interior project.
 - [Best healthcare architects in Miami, Florida](https://sianaarchitecture.com/d/architects/miami-florida/healthcare): Clinics, hospitals, and healthcare buildings.
 - [Best education and civic architects in Miami, Florida](https://sianaarchitecture.com/d/architects/miami-florida/education-civic): Schools, universities, libraries, and public buildings.
+- [AECOM (Coral Gables)](https://sianaarchitecture.com/d/architects/aecom-coral-gables): Miami, Florida profile.
 - [Arquitectonica](https://sianaarchitecture.com/d/architects/arquitectonica): Miami, Florida profile.
-- [Perkins&Will (Miami)](https://sianaarchitecture.com/d/architects/perkins-and-will-miami): Miami, Florida profile.
-- [Zyscovich](https://sianaarchitecture.com/d/architects/zyscovich): Miami, Florida profile.
-- [Oppenheim Architecture](https://sianaarchitecture.com/d/architects/oppenheim-architecture): Miami, Florida profile.
+- [B+G Design](https://sianaarchitecture.com/d/architects/b-and-g-design): Miami, Florida profile.
+- [Bermello Ajamil, a Woolpert Company](https://sianaarchitecture.com/d/architects/bermello-ajamil-woolpert): Miami, Florida profile.
+- [Brillhart Architecture](https://sianaarchitecture.com/d/architects/brillhart-architecture): Miami, Florida profile.
+- [Britto Charette](https://sianaarchitecture.com/d/architects/britto-charette): Miami, Florida profile.
+- [Choeff Levy Fischman](https://sianaarchitecture.com/d/architects/choeff-levy-fischman): Miami, Florida profile.
+- [DKOR Interiors](https://sianaarchitecture.com/d/architects/dkor-interiors): Miami, Florida profile.
+- [Edward Lewis Architects](https://sianaarchitecture.com/d/architects/edward-lewis-architects): Miami, Florida profile.
+- [Ferguson Glasgow Schuster Soto](https://sianaarchitecture.com/d/architects/ferguson-glasgow-schuster-soto): Miami, Florida profile.
+- [Gensler (Miami)](https://sianaarchitecture.com/d/architects/gensler-miami): Miami, Florida profile.
+- [Gresham Smith (Miami)](https://sianaarchitecture.com/d/architects/gresham-smith-miami): Miami, Florida profile.
+- [Gurrimatute](https://sianaarchitecture.com/d/architects/gurrimatute): Miami, Florida profile.
+- [HKS (Miami)](https://sianaarchitecture.com/d/architects/hks-miami): Miami, Florida profile.
+- [HOK (Miami)](https://sianaarchitecture.com/d/architects/hok-miami): Miami, Florida profile.
 - [Kobi Karp Architecture & Interior Design](https://sianaarchitecture.com/d/architects/kobi-karp-architecture-interior-design): Miami, Florida profile.
+- [Naya Architects](https://sianaarchitecture.com/d/architects/naya-architects): Miami, Florida profile.
+- [NELSON Worldwide (Miami)](https://sianaarchitecture.com/d/architects/nelson-worldwide-miami): Miami, Florida profile.
+- [Nichols Architects](https://sianaarchitecture.com/d/architects/nichols-architects): Miami, Florida profile.
+- [Oppenheim Architecture](https://sianaarchitecture.com/d/architects/oppenheim-architecture): Miami, Florida profile.
+- [Pepe Calderin Design](https://sianaarchitecture.com/d/architects/pepe-calderin-design): Miami, Florida profile.
+- [Perez & Perez Architects Planners](https://sianaarchitecture.com/d/architects/perez-and-perez-architects-planners): Miami, Florida profile.
+- [Perkins&Will (Miami)](https://sianaarchitecture.com/d/architects/perkins-and-will-miami): Miami, Florida profile.
+- [R.E. Chisholm Architects](https://sianaarchitecture.com/d/architects/re-chisholm-architects): Miami, Florida profile.
+- [Saltz Michelson Architects](https://sianaarchitecture.com/d/architects/saltz-michelson-architects): Miami, Florida profile.
+- [Shulman + Associates](https://sianaarchitecture.com/d/architects/shulman-associates): Miami, Florida profile.
+- [Stantec (Miami)](https://sianaarchitecture.com/d/architects/stantec-miami): Miami, Florida profile.
 - [Strang Design](https://sianaarchitecture.com/d/architects/strang-design): Miami, Florida profile.
 - [Touzet Studio](https://sianaarchitecture.com/d/architects/touzet-studio): Miami, Florida profile.
-- [Shulman + Associates](https://sianaarchitecture.com/d/architects/shulman-associates): Miami, Florida profile.
-- [HOK (Miami)](https://sianaarchitecture.com/d/architects/hok-miami): Miami, Florida profile.
-- [Gensler (Miami)](https://sianaarchitecture.com/d/architects/gensler-miami): Miami, Florida profile.
-- [Stantec (Miami)](https://sianaarchitecture.com/d/architects/stantec-miami): Miami, Florida profile.
-- [HKS (Miami)](https://sianaarchitecture.com/d/architects/hks-miami): Miami, Florida profile.
-- [Gresham Smith (Miami)](https://sianaarchitecture.com/d/architects/gresham-smith-miami): Miami, Florida profile.
-- [Bermello Ajamil, a Woolpert Company](https://sianaarchitecture.com/d/architects/bermello-ajamil-woolpert): Miami, Florida profile.
 - [Wolfberg Alvarez](https://sianaarchitecture.com/d/architects/wolfberg-alvarez): Miami, Florida profile.
-- [R.E. Chisholm Architects](https://sianaarchitecture.com/d/architects/re-chisholm-architects): Miami, Florida profile.
-- [AECOM (Coral Gables)](https://sianaarchitecture.com/d/architects/aecom-coral-gables): Miami, Florida profile.
-- [Saltz Michelson Architects](https://sianaarchitecture.com/d/architects/saltz-michelson-architects): Miami, Florida profile.
-- [Brillhart Architecture](https://sianaarchitecture.com/d/architects/brillhart-architecture): Miami, Florida profile.
-- [Choeff Levy Fischman](https://sianaarchitecture.com/d/architects/choeff-levy-fischman): Miami, Florida profile.
-- [Nichols Architects](https://sianaarchitecture.com/d/architects/nichols-architects): Miami, Florida profile.
-- [Perez & Perez Architects Planners](https://sianaarchitecture.com/d/architects/perez-and-perez-architects-planners): Miami, Florida profile.
-- [B+G Design](https://sianaarchitecture.com/d/architects/b-and-g-design): Miami, Florida profile.
-- [DKOR Interiors](https://sianaarchitecture.com/d/architects/dkor-interiors): Miami, Florida profile.
-- [Pepe Calderin Design](https://sianaarchitecture.com/d/architects/pepe-calderin-design): Miami, Florida profile.
-- [Britto Charette](https://sianaarchitecture.com/d/architects/britto-charette): Miami, Florida profile.
-- [NELSON Worldwide (Miami)](https://sianaarchitecture.com/d/architects/nelson-worldwide-miami): Miami, Florida profile.
-- [Naya Architects](https://sianaarchitecture.com/d/architects/naya-architects): Miami, Florida profile.
+- [Zyscovich](https://sianaarchitecture.com/d/architects/zyscovich): Miami, Florida profile.
 - [Minneapolis, Minnesota](https://sianaarchitecture.com/d/architects/minneapolis-minnesota): Best architects in Minneapolis, Minnesota, with a shortlist and category guides.
 - [Best residential architects in Minneapolis, Minnesota](https://sianaarchitecture.com/d/architects/minneapolis-minnesota/residential): Houses, apartments, and residential buildings.
 - [Best commercial architects in Minneapolis, Minnesota](https://sianaarchitecture.com/d/architects/minneapolis-minnesota/commercial): Offices, hotels, shops, and workplace buildings.
@@ -500,15 +528,9 @@ Siana documents notable architecture across global cities and writes about it wi
 - [Cuningham](https://sianaarchitecture.com/d/architects/cuningham-minneapolis): Minneapolis, Minnesota profile.
 - [Alliiance](https://sianaarchitecture.com/d/architects/alliiance): Minneapolis, Minnesota profile.
 - [BWBR](https://sianaarchitecture.com/d/architects/bwbr): Minneapolis, Minnesota profile.
-- [DLR Group](https://sianaarchitecture.com/d/architects/dlr-group-minneapolis): Minneapolis, Minnesota profile.
-- [Perkins&Will](https://sianaarchitecture.com/d/architects/perkins-and-will-minneapolis): Minneapolis, Minnesota profile.
 - [Wold Architects & Engineers](https://sianaarchitecture.com/d/architects/wold-architects-and-engineers): Minneapolis, Minnesota profile.
 - [Pope Design Group](https://sianaarchitecture.com/d/architects/pope-design-group): Minneapolis, Minnesota profile.
 - [Mohagen Hansen Architecture | Interiors](https://sianaarchitecture.com/d/architects/mohagen-hansen): Minneapolis, Minnesota profile.
-- [HDR](https://sianaarchitecture.com/d/architects/hdr-minneapolis): Minneapolis, Minnesota profile.
-- [Stantec](https://sianaarchitecture.com/d/architects/stantec-minneapolis): Minneapolis, Minnesota profile.
-- [LEO A DALY](https://sianaarchitecture.com/d/architects/leo-a-daly-minneapolis): Minneapolis, Minnesota profile.
-- [Gensler](https://sianaarchitecture.com/d/architects/gensler-minneapolis): Minneapolis, Minnesota profile.
 - [LHB](https://sianaarchitecture.com/d/architects/lhb-minneapolis): Minneapolis, Minnesota profile.
 - [Kodet Architectural Group](https://sianaarchitecture.com/d/architects/kodet-architectural-group): Minneapolis, Minnesota profile.
 - [SALA Architects](https://sianaarchitecture.com/d/architects/sala-architects): Minneapolis, Minnesota profile.
@@ -520,6 +542,12 @@ Siana documents notable architecture across global cities and writes about it wi
 - [Lucy Interior Design](https://sianaarchitecture.com/d/architects/lucy-interior-design): Minneapolis, Minnesota profile.
 - [Bria Hammel Interiors](https://sianaarchitecture.com/d/architects/bria-hammel-interiors): Minneapolis, Minnesota profile.
 - [PKA Architecture](https://sianaarchitecture.com/d/architects/pka-architecture): Minneapolis, Minnesota profile.
+- [DLR Group](https://sianaarchitecture.com/d/architects/dlr-group-minneapolis): Minneapolis, Minnesota profile.
+- [Perkins&Will](https://sianaarchitecture.com/d/architects/perkins-and-will-minneapolis): Minneapolis, Minnesota profile.
+- [HDR](https://sianaarchitecture.com/d/architects/hdr-minneapolis): Minneapolis, Minnesota profile.
+- [Stantec](https://sianaarchitecture.com/d/architects/stantec-minneapolis): Minneapolis, Minnesota profile.
+- [LEO A DALY](https://sianaarchitecture.com/d/architects/leo-a-daly-minneapolis): Minneapolis, Minnesota profile.
+- [Gensler](https://sianaarchitecture.com/d/architects/gensler-minneapolis): Minneapolis, Minnesota profile.
 - [New Orleans, Louisiana](https://sianaarchitecture.com/d/architects/new-orleans-louisiana): Best architects in New Orleans, Louisiana, with a shortlist and category guides.
 - [Best residential architects in New Orleans, Louisiana](https://sianaarchitecture.com/d/architects/new-orleans-louisiana/residential): Houses, apartments, and residential buildings.
 - [Best commercial architects in New Orleans, Louisiana](https://sianaarchitecture.com/d/architects/new-orleans-louisiana/commercial): Offices, hotels, shops, and workplace buildings.
@@ -544,36 +572,43 @@ Siana documents notable architecture across global cities and writes about it wi
 - [Best interior designers in New York, New York](https://sianaarchitecture.com/d/architects/new-york-new-york/interior-design): Practices with a named completed interior project.
 - [Best healthcare architects in New York, New York](https://sianaarchitecture.com/d/architects/new-york-new-york/healthcare): Clinics, hospitals, and healthcare buildings.
 - [Best education and civic architects in New York, New York](https://sianaarchitecture.com/d/architects/new-york-new-york/education-civic): Schools, universities, libraries, and public buildings.
-- [SOM (Skidmore, Owings & Merrill)](https://sianaarchitecture.com/d/architects/skidmore-owings-merrill-new-york): New York, New York profile.
-- [KPF (Kohn Pedersen Fox)](https://sianaarchitecture.com/d/architects/kohn-pedersen-fox): New York, New York profile.
-- [Perkins Eastman](https://sianaarchitecture.com/d/architects/perkins-eastman-new-york): New York, New York profile.
-- [Ennead Architects](https://sianaarchitecture.com/d/architects/ennead-architects): New York, New York profile.
-- [NBBJ (New York)](https://sianaarchitecture.com/d/architects/nbbj-new-york): New York, New York profile.
-- [CannonDesign (New York)](https://sianaarchitecture.com/d/architects/cannondesign-new-york): New York, New York profile.
-- [HDR (New York)](https://sianaarchitecture.com/d/architects/hdr-new-york): New York, New York profile.
-- [E4H Architecture (New York)](https://sianaarchitecture.com/d/architects/e4h-architecture-new-york): New York, New York profile.
+- [1100 Architect](https://sianaarchitecture.com/d/architects/1100-architect): New York, New York profile.
+- [Architecture Research Office](https://sianaarchitecture.com/d/architects/architecture-research-office): New York, New York profile.
 - [Array Architects (New York)](https://sianaarchitecture.com/d/architects/array-architects-new-york): New York, New York profile.
-- [SHoP Architects](https://sianaarchitecture.com/d/architects/shop-architects): New York, New York profile.
-- [Diller Scofidio + Renfro](https://sianaarchitecture.com/d/architects/diller-scofidio-renfro): New York, New York profile.
-- [Robert A.M. Stern Architects (RAMSA)](https://sianaarchitecture.com/d/architects/robert-am-stern-architects): New York, New York profile.
-- [TenBerke (formerly Deborah Berke Partners)](https://sianaarchitecture.com/d/architects/tenberke): New York, New York profile.
+- [Bjarke Ingels Group](https://sianaarchitecture.com/d/architects/bjarke-ingels-group-brooklyn): New York, New York profile.
 - [BKSK Architects](https://sianaarchitecture.com/d/architects/bksk-architects): New York, New York profile.
+- [CannonDesign (New York)](https://sianaarchitecture.com/d/architects/cannondesign-new-york): New York, New York profile.
+- [COOKFOX Architects](https://sianaarchitecture.com/d/architects/cookfox): New York, New York profile.
+- [Diller Scofidio + Renfro](https://sianaarchitecture.com/d/architects/diller-scofidio-renfro): New York, New York profile.
+- [E4H Architecture (New York)](https://sianaarchitecture.com/d/architects/e4h-architecture-new-york): New York, New York profile.
+- [Ennead Architects](https://sianaarchitecture.com/d/architects/ennead-architects): New York, New York profile.
+- [FXCollaborative](https://sianaarchitecture.com/d/architects/fxcollaborative): New York, New York profile.
+- [Gensler (New York)](https://sianaarchitecture.com/d/architects/gensler-new-york): New York, New York profile.
+- [Handel Architects](https://sianaarchitecture.com/d/architects/handel-architects): New York, New York profile.
+- [HDR (New York)](https://sianaarchitecture.com/d/architects/hdr-new-york): New York, New York profile.
+- [HOK (New York)](https://sianaarchitecture.com/d/architects/hok-new-york): New York, New York profile.
+- [Jack L. Gordon Architects](https://sianaarchitecture.com/d/architects/jack-l-gordon-architects): New York, New York profile.
+- [Kelly Behun Studio](https://sianaarchitecture.com/d/architects/kelly-behun-studio): New York, New York profile.
+- [KPF (Kohn Pedersen Fox)](https://sianaarchitecture.com/d/architects/kohn-pedersen-fox): New York, New York profile.
+- [Morris Adjmi Architects](https://sianaarchitecture.com/d/architects/morris-adjmi-architects): New York, New York profile.
+- [NBBJ (New York)](https://sianaarchitecture.com/d/architects/nbbj-new-york): New York, New York profile.
+- [Nicole Fisher Interiors](https://sianaarchitecture.com/d/architects/nicole-fisher-interiors): New York, New York profile.
+- [Pembrooke & Ives](https://sianaarchitecture.com/d/architects/pembrooke-and-ives): New York, New York profile.
+- [Perkins&Will (New York)](https://sianaarchitecture.com/d/architects/perkins-and-will-new-york): New York, New York profile.
+- [Perkins Eastman](https://sianaarchitecture.com/d/architects/perkins-eastman-new-york): New York, New York profile.
+- [Peter Marino Architect](https://sianaarchitecture.com/d/architects/peter-marino-architect): New York, New York profile.
+- [Robert A.M. Stern Architects (RAMSA)](https://sianaarchitecture.com/d/architects/robert-am-stern-architects): New York, New York profile.
 - [Rockwell Group](https://sianaarchitecture.com/d/architects/rockwell-group): New York, New York profile.
 - [Roman and Williams Buildings and Interiors](https://sianaarchitecture.com/d/architects/roman-and-williams): New York, New York profile.
-- [Kelly Behun Studio](https://sianaarchitecture.com/d/architects/kelly-behun-studio): New York, New York profile.
-- [Steven Holl Architects](https://sianaarchitecture.com/d/architects/steven-holl-architects): New York, New York profile.
-- [Peter Marino Architect](https://sianaarchitecture.com/d/architects/peter-marino-architect): New York, New York profile.
-- [Gensler (New York)](https://sianaarchitecture.com/d/architects/gensler-new-york): New York, New York profile.
-- [HOK (New York)](https://sianaarchitecture.com/d/architects/hok-new-york): New York, New York profile.
-- [Perkins&Will (New York)](https://sianaarchitecture.com/d/architects/perkins-and-will-new-york): New York, New York profile.
-- [Pembrooke & Ives](https://sianaarchitecture.com/d/architects/pembrooke-and-ives): New York, New York profile.
-- [1100 Architect](https://sianaarchitecture.com/d/architects/1100-architect): New York, New York profile.
-- [Studio A+T](https://sianaarchitecture.com/d/architects/studio-a-t): New York, New York profile.
-- [Jack L. Gordon Architects](https://sianaarchitecture.com/d/architects/jack-l-gordon-architects): New York, New York profile.
-- [Stephen Yablon Architecture](https://sianaarchitecture.com/d/architects/stephen-yablon-architecture): New York, New York profile.
+- [SHoP Architects](https://sianaarchitecture.com/d/architects/shop-architects): New York, New York profile.
+- [SOM (Skidmore, Owings & Merrill)](https://sianaarchitecture.com/d/architects/skidmore-owings-merrill-new-york): New York, New York profile.
 - [SLO Architecture](https://sianaarchitecture.com/d/architects/slo-architecture): New York, New York profile.
+- [Snøhetta](https://sianaarchitecture.com/d/architects/snohetta-brooklyn): New York, New York profile.
+- [Stephen Yablon Architecture](https://sianaarchitecture.com/d/architects/stephen-yablon-architecture): New York, New York profile.
+- [Steven Holl Architects](https://sianaarchitecture.com/d/architects/steven-holl-architects): New York, New York profile.
+- [Studio A+T](https://sianaarchitecture.com/d/architects/studio-a-t): New York, New York profile.
 - [Studio DB](https://sianaarchitecture.com/d/architects/studio-db): New York, New York profile.
-- [Nicole Fisher Interiors](https://sianaarchitecture.com/d/architects/nicole-fisher-interiors): New York, New York profile.
+- [TenBerke (formerly Deborah Berke Partners)](https://sianaarchitecture.com/d/architects/tenberke): New York, New York profile.
 - [Palm Beach, Florida](https://sianaarchitecture.com/d/architects/palm-beach-florida): Best architects in Palm Beach, Florida, with a shortlist and category guides.
 - [Best residential architects in Palm Beach, Florida](https://sianaarchitecture.com/d/architects/palm-beach-florida/residential): Houses, apartments, and residential buildings.
 - [Best commercial architects in Palm Beach, Florida](https://sianaarchitecture.com/d/architects/palm-beach-florida/commercial): Offices, hotels, shops, and workplace buildings.
@@ -603,33 +638,33 @@ Siana documents notable architecture across global cities and writes about it wi
 - [Best interior designers in Philadelphia, Pennsylvania](https://sianaarchitecture.com/d/architects/philadelphia-pennsylvania/interior-design): Practices with a named completed interior project.
 - [Best healthcare architects in Philadelphia, Pennsylvania](https://sianaarchitecture.com/d/architects/philadelphia-pennsylvania/healthcare): Clinics, hospitals, and healthcare buildings.
 - [Best education and civic architects in Philadelphia, Pennsylvania](https://sianaarchitecture.com/d/architects/philadelphia-pennsylvania/education-civic): Schools, universities, libraries, and public buildings.
-- [KieranTimberlake](https://sianaarchitecture.com/d/architects/kierantimberlake): Philadelphia, Pennsylvania profile.
-- [DIGSAU](https://sianaarchitecture.com/d/architects/digsau): Philadelphia, Pennsylvania profile.
-- [Ballinger](https://sianaarchitecture.com/d/architects/ballinger-philadelphia): Philadelphia, Pennsylvania profile.
-- [EwingCole](https://sianaarchitecture.com/d/architects/ewingcole-philadelphia): Philadelphia, Pennsylvania profile.
-- [Perkins&Will](https://sianaarchitecture.com/d/architects/perkins-and-will-philadelphia): Philadelphia, Pennsylvania profile.
-- [Array Architects](https://sianaarchitecture.com/d/architects/array-architects-philadelphia): Philadelphia, Pennsylvania profile.
-- [FCA (Francis Cauffman Architects)](https://sianaarchitecture.com/d/architects/francis-cauffman-architects): Philadelphia, Pennsylvania profile.
-- [Meyer Design](https://sianaarchitecture.com/d/architects/meyer-design-philadelphia): Philadelphia, Pennsylvania profile.
-- [Stantec](https://sianaarchitecture.com/d/architects/stantec-philadelphia): Philadelphia, Pennsylvania profile.
-- [Perkins Eastman](https://sianaarchitecture.com/d/architects/perkins-eastman-philadelphia): Philadelphia, Pennsylvania profile.
-- [HDR](https://sianaarchitecture.com/d/architects/hdr-philadelphia): Philadelphia, Pennsylvania profile.
-- [HOK](https://sianaarchitecture.com/d/architects/hok-philadelphia): Philadelphia, Pennsylvania profile.
-- [Gensler](https://sianaarchitecture.com/d/architects/gensler-philadelphia): Philadelphia, Pennsylvania profile.
-- [Bohlin Cywinski Jackson](https://sianaarchitecture.com/d/architects/bohlin-cywinski-jackson-philadelphia): Philadelphia, Pennsylvania profile.
-- [Voith & Mactavish Architects (VMA)](https://sianaarchitecture.com/d/architects/voith-and-mactavish-architects): Philadelphia, Pennsylvania profile.
-- [Atkin Olshin Schade Architects](https://sianaarchitecture.com/d/architects/atkin-olshin-schade-architects): Philadelphia, Pennsylvania profile.
-- [WRT (Wallace Roberts & Todd)](https://sianaarchitecture.com/d/architects/wrt-philadelphia): Philadelphia, Pennsylvania profile.
-- [Erdy McHenry Architecture](https://sianaarchitecture.com/d/architects/erdy-mchenry-architecture): Philadelphia, Pennsylvania profile.
-- [ISA (Interface Studio Architects)](https://sianaarchitecture.com/d/architects/interface-studio-architects): Philadelphia, Pennsylvania profile.
 - [CANNOdesign](https://sianaarchitecture.com/d/architects/cannodesign): Philadelphia, Pennsylvania profile.
-- [Moto Designshop](https://sianaarchitecture.com/d/architects/moto-designshop): Philadelphia, Pennsylvania profile.
 - [Gnome Architects](https://sianaarchitecture.com/d/architects/gnome-architects): Philadelphia, Pennsylvania profile.
+- [Moto Designshop](https://sianaarchitecture.com/d/architects/moto-designshop): Philadelphia, Pennsylvania profile.
 - [Studio 6mm](https://sianaarchitecture.com/d/architects/studio-6mm): Philadelphia, Pennsylvania profile.
 - [Re:Vision Architecture](https://sianaarchitecture.com/d/architects/revision-architecture): Philadelphia, Pennsylvania profile.
-- [IA Interior Architects](https://sianaarchitecture.com/d/architects/ia-interior-architects-philadelphia): Philadelphia, Pennsylvania profile.
-- [Floss Barber Inc.](https://sianaarchitecture.com/d/architects/floss-barber-inc): Philadelphia, Pennsylvania profile.
 - [Glenna Stone Interiors](https://sianaarchitecture.com/d/architects/glenna-stone-interiors): Philadelphia, Pennsylvania profile.
+- [Floss Barber Inc.](https://sianaarchitecture.com/d/architects/floss-barber-inc): Philadelphia, Pennsylvania profile.
+- [DIGSAU](https://sianaarchitecture.com/d/architects/digsau): Philadelphia, Pennsylvania profile.
+- [KieranTimberlake](https://sianaarchitecture.com/d/architects/kierantimberlake): Philadelphia, Pennsylvania profile.
+- [Meyer Design](https://sianaarchitecture.com/d/architects/meyer-design-philadelphia): Philadelphia, Pennsylvania profile.
+- [WRT](https://sianaarchitecture.com/d/architects/wrt-philadelphia): Philadelphia, Pennsylvania profile.
+- [Erdy McHenry Architecture](https://sianaarchitecture.com/d/architects/erdy-mchenry-architecture): Philadelphia, Pennsylvania profile.
+- [ISA](https://sianaarchitecture.com/d/architects/interface-studio-architects): Philadelphia, Pennsylvania profile.
+- [EwingCole](https://sianaarchitecture.com/d/architects/ewingcole-philadelphia): Philadelphia, Pennsylvania profile.
+- [Ballinger](https://sianaarchitecture.com/d/architects/ballinger-philadelphia): Philadelphia, Pennsylvania profile.
+- [Array Architects](https://sianaarchitecture.com/d/architects/array-architects-philadelphia): Philadelphia, Pennsylvania profile.
+- [FCA](https://sianaarchitecture.com/d/architects/francis-cauffman-architects): Philadelphia, Pennsylvania profile.
+- [Voith & Mactavish Architects](https://sianaarchitecture.com/d/architects/voith-and-mactavish-architects): Philadelphia, Pennsylvania profile.
+- [Atkin Olshin Schade Architects](https://sianaarchitecture.com/d/architects/atkin-olshin-schade-architects): Philadelphia, Pennsylvania profile.
+- [Perkins Eastman](https://sianaarchitecture.com/d/architects/perkins-eastman-philadelphia): Philadelphia, Pennsylvania profile.
+- [Bohlin Cywinski Jackson](https://sianaarchitecture.com/d/architects/bohlin-cywinski-jackson-philadelphia): Philadelphia, Pennsylvania profile.
+- [Gensler](https://sianaarchitecture.com/d/architects/gensler-philadelphia): Philadelphia, Pennsylvania profile.
+- [IA](https://sianaarchitecture.com/d/architects/ia-interior-architects-philadelphia): Philadelphia, Pennsylvania profile.
+- [Perkins&Will](https://sianaarchitecture.com/d/architects/perkins-and-will-philadelphia): Philadelphia, Pennsylvania profile.
+- [Stantec](https://sianaarchitecture.com/d/architects/stantec-philadelphia): Philadelphia, Pennsylvania profile.
+- [HDR](https://sianaarchitecture.com/d/architects/hdr-philadelphia): Philadelphia, Pennsylvania profile.
+- [HOK](https://sianaarchitecture.com/d/architects/hok-philadelphia): Philadelphia, Pennsylvania profile.
 - [Phoenix, Arizona](https://sianaarchitecture.com/d/architects/phoenix-arizona): Best architects in Phoenix, Arizona, with a shortlist and category guides.
 - [Best residential architects in Phoenix, Arizona](https://sianaarchitecture.com/d/architects/phoenix-arizona/residential): Houses, apartments, and residential buildings.
 - [Best commercial architects in Phoenix, Arizona](https://sianaarchitecture.com/d/architects/phoenix-arizona/commercial): Offices, hotels, shops, and workplace buildings.
@@ -665,30 +700,30 @@ Siana documents notable architecture across global cities and writes about it wi
 - [Best interior designers in Pittsburgh, Pennsylvania](https://sianaarchitecture.com/d/architects/pittsburgh-pennsylvania/interior-design): Practices with a named completed interior project.
 - [Best healthcare architects in Pittsburgh, Pennsylvania](https://sianaarchitecture.com/d/architects/pittsburgh-pennsylvania/healthcare): Clinics, hospitals, and healthcare buildings.
 - [Best education and civic architects in Pittsburgh, Pennsylvania](https://sianaarchitecture.com/d/architects/pittsburgh-pennsylvania/education-civic): Schools, universities, libraries, and public buildings.
+- [Fisher ARCHitecture](https://sianaarchitecture.com/d/architects/fisher-architecture): Pittsburgh, Pennsylvania profile.
+- [Margittai Architects](https://sianaarchitecture.com/d/architects/margittai-architects): Pittsburgh, Pennsylvania profile.
+- [Studio St. Germain](https://sianaarchitecture.com/d/architects/studio-st-germain): Pittsburgh, Pennsylvania profile.
+- [studio d'ARC Architects](https://sianaarchitecture.com/d/architects/studio-darc-architects): Pittsburgh, Pennsylvania profile.
+- [Wildman Chalmers Design](https://sianaarchitecture.com/d/architects/wildman-chalmers-design): Pittsburgh, Pennsylvania profile.
+- [Weisshouse](https://sianaarchitecture.com/d/architects/weisshouse-pittsburgh): Pittsburgh, Pennsylvania profile.
+- [Indovina Associates Architects](https://sianaarchitecture.com/d/architects/indovina-associates-architects): Pittsburgh, Pennsylvania profile.
+- [Desmone](https://sianaarchitecture.com/d/architects/desmone): Pittsburgh, Pennsylvania profile.
+- [Strada](https://sianaarchitecture.com/d/architects/strada-pittsburgh): Pittsburgh, Pennsylvania profile.
+- [Rothschild Doyno Collaborative](https://sianaarchitecture.com/d/architects/rothschild-doyno-collaborative): Pittsburgh, Pennsylvania profile.
+- [LGA Partners](https://sianaarchitecture.com/d/architects/lga-partners): Pittsburgh, Pennsylvania profile.
+- [R3A Architecture](https://sianaarchitecture.com/d/architects/r3a-architecture): Pittsburgh, Pennsylvania profile.
 - [IKM Architecture](https://sianaarchitecture.com/d/architects/ikm-architecture): Pittsburgh, Pennsylvania profile.
-- [R3A Architecture (Renaissance 3 Architects)](https://sianaarchitecture.com/d/architects/r3a-architecture): Pittsburgh, Pennsylvania profile.
+- [DLA+ Architecture and Interior Design](https://sianaarchitecture.com/d/architects/dla-plus-architecture): Pittsburgh, Pennsylvania profile.
+- [AE Works](https://sianaarchitecture.com/d/architects/ae-works-pittsburgh): Pittsburgh, Pennsylvania profile.
+- [DRAW Collective](https://sianaarchitecture.com/d/architects/draw-collective): Pittsburgh, Pennsylvania profile.
 - [Perkins Eastman](https://sianaarchitecture.com/d/architects/perkins-eastman-pittsburgh): Pittsburgh, Pennsylvania profile.
 - [GBBN](https://sianaarchitecture.com/d/architects/gbbn-pittsburgh): Pittsburgh, Pennsylvania profile.
 - [Bohlin Cywinski Jackson](https://sianaarchitecture.com/d/architects/bohlin-cywinski-jackson-pittsburgh): Pittsburgh, Pennsylvania profile.
 - [AE7](https://sianaarchitecture.com/d/architects/ae7-pittsburgh): Pittsburgh, Pennsylvania profile.
-- [DLA+ Architecture & Interior Design](https://sianaarchitecture.com/d/architects/dla-plus-architecture): Pittsburgh, Pennsylvania profile.
 - [Stantec](https://sianaarchitecture.com/d/architects/stantec-pittsburgh): Pittsburgh, Pennsylvania profile.
-- [AE Works](https://sianaarchitecture.com/d/architects/ae-works-pittsburgh): Pittsburgh, Pennsylvania profile.
-- [Bostwick Design Partnership](https://sianaarchitecture.com/d/architects/bostwick-design-partnership-pittsburgh): Pittsburgh, Pennsylvania profile.
-- [LGA Partners](https://sianaarchitecture.com/d/architects/lga-partners): Pittsburgh, Pennsylvania profile.
-- [DRAW Collective](https://sianaarchitecture.com/d/architects/draw-collective): Pittsburgh, Pennsylvania profile.
-- [CannonDesign](https://sianaarchitecture.com/d/architects/cannondesign-pittsburgh): Pittsburgh, Pennsylvania profile.
 - [Gensler](https://sianaarchitecture.com/d/architects/gensler-pittsburgh): Pittsburgh, Pennsylvania profile.
-- [Strada](https://sianaarchitecture.com/d/architects/strada-pittsburgh): Pittsburgh, Pennsylvania profile.
-- [Desmone](https://sianaarchitecture.com/d/architects/desmone): Pittsburgh, Pennsylvania profile.
-- [Indovina Associates Architects](https://sianaarchitecture.com/d/architects/indovina-associates-architects): Pittsburgh, Pennsylvania profile.
-- [Rothschild Doyno Collaborative](https://sianaarchitecture.com/d/architects/rothschild-doyno-collaborative): Pittsburgh, Pennsylvania profile.
-- [Fisher ARCHitecture](https://sianaarchitecture.com/d/architects/fisher-architecture): Pittsburgh, Pennsylvania profile.
-- [Margittai Architects](https://sianaarchitecture.com/d/architects/margittai-architects): Pittsburgh, Pennsylvania profile.
-- [Studio St.Germain](https://sianaarchitecture.com/d/architects/studio-st-germain): Pittsburgh, Pennsylvania profile.
-- [studio d'ARC Architects](https://sianaarchitecture.com/d/architects/studio-darc-architects): Pittsburgh, Pennsylvania profile.
-- [Wildman Chalmers Design](https://sianaarchitecture.com/d/architects/wildman-chalmers-design): Pittsburgh, Pennsylvania profile.
-- [Weisshouse](https://sianaarchitecture.com/d/architects/weisshouse-pittsburgh): Pittsburgh, Pennsylvania profile.
+- [Bostwick Design Partnership](https://sianaarchitecture.com/d/architects/bostwick-design-partnership-pittsburgh): Pittsburgh, Pennsylvania profile.
+- [CannonDesign](https://sianaarchitecture.com/d/architects/cannondesign-pittsburgh): Pittsburgh, Pennsylvania profile.
 - [Portland, Oregon](https://sianaarchitecture.com/d/architects/portland-oregon): Best architects in Portland, Oregon, with a shortlist and category guides.
 - [Best residential architects in Portland, Oregon](https://sianaarchitecture.com/d/architects/portland-oregon/residential): Houses, apartments, and residential buildings.
 - [Best commercial architects in Portland, Oregon](https://sianaarchitecture.com/d/architects/portland-oregon/commercial): Offices, hotels, shops, and workplace buildings.
@@ -751,24 +786,34 @@ Siana documents notable architecture across global cities and writes about it wi
 - [Best interior designers in San Francisco, California](https://sianaarchitecture.com/d/architects/san-francisco-california/interior-design): Practices with a named completed interior project.
 - [Best healthcare architects in San Francisco, California](https://sianaarchitecture.com/d/architects/san-francisco-california/healthcare): Clinics, hospitals, and healthcare buildings.
 - [Best education and civic architects in San Francisco, California](https://sianaarchitecture.com/d/architects/san-francisco-california/education-civic): Schools, universities, libraries, and public buildings.
-- [Walker Warner](https://sianaarchitecture.com/d/architects/walker-warner): San Francisco, California profile.
-- [Jensen Architects](https://sianaarchitecture.com/d/architects/jensen-architects): San Francisco, California profile.
 - [S^A | Schwartz and Architecture](https://sianaarchitecture.com/d/architects/schwartz-and-architecture): San Francisco, California profile.
 - [John Maniscalco Architecture](https://sianaarchitecture.com/d/architects/john-maniscalco-architecture): San Francisco, California profile.
-- [Butler Armsden Architects](https://sianaarchitecture.com/d/architects/butler-armsden-architects): San Francisco, California profile.
-- [Studio O+A](https://sianaarchitecture.com/d/architects/studio-o-a): San Francisco, California profile.
-- [Rapt Studio](https://sianaarchitecture.com/d/architects/rapt-studio): San Francisco, California profile.
-- [Cass Calder Smith Architecture + Interiors](https://sianaarchitecture.com/d/architects/cass-calder-smith): San Francisco, California profile.
 - [Noz Design](https://sianaarchitecture.com/d/architects/noz-design): San Francisco, California profile.
 - [LOCZI Design](https://sianaarchitecture.com/d/architects/loczi-design): San Francisco, California profile.
-- [Ken Fulk Inc.](https://sianaarchitecture.com/d/architects/ken-fulk): San Francisco, California profile.
+- [Mork-Ulnes Architects](https://sianaarchitecture.com/d/architects/mork-ulnes-architects): San Francisco, California profile.
+- [Shelterwerk](https://sianaarchitecture.com/d/architects/shelterwerk): San Francisco, California profile.
+- [Studio BANAA](https://sianaarchitecture.com/d/architects/studio-banaa): San Francisco, California profile.
+- [Walker Warner](https://sianaarchitecture.com/d/architects/walker-warner): San Francisco, California profile.
+- [Jensen Architects](https://sianaarchitecture.com/d/architects/jensen-architects): San Francisco, California profile.
+- [Butler Armsden Architects](https://sianaarchitecture.com/d/architects/butler-armsden-architects): San Francisco, California profile.
+- [Studio O+A](https://sianaarchitecture.com/d/architects/studio-o-a): San Francisco, California profile.
+- [Cass Calder Smith Architecture + Interiors](https://sianaarchitecture.com/d/architects/cass-calder-smith): San Francisco, California profile.
 - [BAR Architects & Interiors](https://sianaarchitecture.com/d/architects/bar-architects-interiors): San Francisco, California profile.
-- [STUDIOS Architecture](https://sianaarchitecture.com/d/architects/studios-architecture): San Francisco, California profile.
-- [Gensler](https://sianaarchitecture.com/d/architects/gensler): San Francisco, California profile.
 - [WRNS Studio](https://sianaarchitecture.com/d/architects/wrns-studio): San Francisco, California profile.
 - [EHDD](https://sianaarchitecture.com/d/architects/ehdd): San Francisco, California profile.
 - [Leddy Maytum Stacy Architects](https://sianaarchitecture.com/d/architects/leddy-maytum-stacy-architects): San Francisco, California profile.
 - [Mark Cavagnero Associates](https://sianaarchitecture.com/d/architects/mark-cavagnero-associates): San Francisco, California profile.
+- [Gelfand Partners Architects](https://sianaarchitecture.com/d/architects/gelfand-partners-architects): San Francisco, California profile.
+- [Feldman Architecture](https://sianaarchitecture.com/d/architects/feldman-architecture): San Francisco, California profile.
+- [Aidlin Darling Design](https://sianaarchitecture.com/d/architects/aidlin-darling-design): San Francisco, California profile.
+- [Fong & Chan Architects](https://sianaarchitecture.com/d/architects/fong-chan-architects): San Francisco, California profile.
+- [Ratcliff](https://sianaarchitecture.com/d/architects/ratcliff): San Francisco, California profile.
+- [Revel Architecture & Design](https://sianaarchitecture.com/d/architects/revel-architecture-design): San Francisco, California profile.
+- [MSA architecture + design](https://sianaarchitecture.com/d/architects/msa-architecture-design): San Francisco, California profile.
+- [Rapt Studio](https://sianaarchitecture.com/d/architects/rapt-studio): San Francisco, California profile.
+- [Ken Fulk Inc.](https://sianaarchitecture.com/d/architects/ken-fulk): San Francisco, California profile.
+- [STUDIOS Architecture](https://sianaarchitecture.com/d/architects/studios-architecture): San Francisco, California profile.
+- [Gensler](https://sianaarchitecture.com/d/architects/gensler): San Francisco, California profile.
 - [Skidmore, Owings & Merrill (SOM)](https://sianaarchitecture.com/d/architects/som): San Francisco, California profile.
 - [SmithGroup](https://sianaarchitecture.com/d/architects/smithgroup): San Francisco, California profile.
 - [Perkins&Will](https://sianaarchitecture.com/d/architects/perkins-will): San Francisco, California profile.
@@ -778,17 +823,7 @@ Siana documents notable architecture across global cities and writes about it wi
 - [HGA](https://sianaarchitecture.com/d/architects/hga): San Francisco, California profile.
 - [NBBJ](https://sianaarchitecture.com/d/architects/nbbj): San Francisco, California profile.
 - [ZGF Architects](https://sianaarchitecture.com/d/architects/zgf-architects): San Francisco, California profile.
-- [Gelfand Partners Architects](https://sianaarchitecture.com/d/architects/gelfand-partners-architects): San Francisco, California profile.
-- [Feldman Architecture](https://sianaarchitecture.com/d/architects/feldman-architecture): San Francisco, California profile.
-- [Aidlin Darling Design](https://sianaarchitecture.com/d/architects/aidlin-darling-design): San Francisco, California profile.
-- [Mork-Ulnes Architects](https://sianaarchitecture.com/d/architects/mork-ulnes-architects): San Francisco, California profile.
 - [Handel Architects (San Francisco)](https://sianaarchitecture.com/d/architects/handel-architects-san-francisco): San Francisco, California profile.
-- [Fong & Chan Architects](https://sianaarchitecture.com/d/architects/fong-chan-architects): San Francisco, California profile.
-- [Ratcliff](https://sianaarchitecture.com/d/architects/ratcliff): San Francisco, California profile.
-- [Shelterwerk](https://sianaarchitecture.com/d/architects/shelterwerk): San Francisco, California profile.
-- [Studio BANAA](https://sianaarchitecture.com/d/architects/studio-banaa): San Francisco, California profile.
-- [Revel Architecture & Design](https://sianaarchitecture.com/d/architects/revel-architecture-design): San Francisco, California profile.
-- [MSA architecture + design](https://sianaarchitecture.com/d/architects/msa-architecture-design): San Francisco, California profile.
 - [KMD Architects](https://sianaarchitecture.com/d/architects/kmd-architects): San Francisco, California profile.
 - [Savannah, Georgia](https://sianaarchitecture.com/d/architects/savannah-georgia): Best architects in Savannah, Georgia, with a shortlist and category guides.
 - [Best residential architects in Savannah, Georgia](https://sianaarchitecture.com/d/architects/savannah-georgia/residential): Houses, apartments, and residential buildings.
@@ -808,29 +843,36 @@ Siana documents notable architecture across global cities and writes about it wi
 - [Best interior designers in Seattle, Washington](https://sianaarchitecture.com/d/architects/seattle-washington/interior-design): Practices with a named completed interior project.
 - [Best healthcare architects in Seattle, Washington](https://sianaarchitecture.com/d/architects/seattle-washington/healthcare): Clinics, hospitals, and healthcare buildings.
 - [Best education and civic architects in Seattle, Washington](https://sianaarchitecture.com/d/architects/seattle-washington/education-civic): Schools, universities, libraries, and public buildings.
+- [SHED Architecture & Design](https://sianaarchitecture.com/d/architects/shed-architecture-design): Seattle, Washington profile.
+- [Best Practice Architecture](https://sianaarchitecture.com/d/architects/best-practice-architecture): Seattle, Washington profile.
+- [Heliotrope Architects](https://sianaarchitecture.com/d/architects/heliotrope-architects): Seattle, Washington profile.
+- [Hoedemaker Pfeiffer](https://sianaarchitecture.com/d/architects/hoedemaker-pfeiffer): Seattle, Washington profile.
+- [Wittman Estes](https://sianaarchitecture.com/d/architects/wittman-estes): Seattle, Washington profile.
+- [Suyama Peterson Deguchi](https://sianaarchitecture.com/d/architects/suyama-peterson-deguchi): Seattle, Washington profile.
+- [BuildingWork](https://sianaarchitecture.com/d/architects/buildingwork): Seattle, Washington profile.
 - [Olson Kundig](https://sianaarchitecture.com/d/architects/olson-kundig): Seattle, Washington profile.
 - [The Miller Hull Partnership](https://sianaarchitecture.com/d/architects/miller-hull-partnership): Seattle, Washington profile.
 - [LMN Architects](https://sianaarchitecture.com/d/architects/lmn-architects): Seattle, Washington profile.
 - [Mithun](https://sianaarchitecture.com/d/architects/mithun): Seattle, Washington profile.
 - [NBBJ](https://sianaarchitecture.com/d/architects/nbbj-seattle): Seattle, Washington profile.
-- [ZGF Architects (Seattle)](https://sianaarchitecture.com/d/architects/zgf-architects-seattle): Seattle, Washington profile.
 - [Mahlum Architects](https://sianaarchitecture.com/d/architects/mahlum-architects): Seattle, Washington profile.
 - [Weber Thompson](https://sianaarchitecture.com/d/architects/weber-thompson): Seattle, Washington profile.
 - [Weinstein A+U](https://sianaarchitecture.com/d/architects/weinstein-au): Seattle, Washington profile.
-- [SHED Architecture & Design](https://sianaarchitecture.com/d/architects/shed-architecture-design): Seattle, Washington profile.
-- [Best Practice Architecture](https://sianaarchitecture.com/d/architects/best-practice-architecture): Seattle, Washington profile.
-- [Heliotrope Architects](https://sianaarchitecture.com/d/architects/heliotrope-architects): Seattle, Washington profile.
-- [Hoedemaker Pfeiffer](https://sianaarchitecture.com/d/architects/hoedemaker-pfeiffer): Seattle, Washington profile.
 - [CollinsWoerman](https://sianaarchitecture.com/d/architects/collinswoerman): Seattle, Washington profile.
+- [GGLO](https://sianaarchitecture.com/d/architects/gglo): Seattle, Washington profile.
+- [Johnston Architects](https://sianaarchitecture.com/d/architects/johnston-architects): Seattle, Washington profile.
+- [Graham Baba Architects](https://sianaarchitecture.com/d/architects/graham-baba-architects): Seattle, Washington profile.
+- [ARC Architects](https://sianaarchitecture.com/d/architects/arc-architects): Seattle, Washington profile.
+- [NAC Architecture (Seattle)](https://sianaarchitecture.com/d/architects/nac-architecture-seattle): Seattle, Washington profile.
+- [ZGF Architects (Seattle)](https://sianaarchitecture.com/d/architects/zgf-architects-seattle): Seattle, Washington profile.
 - [Perkins&Will (Seattle)](https://sianaarchitecture.com/d/architects/perkins-will-seattle): Seattle, Washington profile.
 - [Gensler (Seattle)](https://sianaarchitecture.com/d/architects/gensler-seattle): Seattle, Washington profile.
 - [HOK (Seattle)](https://sianaarchitecture.com/d/architects/hok-seattle): Seattle, Washington profile.
-- [HDR (Seattle)](https://sianaarchitecture.com/d/architects/hdr-seattle): Seattle, Washington profile.
 - [CannonDesign (Seattle)](https://sianaarchitecture.com/d/architects/cannondesign-seattle): Seattle, Washington profile.
 - [DLR Group (Seattle)](https://sianaarchitecture.com/d/architects/dlr-group-seattle): Seattle, Washington profile.
-- [NAC Architecture (Seattle)](https://sianaarchitecture.com/d/architects/nac-architecture-seattle): Seattle, Washington profile.
+- [Ankrom Moisan (Seattle)](https://sianaarchitecture.com/d/architects/ankrom-moisan-seattle): Seattle, Washington profile.
 - [Bohlin Cywinski Jackson (Seattle)](https://sianaarchitecture.com/d/architects/bohlin-cywinski-jackson-seattle): Seattle, Washington profile.
-- [Graham Baba Architects](https://sianaarchitecture.com/d/architects/graham-baba-architects): Seattle, Washington profile.
+- [Miller Hayashi Architects](https://sianaarchitecture.com/d/architects/miller-hayashi-architects): Seattle, Washington profile.
 - [Springfield, Missouri](https://sianaarchitecture.com/d/architects/springfield-missouri): Best architects in Springfield, Missouri, with a shortlist and category guides.
 - [Best residential architects in Springfield, Missouri](https://sianaarchitecture.com/d/architects/springfield-missouri/residential): Houses, apartments, and senior housing.
 - [Best commercial architects in Springfield, Missouri](https://sianaarchitecture.com/d/architects/springfield-missouri/commercial): Hotels, clinics, offices, restaurants, and remodels.
@@ -886,75 +928,40 @@ Siana documents notable architecture across global cities and writes about it wi
 - [Washington, District of Columbia](https://sianaarchitecture.com/d/architects/washington-dc): Best architects in Washington, DC, with a shortlist and category guides.
 - [Best residential architects in Washington, DC](https://sianaarchitecture.com/d/architects/washington-dc/residential): Houses, apartments, and residential buildings.
 - [Best commercial architects in Washington, DC](https://sianaarchitecture.com/d/architects/washington-dc/commercial): Offices, hotels, shops, and workplace buildings.
-- [Best interior designers in Washington, DC](https://sianaarchitecture.com/d/architects/washington-dc/interior-design): Practices with a named completed interior project.
-- [Best healthcare architects in Washington, DC](https://sianaarchitecture.com/d/architects/washington-dc/healthcare): Clinics, hospitals, and healthcare buildings.
-- [Best education and civic architects in Washington, DC](https://sianaarchitecture.com/d/architects/washington-dc/education-civic): Schools, universities, libraries, and public buildings.
-- [Perkins&Will](https://sianaarchitecture.com/d/architects/perkins-and-will-dc): Washington, District of Columbia profile.
-- [SmithGroup](https://sianaarchitecture.com/d/architects/smithgroup-dc): Washington, District of Columbia profile.
-- [Perkins Eastman](https://sianaarchitecture.com/d/architects/perkins-eastman-dc): Washington, District of Columbia profile.
-- [Gensler](https://sianaarchitecture.com/d/architects/gensler-dc): Washington, District of Columbia profile.
-- [HOK](https://sianaarchitecture.com/d/architects/hok-dc): Washington, District of Columbia profile.
-- [HKS](https://sianaarchitecture.com/d/architects/hks-dc): Washington, District of Columbia profile.
-- [Stantec](https://sianaarchitecture.com/d/architects/stantec-dc): Washington, District of Columbia profile.
-- [ZGF Architects](https://sianaarchitecture.com/d/architects/zgf-architects-dc): Washington, District of Columbia profile.
-- [Array Architects](https://sianaarchitecture.com/d/architects/array-architects-dc): Washington, District of Columbia profile.
-- [CannonDesign](https://sianaarchitecture.com/d/architects/cannondesign-dc): Washington, District of Columbia profile.
-- [HDR](https://sianaarchitecture.com/d/architects/hdr-dc-metro): Washington, District of Columbia profile.
-- [Wilmot Sanz](https://sianaarchitecture.com/d/architects/wilmot-sanz-dc-metro): Washington, District of Columbia profile.
-- [LEO A DALY](https://sianaarchitecture.com/d/architects/leo-a-daly-dc): Washington, District of Columbia profile.
-- [Shalom Baranes Associates](https://sianaarchitecture.com/d/architects/shalom-baranes-associates): Washington, District of Columbia profile.
-- [Hickok Cole](https://sianaarchitecture.com/d/architects/hickok-cole): Washington, District of Columbia profile.
-- [Beyer Blinder Belle](https://sianaarchitecture.com/d/architects/beyer-blinder-belle-dc): Washington, District of Columbia profile.
-- [Quinn Evans](https://sianaarchitecture.com/d/architects/quinn-evans-dc): Washington, District of Columbia profile.
+- [Best interior design architects in Washington, DC](https://sianaarchitecture.com/d/architects/washington-dc/interior-design): Completed interior projects.
+- [Best healthcare architects in Washington, DC](https://sianaarchitecture.com/d/architects/washington-dc/healthcare): Hospitals, clinics, and medical offices.
+- [Best education and civic architects in Washington, DC](https://sianaarchitecture.com/d/architects/washington-dc/education-civic): Schools, universities, libraries, museums, and civic buildings.
+- [//3877](https://sianaarchitecture.com/d/architects/3877-design): Washington, District of Columbia profile.
+- [BarnesVanze Architects](https://sianaarchitecture.com/d/architects/barnesvanze-architects): Washington, District of Columbia profile.
+- [FORMA Design](https://sianaarchitecture.com/d/architects/forma-design): Washington, District of Columbia profile.
 - [Hartman-Cox Architects](https://sianaarchitecture.com/d/architects/hartman-cox-architects): Washington, District of Columbia profile.
-- [STUDIOS Architecture](https://sianaarchitecture.com/d/architects/studios-architecture-dc): Washington, District of Columbia profile.
-- [OTJ Architects](https://sianaarchitecture.com/d/architects/otj-architects-dc): Washington, District of Columbia profile.
+- [Square 134 Architects](https://sianaarchitecture.com/d/architects/square-134-architects): Washington, District of Columbia profile.
+- [Teass \ Warren Architects](https://sianaarchitecture.com/d/architects/teass-warren-architects): Washington, District of Columbia profile.
 - [Bonstra | Haresign ARCHITECTS](https://sianaarchitecture.com/d/architects/bonstra-haresign-architects): Washington, District of Columbia profile.
 - [Cunningham | Quill Architects](https://sianaarchitecture.com/d/architects/cunningham-quill-architects): Washington, District of Columbia profile.
-- [Teass \ Warren Architects](https://sianaarchitecture.com/d/architects/teass-warren-architects): Washington, District of Columbia profile.
-- [//3877](https://sianaarchitecture.com/d/architects/3877-design): Washington, District of Columbia profile.
-- [StudioMB](https://sianaarchitecture.com/d/architects/studiomb): Washington, District of Columbia profile.
-- [Shinberg.Levinas Architects](https://sianaarchitecture.com/d/architects/shinberg-levinas-architects): Washington, District of Columbia profile.
-- [BarnesVanze Architects](https://sianaarchitecture.com/d/architects/barnesvanze-architects): Washington, District of Columbia profile.
-- [Square 134 Architects](https://sianaarchitecture.com/d/architects/square-134-architects): Washington, District of Columbia profile.
-
-- [RBB Architects](https://sianaarchitecture.com/d/architects/rbb-architects): Los Angeles, California profile.
-- [Tagliaferri Architects](https://sianaarchitecture.com/d/architects/tagliaferri-architects): Los Angeles, California profile.
-- [Zakian Woo Architects](https://sianaarchitecture.com/d/architects/zakian-woo-architects): Los Angeles, California profile.
-- [MYNG architects](https://sianaarchitecture.com/d/architects/myng-architects): Los Angeles, California profile.
-- [Ramer Architecture](https://sianaarchitecture.com/d/architects/ramer-architecture): Los Angeles, California profile.
-- [Edward Lewis Architects](https://sianaarchitecture.com/d/architects/edward-lewis-architects): Miami, Florida profile.
-- [Ferguson Glasgow Schuster Soto](https://sianaarchitecture.com/d/architects/ferguson-glasgow-schuster-soto): Miami, Florida profile.
-- [Gurrimatute](https://sianaarchitecture.com/d/architects/gurrimatute): Miami, Florida profile.
-- [Architecture Research Office](https://sianaarchitecture.com/d/architects/architecture-research-office): New York, New York profile.
-- [COOKFOX Architects](https://sianaarchitecture.com/d/architects/cookfox): New York, New York profile.
-- [FXCollaborative](https://sianaarchitecture.com/d/architects/fxcollaborative): New York, New York profile.
-- [Handel Architects](https://sianaarchitecture.com/d/architects/handel-architects): New York, New York profile.
-- [Morris Adjmi Architects](https://sianaarchitecture.com/d/architects/morris-adjmi-architects): New York, New York profile.
-
-- [Moskow Linn Architects](https://sianaarchitecture.com/d/architects/moskow-linn-architects): Boston, Massachusetts profile.
-- [Catalano Architects](https://sianaarchitecture.com/d/architects/catalano-architects): Boston, Massachusetts profile.
-- [Hacin](https://sianaarchitecture.com/d/architects/hacin): Boston, Massachusetts profile.
-- [Utile](https://sianaarchitecture.com/d/architects/utile): Boston, Massachusetts profile.
-- [Merge Architects](https://sianaarchitecture.com/d/architects/merge-architects): Boston, Massachusetts profile.
-- [Bergmeyer](https://sianaarchitecture.com/d/architects/bergmeyer): Boston, Massachusetts profile.
-- [Linea 5](https://sianaarchitecture.com/d/architects/linea-5): Boston, Massachusetts profile.
-- [Annum Architects](https://sianaarchitecture.com/d/architects/annum-architects): Boston, Massachusetts profile.
-- [Schwartz/Silver Architects](https://sianaarchitecture.com/d/architects/schwartz-silver-architects): Boston, Massachusetts profile.
-- [Flansburgh Architects](https://sianaarchitecture.com/d/architects/flansburgh-architects): Boston, Massachusetts profile.
-- [Tappe Architects](https://sianaarchitecture.com/d/architects/tappe-architects): Boston, Massachusetts profile.
-- [HDR](https://sianaarchitecture.com/d/architects/hdr-boston): Boston, Massachusetts profile.
-- [FORMA Design](https://sianaarchitecture.com/d/architects/forma-design): Washington, District of Columbia profile.
 - [GTM Architects](https://sianaarchitecture.com/d/architects/gtm-architects): Washington, District of Columbia profile.
+- [Hickok Cole](https://sianaarchitecture.com/d/architects/hickok-cole): Washington, District of Columbia profile.
 - [LSY Architects](https://sianaarchitecture.com/d/architects/lsy-architects): Washington, District of Columbia profile.
-- [Wittman Estes](https://sianaarchitecture.com/d/architects/wittman-estes): Seattle, Washington profile.
-- [Suyama Peterson Deguchi](https://sianaarchitecture.com/d/architects/suyama-peterson-deguchi): Seattle, Washington profile.
-- [BuildingWork](https://sianaarchitecture.com/d/architects/buildingwork): Seattle, Washington profile.
-- [GGLO](https://sianaarchitecture.com/d/architects/gglo): Seattle, Washington profile.
-- [Johnston Architects](https://sianaarchitecture.com/d/architects/johnston-architects): Seattle, Washington profile.
-- [ARC Architects](https://sianaarchitecture.com/d/architects/arc-architects): Seattle, Washington profile.
-- [Ankrom Moisan (Seattle)](https://sianaarchitecture.com/d/architects/ankrom-moisan-seattle): Seattle, Washington profile.
-- [Miller Hayashi Architects](https://sianaarchitecture.com/d/architects/miller-hayashi-architects): Seattle, Washington profile.
+- [OTJ Architects](https://sianaarchitecture.com/d/architects/otj-architects-dc): Washington, District of Columbia profile.
+- [Shalom Baranes Associates](https://sianaarchitecture.com/d/architects/shalom-baranes-associates): Washington, District of Columbia profile.
+- [Shinberg.Levinas Architects](https://sianaarchitecture.com/d/architects/shinberg-levinas-architects): Washington, District of Columbia profile.
+- [StudioMB](https://sianaarchitecture.com/d/architects/studiomb): Washington, District of Columbia profile.
+- [Wilmot Sanz](https://sianaarchitecture.com/d/architects/wilmot-sanz-dc-metro): Washington, District of Columbia profile.
+- [Array Architects](https://sianaarchitecture.com/d/architects/array-architects-dc): Washington, District of Columbia profile.
+- [Beyer Blinder Belle](https://sianaarchitecture.com/d/architects/beyer-blinder-belle-dc): Washington, District of Columbia profile.
+- [CannonDesign](https://sianaarchitecture.com/d/architects/cannondesign-dc): Washington, District of Columbia profile.
+- [Gensler](https://sianaarchitecture.com/d/architects/gensler-dc): Washington, District of Columbia profile.
+- [HDR](https://sianaarchitecture.com/d/architects/hdr-dc-metro): Washington, District of Columbia profile.
+- [HKS](https://sianaarchitecture.com/d/architects/hks-dc): Washington, District of Columbia profile.
+- [HOK](https://sianaarchitecture.com/d/architects/hok-dc): Washington, District of Columbia profile.
+- [LEO A DALY](https://sianaarchitecture.com/d/architects/leo-a-daly-dc): Washington, District of Columbia profile.
+- [Perkins Eastman](https://sianaarchitecture.com/d/architects/perkins-eastman-dc): Washington, District of Columbia profile.
+- [Perkins&Will](https://sianaarchitecture.com/d/architects/perkins-and-will-dc): Washington, District of Columbia profile.
+- [Quinn Evans](https://sianaarchitecture.com/d/architects/quinn-evans-dc): Washington, District of Columbia profile.
+- [SmithGroup](https://sianaarchitecture.com/d/architects/smithgroup-dc): Washington, District of Columbia profile.
+- [Stantec](https://sianaarchitecture.com/d/architects/stantec-dc): Washington, District of Columbia profile.
+- [STUDIOS Architecture](https://sianaarchitecture.com/d/architects/studios-architecture-dc): Washington, District of Columbia profile.
+- [ZGF Architects](https://sianaarchitecture.com/d/architects/zgf-architects-dc): Washington, District of Columbia profile.
 
 ## Optional
 - [XML sitemap](https://sianaarchitecture.com/sitemap.xml): Full list of indexable URLs.

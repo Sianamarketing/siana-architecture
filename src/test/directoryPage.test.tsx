@@ -145,6 +145,7 @@ describe("directory page", () => {
     const placeLinks = await screen.findAllByRole("link", { name: /Springfield, Missouri/ });
     expect(placeLinks.some((link) => link.getAttribute("href") === "/d/architects/springfield-missouri")).toBe(true);
     expect(screen.getByRole("link", { name: /Miami, Florida/ })).toHaveAttribute("href", "/d/architects/miami-florida");
+    expect(screen.queryByRole("link", { name: /Sedona, Arizona/ })).not.toBeInTheDocument();
     landing.unmount();
     renderAt("/d/architects/springfield-missouri");
     expect(await screen.findByRole("heading", { name: "Best architects in Springfield, Missouri" })).toBeInTheDocument();

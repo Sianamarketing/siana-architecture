@@ -100,7 +100,6 @@ const CITY_ORDER = [
   "houston-texas",
   "tucson-arizona",
   "phoenix-arizona",
-  "sedona-arizona",
 ];
 
 export const CITY_GUIDES: CityGuide[] = Object.entries(CITY_MODULES)
